@@ -1,0 +1,837 @@
+{{Short description|46th edition of Canadian film festival}}
+{{Use mdy dates|date=May 2021}}
+{{Infobox Film festival
+| name           = 2021 Toronto International Film Festival
+| image          = 2021TIFFposter.jpg
+| caption        = Festival poster
+| opening        = ''[[Dear Evan Hansen (film)|Dear Evan Hansen]]'' by [[Stephen Chbosky]]
+| closing        = ''[[One Second (film)|One Second]]'' by [[Zhang Yimou]]
+| location       = [[Toronto]], [[Ontario]], Canada
+| founded        = 1976
+| awards         = ''[[Belfast (film)|Belfast]]'' ([[Toronto International Film Festival People's Choice Award|People's Choice Award]])
+| host           = 
+| number         = 
+| date           = September 9–18, 2021
+| website        = {{URL|tiff.net/tiff}}
+| chronology     = TIFF
+| main           = [[Toronto International Film Festival]]
+| previous       = [[2020 Toronto International Film Festival|2020]]
+| next           = [[2022 Toronto International Film Festival|2022]]
+}}
+The '''2021 Toronto International Film Festival''', the 46th event in the [[Toronto International Film Festival]] series, was held from September 9 to 18, 2021.<ref name=hertz>Barry Hertz, [https://www.theglobeandmail.com/arts/film/article-tiff-preparing-substantially-bigger-festival-and-for-every-eventuality/ "TIFF planning ‘substantially bigger’ 2021 film festival compared to last year’s hybrid event"]. ''[[The Globe and Mail]]'', May 3, 2021.</ref> Due to the continued [[COVID-19 pandemic in Toronto]], Canada, the festival was staged as a "hybrid" of in-person and digital screenings.<ref>{{cite news |title=Toronto film festival plans return to in-person, digital hybrid model for 2021 |date=May 6, 2021 |work=[[Toronto Star]] |archive-date=2021-05-07 |archive-url=https://web.archive.org/web/20210507013945/https://www.thestar.com/entertainment/2021/05/06/toronto-film-festival-plans-return-to-in-person-digital-hybrid-model-for-2021.html |url-access=subscription |url-status=live |url=https://www.thestar.com/entertainment/toronto-film-festival-plans-return-to-in-person-digital-hybrid-model-for-2021/article_6e2b25ba-702b-585d-829c-7c0c3e18c5a7.html}}</ref> Most films were screened both in-person and on the digital platform, although a few titles were withheld by their distributors from the digital platform and instead were screened exclusively in-person.
+
+Artistic director [[Cameron Bailey]] indicated that while the 2021 festival would not fully return to the size of program that it offered at the [[2019 Toronto International Film Festival]], it would be significantly bigger than the reduced lineup that was offered at the [[2020 Toronto International Film Festival]].<ref name=hertz/> Overall, the festival featured over 100 films, including a special retrospective program devoted to the work of Canadian documentary filmmaker [[Alanis Obomsawin]].<ref name=howell>{{cite news |last=Howell |first=Peter |title=TIFF cautiously rebounds from pandemic with 100-plus features planned, but no popcorn |date=June 23, 2021 |work=[[Toronto Star]] |archive-date=2021-06-23 |archive-url=https://web.archive.org/web/20210623140510/https://www.thestar.com/entertainment/movies/2021/06/23/tiff-cautiously-rebounds-from-pandemic-with-100-plus-features-planned-but-no-popcorn.html |url-access=subscription |url-status=live |url=https://www.thestar.com/entertainment/movies/tiff-cautiously-rebounds-from-pandemic-with-100-plus-features-planned-but-no-popcorn/article_8c63ab70-5de3-561c-8415-2813ff5eb120.html}}</ref>
+
+==Venues==
+In-person screenings were held at the festival's traditional venues, including the [[TIFF Bell Lightbox]], the [[Princess of Wales Theatre]] and [[Roy Thomson Hall]], the latter two of which hosted the world premiere of [[Stephen Chbosky]]'s [[Dear Evan Hansen (film)|film adaptation]] of Broadway musical ''[[Dear Evan Hansen]]'', the festival's opening night gala presentation.<ref name=howell/> [[Denis Villeneuve]]'s film ''[[Dune (2021 film)|Dune]]'' received an [[IMAX]] world premiere screening at the [[Cinesphere]].<ref name=howell/>
+
+As in 2020, digital screenings took place on the [[Digital TIFF Bell Lightbox]] platform.
+
+In addition to Toronto, the festival also staged a number of satellite screenings in other Canadian cities for the first time.<ref name=howell/>
+
+==Awards==
+===TIFF Tribute Awards===
+The festival presented the TIFF Tribute Awards, which were introduced in 2019 to honour actors and filmmakers for distinguished achievements over the course of their careers.<ref name=ahearn>{{cite news |last=Ahearn |first=Victoria |title=Alanis Obomsawin, Denis Villeneuve to get TIFF Tribute Awards at Toronto film fest |date=July 22, 2021 |work=[[Toronto Star]] |archive-date=2021-07-25 |archive-url=https://web.archive.org/web/20210725115149/https://www.thestar.com/entertainment/television/2021/07/22/alanis-obomsawin-denis-villeneuve-to-get-tiff-tribute-awards-at-toronto-film-fest.html |url-access=subscription |url-status=live |url=https://www.thestar.com/entertainment/television/alanis-obomsawin-denis-villeneuve-to-get-tiff-tribute-awards-at-toronto-film-fest/article_329ea443-8f0d-56bf-9f3c-0c3ecc45609a.html}}</ref> The ceremony took place on September 18; as in 2020, it was broadcast by [[CTV Television Network|CTV]].<ref name=ahearn/>
+
+The first two honorees announced were Alanis Obomsawin as the recipient of the Jeff Skoll Award in Impact Media and [[Denis Villeneuve]] as the winner of the Ebert Director Award.<ref name=ahearn/> [[Jessica Chastain]] and [[Benedict Cumberbatch]] were subsequently announced as the recipient of the Actor Awards.<ref>Etan Vlessing, [https://www.hollywoodreporter.com/movies/movie-news/toronto-jessica-chastain-tiff-tribute-actor-award-1234993166/ "Toronto: Jessica Chastain to Receive TIFF Tribute Actor Award"]. ''[[The Hollywood Reporter]]'', August 5, 2021.</ref><ref>Etan Vlessing, [https://www.hollywoodreporter.com/movies/movie-news/toronto-benedict-cumberbatch-tiff-tribute-actor-award-1234996468/ "Toronto: Benedict Cumberbatch to Receive TIFF Tribute Actor Award"]. ''[[The Hollywood Reporter]]'', August 12, 2021.</ref> [[Dionne Warwick]] received the special tribute award,<ref name=warwick>Selome Hailu, [https://variety.com/2021/film/news/dionee-warwick-danis-goulet-tiff-tribute-awards-1235049857/ "Dionne Warwick and Danis Goulet to Receive TIFF Tribute Awards"]. ''[[Variety (magazine)|Variety]]'', August 26, 2021.</ref> filmmaker [[Danis Goulet]] was named the recipient of the Emerging Talent Award,<ref name=warwick/> and cinematographer [[Ari Wegner]] received the ''Variety'' Artisan Award.<ref>Pat Saperstein, [https://variety.com/2021/film/awards/ari-wegner-tiff-variety-artisan-award-1235054568/ "‘Power of the Dog’ Cinematographer Ari Wegner to Be Honored With TIFF Variety Artisan Award"]. ''[[Variety (magazine)|Variety]]'', September 2, 2021.</ref>
+
+===Regular awards===
+The festival's main awards were announced on September 18, some live during the Tribute Awards broadcast and others on social media following the ceremony's conclusion.<ref>Steve Pond, [https://www.thewrap.com/belfast-wins-toronto-film-festivals-peoples-choice-award/ "‘Belfast’ Wins Toronto Film Festival’s People’s Choice Award"]. ''[[TheWrap]]'', September 18, 2021.</ref> A few high-profile titles in the festival program, namely ''[[Dune (2021 film)|Dune]]'', ''[[Last Night in Soho]]'' and ''[[Spencer (film)|Spencer]]'', were not eligible for the People's Choice Award, as their distributors had not permitted them to be screened online on the digital platform.<ref>Anthony D'Alessandro, [https://deadline.com/2021/09/dune-last-night-in-soho-spencer-tiff-peoples-choice-award-not-eligible-1234833056/ "‘Dune’, ‘Last Night In Soho’ & ‘Spencer’ Among Those Movies Not Eligible To Compete For TIFF’s Top Prize, The People’s Choice Award"]. ''[[Deadline Hollywood]]'', September 14, 2021.</ref>
+
+{| class="wikitable"
+|-
+! Award
+! English title
+! Director(s)
+!Production country
+|-
+| [[Toronto International Film Festival People's Choice Award|People's Choice Award]]
+| ''[[Belfast (film)|Belfast]]''
+| [[Kenneth Branagh]]
+|United Kingdom
+|-
+| People's Choice Award, First Runner Up
+| ''[[Scarborough (2021 film)|Scarborough]]''
+| [[Shasha Nakhai]], [[Rich Williamson (filmmaker)|Rich Williamson]]
+|Canada
+|-
+| People's Choice Award, Second Runner Up
+| ''[[The Power of the Dog (film)|The Power of the Dog]]''
+| [[Jane Campion]]
+|New Zealand, United Kingdom, Canada, Australia
+|-
+| [[Toronto International Film Festival People's Choice Award: Documentaries|People's Choice Award: Documentaries]]
+| ''[[The Rescue (2021 film)|The Rescue]]''
+| [[Elizabeth Chai Vasarhelyi]], [[Jimmy Chin]]
+|United States, United Kingdom
+|-
+| Documentary, First Runner Up
+| ''[[Dionne Warwick: Don't Make Me Over]]''
+| [[Dave Wooley]], [[David Heilbroner]]
+|United States
+|-
+| Documentary, Second Runner Up
+| ''[[Flee (film)|Flee]]''
+| [[Jonas Poher Rasmussen]]
+|Denmark, France, Norway, Sweden
+|-
+| [[Toronto International Film Festival People's Choice Award: Midnight Madness|People's Choice Award: Midnight Madness]]
+| ''[[Titane (film)|Titane]]'' 
+| [[Julia Ducournau]] 
+|France, Belgium
+|-
+| Midnight Madness, First Runner Up
+| ''[[You Are Not My Mother]]''
+| [[Kate Dolan]]
+|Ireland
+|-
+| Midnight Madness, Second Runner Up
+| ''[[Dashcam (2021 horror film)|Dashcam]]''
+| [[Rob Savage]]
+|United Kingdom, United States
+|-
+| [[Platform Prize]]
+| ''[[Yuni (film)|Yuni]]''
+| [[Kamila Andini]]
+|Indonesia, Singapore, France, Australia
+|-
+| Platform Prize, Honorable Mention
+| ''[[Good Madam]]''
+| [[Jenna Cato Bass]]
+|South Africa
+|-
+| [[Toronto International Film Festival Award for Best Canadian Film|Best Canadian Feature Film]]
+| ''[[Ste. Anne (film)|Ste. Anne]]''
+| [[Rhayne Vermette]]
+| rowspan="4" |Canada
+|-
+| Best Canadian Feature Film, Honorable Mention
+| ''[[Scarborough (2021 film)|Scarborough]]''
+| [[Shasha Nakhai]], [[Rich Williamson (filmmaker)|Rich Williamson]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian Short Film|Best Canadian Short Film]]
+| ''[[Angakusajaujuq: The Shaman's Apprentice]]''
+| [[Zacharias Kunuk]]
+|-
+| Best Canadian Short Film, Honorable Mention
+| ''[[Nuisance Bear (2021 film)|Nuisance Bear]]''
+| [[Jack Weisman]], [[Gabriela Osio Vanden]]
+|-
+| [[Toronto International Film Festival Award for Best International Short Film|Best International Short Film]]
+| ''[[Displaced (2021 film)|Displaced]] (Pa vend)''
+| {{interlanguage link|Samir Karahoda|de}}
+|Kosovo
+|-
+| Best International Short Film, Honorable Mention
+| ''Trumpets in the Sky''
+| Rakan Mayasi
+|Palestine, Lebanon, France, Belgium
+|-
+| [[Toronto International Film Festival International Critics' Prizes|FIPRESCI Award]]
+| ''[[Anatolian Leopard (film)|Anatolian Leopard]] (Anadolu Leoparı)''
+| [[Emre Kayiş]]
+|Turkey, Poland, Germany, Denmark 
+|-
+| [[Toronto International Film Festival NETPAC Prize|NETPAC Award]]
+| ''[[Costa Brava, Lebanon]]''
+| Mounia Aki
+|Lebanon, France, Qatar, Spain, Sweden, Denmark, Norway, United States
+|-
+| rowspan=2 | [[Toronto International Film Festival Amplify Voices Award|Amplify Voices]]
+| ''[[The Gravedigger's Wife]]''
+| [[Khadar Ayderus Ahmed]]
+|Somalia, France, Germany, Finland
+|-
+| ''[[A Night of Knowing Nothing]]''
+| [[Payal Kapadia (filmmaker)|Payal Kapadia]]
+|India, France
+|-
+| [[Toronto International Film Festival Changemaker Award|Changemaker Award]]
+| ''[[Scarborough (2021 film)|Scarborough]]''
+| [[Shasha Nakhai]], [[Rich Williamson (filmmaker)|Rich Williamson]]
+|Canada
+|-
+| [[Share Her Journey]]
+| ''[[Astel (film)|Astel]]''
+| [[Ramata-Toulaye Sy]]
+|Senegal, France
+|-
+| Share Her Journey, Honorable Mention
+| ''[[Love, Dad]] (Milý tati)''
+| [[Diana Cam Van Nguyen]]
+|Czech Republic, Slovakia
+|}
+
+==Programme==
+The first 13 films selected for the festival were announced in June 2021. The gala and special presentation programs were announced on July 20,<ref>{{Cite web|last=Fleming|first=Mike Jr.|date=July 20, 2021|title=2021 Toronto Festival Unveils 'Dear Evan Hansen' As Opening Night Premiere; Check Out First Slated Films|url=https://deadline.com/2021/07/2021-toronto-film-festival-slate-dear-evan-hansen-1234796440/|url-status=live|access-date=2021-07-20|website=Deadline|language=en-US|archive-url=https://web.archive.org/web/20210720141143/https://deadline.com/2021/07/2021-toronto-film-festival-slate-dear-evan-hansen-1234796440/ |archive-date=July 20, 2021 }}</ref><ref>{{Cite web|last=Rubin|first=Rebecca|date=2021-07-20|title=Toronto Film Festival Lineup Adds 'Dear Evan Hansen,' 'The Eyes of Tammy Faye' and 'Clifford the Big Red Dog'|url=https://variety.com/2021/film/news/toronto-film-festival-dear-evan-hansen-1235023598/|url-status=live|access-date=2021-07-20|website=Variety|language=en-US|archive-url=https://web.archive.org/web/20210720142739/https://variety.com/2021/film/news/toronto-film-festival-dear-evan-hansen-1235023598/ |archive-date=July 20, 2021 }}</ref> while Contemporary World Cinema and Discovery titles were announced on July 28,<ref>Rebecca Rubin, [https://variety.com/2021/film/news/toronto-film-festival-contemporary-world-cinema-discovery-lineup-1235029304/ "Toronto Film Festival Unveils Contemporary World Cinema and Discovery Lineup"]. ''[[Variety (magazine)|Variety]]'', July 28, 2021.</ref> TIFF Docs, Midnight Madness and Wavelengths were announced on August 4,<ref>Anthony D'Alessandro, [https://deadline.com/2021/08/tiff-2021-lineup-midnight-madness-documentaries-1234808882/ "TIFF Unveils Docs, Midnight Madness & Wavelengths Lineup With Palme d’Or Winner ‘Titane’, Liz Garbus’ ‘Becoming Cousteau’ & More"]. ''[[Deadline Hollywood]]'', August 4, 2021.</ref> Shortcuts and Platform were announced on August 11,<ref>Brian Welk, [https://www.thewrap.com/spencer-princess-diana-film-starring-kristen-stewart-added-to-toronto-lineup/ "‘Spencer,’ Princess Diana Film Starring Kristen Stewart, Added to Toronto Lineup"]. ''[[TheWrap]]'', August 11, 2021.</ref> and Primetime was announced on August 13.<ref>[https://www.timescolonist.com/julia-child-doc-colin-kaepernick-drama-cbc-genderfluid-dramedy-join-tiff-lineup-1.24350829 "Julia Child doc, Colin Kaepernick drama, CBC genderfluid dramedy join TIFF lineup"] {{Webarchive|url=https://web.archive.org/web/20210814111028/https://www.timescolonist.com/julia-child-doc-colin-kaepernick-drama-cbc-genderfluid-dramedy-join-tiff-lineup-1.24350829 |date=August 14, 2021 }}. ''[[Victoria Times-Colonist]]'', August 13, 2021.</ref>
+
+[[Walt Becker]]'s ''[[Clifford the Big Red Dog (film)|Clifford the Big Red Dog]]'' was initially selected to be one of the Gala Presentations, but was withdrawn from the festival, after US distributor [[Paramount Pictures]] pulled it from its release schedule due to the rise of the [[SARS-CoV-2 Delta variant|Delta variant]] of COVID-19.<ref>Erik Pedersen and Anthony D'Alessandro, [https://deadline.com/2021/08/clifford-the-big-red-dog-release-delayed-paramount-1234807014/ "‘Clifford The Big Red Dog’ Pulled From Paramount Release Schedule Over Delta Concerns; Pic Looking For New Date"]. ''[[Deadline Hollywood]]'', July 30, 2021.</ref>
+
+The festival also announced a special event screening of an unspecified new film by [[Steven Soderbergh]].<ref name=soderbergh>Anthony D'Allessandro, [https://deadline.com/2021/09/steven-soderbergh-surprise-movie-tiff-1234826650/ "Steven Soderbergh Surprise Movie To Premiere At TIFF"]. ''[[Deadline Hollywood]]'', September 2, 2021.</ref> Details of the film were not announced in advance, except that it was not expected to be his known upcoming film ''[[KIMI (film)|KIMI]]''.<ref name=soderbergh/> Soderbergh ultimately premiered a reedited version of his 1991 film ''[[Kafka (film)|Kafka]]'' titled ''Mr. Kneff''.<ref>{{Cite web|last=Hassannia|first=Tina|date=2021-09-18|title=Steven Soderbergh Reintroduces His Cult Classic 'Kafka' After Decades of Tinkering|url=https://www.indiewire.com/2021/09/steven-soderbergh-tiff-kafka-mr-kneff-1234665729/|url-status=live|access-date=2021-09-18|website=IndieWire|language=en|archive-url=https://web.archive.org/web/20210918182106/https://www.indiewire.com/2021/09/steven-soderbergh-tiff-kafka-mr-kneff-1234665729/ |archive-date=September 18, 2021 }}</ref>
+
+===Gala presentations===
+{| class="wikitable" width="100%"
+|-
+!scope="col" width="32%"| English Title
+!scope="col" width="28%"| Original Title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production Country
+|-
+|-style="background:#FAEB86;"
+| colspan=2| '''''[[Belfast (film)|Belfast]]''''' || '''[[Kenneth Branagh]]''' || '''United Kingdom, Ireland'''
+|-
+| colspan=2| ''[[Bergman Island (2021 film)|Bergman Island]]'' || [[Mia Hansen-Løve]] || France, Mexico, Brazil, Germany
+|-
+| colspan=2| ''[[Dear Evan Hansen (film)|Dear Evan Hansen]]'' || [[Stephen Chbosky]] || United States
+|-
+| colspan=2| ''[[The Electrical Life of Louis Wain]]'' || [[Will Sharpe]] || rowspan="2" | United Kingdom, United States
+|-
+| colspan=2| ''[[The Forgiven (2021 film)|The Forgiven]]'' || [[John Michael McDonagh]] 
+|-
+| colspan=2| ''[[The Good House (film)|The Good House]]'' || [[Maya Forbes]], [[Wally Wolodarsky]] || rowspan="2" | United States
+|-
+| colspan=2| ''[[Jagged (film)|Jagged]]'' || [[Alison Klayman]] 
+|-
+| colspan=2| ''[[The Desperate Hour|Lakewood]]'' || [[Phillip Noyce]] || United States, Canada
+|-
+| colspan=2| ''[[Last Night in Soho]]'' || [[Edgar Wright]] || United Kingdom
+|-
+| ''[[The Mad Women's Ball]]'' || ''Le Bal des folles'' || [[Mélanie Laurent]] || France
+|-
+| colspan=2| ''[[Night Raiders (2021 film)|Night Raiders]]'' || [[Danis Goulet]] || Canada, New Zealand
+|-
+| ''[[One Second (film)|One Second]]'' || 一秒钟 || [[Zhang Yimou]] || China
+|-
+| colspan=2| ''[[Silent Night (2021 film)|Silent Night]]'' || Camille Griffin || United Kingdom
+|-
+| colspan=2| ''[[The Survivor (2021 film)|The Survivor]]'' || [[Barry Levinson]] || United States
+|-
+| ''[[The Worst Person in the World]]'' || ''Verdens verste menneske'' || [[Joachim Trier]] || Norway
+|}
+
+===Special Presentations===
+{| class="wikitable" width="100%"
+|-
+!scope="col" width="32%"| English Title
+!scope="col" width="28%"| Original Title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production Country
+|-
+| ''[[Ahed's Knee]]'' || הַבֶּרֶךְ || [[Nadav Lapid]] || Israel, France, Germany
+|-
+| colspan=2| ''[[Ali & Ava]]'' || [[Clio Barnard]] || United Kingdom
+|-
+| colspan=2| ''[[All My Puny Sorrows (film)|All My Puny Sorrows]]'' || [[Michael McGowan (director)|Michael McGowan]] || Canada
+|-
+| ''[[The Box (2021 Mexican film)|The Box]]'' || ''La Caja'' || [[Lorenzo Vigas]] || Mexico
+|-
+| colspan=2| ''[[Benediction (film)|Benediction]]'' || [[Terence Davies]] || United Kingdom, United States
+|-
+| colspan=2| ''[[Charlotte (2021 film)|Charlotte]]'' || Eric Warin, Tahir Rana || Canada, France, Belgium
+|-
+| colspan=2| ''[[Dionne Warwick: Don't Make Me Over]]'' || Dave Wooley, [[David Heilbroner]] || United States
+|-
+| ''[[Drive My Car (film)|Drive My Car]]'' || ドライブ・マイ・カー || [[Ryusuke Hamaguchi]] || Japan
+|-
+| colspan=2| ''[[Encounter (2021 film)|Encounter]]'' || Michael Pearce || United Kingdom, United States
+|-
+| colspan=2| ''[[The Eyes of Tammy Faye (2021 film)|The Eyes of Tammy Faye]]'' || [[Michael Showalter]] || United States
+|-
+| ''[[The Falls (2021 film)|The Falls]]'' || 瀑布 || [[Chung Mong-hong]] || Taiwan
+|-
+| colspan=2| ''[[France (film)|France]]'' || [[Bruno Dumont]] || France, Italy, Germany, Belgium
+|-
+| colspan=2| ''[[The Guilty (2021 film)|The Guilty]]'' || [[Antoine Fuqua]] || rowspan="2" | United States
+|-
+| colspan=2| ''[[The Humans (film)|The Humans]]'' || [[Stephen Karam]] 
+|-
+| ''[[I'm Your Man (2021 film)|I'm Your Man]]'' || ''Ich bin dein Mensch'' || [[Maria Schrader]] || Germany
+|-
+| colspan=2| ''[[Inexorable (film)|Inexorable]]'' || [[Fabrice Du Welz]] || Belgium, France
+|-
+| colspan=2| ''[[Inu-Oh]]'' || [[Masaaki Yuasa]] || Japan, China
+|-
+| ''[[Lingui, The Sacred Bonds]]'' || ''Lingui, les liens sacrés'' || [[Mahamat-Saleh Haroun]] || France, Chad, Germany, Belgium
+|-
+| colspan=2| ''[[The Middle Man (film)|The Middle Man]]'' || [[Bent Hamer]] || Canada, Denmark, Germany, Norway
+|-
+| colspan=2| ''[[Mothering Sunday (film)|Mothering Sunday]]'' || [[Eva Husson]] || United Kingdom
+|-
+| ''[[Official Competition]]'' || ''Competencia oficial'' || [[Gastón Duprat & Mariano Cohn]] || Spain
+|-
+| colspan=2| ''[[Petite Maman]]'' || [[Céline Sciamma]] || France
+|-
+| colspan=2| ''[[The Power of the Dog (film)|The Power of the Dog]]'' || [[Jane Campion]] || United Kingdom, Australia, United States, Canada, New Zealand
+|-
+| colspan=2| ''[[The Starling]]'' || [[Theodore Melfi]] || United States
+|-
+| ''[[The Story of My Wife (film)|The Story of My Wife]]'' || ''A feleségem története'' || [[Ildikó Enyedi]] || Hungary, Germany, France, Italy
+|-
+| colspan=2| ''[[Sundown (2021 film)|Sundown]]'' || [[Michel Franco]] || Mexico, France, Sweden
+|-
+| ''[[Three Floors]]'' || ''Tre piani'' || [[Nanni Moretti]] || Italy, France
+|-
+| colspan=2| ''[[Violet (2021 film)|Violet]]'' || [[Justine Bateman]] || United States
+|-
+| colspan=2| ''[[Where Is Anne Frank]]'' || [[Ari Folman]] || Belgium, Luxembourg, Israel, Netherlands, France
+|-
+| colspan=2| ''[[Wolf (2021 Irish-Polish film)|Wolf]]'' || [[Nathalie Biancheri]] || Ireland, Poland
+|}
+
+===Special Events===
+{| class="wikitable" width="100%"
+|-
+!scope="col" width="32%"| English Title
+!scope="col" width="28%"| Original Title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production Country
+|-
+|colspan=2| ''[[Dune (2021 film)|Dune]]'' || [[Denis Villeneuve]] || United States
+|-
+| ''[[A Hero]]'' || قهرمان || [[Asghar Farhadi]] || Iran
+|-
+|colspan=2| ''[[Memoria (2021 film)|Memoria]]'' || [[Apichatpong Weerasethakul]] || Thailand, Colombia, France, Germany, Mexico, China
+|-
+|colspan=2| ''Memory Box: Echoes of 9/11'' || Bjørn Johnson, [[David Belton]] || United Kingdom, United States
+|-
+|colspan=2| ''[[Kafka (film)|Mr. Kneff]]'' || [[Steven Soderbergh]] || United States
+|-
+|colspan=2| ''[[NBA Films for Fans]]''<br>("Shorty", "Inheritance", "Born Identities", "Draft Day", "The Shot") || [[Romeo Candido]], [[Shawn Gerrard]], [[Kathleen Jayme]], [[Thyrone Tommy]], [[Sean Michael Turrell|S.M. Turrell]] || Canada
+|-
+|colspan=2| ''[[Spencer (film)|Spencer]]'' || [[Pablo Larraín]] || United Kingdom, United States, Germany, Chile
+|-
+|colspan=2| ''Triumph: Rock & Roll Machine'' || [[Sam Dunn]], Marc Ricciardelli || Canada
+|}
+
+===Contemporary World Cinema===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English Title
+!scope="col" width="28%"| Original Title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production Country
+|-
+| ''[[7 Prisoners]]'' || ''7 Prisioneiros'' || [[Alexandre Moratto]]|| Brazil
+|-
+| ''[[Are You Lonesome Tonight? (2021 film)|Are You Lonesome Tonight?]]'' || ''{{lang|zh|熱帶往事}}'' || Wen Shipei || China
+|-
+| ''[[Compartment No. 6]]'' || ''Hytti nro 6'' || [[Juho Kuosmanen]] || Finland, Estonia, Germany, Russia
+|-
+| colspan=2| ''[[Costa Brava, Lebanon]]'' || Mounia Aki || Lebanon, France, Qatar, Spain, Sweden, Denmark, Norway, United States
+|-
+| ''[[The Daughter (2021 film)|The Daughter]]'' || ''La hija'' || [[Manuel Martín Cuenca]] || Spain
+|-
+| colspan=2| ''[[The Gravedigger's Wife]]'' || Khadar Ayderus Ahmed || France, Somalia, Germany
+|-
+| ''[[The Hill Where Lionesses Roar]]'' || ''La colline où rugissent les lionnes'' || [[Luàna Bajrami]] || France, Kosovo
+|-
+| colspan=2| ''[[Întregalde (film)|Întregalde]]'' || [[Radu Muntean]] || Romania
+|-
+| colspan=2| ''[[Jockey (2021 film)|Jockey]]'' || Clint Bentley || United States
+|-
+| colspan=2| ''[[Kicking Blood]]'' || [[Blaine Thurier]] || Canada
+|-
+| colspan=2| ''La Soga 2'' || [[Manny Pérez]] || United States
+|-
+| colspan=2| ''[[Maria Chapdelaine (2021 film)|Maria Chapdelaine]]'' || [[Sébastien Pilote]] || Canada
+|-
+| colspan=2| ''Medusa'' || [[Anita Rocha da Silveira]] || Brazil
+|-
+| colspan=2| ''[[Murina (film)|Murina]]'' || [[Antoneta Alamat Kusijanović]] || United States, Brazil, Croatia, Slovenia
+|-
+| colspan=2| ''[[Nobody Has to Know (film)|Nobody Has to Know]]'' || [[Bouli Lanners]] || France, Belgium, United Kingdom
+|-
+| ''[[The Odd-Job Men]]'' || ''Sis dies corrents'' || [[Neus Ballús]] || Spain
+|-
+| ''[[The Other Tom]]'' || ''El otro Tom'' || [[Rodrigo Plá]], Laura Santullo || Mexico, United States
+|-
+| ''[[Out of Sync (film)|Out of Sync]]'' || ''Tres'' || [[Juanjo Giménez]] || Spain, Lithuania, France
+|-
+| ''[[Small Body]]'' || ''Piccolo Corpo'' || [[Laura Samani]] || Italy, France, Slovenia
+|-
+| ''[[Terrorizers (2021 film)|Terrorizers]]'' || ''{{lang|zh|青春弒戀}}'' || [[Ho Wi Ding]] || Taiwan
+|-
+| colspan=2| ''[[True Things]]'' || [[Harry Wootliff]] || United Kingdom
+|-
+| ''[[Unclenching the Fists]]'' || ''Разжимая кулаки'' || [[Kira Kovalenko]]|| Russia
+|-
+| ''[[Vengeance Is Mine, All Others Pay Cash (film)|Vengeance Is Mine, All Others Pay Cash]]'' || ''Seperti Dendam, Rindu Harus Dibayar Tuntas'' || [[Edwin (director)|Edwin]] || Indonesia
+|-
+| colspan=2| ''The Wheel'' || [[Steve Pink]] || United States
+|-
+| ''[[Whether the Weather Is Fine]]'' || ''Kun Maupay Man it Panahon'' || [[Carlo Francisco Manatad]] || Philippines
+|}
+
+===Celebrating Alanis===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="20%"| Program
+!scope="col" width="32%"| Title
+!scope="col" width="8%"| Year
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production Country
+|-
+| rowspan=2| Lighting the Fire 1 || ''The Canoe'' || 1972 || rowspan=19 | [[Alanis Obomsawin]] || rowspan=19| Canada
+|-
+| ''[[Kanehsatake: 270 Years of Resistance]]'' || 1993
+|-
+| rowspan=3| Lighting the Fire 2 || ''Amisk'' || 1977 
+|-
+| ''[[Incident at Restigouche]]'' || 1984
+|-
+| ''Moose Call'' || 1972
+|-
+| rowspan=3| Portraits 1 || ''Mother of Many Children'' || 1977
+|-
+| ''Puberty, Part 1'' || 1975
+|-
+| ''Puberty, Part 2'' || 1975
+|-
+| rowspan=2| Portraits 2 || ''No Address'' || 1988
+|-
+| ''[[Richard Cardinal: Cry from a Diary of a Métis Child]]'' || 1986
+|-
+| rowspan=3| The Dignity of Children 1 || ''[[Our People Will Be Healed]]'' || 2017
+|-
+| ''Snowshoes'' || 1972
+|-
+| ''Walking Is Medicine'' || 2017
+|-
+| rowspan=6| The Dignity of Children 2 || ''Children'' || 1972
+|-
+| ''Christmas at Moose Factory'' || 1971
+|-
+| ''[[Honour to Senator Murray Sinclair]]'' || 2021
+|-
+| ''Mount Currie Summer Camp'' || 1975
+|-
+| ''[[Sigwan]]'' || 2005
+|-
+| ''[[When All the Leaves Are Gone]]'' || 2010
+|}
+
+===TIFF Docs===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Attica (2021 film)|Attica]]'' || [[Stanley Nelson Jr.]] || United States
+|-
+| colspan=2| ''Burning'' || [[Eva Orner]] || Australia
+|-
+| colspan=2| ''Beba'' || Rebecca Huntt || United States, Mexico
+|-
+| colspan=2| ''[[Becoming Cousteau]]'' || [[Liz Garbus]] || United States
+|-
+| colspan=2| ''Comala'' || Gian Cassini || Mexico
+|-
+| colspan=2| ''The Devil's Drivers'' || Mohammed Abugeth, Daniel Carsenty || Qatar, France, Lebanon, Germany
+|-
+| colspan=2| ''[[Flee (film)|Flee]]'' || [[Jonas Poher Rasmussen]]|| United States, United Kingdom, France, Sweden, Norway, Denmark
+|-
+| colspan=2| ''Hold Your Fire'' || [[Stefan Forbes]] || rowspan="3" | United States
+|-
+| colspan=2| ''[[Julia (2021 film)|Julia]]'' || [[Julie Cohen (documentarian)|Julie Cohen]] and [[Betsy West]]
+|-
+| colspan=2| ''[[Listening to Kenny G]]'' || [[Penny Lane (filmmaker)|Penny Lane]] 
+|-
+| colspan=2| ''[[Oscar Peterson: Black and White]]'' || [[Barry Avrich]] || Canada
+|-
+| colspan=2| ''[[The Rescue (2021 film)|The Rescue]]'' || [[Elizabeth Chai Vasarhelyi]], [[Jimmy Chin]] || United States, United Kingdom
+|-
+| colspan=2| ''Three Minutes: A Lengthening'' || Bianca Stigter || Netherlands, United Kingdom
+|-
+| colspan=2| ''[[Wochiigii lo: End of the Peace]]'' || Heather Hatch || Canada
+|}
+
+===Discovery===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| ''[[Aloners]]'' || ''Hon-ja-sa-neun Sa-ram-deul'' || Hong Sung-eun || South Korea
+|-
+| ''[[Anatolian Leopard (film)|Anatolian Leopard]]'' || ''Anadolu Leoparı'' || [[Emre Kayiş]] || Turkey, Germany, Poland, Denmark
+|-
+| ''[[As in Heaven (2021 film)|As in Heaven]]'' || ''Du som er i himlen'' || [[Tea Lindeburg]] || Denmark
+|-
+| colspan=2| ''A Banquet'' || Ruth Paxton || United Kingdom
+|-
+| colspan=2| ''Dug Dug'' || Ritwik Pareek || India
+|-
+| colspan=2| ''[[Farha (film)|Farha]]'' || [[Darin J. Sallam]] || Jordan, Sweden, Saudi Arabia
+|-
+| colspan=2| ''The Game'' || Ana Lazarevic || Serbia, United States
+|-
+| colspan=2| ''[[Learn to Swim]]'' || [[Thyrone Tommy]] || Canada
+|-
+| colspan=2| ''Lo Invisible'' || Javier Andrade|| Ecuador, France
+|-
+| colspan=2| ''[[Quickening (film)|Quickening]]'' || Haya Waseem || Canada
+|-
+| ''[[PAKA (River of Blood)]]'' || ''Paka'' || [[Nithin Lukose]] || India
+|-
+| colspan=2| ''[[Scarborough (2021 film)|Scarborough]]'' || [[Shasha Nakhai]], [[Rich Williamson (filmmaker)|Rich Williamson]] || Canada
+|-
+| colspan=2| ''Snakehead'' || [[Evan Jackson Leong]] || United States
+|-
+| ''To Kill the Beast'' || ''Matar a la Bestia'' || Agustina San Martín || Argentina, Brazil, Chile
+|-
+| ''[[Tug of War (2021 film)|Tug of War]]'' || ''Vuta N'Kuvute'' || Amil Shivji || Tanzania, South Africa, Germany, Qatar
+|-
+| colspan=2| ''[[Wildhood]]'' || [[Bretten Hannam]] || Canada
+|}
+
+===Midnight Madness===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| ''[[After Blue (Dirty Paradise)]]'' || ''After Blue (Paradis Sale)'' || [[Bertrand Mandico]] || France
+|-
+| colspan=2| ''[[Dashcam (2021 horror film)|Dashcam]]'' || [[Rob Savage]]|| United Kingdom, United States
+|-
+| colspan=2| ''[[Saloum (film)|Saloum]]'' || [[Jean Luc Herbulot]] || Senegal
+|-
+| colspan=2| ''[[Titane (film)|Titane]]'' || [[Julia Ducournau]] || France
+|-
+| colspan=2| ''[[You Are Not My Mother]]'' || [[Kate Dolan]] || Ireland
+|-
+| colspan=2| ''[[Zalava]]'' || Arsalan Amiri || Iran
+|}
+
+===Wavelengths===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''The Capacity for Adequate Anger'' || Vika Kirchenbauer || Germany
+|-
+| ''Dear Chantal'' || ''Querida Chantal'' || [[Nicolás Pereda]] || Mexico, Spain
+|-
+| colspan=2| {{proper name|''earthearthearth''}} || Daïchi Saïto || Canada
+|-
+| colspan=2| ''Futura'' || [[Pietro Marcello]], [[Francesco Munzi]], [[Alice Rohrwacher]] || Italy
+|-
+| ''[[The Girl and the Spider]]'' || ''Das Mädchen und die Spinne'' || Ramon Zürcher, Silvan Zürcher || Switzerland
+|-
+| colspan=2| ''Inner Outer Space'' || [[Laida Lertxundi]] || Spain
+|-
+| colspan=2| ''[[Neptune Frost]]'' || [[Saul Williams]], [[Anisia Uzeyman]] || United States, Rwanda
+|-
+| colspan=2| ''[[A Night of Knowing Nothing]]'' || [[Payal Kapadia (filmmaker)|Payal Kapadia]] || India, France
+|-
+| colspan=2| ''Polycephaly in D'' || Michael Robinson || United States
+|-
+| ''the red filter is withdrawn'' || ''Le-deu-pil-teo-ga Cheol-hoe-doeb-ni-da'' || Minjung Kim || South Korea
+|-
+| colspan=2| ''[[Ste. Anne (film)|Ste. Anne]]'' || [[Rhayne Vermette]] || Canada
+|-
+| colspan=2| ''Train Again'' || Peter Tscherkassky || Austria
+|-
+| ''The Tsugua Diaries'' || ''Diários de Otsoga'' || Maureen Fazendeiro, [[Miguel Gomes (director)|Miguel Gomes]] || Portugal
+|}
+
+===Platform===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Arthur Rambo]]'' || [[Laurent Cantet]] || France
+|-
+| ''[[Drunken Birds]]'' || ''Les oiseaux ivres'' || [[Ivan Grbovic]] || Canada
+|-
+| colspan=2| ''[[Earwig (film)|Earwig]]'' || [[Lucile Hadžihalilović]] || United Kingdom, France, Belgium
+|-
+| ''[[Good Madam]]'' || ''Mlungu Wam'' || [[Jenna Cato Bass]] || South Africa
+|-
+| colspan=2| ''[[Huda's Salon]]'' || [[Hany Abu-Assad]] || Palestine, Egypt, Netherlands, Qatar
+|-
+| colspan=2| ''[[Montana Story]]'' || [[Scott McGehee]], [[David Siegel (screenwriter)|David Siegel]] || United States
+|-
+| ''Silent Land'' || ''Cicha Ziemia'' || Aga Woszczyńska || Poland, Italy, Czech Republic
+|-
+| colspan=2| ''[[Yuni (film)|Yuni]]'' || [[Kamila Andini]] || Indonesia, Singapore, France, Australia
+|}
+
+===Primetime===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Colin in Black & White]]'' || [[Ava DuVernay]], [[Colin Kaepernick]] || United States
+|-
+| colspan=2| ''[[Hellbound (TV series)|Hellbound]]'' || [[Yeon Sang-ho]] || South Korea
+|-
+| colspan=2| ''[[The Panthers (miniseries)|The Panthers]]'' || [[Tom Hern]], Halaifonua Finau || New Zealand
+|-
+| colspan=2| ''[[Sort Of (TV series)|Sort Of]]'' || [[Bilal Baig]], [[Fab Filippo]] || Canada
+|}
+
+===Short Cuts===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Angakusajaujuq: The Shaman's Apprentice]]'' || [[Zacharias Kunuk]] || Canada
+|-
+| colspan=2| ''Anxious Body'' || Yoriko Mizushiri || France, Japan
+|-
+| colspan=2| ''[[Astel (film)|Astel]]'' || [[Ramata-Toulaye Sy]] || France, Senegal
+|-
+| colspan=2| ''Beity'' || Isabelle Mecattaf || Lebanon, United States
+|-
+| ''[[Boobs (film)|Boobs]]'' || ''Lolos'' || [[Marie Valade]] || Canada
+|-
+| ''Brothers'' || ''Bhai'' || [[Zarrar Kahn|Hamza Bangash]] || Canada, Pakistan
+|-
+| colspan=2| ''Charlotte'' || Zach Dorn || United States
+|-
+| colspan=2| ''[[Defund (film)|Defund]]'' || Khadijah Roberts-Abdullah, [[Araya Mengesha]] || Canada
+|-
+| ''[[Displaced (2021 film)|Displaced]]'' || ''Pa Vend'' || {{interlanguage link|Samir Karahoda|de}} || Kosovo
+|-
+| colspan=2| ''Dust Bath'' || [[Seth A. Smith]] || Canada
+|-
+| colspan=2| ''[[Fanmi]]'' || [[Sandrine Brodeur-Desrosiers]], [[Carmine Pierre-Dufour]] || Canada
+|-
+| colspan=2| ''A Few Miles South'' || Ben Pearce || United Kingdom
+|-
+| colspan=2| ''The Future Isn't What It Used to Be'' || Adeyemi Michael || United Kingdom
+|-
+| colspan=2| ''Hanging On'' || Alfie Barker || United Kingdom
+|-
+| colspan=2| ''I Gotta Look Good for the Apocalypse'' || {{interlanguage link|Ayçe Kartal|tr}} || France
+|-
+| colspan=2| ''I Would Never'' || Kiran Deol || United States
+|-
+| ''The Infantas'' || ''Las Infantas'' || Andrea Herrera Catalá || Spain 
+|-
+| colspan=2| ''Little Bird'' || Tim Myles || Canada
+|-
+| ''[[Love, Dad]]'' || ''Milý tati'' || [[Diana Cam Van Nguyen]] || Czech Republic, Slovakia
+|-
+| ''Masquerade'' || ''Egúngún'' || Olive Nwosu || United Kingdom, Nigeria
+|-
+| colspan=2| ''[[Meneath: The Hidden Island of Ethics]]'' || [[Terril Calder]] || Canada
+|-
+| ''Motorcyclist’s Happiness Won’t Fit Into His Suit'' || ''Al motociclista no le cabe la felicidad en el traje'' || Gabriel Herrera || Mexico
+|-
+| colspan=2| ''[[Nuisance Bear (2021 film)|Nuisance Bear]]'' || [[Jack Weisman]], [[Gabriela Osio Vanden]] || Canada
+|-
+| colspan=2| ''[[Ousmane (film)|Ousmane]]'' || [[Jorge Camarotti]] || Canada
+|-
+| colspan=2| ''Saturday Night'' || Rosana Matecki || Canada
+|-
+| colspan=2| ''Shark'' || [[Nash Edgerton]] || Australia
+|-
+| colspan=2| ''Soft Animals'' || Renee Zhan || United Kingdom
+|-
+| ''Some Still Search'' || ''Algunos Siguen Buscando'' || Nesaru Tchaas || United States
+|-
+| colspan=2| ''Srikandi'' || [[Andrea Nirmala Widjajanto]] || Canada, Indonesia
+|-
+| ''Successful Thawing of Mr. Moro'' || ''Lyckad upptining av herr Moro'' || Jerry Carlsson || Sweden 
+|-
+| colspan=2| ''Sycorax'' || [[Lois Patiño]], [[Matías Piñeiro]] || Portugal, Spain
+|-
+| colspan=2| ''[[The Syed Family Xmas Eve Game Night]]'' || [[Fawzia Mirza]] || Canada
+|-
+| colspan=2| ''[[Together (2021 short film)|Together]]'' || [[Albert Shin]] || Canada, South Korea
+|-
+| colspan=2| ''Trumpets in the Sky'' || Rakan Mayasi || Palestine, Lebanon, France, Belgium
+|-
+| colspan=2| ''Twelve Hours'' || [[Paul Shkordoff]] || Canada
+|-
+| colspan=2| ''White Devil'' || Benjamin Dickinson, {{interlanguage link|Mariama Diallo|nl}} || United States
+|-
+| colspan=2| ''You and Me, Before and After'' || Madeleine Gottlieb || Australia
+|-
+| ''Zero'' || ''Nula'' || [[Lee Filipovski]] || Canada, Serbia
+|}
+
+===TIFF Rewind===
+A new program which saw classic films that screened at TIFF in past years made available for streaming on [[Crave (streaming service)|Crave]], paired with talks by actors or filmmakers involved in the production.<ref>[https://www.guelphmercury.com/whatson-story/10445410--wildhood-scarborough-added-to-tiff-lineup/ "'Wildhood,' 'Scarborough' added to TIFF lineup"]. ''[[Guelph Mercury Tribune]]'', July 28, 2021.</ref>
+
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| Film
+!scope="col" width="28%"| Speaker(s)
+|-
+| ''[[Best in Show (film)|Best in Show]]''
+| [[Christopher Guest]], [[Eugene Levy]], [[Catherine O'Hara]]
+|-
+| ''[[Eastern Promises]]''
+| [[Viggo Mortensen]]
+|-
+| ''[[Precious (film)|Precious]]''
+| [[Lee Daniels]], [[Gabourey Sidibe]]
+|-
+| ''[[Real Women Have Curves]]''
+| [[Patricia Cardoso]], [[America Ferrera]]
+|-
+| ''[[Training Day]]''
+| [[Antoine Fuqua]]
+|}
+
+===TIFF Cinemathèque===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| ''[[Atanarjuat: The Fast Runner]]'' || ᐊᑕᓈᕐᔪᐊᑦ || [[Zacharias Kunuk]] || Canada
+|}
+
+===Coast-to-Coast Screenings===
+Special screenings of selected Gala or Special Presentations films in other communities across Canada.<ref>K. J. Millar, [https://www.interior-news.com/news/prince-rupert-one-of-six-cities-chosen-by-toronto-international-film-festival-for-screening/ "Prince Rupert one of six cities chosen by Toronto International Film Festival for screening"]. ''The Interior News'', September 9, 2021.</ref>
+
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| Film
+!scope="col" width="28%"| Location
+!scope="col" width="28%"| Date
+|-
+| ''[[Charlotte (2021 film)|Charlotte]]''
+| [[Moose Jaw]], Saskatchewan
+| September 13
+|-
+| ''[[Dune (2021 film)|Dune]]''
+| [[Montreal]], Quebec
+| September 12
+|-
+| ''[[The Electrical Life of Louis Wain]]''
+| [[Summerside, Prince Edward Island|Summerside]], Prince Edward Island
+| rowspan="5" | September 13
+|-
+| ''[[I'm Your Man (2021 film)|I'm Your Man]]''
+| [[Markham, Ontario|Markham]], Ontario
+|-
+| ''[[Night Raiders (2021 film)|Night Raiders]]''
+| [[Collingwood, Ontario|Collingwood]], Ontario
+|-
+| ''[[Night Raiders (2021 film)|Night Raiders]]''
+| [[Saint John, New Brunswick|Saint John]], New Brunswick
+|-
+| ''[[Official Competition]]''
+| [[Prince Rupert, British Columbia|Prince Rupert]], British Columbia
+|}
+
+===Industry Selects===
+As in 2020 the Industry Selects program screened films for industry professionals, acting as a film market due to the continued COVID-19 pandemic having impacted the ability of filmmakers and critics to travel to international film festivals, but was not made available for the general public.<ref>[https://www.shootonline.com/news/toronto-film-festival-unveils-conversations-industry-selects-special-event-lineups "Toronto Film Festival Unveils Conversations, Industry Selects, Special Event Lineups"]. ''Shoot Online'', August 24, 2021.</ref>
+
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| ''[[107 Mothers]]'' || ''Cenzorka'' || [[Peter Kerekes]] || Slovakia
+|-
+| colspan=2| ''[[America Latina (film)|America Latina]]'' || [[Damiano and Fabio D'Innocenzo]] || Italy, France
+|-
+| colspan=2| ''Cadejo Blanco'' ||| Justin Lerner || Guatemala, United States, Mexico
+|-
+| colspan=2| ''[[Carmen (2021 film)|Carmen]]'' || [[Valerie Buhagiar]] || Malta, Canada
+|-
+| colspan=2| ''[[La Civil]]'' || Teodora Ana Mihai || Belgium, Romania, Mexico
+|-
+| colspan=2| ''Cool Abdoul'' || Jonas Backeland || Belgium
+|-
+| colspan=2| ''Domingo'' || Raúl López Echeverría || Mexico, Austria, France
+|-
+| ''The Hole in the Fence'' || ''El hoyo en la cerca'' || Joaquín del Paso || Mexico, Poland
+|-
+| ''[[The King of All the World]]'' || ''El Rey de Todo el Mundo'' || [[Carlos Saura]] || Mexico, Spain
+|-
+| colspan=2| ''[[The Last Mark]]'' || [[Reem Morsi]] || Canada
+|-
+| ''My Night'' || ''Ma nuit'' || Antoinette Boulat || France
+|-
+| colspan=2| ''[[Night Blooms]]'' || [[Stephanie Joline]] || Canada
+|-
+| colspan=2| ''Nightride'' || Stephen Fingleton || United Kingdom
+|-
+| colspan=2| ''[[Nr. 10]]'' || [[Alex van Warmerdam]] || Netherlands, Belgium
+|-
+| colspan=2| ''[[Old Henry (film)|Old Henry]]'' || [[Potsy Ponciroli]] || United States
+|-
+| ''[[Onoda: 10,000 Nights in the Jungle]]'' || ''Onoda, 10 000 nuits dans la jungle'' || [[Arthur Harari]] || France, Japan, Germany, Belgium, Italy 
+|-
+| ''[[The Pink Cloud]]'' || ''A Nuvem Rosa'' || Iuli Gerbase || Brazil
+|-
+| colspan=2| ''Quake'' || [[Tinna Hrafnsdóttir]] || Iceland
+|-
+| ''[[Reflection (2021 film)|Reflection]]'' || ''Відблиск'' || [[Valentyn Vasyanovych]] || Ukraine
+|-
+| colspan=2| ''The Score'' || Malachi Smyth || United Kingdom
+|-
+| colspan=2| ''Shankar's Fairies'' || Irfana Majumdar || India
+|-
+| ''[[A Tale of Love and Desire]]'' || ''Une histoire d'amour et de désir'' || [[Leyla Bouzid]] || France
+|}
+
+==Canada's Top Ten==
+The festival's annual year-end [[Canada's Top Ten]] list, collecting the films named as the top Canadian films of the year by critics and film festival programmers from across Canada, was released on December 6, 2021.<ref>Norman Wilner, [https://nowtoronto.com/movies/news-and-features/tiff-announces-canadas-top-ten-for-2021 "TIFF announces Canada’s Top Ten films of 2021"]. ''[[Now (newspaper)|Now]]'', December 6, 2021.</ref>
+
+===Feature films===
+* ''[[All My Puny Sorrows (film)|All My Puny Sorrows]]'' — [[Michael McGowan (director)|Michael McGowan]]
+* ''[[Charlotte (2021 film)|Charlotte]]'' — Eric Warin, Tahir Rana
+* ''[[Drunken Birds]] (Les oiseaux ivres)'' — [[Ivan Grbovic]]
+* ''[[Learn to Swim]]'' — [[Thyrone Tommy]]
+* ''[[Night Raiders (2021 film)|Night Raiders]]'' — [[Danis Goulet]]
+* ''[[Maria Chapdelaine (2021 film)|Maria Chapdelaine]]'' — [[Sébastien Pilote]]
+* ''[[Scarborough (2021 film)|Scarborough]]'' — [[Shasha Nakhai]], [[Rich Williamson (filmmaker)|Rich Williamson]]
+* ''[[Ste. Anne (film)|Ste. Anne]]'' — [[Rhayne Vermette]]
+* ''[[Subjects of Desire (film)|Subjects of Desire]]'' — [[Jennifer Holness]]
+* ''[[The White Fortress]]''  — [[Igor Drljača]]
+
+===Short films===
+* ''[[Ain't No Time for Women]]'' — [[Sarra El Abed]]
+* ''[[Angakusajaujuq: The Shaman's Apprentice]]'' — [[Zacharias Kunuk]]
+* ''[[Boobs (film)|Boobs]] (Lolos)'' — [[Marie Valade]]
+* ''[[Defund (film)|Defund]]'' — Khadijah Roberts-Abdullah, [[Araya Mengesha]]
+* ''[[Fanmi]]'' — [[Sandrine Brodeur-Desrosiers]], [[Carmine Pierre-Dufour]]
+* ''[[Honour to Senator Murray Sinclair]]'' — [[Alanis Obomsawin]]
+* ''[[Like the Ones I Used to Know]] (Les grandes claques)'' — [[Annie St-Pierre]]
+* ''[[Meneath: The Hidden Island of Ethics]]'' — [[Terril Calder]]
+* ''[[The Syed Family Xmas Eve Game Night]]'' — [[Fawzia Mirza]]
+* ''[[Together (2021 short film)|Together]]'' — [[Albert Shin]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{official website|http://tiff.net/festivals/thefestival}}
+
+{{TIFF |state=collapsed}}
+
+[[Category:Toronto International Film Festival by year|2021]]
+[[Category:2021 film festivals|Toronto]]
+[[Category:2021 in Toronto]]
+[[Category:2021 in Canadian cinema]]
+[[Category:September 2021 in Canada]]

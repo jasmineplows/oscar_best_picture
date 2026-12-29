@@ -1,0 +1,85 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox film award
+| name          = 42nd LAFCA Awards
+| date          = December 4, 2016
+| award1_type   = Best Picture
+| award1_winner = ''[[Moonlight (2016 film)|Moonlight]]''
+| previous      = [[2015 Los Angeles Film Critics Association Awards|41st]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next      = [[2017 Los Angeles Film Critics Association Awards|43rd]]
+}}
+
+The '''42nd Los Angeles Film Critics Association Awards''', given by the [[Los Angeles Film Critics Association]] (LAFCA), honored the best in film for [[2016 in film|2016]].<ref>{{cite news|title='Moonlight' Named Best Picture by L.A. Film Critics|url=http://www.hollywoodreporter.com/news/la-film-critics-association-winners-2016-952511|work=[[The Hollywood Reporter]]|accessdate=4 December 2016|date=4 December 2016|archive-date=21 December 2016|archive-url=https://web.archive.org/web/20161221004401/http://www.hollywoodreporter.com/news/la-film-critics-association-winners-2016-952511|url-status=live}}</ref>
+
+==Winners==
+[[File:Barry Jenkins (cropped).jpg|thumb|right|150px|[[Barry Jenkins]], Best Director winner]]
+[[File:Adam Driver Cannes 2018.jpg|thumb|right|150px|[[Adam Driver]], Best Actor winner]]
+[[File:Isabelle Huppert Cannes 2018.jpg|thumb|right|150px|[[Isabelle Huppert]], Best Actress winner]]
+[[File:Mahershala Ali (29953410761).jpg|thumb|right|150px|[[Mahershala Ali]], Best Supporting Actor winner]]
+[[File:Lily G.png|thumb|right|150px|[[Lily Gladstone]], Best Supporting Actress winner]]
+[[File:Yorgos Lanthimos, THE LOBSTER, Fantastic Fest 2015 -9674 (27161878820) (cropped).jpg|thumb|right|150px|[[Yorgos Lanthimos]], Best Screenplay co-winner]]
+
+*'''Best Picture:'''
+**'''''[[Moonlight (2016 film)|Moonlight]]'''''
+***Runner-up: ''[[La La Land]]''
+*'''Best Director:'''
+**'''[[Barry Jenkins]]''' – '''''[[Moonlight (2016 film)|Moonlight]]'''''
+***Runner-up: [[Damien Chazelle]] – ''[[La La Land]]''
+*'''Best Actor:'''
+**'''[[Adam Driver]]''' – '''''[[Paterson (film)|Paterson]]'''''
+***Runner-up: [[Casey Affleck]] – ''[[Manchester by the Sea (film)|Manchester by the Sea]]''
+*'''Best Actress:'''
+**'''[[Isabelle Huppert]]''' – '''''[[Elle (film)|Elle]]'' and ''[[Things to Come (2016 film)|Things to Come]]'''''
+***Runner-up: [[Rebecca Hall]] – ''[[Christine (2016 film)|Christine]]''
+*'''Best Supporting Actor:'''
+**'''[[Mahershala Ali]]''' – '''''[[Moonlight (2016 film)|Moonlight]]'''''
+***Runner-up: [[Issey Ogata]] – ''[[Silence (2016 film)|Silence]]''
+*'''Best Supporting Actress:'''
+**'''[[Lily Gladstone]]''' – '''''[[Certain Women (film)|Certain Women]]'''''
+***Runner-up: [[Michelle Williams (actress)|Michelle Williams]] – ''[[Manchester by the Sea (film)|Manchester by the Sea]]''
+*'''Best Screenplay:'''
+**'''[[Yorgos Lanthimos]] and [[Efthymis Filippou|Efthimis Filippou]]''' – '''''[[The Lobster]]'''''
+***Runner-up: [[Kenneth Lonergan]] – ''[[Manchester by the Sea (film)|Manchester by the Sea]]''
+*'''Best Cinematography:'''
+**'''[[James Laxton]]''' – '''''[[Moonlight (2016 film)|Moonlight]]'''''
+***Runner-up: [[Linus Sandgren]] – ''[[La La Land]]''
+*'''Best Editing:'''
+**'''Bret Granato, Maya Mumma, and Ben Sozanski''' – '''''[[O.J.: Made in America]]'''''
+***Runner-up: [[Tom Cross (film editor)|Tom Cross]] – ''[[La La Land]]''
+*'''Best Production Design:'''
+**'''Ryu Seong-hee''' – '''''[[The Handmaiden]]'''''
+***Runner-up: [[David and Sandy Reynolds-Wasco|David Wasco]] – ''[[La La Land]]''
+*'''Best Music Score:'''
+**'''[[Justin Hurwitz]], [[Pasek and Paul|Benj Pasek, and Justin Paul]]''' – '''''[[La La Land (soundtrack)|La La Land]]'''''
+***Runner-up: [[Micachu|Mica Levi]] – ''[[Jackie (2016 film)|Jackie]]''
+*'''Best Foreign Language Film:'''
+**'''''[[The Handmaiden]]''''' • '''[[South Korea]]'''
+***Runner-up: ''[[Toni Erdmann]]'' • [[Germany]]
+*'''Best Documentary/Non-Fiction Film:'''
+**'''''[[I Am Not Your Negro]]'''''
+***Runner-up: ''[[O.J.: Made in America]]''
+*'''Best Animation:'''
+**'''''[[Your Name]]'''''
+***Runner-up: ''[[The Red Turtle]]''
+*'''New Generation Award:'''
+**[[Trey Edward Shults]] and [[Krisha Fairchild]] – ''[[Krisha]]''
+*'''Career Achievement Award:'''
+**[[Shirley MacLaine]]
+*'''The Douglas Edwards Experimental/Independent Film/Video Award:'''
+**[[Deborah Stratman]] – ''The Illinois Parables''
+*'''Special Citation:'''
+**[[Turner Classic Movies]]
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://web.archive.org/web/20170305014305/http://lafca.net/years/2016.html 42nd Annual Los Angeles Film Critics Association Awards]
+
+{{LAFCA Awards Chron}}
+
+[[Category:Los Angeles Film Critics Association Awards|2016]]
+[[Category:2016 film awards|Los Angeles Film Critics Association Awards]]
+[[Category:2016 in American cinema|Los Angeles Film Critics Association Awards]]
+[[Category:2016 in Los Angeles|Los Angeles Film Critics Association Awards]]
+[[Category:December 2016 in the United States|Los Angeles Film Critics Association Awards]]

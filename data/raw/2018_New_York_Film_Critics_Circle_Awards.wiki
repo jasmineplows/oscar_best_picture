@@ -1,0 +1,62 @@
+{{Short description|84th New York Film Critics Circle Awards}}
+{{pp-sock|small=yes}}
+{{Use mdy dates|date=February 2025}}
+{{Infobox award
+| name          = 84th NYFCC Awards
+| date          = November 29, 2018
+| previous      = [[2017 New York Film Critics Circle Awards|83rd]] 
+| award1_type   = Best Picture
+| award1_winner = ''[[Roma (2018 film)|Roma]]'' 
+| award2_type   = Best Director
+| award2_winner = ''[[Alfonso Cuarón]]'' 
+| main          = [[New York Film Critics Circle|NYFCC]] Awards
+| next          = [[2019 New York Film Critics Circle Awards|85th]] 
+}}
+
+The '''84th New York Film Critics Circle Awards''', honoring the best in film for [[2018 in film|2018]], were announced on November 29, 2018.<ref>{{cite web|url=https://www.hollywoodreporter.com/news/2018-ny-film-critics-circle-award-winners-list-full-1164782|title='Roma' Named Best Picture by New York Film Critics Circle|last=Lewis|first=Hilary|work=[[The Hollywood Reporter]]|date=November 29, 2018|accessdate=November 30, 2018}}</ref>
+
+==Winners==
+[[File:Alfonso Cuarón (2013) cropped.jpg|thumb|right|upright|[[Alfonso Cuarón]] won Best Director]]
+[[File:Ethan Hawke 2018.jpg|thumb|right|upright|[[Ethan Hawke]] won Best Actor]]
+[[File:Regina Hall 2014.png|thumb|right|upright|[[Regina Hall]] won Best Actress]]
+*'''Best Film'''
+**''[[Roma (2018 film)|Roma]]''
+*'''Best Director'''
+**[[Alfonso Cuarón]] – ''Roma''
+*'''Best Actor'''
+**[[Ethan Hawke]] – ''First Reformed''
+*'''Best Actress'''
+**[[Regina Hall]] – ''[[Support the Girls]]''
+*'''Best Supporting Actor'''
+**[[Richard E. Grant]] – ''[[Can You Ever Forgive Me? (film)|Can You Ever Forgive Me?]]''
+*'''Best Supporting Actress'''
+**[[Regina King]] – ''If Beale Street Could Talk''
+*'''Best Screenplay'''
+**[[Paul Schrader]] – ''First Reformed''
+*'''Best Animated Film'''
+**''[[Spider-Man: Into the Spider-Verse]]''
+*'''Best Cinematography'''
+**Alfonso Cuarón – ''Roma''
+*'''Best Non-Fiction Film'''
+**''[[Minding the Gap]]''
+*'''Best Foreign Language Film'''
+**''[[Cold War (2018 film)|Cold War]]'' • [[Poland]]
+*'''Best First Film'''
+**[[Bo Burnham]] – ''[[Eighth Grade (film)|Eighth Grade]]''
+*'''Special Award'''
+**[[David Schwartz]]
+**''Pioneers: First Women Filmmakers''
+
+==References==
+{{Reflist}}
+
+==External links==
+* [http://www.nyfcc.com/awards/]
+
+{{NYFCC Awards Chron}}
+
+[[Category:New York Film Critics Circle Awards]]
+[[Category:2018 film awards|New York]]
+[[Category:2018 in American cinema]]
+[[Category:2018 awards in the United States|New]]
+[[Category:2018 in New York City]]

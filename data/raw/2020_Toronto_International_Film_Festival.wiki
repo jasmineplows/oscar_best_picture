@@ -1,0 +1,571 @@
+{{Short description|45th edition of Canadian film festival}}
+{{Use mdy dates|date=September 2022}}
+{{Infobox Film festival
+| name           = 2020 Toronto International Film Festival
+| image          = 2020 Toronto International Film Festival poster.jpg
+| caption        = Festival poster
+| opening        = ''[[American Utopia (film)|American Utopia]]'' by [[Spike Lee]]
+| closing        = ''[[A Suitable Boy (TV series)|A Suitable Boy]]'' by [[Mira Nair]]
+| location       = [[Toronto]], [[Ontario]], Canada
+| founded        = 1976
+| awards         = ''[[Nomadland (film)|Nomadland]]'' ([[Toronto International Film Festival People's Choice Award|People's Choice Award]])
+| host           = 
+| number         = 
+| date           = September 10–21, 2020
+| website        = {{URL|tiff.net/tiff}}
+| chronology     = TIFF
+| previous       = [[2019 Toronto International Film Festival|2019]]
+| next           = [[2021 Toronto International Film Festival|2021]]
+}}
+The '''2020 Toronto International Film Festival''', the 45th event in the [[Toronto International Film Festival]] series, was held from September 10 to 21, 2020.<ref>Calum Slingerland, [https://exclaim.ca/film/article/tiff_still_plans_to_have_a_physical_festival_in_2020 "TIFF Still Plans to Have a Physical Festival in 2020"]. ''[[Exclaim!]]'', May 28, 2020.</ref> Due to the [[COVID-19 pandemic in Toronto]], the festival took place primarily on an online streaming platform, although limited in-person screenings still took place within the constraints of [[social distancing]] restrictions.<ref name=ahearn>Victoria Ahearn, [https://www.cbc.ca/news/entertainment/tiff-weareone-film-fest-1.5588952 "TIFF still planning some type of physical festival, execs say"]. [[CBC News]], May 28, 2020.</ref>
+
+Officially the festival concluded on September 19, with the final film premieres and events taking place that day;<ref>Victoria Ahearn, [https://globalnews.ca/news/7300919/tiff-toronto-international-film-festival-2020-guide-coronavirus/ "A pandemic-tailored guide to the Toronto International Film Festival 2020"]. [[Global News]], August 27, 2020.</ref> however, due to the 48-hour rental period applying to film viewings on the online platform, the festival platform remained open until September 21 to honour tickets purchased on closing day.<ref>Eli Glasner and Jackson Weaver, [https://www.cbc.ca/news/entertainment/tiff-2020-wrap-1.5730261 "What worked and what wowed the mostly virtual TIFF 2020 film fest"]. [[CBC News]], September 19, 2020.</ref>
+
+==Planning==
+The festival's executive director [[Joana Vicente]] and artistic director [[Cameron Bailey]] spoke about the festival's plans in a video conference call launching the international [[We Are One: A Global Film Festival]];<ref name=ahearn/> Bailey also discussed some of the festival's plans in an interview on ''[[IndieWire]]'s'' "Screen Talk" podcast.<ref name=howell>{{cite news |last=Howell |first=Peter |title=What will TIFF 2020 look like? |date=May 28, 2020 |work=[[Toronto Star]] |archive-date=2020-06-01 |archive-url=https://web.archive.org/web/20200601011411/https://www.thestar.com/entertainment/movies/2020/05/28/what-will-tiff-2020-look-like.html |url-access=subscription |url-status=live |url=https://www.thestar.com/entertainment/movies/what-will-tiff-2020-look-like/article_f510ad3c-4038-5c75-9282-b0d5bfca25a6.html}}</ref> Plans included efforts to act as a "united platform" to screen films that had been slated to premiere at other cancelled festivals such as the [[2020 Cannes Film Festival]], and efforts to capitalize on the resurgence of [[drive-in theater]]s by staging some live screenings at drive-in venues.<ref name=howell/> In a joint statement with the [[Venice Film Festival]], the [[Telluride Film Festival]] and the [[New York Film Festival]], which along with TIFF are generally considered the "big four" autumn film festivals that often compete with each other to land major film premieres in a normal year, the organizers of all four festivals committed to a spirit of collaboration and unity, designed "to serve the filmmakers, audiences, journalists and industry members who keep the film ecosystem thriving."<ref>Eric Kohn, [https://www.indiewire.com/2020/07/fall-film-festivals-working-together-1234572013/ "How Venice, Telluride, NYFF, and TIFF’s 2020 Collaboration Will Affect the Festival Circuit"]. ''[[IndieWire]]'', July 8, 2020.</ref>
+
+On June 24, organizers indicated that a smaller program of 50 films would be screened in a conventional manner, using social distancing strategies such as drive-in or outdoor screenings, over the first five days of the festival, and would then remain available on a dedicated streaming platform for the remainder of the festival.<ref>[https://www.cbc.ca/news/entertainment/tiff-2020-pandemic-edition-1.5625158 "Toronto International Film Festival plans scaled-down event, virtual red carpets"]. [[CBC News]], June 24, 2020.</ref> The digital platform was launched in July 2020 as the Digital TIFF Bell Lightbox, with a curated selection of past TIFF films available for short-term digital rental in the weeks leading up to the festival.<ref>[https://www.timescolonist.com/tiff-launches-digital-platform-online-film-rentals-ahead-of-festival-1.24168153 "TIFF launches digital platform online film rentals ahead of festival"] {{Webarchive|url=https://web.archive.org/web/20200729043909/https://www.timescolonist.com/tiff-launches-digital-platform-online-film-rentals-ahead-of-festival-1.24168153 |date=July 29, 2020 }}. ''[[Victoria Times-Colonist]]'', July 10, 2020.</ref> The digital platform included both a professional option for international critics and industry, and a public option available only to Canadian viewers; ticket prices were the same regardless of whether the viewer was attending a physical screening or watching the film online. The industry platform also included an additional program of 30 films not part of the official public program, designed to act as a film market due to the pandemic-associated shutdown of international travel.<ref name=industry>Jeremy Kay, [https://www.screendaily.com/news/after-love-saint-narcisse-among-30-sales-titles-to-join-tiff-industry-roster/5152748.article "‘After Love’, ‘Saint-Narcisse’, among 30 sales titles to join TIFF industry roster"]. ''[[Screen Daily]]'', September 1, 2020.</ref>
+
+Venues for the festival included the [[TIFF Bell Lightbox]], with social distancing strategies in place, as well as two outdoor screens at [[Ontario Place]] and one at [[Polson Pier]].<ref>Becky Robertson, [https://www.blogto.com/film/2020/08/tiff-2020-movies-outdoor-theatres/ "TIFF movies will be screened at three separate outdoor theatres for 2020 festival"]. ''BlogTO'', August 12, 2020.</ref> The [[Isabel Bader Theatre]] was initially announced as one of the screening venues, but was removed from the event calendar due to social distancing restrictions remaining in place at the [[University of Toronto]].<ref name=special>Jeremy Kay, [https://www.screendaily.com/news/tiff-adds-special-events-including-new-edition-of-planet-africa-live-talks-series/5152540.article "TIFF adds special events including new edition of Planet Africa, live talks series"]. ''[[Screen Daily]]'', August 25, 2020.</ref> Initially, organizers announced that in-person film screenings would be "masks optional", but were criticized for creating a potential [[superspreader]] event as the social nature of the festival could increase the risk for COVID-19 transmission.<ref>{{Cite web |title=As Toronto Film Fest Screenings Go Mask-Optional, Attendees Fear Event Will Be a Coronavirus "Superspreader" |url=https://www.hollywoodreporter.com/news/as-toronto-film-fest-screenings-go-mask-optional-attendees-fear-event-will-be-a-coronavirus-super-spreader |date=September 8, 2020|access-date=September 9, 2020|website=[[The Hollywood Reporter]]|author=Etan Vlessing}}</ref> The festival reversed the decision within 24 hours, citing a surge of new cases in Ontario, and made masks mandatory at the physical screenings.<ref>{{Cite web |title=Toronto Film Fest Reverses Controversial Face Mask Policy |url=https://www.hollywoodreporter.com/news/toronto-film-fest-reverses-controversial-face-mask-policy |access-date=September 9, 2020|date=September 9, 2020|website=[[The Hollywood Reporter]]|author=Etan Vlessing}}</ref>
+
+With a smaller than normal program, both festival programmers and critics noted that films which have a tendency to be overlooked at a normal TIFF, such as documentaries and titles by emerging film directors in the Discovery program, could potentially have a better chance than usual of standing out and gaining attention.<ref>Anne Thompson, [https://www.indiewire.com/2020/07/tiff-2020-lineup-analysis-1234577058/ "TIFF 2020: Fewer Oscar Movies and Gala Premieres Means Docs and Discoveries Could Stand Out"]. ''[[IndieWire]]'', July 30, 2020.</ref>
+
+In 2021, Bailey and Vicente indicated that although the 2020 festival saw reduced ticket sales compared to 2019, it was simultaneously the most successful event in the festival's entire history in terms of business activity and sales to film distributors,<ref name=hertz>Barry Hertz, [https://www.theglobeandmail.com/arts/film/article-tiff-preparing-substantially-bigger-festival-and-for-every-eventuality/ "TIFF planning ‘substantially bigger’ 2021 film festival compared to last year’s hybrid event"]. ''[[The Globe and Mail]]'', May 3, 2021.</ref> which provided the initial seed of the festival's subsequent decision to launch a full official film market starting in 2026.
+
+==Ambassadors==
+Due to the unprecedented nature of the 2020 festival, and the fact that celebrities and filmmakers were largely not able to attend the festival in person, the festival announced a roster of 50 "TIFF Ambassadors", actors and filmmakers who helped to promote the festival through interactive digital experiences and events.<ref>{{cite news |title=Celebrity news: A new crop of actors and directors named TIFF ambassadors |date=July 23, 2020 |work=[[Toronto Star]] |archive-date=2020-07-26 |archive-url=https://web.archive.org/web/20200726174600/https://www.thestar.com/entertainment/2020/07/23/celebrity-news-a-new-crop-of-actors-and-directors-named-tiff-ambassadors.html |url-access=subscription |url-status=live |url=https://www.thestar.com/entertainment/celebrity-news-a-new-crop-of-actors-and-directors-named-tiff-ambassadors/article_18a8c850-6127-5508-b1d8-454e37496d09.html}}</ref>
+{{Columns-list|
+*[[Hiam Abbass]]
+*[[Riz Ahmed]]
+*[[Haifaa al-Mansour]]
+*[[Shamier Anderson]] 
+*[[Darren Aronofsky]]
+*[[Olivier Assayas]]
+*[[Gael García Bernal]]
+*[[Rachel Brosnahan]]
+*[[Tantoo Cardinal]]
+*[[Priyanka Chopra]]
+*[[Derek Cianfrance]]
+*[[Mark Cousins (film critic)|Mark Cousins]]
+*[[David Cronenberg]]
+*[[Alfonso Cuarón]]
+*[[Julie Delpy]]
+*[[Claire Denis]]
+*[[Ava DuVernay]]
+*[[Atom Egoyan]]
+*[[Sarah Gadon]]
+*[[Isabelle Huppert]] 
+*[[Barry Jenkins]]
+*[[Jia Zhang-ke]]
+*[[Rian Johnson]]
+*[[Anurag Kashyap]]
+*[[Nicole Kidman]]
+*[[Barbara Kopple]]
+*[[Hirokazu Kore-eda]]
+*[[Brie Larson]]
+*[[Nadine Labaki]]
+*[[Kasi Lemmons]]
+*[[Tatiana Maslany]]
+*[[Viggo Mortensen]]
+*[[Carey Mulligan]]
+*[[Genevieve Nnaji]]
+*[[Alanis Obomsawin]]
+*[[David Oyelowo]]
+*[[Rosamund Pike]]
+*[[Natalie Portman]]
+*[[Zachary Quinto]]
+*[[Jason Reitman]]
+*[[Isabella Rossellini]]
+*[[Martin Scorsese]]
+*[[Albert Serra]]
+*[[Denis Villeneuve]]
+*[[Taika Waititi]]
+*[[Lulu Wang (filmmaker)|Lulu Wang]]
+*[[Wim Wenders]]
+*[[Olivia Wilde]]
+*[[Donnie Yen]]
+*[[Zhang Ziyi]]
+}}
+
+==Awards==
+===TIFF Tribute Awards===
+The festival presented the [[TIFF Tribute Awards]], which were introduced in 2019 to honour actors and filmmakers for distinguished achievements over the course of their careers. Honorees in 2020 included [[Anthony Hopkins]], [[Chloe Zhao]], [[Mira Nair]] and [[Kate Winslet]].<ref>Michael Rosser, [https://www.screendaily.com/news/anthony-hopkins-chloe-zhao-mira-nair-to-receive-tiff-tribute-awards/5152266.article "Anthony Hopkins, Chloe Zhao, Mira Nair to receive TIFF Tribute awards"]. ''[[Screen Daily]]'', August 12, 2020.</ref> For the first time, the ceremony was broadcast live by [[CTV Television Network]],<ref>[https://www.cp24.com/entertainment-news/toronto-film-festival-s-tiff-tribute-awards-to-air-on-ctv-1.5061686 "Toronto film festival's TIFF Tribute Awards to air on CTV"]. [[CP24]], August 12, 2020.</ref> and was hosted by [[Tyrone Edwards]] and [[Chloe Wilde]] of CTV's ''[[eTalk]]''.<ref>Clayton Davis, [https://variety.com/2020/film/awards/toronto-kate-winslet-shawn-mendes-anthony-hopkins-1234770339/ "TIFF Tribute Awards Go Virtual With Kate Winslet, Chloé Zhao — and Shawn Mendes"]. ''[[Variety (magazine)|Variety]]'', September 15, 2020.</ref>
+
+===Regular awards===
+Award winners were announced on September 20. The People's Choice Awards were still presented in all three categories; due to the reduced number of films in the Documentary and Midnight Madness streams, only winners were named for those awards rather than runners-up, although first and second runners-up were still named for the main People's Choice award.<ref>Etan Vlessing, [https://www.hollywoodreporter.com/news/toronto-chloe-zhaos-nomadland-wins-audience-award "Toronto: Chloe Zhao's 'Nomadland' Wins Audience Award"]. ''[[The Hollywood Reporter]]'', September 20, 2020.</ref> However, some of the juried awards were suspended, or presented in a different form than usual; notably, the [[Platform Prize]] was not presented as no films were named to the Platform program, and the award for [[Toronto International Film Festival Award for Best Canadian First Feature Film|Best Canadian First Feature Film]] was not presented due to the limited number of eligible films. Canadian singer-songwriter [[Shawn Mendes]], in association with TIFF, announced the creation of the Shawn Mendes Foundation Changemaker Award, which awards filmmakers who create films with a social message.<ref>Chloe Hatzitolios, [https://www.theloop.ca/watch-shawn-mendes-cover-stevie-wonder-for-the-2020-tiff-tribute-awards/ "Watch Shawn Mendes cover Stevie Wonder for the 2020 TIFF Tribute Awards"]. ''[[eTalk]]'', September 15, 2020.</ref>
+
+{| class="wikitable"
+|-
+! Award
+! Film
+! Director
+|-
+| [[Toronto International Film Festival People's Choice Award|People's Choice Award]]
+| ''[[Nomadland (film)|Nomadland]]''
+| [[Chloé Zhao]]
+|-
+| People's Choice Award, First Runner Up
+| ''[[One Night in Miami...]]''
+| [[Regina King]]
+|-
+| People's Choice Award, Second Runner Up
+| ''[[Beans (2020 film)|Beans]]''
+| [[Tracey Deer]]
+|-
+| [[Toronto International Film Festival People's Choice Award: Documentaries|People's Choice Award: Documentaries]]
+| ''[[Inconvenient Indian]]''
+| [[Michelle Latimer]]
+|-
+| [[Toronto International Film Festival People's Choice Award: Midnight Madness|People's Choice Award: Midnight Madness]]
+| ''[[Shadow in the Cloud]]''
+| [[Roseanne Liang]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian Film|Best Canadian Feature Film]]
+| ''[[Inconvenient Indian]]''
+| [[Michelle Latimer]]
+|-
+| Best Canadian Feature Film, Honorable Mention
+| ''[[Fauna (film)|Fauna]]''
+| [[Nicolás Pereda]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian Short Film|Best Canadian Short Film]]
+| ''[[Benjamin, Benny, Ben]]''
+| [[Paul Shkordoff]]
+|-
+| [[Toronto International Film Festival Award for Best International Short Film|Best International Short Film]]
+| ''[[Dustin (film)|Dustin]]''
+| [[Naïla Guiguet]]
+|-
+| [[Toronto International Film Festival International Critics' Prizes|FIPRESCI Award]]
+| ''[[Beginning (2020 film)|Beginning]]''
+| [[Dea Kulumbegashvili]]
+|-
+| [[Toronto International Film Festival NETPAC Prize|NETPAC Award]]
+| ''[[Gaza mon amour]]''
+| [[Tarzan and Arab Nasser]]
+|-
+| rowspan=2 | [[Toronto International Film Festival Amplify Voices Award|Amplify Voices]]
+| ''[[The Disciple (2020 film)|The Disciple]]''
+| [[Chaitanya Tamhane]]
+|-
+| ''[[Night of the Kings]]''
+| [[Philippe Lacôte]]
+|-
+| Amplify Voices, Honorable Mention
+| ''[[Downstream to Kinshasa]]''
+| [[Dieudo Hamadi]]
+|-
+| [[Toronto International Film Festival Changemaker Award|Changemaker Award]]
+| ''[[Black Bodies (film)|Black Bodies]]''
+| [[Kelly Fyffe-Marshall]]
+|-
+| [[Share Her Journey]]
+| ''[[Sing Me a Lullaby]]''
+| [[Tiffany Hsiung]]
+|}
+
+==Programme==
+''[[American Utopia (film)|American Utopia]]'' by [[Spike Lee]] was announced as the festival's opening film.<ref>Kate Erbland, [https://www.indiewire.com/2020/07/tiff-2020-opening-night-spike-lee-david-byrnes-american-utopia-1234575271/ "TIFF 2020: Spike Lee’s ‘David Byrne’s American Utopia’ Will Open This Year’s Festival"]. ''[[IndieWire]]'', July 21, 2020.</ref> The festival also screened [[Chloé Zhao]]'s film ''[[Nomadland (film)|Nomadland]]'', as part of a special arrangement which saw the film open at TIFF, NYFF and Venice all on the same day.<ref>{{cite web|url=https://variety.com/2020/film/global/chloe-zhao-nomadland-playing-venice-toronto-new-york-1234717009/|title=Chloe Zhao's 'Nomadland' to Play Venice, Toronto, New York Under Fest Alliance|website=[[Variety (magazine)|Variety]]|first=Manori|last=Ravindran|date=July 27, 2020|access-date=July 27, 2020}}</ref>
+
+The first batch of films slated for the festival was announced on June 24, 2020,<ref>{{Cite web|date=June 24, 2020|title=Toronto International Film Festival sets 2020 plans. It won't look the same|url=https://www.latimes.com/entertainment-arts/movies/story/2020-06-24/toronto-film-festival-2020-plans-coronavirus|access-date=July 2, 2020|website=[[Los Angeles Times]]|language=en-US}}</ref> and more were announced on July 30.<ref>{{cite web |last=Wiseman |first=Andreas |title=Toronto Sets 2020 Lineup: Werner Herzog, Regina King, Mira Nair, Francois Ozon, Naomi Kawase Titles Join Hybrid Edition |url=https://deadline.com/2020/07/toronto-film-festival-2020-lineup-werner-herzog-regina-king-mira-nair-francois-ozon-naomi-kawase-1202999399/ |website= [[Deadline Hollywood]] |date=July 30, 2020 |access-date=July 30, 2020}}</ref> The final announcement of short films and special events took place on August 25.<ref name=special/>
+
+===Gala presentations===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Ammonite (film)|Ammonite]]'' || [[Francis Lee (director)|Francis Lee]] || United Kingdom, Australia
+|-
+| colspan=2| ''[[Bruised (film)|Bruised]]'' || [[Halle Berry]] || United States, United Kingdom
+|-
+| colspan=2| ''[[Concrete Cowboy]]'' || Ricky Staub || United States
+|-
+| colspan=2| ''[[American Utopia (film)|David Byrne’s American Utopia]]'' || [[Spike Lee]] || United States
+|-
+| colspan=2| ''[[Good Joe Bell]]'' || [[Reinaldo Marcus Green]] || United States
+|-
+| colspan=2| ''[[I Care a Lot]]'' || [[J Blakeson]] || United States
+|-
+|-style="background:#FAEB86;"
+| colspan=2| '''''[[Nomadland (film)|Nomadland]]''''' || '''[[Chloé Zhao]]''' || '''United States'''
+|-
+| colspan=2| ''[[One Night in Miami...]]'' || [[Regina King]] || United States
+|-
+| colspan=2| ''[[Pieces of a Woman]]'' || [[Kornél Mundruczó]] || Canada, Hungary, United States
+|}
+
+===Special presentations===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| ''[[Another Round (film)|Another Round]]'' || ''Druk'' || [[Thomas Vinterberg]] || Denmark, Netherlands, Sweden
+|-
+| colspan=2| ''[[The Disciple (2020 film)|The Disciple]]'' || [[Chaitanya Tamhane]] || India
+|-
+| colspan=2| ''[[Falling (2020 film)|Falling]]'' || [[Viggo Mortensen]] || Canada, United Kingdom
+|-
+| colspan=2| ''[[The Father (2020 film)|The Father]]'' || [[Florian Zeller]] || France, United Kingdom
+|-
+| colspan=2| ''[[Penguin Bloom]]'' || Glendyn Ivin || Australia, United States
+|-
+| colspan=2| ''[[Shawn Mendes: In Wonder]]'' || [[Grant Singer]] || United States
+|-
+| ''[[Summer of 85]]'' || ''Été 85'' || [[François Ozon]] || France, Belgium
+|-
+| ''[[True Mothers]]'' || ''朝が来る, Asa ga Kuru'' || [[Naomi Kawase]] || Japan
+|}
+
+===Contemporary World Cinema===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Bandar Band]]'' || [[Manijeh Hekmat]] || Iran
+|-
+| ''[[New Order (film)|New Order]]'' || ''Nuevo orden'' || [[Michel Franco]] || Mexico, France
+|-
+| ''[[Night of the Kings]]'' || ''La Nuit des rois'' || [[Philippe Lacôte]] || Canada, Côte d'Ivoire, France, Senegal
+|-
+| ''[[Preparations to Be Together for an Unknown Period of Time]]'' || ''Felkészülés meghatározatlan ideig tartó együttlétre'' || [[Lili Horvát]] || Hungary
+|-
+| colspan=2| ''[[Quo Vadis, Aida?]]'' || [[Jasmila Žbanić]] || Bosnia
+|-
+| ''[[Under the Open Sky]]'' || ''すばらしき世界, Subarashiki Sekai'' || [[Miwa Nishikawa]] || Japan
+|}
+
+===Masters===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Notturno (film)|Notturno]]'' || [[Gianfranco Rosi]] || Italy, France, Germany
+|}
+
+===TIFF Docs===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[76 Days]]'' || [[Hao Wu (director)|Hao Wu]], Weixi Chen, Anonymous || China, United States
+|-
+| colspan=2| ''[[City Hall (2020 film)|City Hall]]'' || [[Frederick Wiseman]] || United States
+|-
+| colspan=2| ''[[Enemies of the State]]'' || [[Sonia Kennebeck]]|| United States
+|-
+| colspan=2| ''[[Fireball: Visitors from Darker Worlds]]'' || [[Werner Herzog]], [[Clive Oppenheimer]] || United States
+|-
+| colspan=2| ''[[Inconvenient Indian]]'' || [[Michelle Latimer]] || Canada
+|-
+| ''Lift Like a Girl'' || ''Ash Ya Captain'' || Mayye Zayed || Egypt, Denmark, Germany
+|-
+| colspan=2| ''[[MLK/FBI]]'' || [[Sam Pollard (filmmaker)|Sam Pollard]] || United States
+|-
+| colspan=2| ''[[The New Corporation: The Unfortunately Necessary Sequel]]'' || [[Joel Bakan]], [[Jennifer Abbott]] || Canada
+|-
+| colspan=2| ''[[No Ordinary Man (film)|No Ordinary Man]]'' || [[Aisling Chin-Yee]], [[Chase Joynt]] || Canada
+|}
+
+===Discovery===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| ''[[180° Rule (film)|180° Rule]]'' || ''خط فرضی, Khate Farzi'' || [[Farnoosh Samadi]] || Iran
+|-
+| colspan=2| ''[[Beans (2020 film)|Beans]]'' || [[Tracey Deer]] || Canada
+|-
+| ''[[Beginning (2020 film)|Beginning]]'' || ''Dasatskisi'' || [[Dea Kulumbegashvili]] || Georgia, France
+|-
+| ''[[The Best Is Yet to Come (2020 film)|The Best Is Yet to Come]]'' || ''Bu Zhi Bu Xiu'' || [[Wang Jing (director)|Wang Jing]] || China
+|-
+| colspan=2| ''[[Gaza mon amour]]'' || [[Tarzan and Arab Nasser]] || Palestine, France, Germany, Portugal, Qatar
+|-
+| colspan=2| ''[[Limbo (2020 film)|Limbo]]'' || [[Ben Sharrock]] || United Kingdom
+|-
+| ''[[Memory House]]'' || ''Casa de Antiguidades'' || João Paulo Miranda Maria || Brazil, France
+|-
+| colspan=2| ''[[Shiva Baby]]'' || [[Emma Seligman]] || Canada, United States
+|-
+| ''[[Spring Blossom]]'' || ''Seize printemps'' || [[Suzanne Lindon]] || France
+|-
+| colspan=2| ''[[Wildfire (2020 film)|Wildfire]]'' || [[Cathy Brady]] || Ireland, United Kingdom
+|}
+
+===Short Cuts===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[4 North A]]'' || [[Jordan Canning]], [[Howie Shia]] || Canada
+|-
+| colspan=2| ''[[Aniksha]]'' || [[Vincent Toi]] || Canada, Mauritius
+|-
+| colspan=2| ''[[The Archivists]]'' || [[Igor Drljaca]] || Canada
+|-
+| ''As Spring Comes'' || ''Comme la neige au printemps'' || [[Marie-Ève Juste]] || Canada
+|-
+| colspan=2| ''[[Benjamin, Benny, Ben]]'' || [[Paul Shkordoff]] || Canada
+|-
+| colspan=2| ''[[Black Bodies (film)|Black Bodies]]'' || [[Kelly Fyffe-Marshall]] || Canada
+|-
+| colspan=2| ''[[David (2020 film)|David]]'' || [[Zach Woods]] || United States
+|-
+| colspan=2| ''Drought'' || Remi Itani || Lebanon
+|-
+| colspan=2| ''[[Dustin (film)|Dustin]]'' || [[Naïla Guiguet]] || France
+|-
+| colspan=2| ''Every Day's Like This'' || Lev Lewis || Canada
+|-
+| colspan=2| ''Found Me'' || [[David Findlay (filmmaker)|David Findlay]] || Canada
+|-
+| ''The Game'' || ''Das Spiel'' || Roman Hodel || Switzerland
+|-
+| colspan=2| ''History of Civilization'' || Zhannat Alshanova || Kazakhstan
+|-
+| colspan=2| ''In Sudden Darkness'' || Tayler Montague || United States
+|-
+| colspan=2| ''Loose Fish'' || Francisco Canton, Pato Martinez || Argentina, Morocco, United States
+|-
+| colspan=2| ''Marlon Brando'' || Vincent Tilanus || Netherlands
+|-
+| ''Mountain Cat'' || ''Shiluus'' || [[Lkhagvadulam Purev-Ochir]] || Mongolia
+|-
+| ''Navozande, the Musician'' || ''Navozande, le musicien'' || Reza Riahi || France
+|-
+| colspan=2| ''O, Black Hole!'' || Renee Zhan || United Kingdom
+|-
+| colspan=2| ''Our Hearts Beat Like War'' || Elinor Nechemya || Israel
+|-
+| colspan=2| ''Pilar'' || Yngwie Boley, Diana van Houten, J.J. Epping || Netherlands, Belgium
+|-
+| colspan=2| ''[[Point and Line to Plane]]'' || [[Sofia Bohdanowicz]] || Canada
+|-
+| colspan=2| ''The Price of Cheap Rent'' || Amina Sutton, Maya Tanaka || United States
+|-
+| colspan=2| ''RKLSS'' || [[Tank Standing Buffalo]] || Canada
+|-
+| colspan=2| ''Rules for Werewolves'' || [[Jeremy Schaulin-Rioux]] || Canada
+|-
+| colspan=2| ''[[Scars (2020 film)|Scars]]'' || Alex Anna || Canada
+|-
+| ''[[Shooting Star (2020 film)|Shooting Star]]'' || ''Comme une comète'' || [[Ariane Louis-Seize]] || Canada
+|-
+| colspan=2| ''[[Sing Me a Lullaby]]'' || [[Tiffany Hsiung]] || Canada
+|-
+| ''Sinking Ship'' || ''La Naufrage'' || [[Sasha Leigh Henry]] || Canada
+|-
+| colspan=2| ''Stephanie'' || Leonardo van Dijl || Belgium
+|-
+| colspan=2| ''[[Still Processing (film)|Still Processing]]'' || [[Sophy Romvari]] || Canada
+|-
+| colspan=2| ''[[Strong Son]]'' || [[Ian Bawa]] || Canada
+|-
+| colspan=2| ''Succor'' || [[Hannah Cheesman]] || Canada
+|-
+| colspan=2| ''Sër Bi'' || Moly Kane || France, Senegal
+|-
+| ''Tie'' || ''Elo'' || Alexandra Ramires || Portugal
+|}
+
+===Midnight Madness===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| ''[[Get the Hell Out]]'' || 逃出立法院 || I-Fan Wang || Taiwan
+|-
+| colspan=2| ''[[Shadow in the Cloud]]'' || [[Roseanne Liang]] || New Zealand, United States
+|-
+| colspan=2| ''[[Violation (film)|Violation]]'' || [[Madeleine Sims-Fewer]], [[Dusty Mancinelli]] || Canada
+|}
+
+===Planet Africa===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[40 Years a Prisoner]]'' || Tommy Oliver || United States
+|-
+| colspan=2| ''[[Akilla's Escape]]'' || [[Charles Officer]] || Canada, United States
+|-
+| ''[[Downstream to Kinshasa]]'' || ''En route pour le milliard'' || [[Dieudo Hamadi]] || DR Congo
+|-
+| colspan=2| ''[[The Way I See It (film)|The Way I See It]]'' || [[Dawn Porter (filmmaker)|Dawn Porter]] || United States
+|}
+
+===Primetime===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[A Suitable Boy (TV series)|A Suitable Boy]]'' || [[Mira Nair]] || United Kingdom
+|-
+| colspan=2| ''[[The Third Day (miniseries)|The Third Day]]'' || [[Felix Barrett]], [[Dennis Kelly (writer)|Dennis Kelly]] || United Kingdom, United States
+|-
+| colspan=2| ''[[Trickster (Canadian TV series)|Trickster]]'' || [[Michelle Latimer]] || Canada
+|}
+
+===Wavelengths===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| ''[[Fauna (film)|Fauna]]'' || ''Flora y fauna'' || [[Nicolás Pereda]] || Canada, Mexico
+|-
+| colspan=2| ''The Inheritance'' || [[Ephraim Asili]] || United States
+|}
+
+===Special Events===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[The Boy from Medellin]]'' || [[Matthew Heineman]] || United States, Colombia
+|-
+| colspan=2| ''[[The Truffle Hunters]]'' || [[Michael Dweck]], Gregory Kershaw || Greece, Italy, United States
+|-
+| colspan=2| ''[[Underplayed]]''<br><small>also featuring live DJ set by [[Rezz]]</small> || Stacey Lee || Canada
+|-
+| colspan=2| ''[[The Water Man (film)|The Water Man]]'' || [[David Oyelowo]] || United States
+|-
+| colspan=2| ''[[Wolfwalkers]]'' || [[Tomm Moore]], Ross Stewart || Ireland, Luxembourg, France
+|}
+
+===Industry Selects===
+The Industry Selects program was a film market for films seeking commercial distribution. Due to the pandemic, which prevented members of the North American film industry from travelling to international film festivals where many of the following films were screened, they were available on the festival's industry platform, but not on the commercial platform for the general public.<ref name=industry/> Introduced at the time as a temporary measure due to the pandemic,<ref>Kelly Townsend, [https://playbackonline.ca/2020/09/02/tiff-reveals-titles-for-industry-selects-distinction/ "TIFF reveals titles for Industry Selects distinction"]. ''[[Playback (magazine)|Playback]]'', September 2, 2020.</ref> it was converted into a permanent part of the TIFF program in 2022, and became the nucleus of the festival's plans to launch a full film market at the [[2026 Toronto International Film Festival]].<ref>Scott Roxborough and Etan Vlessing, [https://www.hollywoodreporter.com/movies/movie-news/toronto-festival-tiff-film-market-1235900913/ "Toronto Festival to Launch Film Market"]. ''[[The Hollywood Reporter]]'', May 16, 2024.</ref>
+
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[After Love (2020 film)|After Love]]'' || Aleem Khan || France, United Kingdom
+|-
+| ''[[And Tomorrow the Entire World]]'' || ''Und morgen die ganze Welt'' || Julia Von Heinz || France, Germany
+|-
+| ''[[Apples (film)|Apples]]'' || ''Μήλα'' || Christos Nikou || Greece, Poland, Slovenia
+|-
+| colspan=2| ''[[Baby Done]]'' || Curtis Vowell || New Zealand
+|-
+| ''[[Enforcement (film)|Enforcement]]'' || ''Shorta'' || Anders Ølholm, Frederik Louis Hviid || Denmark
+|-
+| colspan=2| ''[[Falling for Figaro]]'' || [[Ben Lewin]] || Australia, United Kingdom
+|-
+| ''[[The Garden (2020 film)|The Garden]]'' || ''Gullregn'' || [[Ragnar Bragason]] || Iceland, Poland
+|-
+| colspan=2| ''[[A Good Man (2020 film)|A Good Man]]'' || [[Marie-Castille Mention-Schaar]] || France
+|-
+| ''[[Here We Are (film)|Here We Are]]'' || הנה אנחנו || Nir Bergman || Israel, Italy
+|-
+| colspan=2| ''[[Holler (film)|Holler]]'' || Nicole Riegel || United States
+|-
+| ''[[In Between Dying]]'' || ''Səpələnmiş ölümlər arasında'' || Hilal Baydarov || Azerbaijan, Mexico, United States
+|-
+| colspan=2| ''[[Karnawal (film)|Karnawal]]'' || Juan Pablo Félix || Argentina, Bolivia, Brazil, Chile, Mexico, Norway 
+|-
+| colspan=2| ''[[The Kid Detective]]'' || [[Evan Morgan (filmmaker)|Evan Morgan]] || Canada
+|-
+| ''[[Kill It and Leave This Town]]'' || ''Zabij to i wyjedź z tego miasta'' || Mariusz Wilczyński || Poland
+|-
+| colspan=2| ''[[La Verónica]]'' || Leonardo Medel || Chile
+|-
+| colspan=2| ''[[Like a House on Fire (film)|Like a House on Fire]]'' || [[Jesse Noah Klein]] || Canada
+|-
+| ''[[Lovers (2020 film)|Lovers]]'' || ''Amants'' || [[Nicole Garcia]] || France 
+|-
+| colspan=2| ''Magic Mountains'' || [[Urszula Antoniak]] || Netherlands
+|-
+| colspan=2| ''[[Monday (2020 film)|Monday]]'' || Argyris Papadimitropoulos || Greece, United Kingdom, United States
+|-
+| colspan=2| ''[[The Monopoly of Violence]]'' || David Dufresne || France
+|-
+| ''[[My Best Part]]'' || ''Garçon chiffon'' || [[Nicolas Maury]] || France
+|-
+| ''[[My Heart Goes Boom!]]'' || ''Explota Explota'' || Nacho Álvarez || Spain
+|-
+| colspan=2| ''[[Francesco Totti|My Name Is Francesco Totti]]'' || [[Alex Infascelli]] || Italy
+|-
+| colspan=2| ''[[Saint-Narcisse (film)|Saint-Narcisse]]'' || [[Bruce LaBruce]] || Canada
+|-
+| ''[[Should the Wind Drop]]'' || ''Si le vent tombe'' || Nora Martirosyan || Armenia, Belgium, France
+|-
+| ''[[Simple Passion]]'' || ''Passion simple'' || [[Danielle Arbid]] || Belgium, France
+|-
+| colspan=2| ''[[Sweat (2020 film)|Sweat]]'' || [[Magnus von Horn]] || Poland, Sweden
+|-
+| ''[[The Ties]]'' || ''Lacci'' || [[Daniele Luchetti]] || Italy 
+|-
+| colspan=2| ''[[Tove (film)|Tove]]'' || [[Zaida Bergroth]] || Finland
+|-
+| ''The Translator'' || ''Le Traducteur'' || Rana Kazkaz, Anas Khalaf || France, Switzerland, Syria, Belgium, Qatar, United States
+|}
+
+==Canada's Top Ten==
+TIFF's annual [[Canada's Top Ten]] list, its national critics and festival programmers poll of the ten best feature and short films of the year, was released on December 9, 2020.<ref>Victoria Ahearn, [https://www.squamishchief.com/toronto-international-film-festival-releases-top-ten-lists-for-2020-1.24252475 "Toronto International Film Festival releases Top Ten lists for 2020"] {{Webarchive|url=https://web.archive.org/web/20210104154028/https://www.squamishchief.com/toronto-international-film-festival-releases-top-ten-lists-for-2020-1.24252475 |date=January 4, 2021 }}. ''[[Squamish Chief]]'', December 9, 2020.</ref>
+
+===Feature films===
+*''[[Beans (2020 film)|Beans]]'' — [[Tracey Deer]]
+*''[[Fauna (film)|Fauna]]'' — [[Nicolás Pereda]]
+*''[[Funny Boy (2020 film)|Funny Boy]]'' — [[Deepa Mehta]]
+*''[[Inconvenient Indian]]'' — [[Michelle Latimer]]
+*''[[Judy Versus Capitalism]]'' — [[Mike Hoolboom]]
+*''[[The Kid Detective]]'' — [[Evan Morgan (filmmaker)|Evan Morgan]]
+*''[[Nadia, Butterfly]]'' — [[Pascal Plante]]
+*''[[The Nest (2020 film)|The Nest]]'' — [[Sean Durkin]]
+*''[[No Ordinary Man (film)|No Ordinary Man]]'' — [[Chase Joynt]], [[Aisling Chin-Yee]]
+*''[[Possessor (film)|Possessor]]'' — [[Brandon Cronenberg]]
+
+===Short films===
+*''[[Aniksha]]'' — [[Vincent Toi]]
+*''[[The Archivists]]'' — [[Igor Drljaca]]
+*''[[Benjamin, Benny, Ben]]'' — [[Paul Shkordoff]]
+*''[[Black Bodies (film)|Black Bodies]]'' — [[Kelly Fyffe-Marshall]]
+*''[[êmîcêtôcêt: Many Bloodlines]]'' — [[Theola Ross]]
+*''[[Foam (film)|Foam]]'' — [[Omar Elhamy]]
+*''[[How to Be At Home]]'' — [[Andrea Dorfman]]
+*''[[Scars (2020 film)|Scars]]'' — Alex Anna
+*''[[Sing Me a Lullaby]]'' — [[Tiffany Hsiung]]
+*''[[Stump the Guesser]]'' — [[Guy Maddin]], [[Evan Johnson (filmmaker)|Evan Johnson]], [[Galen Johnson (filmmaker)|Galen Johnson]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{official website|http://tiff.net/festivals/thefestival}}
+* [https://www.imdb.com/event/ev0000659/2020 2020 Toronto International Film Festival] at [[IMDb]]
+
+{{TIFF |state=collapsed}}
+
+[[Category:Toronto International Film Festival by year|2020]]
+[[Category:2020 film festivals|Toronto]]
+[[Category:2020 in Toronto]]
+[[Category:2020 in Canadian cinema]]
+[[Category:Impact of the COVID-19 pandemic on cinema|Toronto]]
+[[Category:September 2020 in Canada]]
+[[Category:COVID-19 pandemic in Ontario]]

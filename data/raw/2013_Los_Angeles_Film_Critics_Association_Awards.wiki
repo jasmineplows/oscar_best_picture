@@ -1,0 +1,86 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox film award
+| name          = 39th LAFCA Awards
+| date          = December 8, 2013
+| award1_type   = Best Picture
+| award1_winner = ''[[Gravity (2013 film)|Gravity]]'' and ''[[Her (2013 film)|Her]]'' (TIE)
+| previous      = [[2012 Los Angeles Film Critics Association Awards|38th]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2014 Los Angeles Film Critics Association Awards|40th]]
+}}
+
+The '''39th Los Angeles Film Critics Association Awards''', given by the [[Los Angeles Film Critics Association]] (LAFCA), honored the best in film for [[2013 in film|2013]].<ref>{{cite web |url=https://www.hollywoodreporter.com/news/la-film-critics-awards-winners-664033 |title=L.A. Film Critics: 'Gravity,' 'Her' Tie for Best Picture |last=Kilday |first=Gregg |date=8 December 2013 |work=[[The Hollywood Reporter]] |accessdate=8 December 2013}}</ref>
+
+==Winners==
+[[File:Alfonso Cuarón (2013) cropped.jpg|thumb|right|150px|[[Alfonso Cuarón]], Best Director winner]]
+[[File:Bruce Dern Cannes 2013.jpg|thumb|right|150px|[[Bruce Dern]], Best Actor winner]]
+[[File:Cate Blanchett February 2012.jpg|thumb|right|150px|[[Cate Blanchett]], Best Actress co-winner]]
+[[File:Adèle Exarchopoulos Cannes 2014.jpg|thumb|right|150px|[[Adèle Exarchopoulos]], Best Actress co-winner]]
+[[File:James Franco (Cropped).jpg|thumb|right|150px|[[James Franco]], Best Supporting Actor co-winner]]
+[[File:Flickr - nicogenin - 66ème Festival de Venise (Mostra) - Jared Leto (14).jpg|thumb|right|150px|[[Jared Leto]], Best Supporting Actor co-winner]]
+[[File:SXSW 2019 4 (47282558132) (cropped).jpg|thumb|right|150px|[[Lupita Nyong'o]], Best Supporting Actress winner]]
+[[File:Richard Linklater.jpg|thumb|right|150px|[[Richard Linklater]], Best Screenplay co-winner]]
+
+*'''Best Picture (TIE):'''
+**'''''[[Gravity (2013 film)|Gravity]]'''''
+**'''''[[Her (2013 film)|Her]]'''''
+*'''Best Director:'''
+**[[Alfonso Cuarón]] – ''[[Gravity (2013 film)|Gravity]]''
+**Runner-up: [[Spike Jonze]] – ''[[Her (2013 film)|Her]]''
+*'''Best Actor:'''
+**[[Bruce Dern]] – ''[[Nebraska (film)|Nebraska]]''
+**Runner-up: [[Chiwetel Ejiofor]] – ''[[12 Years a Slave (film)|12 Years a Slave]]''
+*'''Best Actress (TIE):'''
+**[[Cate Blanchett]] – ''[[Blue Jasmine]]''
+**[[Adèle Exarchopoulos]] – ''[[Blue Is the Warmest Colour]]''
+*'''Best Supporting Actor (TIE):'''
+**[[James Franco]] – ''[[Spring Breakers]]''
+**[[Jared Leto]] – ''[[Dallas Buyers Club]]''
+*'''Best Supporting Actress:'''
+**[[Lupita Nyong'o]] – ''[[12 Years a Slave (film)|12 Years a Slave]]''
+**Runner-up: [[June Squibb]] – ''[[Nebraska (film)|Nebraska]]''
+*'''Best Screenplay:'''
+**[[Richard Linklater]], [[Ethan Hawke]], and [[Julie Delpy]] – ''[[Before Midnight (2013 film)|Before Midnight]]''
+**Runner-up: [[Spike Jonze]] – ''[[Her (2013 film)|Her]]''
+*'''Best Cinematography:'''
+**[[Emmanuel Lubezki]] – ''[[Gravity (2013 film)|Gravity]]''
+**Runner-up: [[Bruno Delbonnel]] – ''[[Inside Llewyn Davis]]''
+*'''Best Editing:'''
+**[[Alfonso Cuarón]] and [[Mark Sanger]] – ''[[Gravity (2013 film)|Gravity]]''
+**Runner-up: [[Shane Carruth]] and [[David Lowery (director)|David Lowery]] – ''[[Upstream Color]]''
+*'''Best Production Design:'''
+**[[K. K. Barrett]] – ''[[Her (2013 film)|Her]]''
+**Runner-up: [[Jess Gonchor]] – ''[[Inside Llewyn Davis]]''
+*'''Best Music Score:'''
+**[[T Bone Burnett]] – ''[[Inside Llewyn Davis (soundtrack)|Inside Llewyn Davis]]''
+**Runner-up: [[Arcade Fire]] and [[Owen Pallett]] – ''[[Her (2013 film)|Her]]''
+*'''Best Foreign Language Film:'''
+**''[[Blue Is the Warmest Colour]]'' • [[France]]
+**Runner-up: ''[[The Great Beauty]]'' • [[Italy]]
+*'''Best Documentary/Non-Fiction Film:'''
+**''[[Stories We Tell]]''
+**Runner-up: ''[[The Act of Killing]]''
+*'''Best Animation:'''
+**''[[Ernest & Celestine]]''
+**Runner-up: ''[[The Wind Rises]]''
+*'''New Generation Award:'''
+**[[Megan Ellison]]
+*'''Career Achievement Award:'''
+**[[Richard Lester]]
+*'''The Douglas Edwards Experimental/Independent Film/Video Award:'''
+**Charlotte Pryce – ''Cabinets of Wonder: Films and a Performance by Charlotte Pryce''
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://web.archive.org/web/20131211213200/http://lafca.net/years/2013.html 39th Annual Los Angeles Film Critics Association Awards]
+
+{{LAFCA Awards Chron}}
+
+{{DEFAULTSORT:Los Angeles Film Critics Association Awards 2013}}
+[[Category:Los Angeles Film Critics Association Awards|2013]]
+[[Category:2013 film awards]]
+[[Category:2013 in American cinema]]
+[[Category:2013 in Los Angeles]]
+[[Category:December 2013 in the United States]]

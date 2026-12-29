@@ -1,0 +1,139 @@
+{{PGA awards short description|works-year=2010}}
+{{Use mdy dates|date=April 2020}}
+{{Infobox award
+| name          = 22nd Annual Producers Guild Awards
+| date          = {{start date|2011|01|22}}
+| location      = [[The Beverly Hilton]], [[Beverly Hills, California]]
+| country       = [[United States]]
+| presenter     = [[Producers Guild of America]]
+| award1_type   = Best&nbsp;Producer(s) Motion Picture:
+| award1_winner = ''[[The King's Speech]]'' – [[Iain Canning]], [[Emile Sherman]], and [[Gareth Unwin]]
+| award2_type   = Best Producer(s) Animated&nbsp;Feature:
+| award2_winner = ''[[Toy Story 3]]'' – [[Darla K. Anderson]]
+| award3_type   = Best Producer(s) Documentary Motion Picture:
+| award3_winner = ''[[Waiting for "Superman"]]'' – [[Lesley Chilcott]]
+| award4_type   = 
+| award4_winner = 
+| award5_type   = 
+| award5_winner = 
+| previous      = [[21st Producers Guild of America Awards|21st]]
+| main          = [[Producers Guild of America Awards|PGA Awards]]
+| next          = [[23rd Producers Guild of America Awards|23rd]]
+}}
+
+The '''22nd Producers Guild of America Awards''' (also known as '''2011 Producers Guild Awards'''), honoring the best [[Film producer|film]] and [[television producer]]s of 2010, were held at [[The Beverly Hilton|The Beverly Hilton Hotel]] in [[Beverly Hills, California]] on January 22, 2011.<ref>{{cite news |last1=Kilday |first1=Gregg |last2=Block |first2=Alex Ben |title='King's Speech' Takes Top PGA Award, Shakes Up Awards Race |url=https://www.hollywoodreporter.com/news/kings-speech-takes-top-pga-74671 |accessdate=March 29, 2020 |work=The Hollywood Reporter |date=January 22, 2011}}</ref><ref>{{cite web |title=Producers Guild of America Announces 2011 Producers Guild Award Winners |url=https://www.producersguild.org/news/57175/PRODUCERS-GUILD-OF-AMERICA-ANNOUNCES-2011-PRODUCERS-GUILD-AWARD-WINNERS.htm |publisher=Producers Guild of America |accessdate=March 29, 2020 |date=January 24, 2011}}</ref><ref>{{cite web|title=THE KING'S SPEECH Upsets THE SOCIAL NETWORK at the 2011 Producers Guild Awards|url=https://collider.com/producers-guild-awards-2011/|last=Bettinger|first=Brendan|website=Collider|access-date=August 27, 2017|date=January 23, 2011}}</ref> The nominations were announced on January 4, 2011.<ref>{{cite web |last1=Finke |first1=Nikki |title=Producers Guild Releases Film & TV Noms |url=https://deadline.com/2011/01/producers-guild-announces-film-tv-noms-93787/ |website=[[Deadline Hollywood]] |access-date=January 8, 2025 |date=January 4, 2011}}</ref><ref>{{cite web |title=Producers Guild Of America Announces Theatrical Motion Picture and Television Nominations for 2011 |url=https://www.producersguild.org/news/news.asp?id=55819 |publisher=Producers Guild of America |accessdate=March 29, 2020 |date=January 4, 2011}}</ref><ref>{{cite web|title=Producers Guild Award Nominees Announced|url=https://collider.com/producers-guild-of-america-awards-nominees/|last=Goldberg|first=Matt|website=Collider|access-date=August 27, 2017|date=January 4, 2011}}</ref>
+
+==Winners and nominees==
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Theatrical Motion Picture|Darryl F. Zanuck Award for Outstanding Producer of Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The King's Speech]]'' – [[Iain Canning]], [[Emile Sherman]], and [[Gareth Unwin]]'''
+** ''[[127 Hours]]'' – [[Danny Boyle]] and [[Christian Colson]]
+** ''[[Black Swan (film)|Black Swan]]'' – Scott Franklin, [[Mike Medavoy]], and [[Brian Oliver (producer)|Brian Oliver]]
+** ''[[The Fighter]]'' – [[David Hoberman]], [[Todd Lieberman]], and [[Mark Wahlberg]]
+** ''[[Inception]]'' – [[Christopher Nolan]] and [[Emma Thomas]]
+** ''[[The Kids Are All Right (film)|The Kids Are All Right]]'' – [[Gary Gilbert]], [[Jeff Levy-Hinte|Jeffrey Levy-Hinte]], and [[Celine Rattray]]
+** ''[[The Social Network]]'' – [[Dana Brunetti]], [[Ceán Chaffin]], [[Michael De Luca]], and [[Scott Rudin]]
+** ''[[The Town (2010 film)|The Town]]'' – [[Basil Iwanyk]] and [[Graham King]]
+** ''[[Toy Story 3]]'' – [[Darla K. Anderson]]
+** ''[[True Grit (2010 film)|True Grit]]'' – [[Coen brothers|Joel Coen, Ethan Coen]], and [[Scott Rudin]]
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Animated Motion Picture|Outstanding Producer of Animated Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Toy Story 3]]'' – [[Darla K. Anderson]]'''
+** ''[[Despicable Me]]'' – [[Chris Meledandri]], John Cohen, and [[Janet Healy]]
+** ''[[How to Train Your Dragon (2010 film)|How to Train Your Dragon]]'' – [[Bonnie Arnold]]
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Documentary Motion Picture|Outstanding Producer of Documentary Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Waiting for "Superman"]]'' – [[Lesley Chilcott]]'''
+** ''[[Client 9: The Rise and Fall of Eliot Spitzer]]'' – Maiken Baird, [[Alex Gibney]], Jedd Wider, and [[Todd Wider]]
+** ''[[Earth Made of Glass (film)|Earth Made of Glass]]'' – [[Reid Carolin]] and [[Deborah Scranton]]
+** ''[[Inside Job (2010 film)|Inside Job]]'' – [[Charles Ferguson (filmmaker)|Charles Ferguson]] and [[Audrey Marrs]]
+** ''[[Smash His Camera]]'' – Linda Saffire and [[Adam Schlesinger]]
+** ''[[The Tillman Story]]'' – [[John Battsek]]
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Episodic Drama|Norman Felton Award for Outstanding Producer of Episodic Television, Drama]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Mad Men]]'''''
+** ''[[Breaking Bad]]''
+** ''[[Dexter (TV series)|Dexter]]''
+** ''[[Lost (2004 TV series)|Lost]]''
+** ''[[True Blood]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Episodic Comedy|Danny Thomas Award for Outstanding Producer of Episodic Television, Comedy]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Modern Family]]'''''
+** ''[[30 Rock]]''
+** ''[[Curb Your Enthusiasm]]''
+** ''[[Glee (TV series)|Glee]]''
+** ''[[The Office (American TV series)|The Office]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Long-Form Television|David L. Wolper Award for Outstanding Producer of Long-Form Television]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The Pacific (miniseries)|The Pacific]]'''''
+** ''[[List of Agatha Christie's Poirot episodes#Series 12 (2010–11)|Murder on the Orient Express]]''
+** ''[[The Pillars of the Earth (miniseries)|The Pillars of the Earth]]''
+** ''[[Temple Grandin (film)|Temple Grandin]]''
+** ''[[You Don't Know Jack (film)|You Don't Know Jack]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Non-Fiction Television|Outstanding Producer of Non-Fiction Television]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Deadliest Catch]]'''''
+** ''[[Anthony Bourdain: No Reservations]]''
+** ''[[Intervention (TV series)|Intervention]]''
+** ''[[Kathy Griffin: My Life on the D-List]]''
+** ''[[Undercover Boss (American TV series)|Undercover Boss]]''
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Producer of Live Entertainment & Competition Television
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The Colbert Report]]'''''
+** ''[[The Amazing Race (American TV series)|The Amazing Race]]''
+** ''[[Project Runway]]''
+** ''[[Real Time with Bill Maher]]''
+** ''[[Top Chef]]''
+|}
+
+===David O. Selznick Achievement Award in Theatrical Motion Pictures===
+*'''[[Scott Rudin]]'''
+
+===Milestone Award===
+*'''[[James Cameron]]'''
+
+===Norman Lear Achievement Award in Television===
+*'''[[Tom Hanks]] and [[Gary Goetzman]]'''
+
+===Stanley Kramer Award===
+*'''[[Sean Penn]]'''
+
+===Vanguard Award===
+*'''[[RealD]]'''
+
+===Visionary Award===
+*'''[[Laura Ziskin]]'''
+
+==References==
+{{reflist}}
+
+{{PGA Awards Chron}}
+
+{{DEFAULTSORT:Producers Guild of America Awards 22nd}}
+[[Category:Producers Guild of America Awards|* 2010]]
+[[Category:2010 film awards]]
+[[Category:2010 guild awards]]
+[[Category:2010 television awards]]
+[[Category:2011 awards in the United States]]

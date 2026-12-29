@@ -1,0 +1,139 @@
+{{PGA awards short description|works-year=2009}}
+{{Use mdy dates|date=April 2020}}
+{{Infobox award
+| name          = 21st Annual Producers Guild Awards
+| date          = {{start date|2010|01|24}}
+| location      = [[Hollywood Palladium]], [[Hollywood, California]]
+| country       = [[United States]]
+| presenter     = [[Producers Guild of America]]
+| award1_type   = Best&nbsp;Producer(s) Motion Picture:
+| award1_winner = ''[[The Hurt Locker]]'' – [[Kathryn Bigelow]], [[Mark Boal]], [[Nicolas Chartier]], and Greg Shapiro
+| award2_type   = Best Producer(s) Animated&nbsp;Feature:
+| award2_winner = ''[[Up (2009 film)|Up]]'' – [[Jonas Rivera]]
+| award3_type   = Best Producer(s) Documentary Motion Picture:
+| award3_winner = ''[[The Cove (film)|The Cove]]'' – [[Fisher Stevens]] and Paula DuPré Pesmen
+| award4_type   = 
+| award4_winner = 
+| award5_type   = 
+| award5_winner = 
+| previous      = [[20th Producers Guild of America Awards|20th]]
+| main          = [[Producers Guild of America Awards|PGA Awards]]
+| next          = [[22nd Producers Guild of America Awards|22nd]]
+}}
+
+The '''21st Producers Guild of America Awards''' (also known as '''2010 Producers Guild Awards'''), honoring the best [[Film producer|film]] and [[television producer]]s of 2009, were held at [[Hollywood Palladium]] in [[Hollywood, California]] on January 24, 2010.<ref>{{cite web|last1=Finke|first1=Nikki|title=2010 Producers Guild Awards 'Hurt Locker'|url=https://deadline.com/2010/01/producers-guild-awards-hurt-locker-23428/|website=Deadline|accessdate=February 9, 2018|date=January 24, 2010}}</ref><ref>{{cite news |last1=Kilday |first1=Gregg |title='Hurt Locker' wins big at PGA Awards |url=https://www.hollywoodreporter.com/news/hurt-locker-wins-big-pga-19881 |accessdate=March 31, 2020 |work=The Hollywood Reporter |date=January 24, 2010}}</ref><ref>{{cite news |last1=McNary |first1=Dave |last2=Siegel |first2=Tatiana |title=Producers vote ‘Locker’ best film |url=https://variety.com/2010/film/awards/producers-vote-locker-best-film-1118014221/ |accessdate=March 31, 2020 |work=Variety |date=January 24, 2010}}</ref> The nominations were announced on November 30, 2009 and January 5, 2010.<ref>{{cite web|title=Television Nominations for the 2010 PGA Awards Announced|url=http://www.producersguild.org/news/34894/Television-Nominations-for-the-2010-PGA-Awards-Announced.htm|website=producersguild.org|publisher=Producers Guild of America|accessdate=September 21, 2017|archiveurl=https://web.archive.org/web/20120410220507/http://www.producersguild.org/news/34894/Television-Nominations-for-the-2010-PGA-Awards-Announced.htm|archivedate=April 10, 2012|date=November 30, 2009|url-status=dead}}</ref><ref>{{cite web|title=Motion Picture Nominations for the 2010 PGA Awards Announced|url=http://www.producersguild.org/news/34893/Motion-Picture-Nominations-for-the-2010-PGA-Awards-Announced.htm|website=producersguild.org|publisher=Producers Guild of America|accessdate=September 21, 2017|archiveurl=https://web.archive.org/web/20120410215539/http://www.producersguild.org/news/34893/Motion-Picture-Nominations-for-the-2010-PGA-Awards-Announced.htm|archivedate=April 10, 2012|date=January 5, 2010|url-status=dead}}</ref><ref>{{cite news |last1=McNary |first1=Dave |title=PGA unveils nominations |url=https://variety.com/2010/film/awards/pga-unveils-nominations-1118013317/ |accessdate=March 31, 2020 |work=Variety |date=January 5, 2010}}</ref><ref>{{cite web|title=Nominations for the 2010 PGA Awards|url=https://www.comingsoon.net/movies/news/62106-nominations-for-the-2010-pga-awards|website=ComingSoon.net|accessdate=September 21, 2017|date=January 5, 2010}}</ref><ref>{{cite web|title=2010 PGA Award Nominees and Winners|url=http://www.producersguild.org/page/pga_award_winners|website=producersguild.org|publisher=Producers Guild of America|accessdate=September 21, 2017|archive-date=August 22, 2017|archive-url=https://web.archive.org/web/20170822220325/http://www.producersguild.org/page/pga_award_winners|url-status=dead}}</ref>
+
+==Winners and nominees==
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Theatrical Motion Picture|Darryl F. Zanuck Award for Outstanding Producer of Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The Hurt Locker]]'' – [[Kathryn Bigelow]], [[Mark Boal]], [[Nicolas Chartier]], and Greg Shapiro'''
+** ''[[Avatar (2009 film)|Avatar]]'' – [[James Cameron]] and [[Jon Landau (film producer)|Jon Landau]]
+** ''[[District 9]]'' – [[Peter Jackson]] and [[Carolynne Cunningham]]
+** ''[[An Education]]'' – [[Finola Dwyer]] and [[Amanda Posey]]
+** ''[[Inglourious Basterds]]'' – [[Lawrence Bender]]
+** ''[[Invictus (film)|Invictus]]'' – [[Clint Eastwood]], [[Lori McCreary]], [[Robert Lorenz]], and [[Mace Neufeld]]
+** ''[[Precious (film)|Precious]]'' – [[Lee Daniels]], Sarah Siegel-Magness, and [[Gary Magness]]
+** ''[[Star Trek (2009 film)|Star Trek]]'' – [[J. J. Abrams]] and [[Damon Lindelof]]
+** ''[[Up (2009 film)|Up]]'' – [[Jonas Rivera]]
+** ''[[Up in the Air (2009 film)|Up in the Air]]'' – [[Ivan Reitman]], [[Jason Reitman]], and [[Daniel Dubiecki]]
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Animated Motion Picture|Outstanding Producer of Animated Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Up (2009 film)|Up]]'' – [[Jonas Rivera]]'''
+** ''[[9 (2009 animated film)|9]]'' – [[Timur Bekmambetov]], Tim Burton, and [[Jim Lemley]]
+** ''[[Coraline (film)|Coraline]]'' – [[Bill Mechanic]], Mary Sandell, [[Henry Selick]], and Claire Jennings
+** ''[[Fantastic Mr. Fox (film)|Fantastic Mr. Fox]]'' – Allison Abbate, [[Scott Rudin]], and [[Wes Anderson]]
+** ''[[The Princess and the Frog]]'' – [[Peter Del Vecho]]
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Documentary Motion Picture|Outstanding Producer of Documentary Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The Cove (film)|The Cove]]'' – [[Fisher Stevens]] and Paula DuPré Pesmen'''
+** ''[[Burma VJ]]'' – Lise Lense-Møller 
+** ''[[Sergio (2009 film)|Sergio]]'' – [[John Battsek]], [[Greg Barker]], and [[Julie Goldman (producer)|Julie Goldman]]
+** ''[[Soundtrack for a Revolution]]'' – Joslyn Barnes, Jim Czarnecki, [[Bill Guttentag]], Dan Sturman, and Dylan Nelson
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Episodic Drama|Norman Felton Award for Outstanding Producer of Episodic Television, Drama]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Mad Men]]'''''
+** ''[[Breaking Bad]]''
+** ''[[Dexter (TV series)|Dexter]]''
+** ''[[Lost (2004 TV series)|Lost]]''
+** ''[[True Blood]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Episodic Comedy|Danny Thomas Award for Outstanding Producer of Episodic Television, Comedy]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[30 Rock]]'''''
+** ''[[Californication (TV series)|Californication]]''
+** ''[[Entourage (American TV series)|Entourage]]''
+** ''[[The Office (American TV series)|The Office]]''
+** ''[[Weeds (TV series)|Weeds]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Long-Form Television|David L. Wolper Award for Outstanding Producer of Long-Form Television]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Grey Gardens (2009 film)|Grey Gardens]]'''''
+** ''[[Georgia O'Keeffe (2009 film)|Georgia O'Keeffe]]''
+** ''[[Little Dorrit (TV series)|Little Dorrit]]''
+** ''[[Prayers for Bobby]]''
+** ''[[The Prisoner (2009 miniseries)|The Prisoner]]''
+** ''[[Taking Chance]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Non-Fiction Television|Outstanding Producer of Non-Fiction Television]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[60 Minutes]]'''''
+** ''[[Deadliest Catch]]''
+** ''[[Intervention (TV series)|Intervention]]''
+** ''[[Kathy Griffin: My Life on the D-List]]''
+** ''[[This American Life]]''
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Producer of Live Entertainment & Competition Television
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The Colbert Report]]'''''
+** ''[[The Amazing Race (American TV series)|The Amazing Race]]''
+** ''[[American Idol]]''
+** ''[[Project Runway]]''
+** ''[[Top Chef]]''
+|}
+
+===David O. Selznick Achievement Award in Theatrical Motion Pictures===
+*'''[[John Lasseter]]'''<ref>{{cite web|title=John Lasseter to Be Honored with 2010 David O. Selznick Achievement Award in Motion Pictures|url=http://www.producersguild.org/news/34898/John-Lasseter-to-Be-Honored-with-2010-David-O.-Selznick-Achievement-Award-in-Motion-Pictures.htm|publisher=Producers Guild of America|accessdate=September 21, 2017|archiveurl=https://web.archive.org/web/20120410185127/http://www.producersguild.org/news/34898/John-Lasseter-to-Be-Honored-with-2010-David-O.-Selznick-Achievement-Award-in-Motion-Pictures.htm|archivedate=April 10, 2012|date=October 22, 2009|url-status=dead}}</ref>
+
+===Milestone Award===
+*'''[[Amy Pascal]] and [[Michael Lynton]]'''<ref>{{cite web|title=PGA Honors Michael Lynton and Amy Pascal with Milestone Award|url=http://www.producersguild.org/news/37503/PGA-Honors-Michael-Lynton-and-Amy-Pascal-with-Milestone-Award.htm|publisher=Producers Guild of America|accessdate=September 21, 2017|archiveurl=https://web.archive.org/web/20120410211712/http://www.producersguild.org/news/37503/PGA-Honors-Michael-Lynton-and-Amy-Pascal-with-Milestone-Award.htm|archivedate=April 10, 2012|date=October 7, 2009|url-status=dead}}</ref>
+
+===Norman Lear Achievement Award in Television===
+*'''[[Mark Burnett]]'''<ref>{{cite web|title=Award-Winning Television Producer Mark Burnett to Be Honored with 2010 Norman Lear Achievement Award|url=http://www.producersguild.org/news/34897/Award-Winning-Televsion-Producer-Mark-Burnett-to-Be-Honored-with-2010-Norman-Lear-Achievement-Award.htm|publisher=Producers Guild of America|accessdate=September 21, 2017|archiveurl=https://web.archive.org/web/20120410211918/http://www.producersguild.org/news/34897/Award-Winning-Televsion-Producer-Mark-Burnett-to-Be-Honored-with-2010-Norman-Lear-Achievement-Award.htm|archivedate=April 10, 2012|date=October 28, 2009|url-status=dead}}</ref>
+
+===Stanley Kramer Award===
+Awarded to the motion picture that best illuminates social issues.
+*'''''[[Precious (film)|Precious: Based on the Novel "Push" by Sapphire]]'''''<ref>{{cite web|title=Precious to Be Honored with 2010 Stanley Kramer Award|url=http://www.producersguild.org/news/34896/Precious-to-Be-Honored-with-2010-Stanley-Kramer-Award.htm|publisher=Producers Guild of America|accessdate=September 21, 2017|archiveurl=https://web.archive.org/web/20120410200534/http://www.producersguild.org/news/34896/Precious-to-Be-Honored-with-2010-Stanley-Kramer-Award.htm|archivedate=April 10, 2012|date=November 19, 2009|url-status=dead}}</ref>
+
+===Vanguard Award===
+Awarded in recognition of outstanding achievement in new media and technology.
+*'''[[Joss Whedon]]'''<ref>{{cite web|title=Joss Whedon to Be Honored with 2010 Vanguard Award|url=http://www.producersguild.org/news/34895/Joss-Whedon-to-Be-Honored-with-2010-Vanguard-Award.htm|publisher=Producers Guild of America|accessdate=September 21, 2017|archiveurl=https://web.archive.org/web/20120410191009/http://www.producersguild.org/news/34895/Joss-Whedon-to-Be-Honored-with-2010-Vanguard-Award.htm|archivedate=April 10, 2012|date=November 23, 2009|url-status=dead}}</ref>
+
+== References ==
+{{reflist}}
+
+{{PGA Awards Chron}}
+
+{{DEFAULTSORT:Producers Guild of America Awards 21st}}
+[[Category:Producers Guild of America Awards|* 2009]]
+[[Category:2009 film awards]]
+[[Category:2009 television awards]]
+[[Category:2009 guild awards]]
+[[Category:2010 awards in the United States]]

@@ -1,0 +1,107 @@
+{{Short description|American film awards}}
+{{Infobox award
+| name          = 52nd LAFCA Awards
+| date          = December 6, 2026
+| award1_type   = Best Picture
+| award1_winner = ''[[Possible Love]]''
+| previous      = [[2025 Los Angeles Film Critics Association Awards|51st]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2027 Los Angeles Film Critics Association Awards|53rd]]
+}}
+
+The '''52nd Los Angeles Film Critics Association Awards''', given by the [[Los Angeles Film Critics Association]] (LAFCA), honored the best in film for [[2026 in film|2026]]. The awards were announced on December 6, 2026.<ref>{{cite web|url=https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/|title=L.A. Film Critics Awards 2026 Winners: ‘Possible Love’ Takes Best Picture, Andrew Scott, Jeon Do-yeon, Tao Okamoto and Sophie Okonedo Win Acting Honors|website=[[Variety (magazine)|Variety]]|first=Clayton|last=Davis|date=December 6, 2026|accessdate=December 6, 2026}}</ref><ref>{{cite web|url=https://deadline.com/2026/12/los-angeles-film-critics-association-2026-awards-winners-list-1237241916/|title=‘Possible Love’ Wins Best Picture At Los Angeles Film Critics Association 2026 Awards — Full Winners List|website=[[Deadline Hollywood|Deadline]]|first=Glenn|last=Garner|date=December 6, 2026|accessdate=December 6, 2026}}</ref><ref>{{cite web|url=https://www.thewrap.com/industry-news/awards/los-angeles-film-critics-awards-2026-winners-list/|title=‘Possible Love’ Wins Best Film at Los Angeles Film Critics Awards|website=[[The Wrap]]|first1=Steve|last1=Pond|first2=Casey|last2=Loving|date=December 6, 2026|accessdate=December 6, 2026}}</ref> The award for Best Costume Design was introduced.
+
+The winners will be honored at the association's annual banquet in the [[The Biltmore Los Angeles|Biltmore Hotel]] on January 9, 2027.<ref>{{cite web|url=https://www.hollywoodreporter.com/movies/movie-news/2026-la-film-critics-association-awards-winners-1236769190/|title=LAFCA Award Winners: ‘Possible Love’ Named Best Picture of the Year|website=[[The Hollywood Reporter]]|first=Carly|last=Thomas|date=December 6, 2026|accessdate=December 6, 2026}}</ref> South Korean drama ''[[Possible Love]]'' received the most awards with three, including [[Los Angeles Film Critics Association Award for Best Film|Best Film]]. Mexican filmmaker [[Arturo Ripstein]] and Mexican screenwriter [[Paz Alicia Garciadiego]] will be honored with the Career Achievement Award.<ref>{{cite web|url=http://www.lafca.net/Years/2026.php|title=52nd Annual Los Angeles Film Critics Association Awards|publisher=[[Los Angeles Film Critics Association]]|access-date=7 December 2026|archive-url=https://web.archive.org/web/20261207035451/http://www.lafca.net/Years/2026.php|archive-date=7 December 2026|url-status=live}}</ref>
+
+==Winners==
+[[File:Ryusuke Hamaguchi at 2026 Cannes Film Festival (cropped).jpg|thumb|right|150px|[[Ryusuke Hamaguchi]], Best Director winner]]
+{{Multiple image
+<!-- Essential parameters -->
+| align     = right
+| direction = vertical
+| footer    = [[Jeon Do-yeon]] and [[Andrew Scott (actor)|Andrew Scott]], Best Lead Performance winners
+<!-- Image 1 -->
+| image1    = 청룡영화제 전도연2.jpg
+| width1    = 150
+<!-- Image 2 -->
+| image2    = Andrew Scott, BlueMoonBFILFF161025-72 (54875258361) (cropped).jpg
+| width2    = 150
+}}
+{{Multiple image
+<!-- Essential parameters -->
+| align     = right
+| direction = vertical
+| footer    = [[Tao Okamoto]] and [[Sophie Okonedo]], Best Supporting Performance winners
+<!-- Image 1 -->
+| image1    = Okamoto Tao at 2026 Cannes Film Festival 01.jpg
+| width1    = 150
+<!-- Image 2 -->
+| image2    = Sophie Okonedo - IFFR 2015 (cropped).jpg
+| width2    = 150
+}}
+* '''Best Film:'''
+** '''''[[Possible Love]]'''''
+*** Runner-up: ''[[You Can See Everything]]''
+* '''Best Director:'''
+** '''[[Ryusuke Hamaguchi]] – ''[[All of a Sudden (2026 film)|All of a Sudden]]'''''
+*** Runner-up: [[Lee Chang-dong]] – ''[[Possible Love]]''
+* '''Best Lead Performance:'''
+** '''[[Jeon Do-yeon]] – ''[[Possible Love]]'''''
+** '''[[Andrew Scott (actor)|Andrew Scott]] – ''[[Elsinore (film)|Elsinore]]'''''
+*** Runner-up: [[Virginie Efira]] – ''[[All of a Sudden (2026 film)|All of a Sudden]]''
+*** Runner-up: [[Julianne Moore]] – ''[[The Debut (2026 film)|The Debut]]''
+* '''Best Supporting Performance:'''
+** '''[[Tao Okamoto]] – ''[[All of a Sudden (2026 film)|All of a Sudden]]'''''
+** '''[[Sophie Okonedo]] – ''[[Mouse (2026 film)|Mouse]]'''''
+*** Runner-up: [[Samantha Morton]] – ''[[The Odyssey (2026 film)|The Odyssey]]''
+*** Runner-up: [[Amanda Seyfried]] – ''[[You Can See Everything]]''
+* '''Best Screenplay:'''
+** '''''[[Possible Love]]'' – [[Lee Chang-dong]] and Oh Jung-mi'''
+*** Runner-up: ''[[All of a Sudden (2026 film)|All of a Sudden]]'' – [[Ryusuke Hamaguchi]] and Léa Le Dimna
+* '''Best Cinematography:'''
+** '''''[[Fatherland (2026 film)|Fatherland]]'' – [[Łukasz Żal]]'''
+*** Runner-up: ''[[La bola negra]]'' – [[Gris Jordana]]
+* '''Best Editing:'''
+** '''''[[Once Upon a Time in Harlem]]'' – Anne de Mare and Lynn True'''
+*** Runner-up: ''[[You Can See Everything]]'' – Adam Locke-Norton
+* '''Best Music Score:'''
+** '''''[[Behemoth!]]'' – The Behemoth! Collective ([[Michael Abels]], [[Emily Bear]], Lukas Frank, [[Michael Giacchino]], [[James Newton Howard]], [[Henry Jackman]], [[Nami Melumad]], Brandon Roberts, [[Alan Silvestri]])'''
+*** Runner-up: ''[[Artificial (2026 film)|Artificial]]'' – [[Damon Albarn]]
+* '''Best Production Design:'''
+** '''''[[Backrooms (film)|Backrooms]]'' – Danny Vermette'''
+*** Runner-up: ''[[Digger (2026 film)|Digger]]'' – Dennis Gassner and Richard Johnson
+* '''Best Costume Design:'''
+** '''''[[I Love Boosters]]'' – [[Shirley Kurata]]'''
+*** Runner-up: ''[[Wildwood (film)|Wildwood]]'' – Deborah Cook
+* '''Best Foreign Language Film:'''
+**'''''[[La Gradiva]]'''''
+*** Runner-up: [[All of a Sudden (2026 film)|''All of a Sudden'']]
+* '''Best Documentary/Non-Fiction Film:'''
+**'''''[[You Can See Everything]]'''''
+*** Runner-up: ''[[Once Upon a Time in Harlem]]''
+* '''Best Animation:'''
+** '''''[[Iron Boy (film)|Iron Boy]]'''''
+*** Runner-up: ''[[Wildwood (film)|Wildwood]]''
+* '''New Generation Award:'''
+** [[Beth de Araújo]] – ''[[Josephine (2026 film)|Josephine]]''
+* '''Career Achievement Award:'''
+** [[Arturo Ripstein]]
+** [[Paz Alicia Garciadiego]]
+* '''The Douglas Edwards Experimental Film Award:'''
+** ''[[Dry Leaf]]'' – [[Alexandre Koberidze]]
+
+==References==
+{{reflist|2}}
+
+==External links==
+* [http://www.lafca.net/Years/2026.php 52nd Annual Los Angeles Film Critics Association Awards]
+
+{{LAFCA Awards Chron}}
+
+{{DEFAULTSORT:Los Angeles Film Critics Association Awards, 2026}}
+[[Category:Los Angeles Film Critics Association Awards|2026]]
+[[Category:2026 film awards]]
+[[Category:2026 in Los Angeles]]
+[[Category:2026 in American cinema]]
+[[Category:2026 film critics awards]]
+[[Category:2026 awards in the United States]]

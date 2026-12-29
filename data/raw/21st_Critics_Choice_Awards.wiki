@@ -1,0 +1,819 @@
+{{Short description|2016 US film awards}}
+{{Infobox award
+| name             = 21st Critics' Choice Awards
+| date             = January 17, 2016
+| site             = [[Santa Monica Airport#Barker Hangar|Barker Hangar]], [[Santa Monica, California]], [[United States]]
+| host             = [[T.J. Miller]]
+| most_awards      = Film:<br>''[[Mad Max: Fury Road]]'' (9)<br>Television:<br>''[[Fargo (TV series)|Fargo]]'' (4)
+| most_nominations = Film:<br>''Mad Max: Fury Road'' (13)<br>Television:<br>''Fargo'' (8)
+| award1_type      = [[Critics' Choice Movie Award for Best Picture|Best Picture]]
+| award1_winner    = ''[[Spotlight (film)|Spotlight]]''
+| award2_type      = [[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+| award2_winner    = ''[[Master of None]]''
+| award3_type      = [[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+| award3_winner    = ''[[Mr. Robot]]''
+| award4_type      = [[Critics' Choice Television Award for Best Movie/Miniseries|Best Movie Made for Television or Limited Series]]
+| award4_winner    = ''Fargo''
+| award5_type      = [[Critics' Choice Television Award for Best Animated Series|Best Animation Series]]
+| award5_winner    = ''[[BoJack Horseman]]''
+| website          = {{url|https://www.criticschoice.com}}
+| network          = [[A&E (TV network)|A&E]] / [[Lifetime (TV channel)|Lifetime]] / [[LMN (TV channel)|LMN]]
+| previous         = [[20th Critics' Choice Awards|20th]]
+| next             = [[22nd Critics' Choice Awards|22nd]]
+}}
+
+The '''21st Critics' Choice Awards''' were presented on January 17, 2016, at the [[Santa Monica Airport#Barker Hangar|Barker Hangar]] at the [[Santa Monica Airport]], honoring the finest achievements of filmmaking and television programming in 2015.<ref>{{cite web |url=https://deadline.com/2016/01/critics-choice-awards-2016-winners-full-list-1201685089/ |title=Critics' Choice Awards: 'Spotlight' Wins Best Picture; 'Mr. Robot' Best Drama Series |last=Hipes |first=Patrick |date=January 17, 2016 |work=[[Deadline Hollywood]] |access-date=January 17, 2016}}</ref> The ceremony was simulcast on [[A&E (TV network)|A&E]], [[Lifetime (TV channel)|Lifetime]] and [[LMN (TV channel)|LMN]], and hosted by [[T.J. Miller]].<ref>{{cite web |url=https://deadline.com/2015/12/silicon-valley-t-j-miller-critics-choice-awards-1201665289/ |title='Silicon Valley' Star T.J. Miller to Host Critics' Choice Awards |last=Evans |first=Greg |date=December 11, 2015 |work=[[Deadline Hollywood]] |access-date=December 11, 2015}}</ref> The nominees were announced on December 14, 2015.<ref>{{cite web |url=https://deadline.com/2015/12/critics-choice-awards-nominations-2016-full-list-1201666326/ |title=Critics' Choice Awards Nominations: 'Mad Max' Leads Film; ABC, HBO, FX Networks & 'Fargo' Top TV |last=Hipes |first=Patrick |date=December 14, 2015 |work=[[Deadline Hollywood]] |access-date=December 14, 2015}}</ref>
+
+This year marked the first time the awards were combined with the [[Critics' Choice Television Awards]] into one event onward.<ref>{{cite web |url=https://www.hollywoodreporter.com/tv/tv-news/critics-choice-tv-movie-awards-828381/ |title=Critics' Choice TV and Movie Awards to Combine Into One Event |last=Galuppo |first=Mia |date=September 30, 2015 |work=[[The Hollywood Reporter]] |access-date=September 30, 2015}}</ref>
+
+==Winners and nominees==
+
+===Film===
+[[File:George Miller Cannes 2015.jpg|thumb|right|150px|[[George Miller (filmmaker)|George Miller]], Best Director winner]]
+[[File:Leonardo DiCaprio visited Goddard Saturday to discuss Earth science with Piers Sellers (26105091624) cropped.jpg|thumb|right|150px|[[Leonardo DiCaprio]], Best Actor winner]]
+[[File:Brie Larson by Gage Skidmore.jpg|thumb|right|150px|[[Brie Larson]], Best Actress winner]]
+[[File:Sylvester Stallone 2012.jpg|thumb|right|150px|[[Sylvester Stallone]], Best Supporting Actor winner]]
+[[File:Alicia Vikander 2013.jpg|thumb|right|150px|[[Alicia Vikander]], Best Supporting Actress winner]]
+[[File:Jacob Tremblay (22859198313) (cropped).jpg|thumb|right|150px|[[Jacob Tremblay]], Best Young Actor/Actress winner]]
+{{multiple image
+<!-- Essential parameters -->
+| align     = right
+| direction = vertical
+| footer    = [[Tom McCarthy (director)|Tom McCarthy]] and [[Josh Singer]], Best Original Screenplay winners
+<!-- Image 1 -->
+| image1    = Tom McCarthy (cropped).jpg
+| width1    = 150
+<!-- Image 2 -->
+| image2    = Josh Singer in 2018.jpg
+| width2    = 150
+}}
+[[File:Adam McKay (cropped).jpg|thumb|right|150px|[[Adam McKay]], Best Adapted Screenplay co-winner]]
+[[File:Tom Hardy by Gage Skidmore in 2018.jpg|thumb|right|150px|[[Tom Hardy]], Best Actor in an Action Movie winner]]
+[[File:Charlize Theron Cannes 2015 2.jpg|thumb|right|150px|[[Charlize Theron]], Best Actress in an Action Movie winner]]
+[[File:Christian Bale 2009.jpg|thumb|right|150px|[[Christian Bale]], Best Actor in a Comedy Movie winner]]
+[[File:Amy Schumer by Mario Santor.jpg|thumb|right|150px|[[Amy Schumer]], Best Actress in a Comedy Movie winner]]
+[[File:Ennio Morricone Cannes 2012.jpg|thumb|right|150px|[[Ennio Morricone]], Best Score winner]]
+
+{| class="wikitable"
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Picture}}
+'''''[[Spotlight (film)|Spotlight]]'''''
+* ''[[The Big Short (film)|The Big Short]]''
+* ''[[Bridge of Spies (film)|Bridge of Spies]]''
+* ''[[Brooklyn (film)|Brooklyn]]''
+* ''[[Carol (film)|Carol]]''
+* ''[[Mad Max: Fury Road]]''
+* ''[[The Martian (film)|The Martian]]''
+* ''[[The Revenant (2015 film)|The Revenant]]''
+* ''[[Room (2015 film)|Room]]''
+* ''[[Sicario (2015 film)|Sicario]]''
+* ''[[Star Wars: The Force Awakens]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Director}}
+'''[[George Miller (filmmaker)|George Miller]] – ''[[Mad Max: Fury Road]]'''''
+* [[Todd Haynes]] – ''[[Carol (film)|Carol]]''
+* [[Alejandro González Iñárritu|Alejandro G. Iñárritu]] – ''[[The Revenant (2015 film)|The Revenant]]''
+* [[Tom McCarthy (director)|Tom McCarthy]] – ''[[Spotlight (film)|Spotlight]]''
+* [[Ridley Scott]] – ''[[The Martian (film)|The Martian]]''
+* [[Steven Spielberg]] – ''[[Bridge of Spies (film)|Bridge of Spies]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Actor}}
+'''[[Leonardo DiCaprio]] – ''[[The Revenant (2015 film)|The Revenant]]'' as [[Hugh Glass]]'''
+* [[Bryan Cranston]] – ''[[Trumbo (2015 film)|Trumbo]]'' as [[Dalton Trumbo]]
+* [[Matt Damon]] – ''[[The Martian (film)|The Martian]]'' as Mark Watney
+* [[Johnny Depp]] – ''[[Black Mass (film)|Black Mass]]'' as [[Whitey Bulger|James "Whitey" Bulger]]
+* [[Michael Fassbender]] – ''[[Steve Jobs (film)|Steve Jobs]]'' as [[Steve Jobs]]
+* [[Eddie Redmayne]] – ''[[The Danish Girl (film)|The Danish Girl]]'' as [[Lili Elbe|Lili Elbe / Einar Wegener]]
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Actress}}
+'''[[Brie Larson]] – ''[[Room (2015 film)|Room]]'' as Joy "Ma" Newsome'''
+* [[Cate Blanchett]] – ''[[Carol (film)|Carol]]'' as Carol Aird
+* [[Jennifer Lawrence]] – ''[[Joy (2015 film)|Joy]]'' as [[Joy Mangano]]
+* [[Charlotte Rampling]] – ''[[45 Years]]'' as Kate Mercer
+* [[Saoirse Ronan]] – ''[[Brooklyn (film)|Brooklyn]]'' as Eilis Lacey
+* [[Charlize Theron]] – ''[[Mad Max: Fury Road]]'' as [[Imperator Furiosa]]
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Supporting Actor}}
+'''[[Sylvester Stallone]] – ''[[Creed (film)|Creed]]'' as [[Rocky Balboa]]'''
+* [[Paul Dano]] – ''[[Love & Mercy (film)|Love & Mercy]]'' as [[Brian Wilson]]
+* [[Tom Hardy]] – ''[[The Revenant (2015 film)|The Revenant]]'' as John Fitzgerald
+* [[Mark Ruffalo]] – ''[[Spotlight (film)|Spotlight]]'' as [[Michael Rezendes]]
+* [[Mark Rylance]] – ''[[Bridge of Spies (film)|Bridge of Spies]]'' as [[Rudolf Abel]]
+* [[Michael Shannon]] – ''[[99 Homes]]'' as Rick Carver
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Supporting Actress}}
+'''[[Alicia Vikander]] – ''[[The Danish Girl (film)|The Danish Girl]]'' as [[Gerda Wegener]]'''
+* [[Jennifer Jason Leigh]] – ''[[The Hateful Eight]]'' as Daisy Domergue
+* [[Rooney Mara]] – ''[[Carol (film)|Carol]]'' as Therese Belivet
+* [[Rachel McAdams]] – ''[[Spotlight (film)|Spotlight]]'' as [[Sacha Pfeiffer]]
+* [[Helen Mirren]] – ''[[Trumbo (2015 film)|Trumbo]]'' as [[Hedda Hopper]]
+* [[Kate Winslet]] – ''[[Steve Jobs (film)|Steve Jobs]]'' as [[Joanna Hoffman]]
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Young Actor/Actress}}
+'''[[Jacob Tremblay]] – ''[[Room (2015 film)|Room]]'' as Jack Newsome'''
+* [[Abraham Attah]] – ''[[Beasts of No Nation (film)|Beasts of No Nation]]'' as Agu
+* [[RJ Cyler]] – ''[[Me and Earl and the Dying Girl (film)|Me and Earl and the Dying Girl]]'' as Earl Jackson
+* [[Shameik Moore]] – ''[[Dope (2015 film)|Dope]]'' as Malcolm Adekanbi
+* [[Milo Parker]] – ''[[Mr. Holmes]]'' as Roger Munro
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Acting Ensemble}}
+'''''[[Spotlight (film)|Spotlight]]'''''
+* ''[[The Big Short (film)|The Big Short]]''
+* ''[[The Hateful Eight]]''
+* ''[[Straight Outta Compton (film)|Straight Outta Compton]]''
+* ''[[Trumbo (2015 film)|Trumbo]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Original Screenplay}}
+'''[[Tom McCarthy (director)|Tom McCarthy]] and [[Josh Singer]] – ''[[Spotlight (film)|Spotlight]]'''''
+* [[Matt Charman]], [[Ethan Coen]], and [[Joel Coen]] – ''[[Bridge of Spies (film)|Bridge of Spies]]''
+* [[Pete Docter]], [[Meg LeFauve]], and [[Josh Cooley]] – ''[[Inside Out]]''
+* [[Alex Garland]] – ''[[Ex Machina (film)|Ex Machina]]''
+* [[Quentin Tarantino]] – ''[[The Hateful Eight]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Adapted Screenplay}}
+'''[[Adam McKay]] and [[Charles Randolph]] – ''[[The Big Short (film)|The Big Short]]'''''
+* [[Emma Donoghue]] – ''[[Room (2015 film)|Room]]''
+* [[Drew Goddard]] – ''[[The Martian (film)|The Martian]]''
+* [[Nick Hornby]] – ''[[Brooklyn (film)|Brooklyn]]''
+* [[Aaron Sorkin]] – ''[[Steve Jobs (film)|Steve Jobs]]''
+|-
+| valign="top" colspan="2" width="50%"|
+{{Award category|#EEDD82|Best Animated Feature}}
+'''''[[Inside Out]]'''''
+* ''[[Anomalisa]]''
+* ''[[The Good Dinosaur]]''
+* ''[[The Peanuts Movie]]''
+* ''[[Shaun the Sheep Movie]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Documentary Feature}}
+'''''[[Amy (2015 film)|Amy]]'''''
+* ''[[Cartel Land]]''
+* ''[[Going Clear (film)|Going Clear]]''
+* ''[[He Named Me Malala]]''
+* ''[[The Look of Silence]]''
+* ''[[Where to Invade Next]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Foreign Language Film}}
+'''''[[Son of Saul]]'' (''Saul fia'') • [[Hungary]]'''
+* ''[[The Assassin (2015 film)|The Assassin]]'' (''Cìkè Niè Yǐnniáng'') • [[China]] / [[Hong Kong]] / [[Taiwan]]
+* ''[[Goodnight Mommy]]'' (''Ich seh, Ich seh'') • [[Austria]]
+* ''[[Mustang (film)|Mustang]]'' • [[France]] / [[Germany]] / [[Turkey]]
+* ''[[The Second Mother (2015 film)|The Second Mother]]'' (''Que Horas Ela Volta?'') • [[Brazil]]
+|-
+| valign="top" colspan="2" width="50%"|
+{{Award category|#EEDD82|Best Action Movie}}
+'''''[[Mad Max: Fury Road]]'''''
+* ''[[Furious 7]]''
+* ''[[Jurassic World]]''
+* ''[[Mission: Impossible – Rogue Nation]]''
+* ''[[Sicario (2015 film)|Sicario]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Actor in an Action Movie}}
+'''[[Tom Hardy]] – ''[[Mad Max: Fury Road]]'' as [[Max Rockatansky]]'''
+* [[Daniel Craig]] – ''[[Spectre (2015 film)|Spectre]]'' as [[Portrayal of James Bond in film|James Bond]]
+* [[Tom Cruise]] – ''[[Mission: Impossible – Rogue Nation]]'' as [[Ethan Hunt]]
+* [[Chris Pratt]] – ''[[Jurassic World]]'' as [[Owen Grady]]
+* [[Paul Rudd]] – ''[[Ant-Man (film)|Ant-Man]]'' as [[Scott Lang (Marvel Cinematic Universe)|Scott Lang / Ant-Man]]
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Actress in an Action Movie}}
+'''[[Charlize Theron]] – ''[[Mad Max: Fury Road]]'' as [[Imperator Furiosa]]'''
+* [[Emily Blunt]] – ''[[Sicario (2015 film)|Sicario]]'' as Kate Macer
+* [[Rebecca Ferguson]] – ''[[Mission: Impossible – Rogue Nation]]'' as Ilsa Faust
+* [[Bryce Dallas Howard]] – ''[[Jurassic World]]'' as [[Claire Dearing]]
+* [[Jennifer Lawrence]] – ''[[The Hunger Games: Mockingjay – Part 2]]'' as [[Katniss Everdeen]]
+|-
+| valign="top" colspan="2" width="50%"|
+{{Award category|#EEDD82|Best Comedy Movie}}
+'''''[[The Big Short (film)|The Big Short]]'''''
+* ''[[Inside Out]]''
+* ''[[Joy (2015 film)|Joy]]''
+* ''[[Sisters (2015 film)|Sisters]]''
+* ''[[Spy (2015 film)|Spy]]''
+* ''[[Trainwreck (film)|Trainwreck]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Actor in a Comedy Movie}}
+'''[[Christian Bale]] – ''[[The Big Short (film)|The Big Short]]'' as [[Michael Burry]]'''
+* [[Steve Carell]] – ''The Big Short'' as Mark Baum
+* [[Robert De Niro]] – ''[[The Intern (2015 film)|The Intern]]'' as Ben Whittaker
+* [[Bill Hader]] – ''[[Trainwreck (film)|Trainwreck]]'' as Dr. Aaron Conners
+* [[Jason Statham]] – ''[[Spy (2015 film)|Spy]]'' as Rick Ford
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Actress in a Comedy Movie}}
+'''[[Amy Schumer]] – ''[[Trainwreck (film)|Trainwreck]]'' as Amy Townsend'''
+* [[Tina Fey]] – ''[[Sisters (2015 film)|Sisters]]'' as Kate Ellis
+* [[Jennifer Lawrence]] – ''[[Joy (2015 film)|Joy]]'' as [[Joy Mangano]]
+* [[Melissa McCarthy]] – ''[[Spy (2015 film)|Spy]]'' as Susan Cooper
+* [[Lily Tomlin]] – ''[[Grandma (2015 film)|Grandma]]'' as Elle Reid
+|-
+| valign="top" colspan="2" width="50%"|
+{{Award category|#EEDD82|Best Sci-Fi/Horror Movie}}
+'''''[[Ex Machina (film)|Ex Machina]]'''''
+* ''[[It Follows]]''
+* ''[[Jurassic World]]''
+* ''[[Mad Max: Fury Road]]''
+* ''[[The Martian (film)|The Martian]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Art Direction}}
+'''[[Colin Gibson (production designer)|Colin Gibson]] (Production Designer), [[Lisa Thompson (set decorator)|Lisa Thompson]] (Set Decorator) – ''[[Mad Max: Fury Road]]'''''
+* [[Judy Becker]] (Production Designer), [[Heather Loeffler]] (Set Decorator) – ''[[Carol (film)|Carol]]''
+* [[Arthur Max]] (Production Designer), [[Celia Bobak]] (Set Decorator) – ''[[The Martian (film)|The Martian]]''
+* [[François Séguin]] (Production Designer), Jenny Oman and Louise Tremblay (Set Decorators) – ''[[Brooklyn (film)|Brooklyn]]''
+* [[Eve Stewart]] (Production Designer), [[Michael Standish]] (Set Decorator) – ''[[The Danish Girl (film)|The Danish Girl]]''
+* [[Adam Stockhausen]] (Production Designer), [[Rena DeAngelo]] (Set Decorator) – ''[[Bridge of Spies (film)|Bridge of Spies]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Cinematography}}
+'''[[Emmanuel Lubezki]] – ''[[The Revenant (2015 film)|The Revenant]]'''''
+* [[Roger Deakins]] – ''[[Sicario (2015 film)|Sicario]]''
+* [[Edward Lachman]] – ''[[Carol (film)|Carol]]''
+* [[Robert Richardson (cinematographer)|Robert Richardson]] – ''[[The Hateful Eight]]''
+* [[John Seale]] – ''[[Mad Max: Fury Road]]''
+* [[Dariusz Wolski]] – ''[[The Martian (film)|The Martian]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Costume Design}}
+'''[[Jenny Beavan]] – ''[[Mad Max: Fury Road]]'''''
+* [[Paco Delgado]] – ''[[The Danish Girl (film)|The Danish Girl]]''
+* [[Odile Dicks-Mireaux]] – ''[[Brooklyn (film)|Brooklyn]]''
+* [[Sandy Powell (costume designer)|Sandy Powell]] – ''[[Carol (film)|Carol]]''
+* Sandy Powell – ''[[Cinderella (2015 American film)|Cinderella]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Editing}}
+'''[[Margaret Sixel]] – ''[[Mad Max: Fury Road]]'''''
+* [[Hank Corwin]] – ''[[The Big Short (film)|The Big Short]]''
+* [[Tom McArdle]] – ''[[Spotlight (film)|Spotlight]]''
+* [[Stephen Mirrione]] – ''[[The Revenant (2015 film)|The Revenant]]''
+* [[Pietro Scalia]] – ''[[The Martian (film)|The Martian]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Score}}
+'''[[Ennio Morricone]] – ''[[The Hateful Eight]]'''''
+* [[Carter Burwell]] – ''[[Carol (film)|Carol]]''
+* [[Jóhann Jóhannsson]] – ''[[Sicario (2015 film)|Sicario]]''
+* [[Ryuichi Sakamoto]] and [[Carsten Nicolai|Alva Noto]] – ''[[The Revenant (2015 film)|The Revenant]]''
+* [[Howard Shore]] – ''[[Spotlight (film)|Spotlight]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Song}}
+'''"[[See You Again]]" – ''[[Furious 7]]'''''
+* "[[Love Me like You Do]]" – ''[[Fifty Shades of Grey (film)|Fifty Shades of Grey]]''
+* "[[One Kind of Love]]" – ''[[Love & Mercy (film)|Love & Mercy]]''
+* "[[Simple Song Number 3|Simple Song #3]]" – ''[[Youth (2015 film)|Youth]]''
+* "[[Til It Happens to You]]" – ''[[The Hunting Ground]]''
+* "[[Writing's on the Wall (Sam Smith song)|Writing's on the Wall]]" – ''[[Spectre (2015 film)|Spectre]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Hair and Makeup}}
+'''''[[Mad Max: Fury Road]]'''''
+* ''[[Black Mass (film)|Black Mass]]''
+* ''[[Carol (film)|Carol]]''
+* ''[[The Danish Girl (film)|The Danish Girl]]''
+* ''[[The Hateful Eight]]''
+* ''[[The Revenant (2015 film)|The Revenant]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Visual Effects}}
+'''''[[Mad Max: Fury Road]]'''''
+* ''[[Ex Machina (film)|Ex Machina]]''
+* ''[[Jurassic World]]''
+* ''[[The Martian (film)|The Martian]]''
+* ''[[The Revenant (2015 film)|The Revenant]]''
+* ''[[The Walk (2015 film)|The Walk]]''
+|}
+
+===Television===
+[[File:Jeffrey Tambor June 2015.jpg|thumb|right|150px|[[Jeffrey Tambor]], Best Actor in a Comedy Series winner]]
+[[File:Rachel Bloom at 37th College Television Awards-adj.jpg|thumb|right|150px|[[Rachel Bloom]], Best Actress in a Comedy Series winner]]
+[[File:Andre Braugher 2011 (cropped).jpg|thumb|right|150px|[[Andre Braugher]], Best Supporting Actor in a Comedy Series winner]]
+[[File:Mayim Bialik, March 2018 (4116) (cropped).jpg|thumb|right|150px|[[Mayim Bialik]], Best Supporting Actress in a Comedy Series winner]]
+[[File:SXSW 2016 - Rami Malek (25138464364) (cropped 2).jpg|thumb|right|150px|[[Rami Malek]], Best Actor in a Drama Series winner]]
+[[File:Carrie Coon A House of Dynamite-34 (cropped).jpg|thumb|right|150px|[[Carrie Coon]], Best Actress in a Drama Series winner]]
+[[File:SXSW 2016 - Christian Slater (25138462254) (cropped).jpg|thumb|right|150px|[[Christian Slater]], Best Supporting Actor in a Drama Series winner]]
+[[File:Constance Zimmer 11th Annual Inspiration Awards (cropped).jpg|thumb|right|150px|[[Constance Zimmer]], Best Supporting Actress in a Drama Series winner]]
+[[File:Idris Elba 2014.jpg|thumb|right|150px|[[Idris Elba]], Best Actor in a Movie Made for Television or Limited Series winner]]
+[[File:Kirsten Dunst Cannes 2016.jpg|thumb|right|150px|[[Kirsten Dunst]], Best Actress in a Movie Made for Television or Limited Series winner]]
+[[File:Jesse Plemons (20769593584) (cropped 2).jpg|thumb|right|150px|[[Jesse Plemons]], Best Supporting Actor in a Movie Made for Television or Limited Series winner]]
+[[File:Jean Smart by Gage Skidmore.jpg|thumb|right|150px|[[Jean Smart]], Best Supporting Actress in a Movie Made for Television or Limited Series winner]]
+[[File:Timothy Olyphant 2011 (cropped).jpg|thumb|right|150px|[[Timothy Olyphant]], Best Guest Actor/Actress in a Comedy Series winner]]
+[[File:Margo Martindale MFF 2016.jpg|thumb|right|150px|[[Margo Martindale]], Best Guest Actor/Actress in a Drama Series winner]]
+[[File:James Lipton by David Shankbone.jpg|thumb|right|150px|[[James Lipton]], Best Reality Show Host winner]]
+
+{| class="wikitable" style="width=72%"
+|-
+! colspan="2"| Best Series
+|-
+! [[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+! [[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+|-
+| valign="top" |
+'''''[[Master of None]]'' ([[Netflix]])'''
+* ''[[Black-ish]]'' ([[American Broadcasting Company|ABC]])
+* ''[[Catastrophe (2015 TV series)|Catastrophe]]'' ([[Amazon Prime Video|Amazon]])
+* ''[[Jane the Virgin]]'' ([[The CW]])
+* ''[[The Last Man on Earth (TV series)|The Last Man on Earth]]'' ([[Fox Broadcasting Company|Fox]])
+* ''[[Transparent (TV series)|Transparent]]'' (Amazon)
+* ''[[You're the Worst]]'' ([[FXX]])
+| valign="top" |
+'''''[[Mr. Robot]]'' ([[USA Network|USA]])'''
+* ''[[Empire (2015 TV series)|Empire]]'' (Fox)
+* ''[[The Knick]]'' ([[Cinemax]])
+* ''[[The Leftovers (TV series)|The Leftovers]]'' ([[HBO]])
+* ''[[Penny Dreadful (TV series)|Penny Dreadful]]'' ([[Showtime (TV network)|Showtime]])
+* ''[[Rectify]]'' ([[Sundance TV|Sundance]])
+* ''[[Unreal (TV series)|UnREAL]]'' ([[Lifetime (TV channel)|Lifetime]])
+|-
+! [[Critics' Choice Television Award for Best Movie/Miniseries|Best Movie Made for Television or Limited Series]]
+! [[Critics' Choice Television Award for Best Animated Series|Best Animation Series]]
+|-
+| valign="top" |
+'''''[[Fargo (TV series)|Fargo]]'' ([[FX (TV channel)|FX]])'''
+* ''[[Childhood's End (miniseries)|Childhood's End]]'' ([[Syfy]])
+* ''[[Luther (TV series)|Luther]]'' ([[BBC America]])
+* ''[[Saints & Strangers]]'' ([[National Geographic (American TV channel)|Nat Geo]])
+* ''[[Show Me a Hero]]'' (HBO)
+* ''[[The Wiz Live!]]'' ([[NBC]])
+| valign="top" |
+'''''[[BoJack Horseman]]'' (Netflix)'''
+* ''[[Bob's Burgers]]'' (Fox)
+* ''[[The Simpsons]]'' (Fox)
+* ''[[South Park]]'' ([[Comedy Central]])
+* ''[[Star Wars Rebels]]'' ([[Disney XD]])
+|-
+! Most Bingeworthy Show
+! [[Critics' Choice Television Award for Most Exciting New Series|Most Exciting New Series<br>(All Honored)]]<ref>{{cite web |url=https://variety.com/2016/tv/awards/critics-choice-awards-2016-most-exciting-new-series-honorees-westworld-pitch-this-is-us-1201854152/ |title=Critics' Choice Awards Reveal Most Exciting New Series Honorees |last=Prudom |first=Laura |date=September 7, 2016 |work=[[Variety (magazine)|Variety]] |access-date=September 7, 2016}}</ref>
+|-
+| valign="top" |
+'''''[[Outlander (TV series)|Outlander]]'' ([[Starz]])'''
+* ''[[Empire (2015 TV series)|Empire]]'' (Fox)
+* ''[[Friends]]'' (NBC)
+* ''[[Game of Thrones]]'' (HBO)
+* ''[[Orange Is the New Black]]'' (Netflix)
+* ''[[The Walking Dead (TV series)|The Walking Dead]]'' ([[AMC (TV channel)|AMC]])
+| valign="top" |
+* ''[[Atlanta (TV series)|Atlanta]]'' (FX)
+* ''[[Better Things (TV series)|Better Things]]'' (FX)
+* ''[[Designated Survivor (TV series)|Designated Survivor]]'' (ABC)
+* ''[[The Good Place]]'' (NBC)
+* ''[[One Mississippi (TV series)|One Mississippi]]'' (Amazon)
+* ''[[Pitch (TV series)|Pitch]]'' (Fox)
+* ''[[This Is Us]]'' (NBC)
+* ''[[Westworld (TV series)|Westworld]]'' (HBO)
+|-
+! colspan="2"| Best Acting in a Comedy Series
+|-
+! [[Critics' Choice Television Award for Best Actor in a Comedy Series|Best Actor]]
+! [[Critics' Choice Television Award for Best Actress in a Comedy Series|Best Actress]]
+|-
+| valign="top" |
+'''[[Jeffrey Tambor]] as [[Maura Pfefferman]] – ''[[Transparent (TV series)|Transparent]]'''''
+* [[Anthony Anderson]] as Andre "Dre" Johnson, Sr. – ''[[Black-ish]]''
+* [[Aziz Ansari]] as Dev Shah – ''[[Master of None]]''
+* [[Will Forte]] as Phil Miller – ''[[The Last Man on Earth (TV series)|The Last Man on Earth]]''
+* [[Randall Park]] as Louis Huang – ''[[Fresh Off the Boat]]''
+* [[Fred Savage]] as Stewart Sanderson – ''[[The Grinder (TV series)|The Grinder]]''
+| valign="top" |
+'''[[Rachel Bloom]] as Rebecca Bunch – ''[[Crazy Ex-Girlfriend]]'''''
+* [[Aya Cash]] as Gretchen Cutler – ''[[You're the Worst]]''
+* [[Wendi McLendon-Covey]] as Beverly Goldberg – ''[[The Goldbergs (2013 TV series)|The Goldbergs]]''
+* [[Gina Rodriguez]] as Jane Villanueva – ''[[Jane the Virgin]]''
+* [[Tracee Ellis Ross]] as Dr. Rainbow "Bow" Johnson – ''[[Black-ish]]''
+* [[Constance Wu]] as Jessica Huang – ''[[Fresh Off the Boat]]''
+|-
+! [[Critics' Choice Television Award for Best Supporting Actor in a Comedy Series|Best Supporting Actor]]
+! [[Critics' Choice Television Award for Best Supporting Actress in a Comedy Series|Best Supporting Actress]]
+|-
+| valign="top" |
+'''[[Andre Braugher]] as Captain Raymond Holt – ''[[Brooklyn Nine-Nine]]'''''
+* [[Jaime Camil]] as Rogelio de la Vega – ''[[Jane the Virgin]]''
+* [[Jay Duplass]] as Joshua Pfefferman – ''[[Transparent (TV series)|Transparent]]''
+* [[Neil Flynn]] as Mike Heck – ''[[The Middle (TV series)|The Middle]]''
+* [[Keegan-Michael Key]] as Mark Rodriguez – ''[[Playing House (TV series)|Playing House]]''
+* [[Mel Rodriguez]] as Patsy De La Serda – ''[[Getting On (American TV series)|Getting On]]''
+| valign="top" |
+'''[[Mayim Bialik]] as Dr. [[Amy Farrah Fowler]] – ''[[The Big Bang Theory]]'''''
+* [[Kether Donohue]] as Linsay Jillian – ''[[You're the Worst]]''
+* [[Allison Janney]] as Bonnie Plunkett – ''[[Mom (TV series)|Mom]]''
+* [[Judith Light]] as Shelly Pfefferman – ''[[Transparent (TV series)|Transparent]]''
+* [[Niecy Nash]] as Denise Ortley – ''[[Getting On (American TV series)|Getting On]]''
+* [[Eden Sher]] as Sue Heck – ''[[The Middle (TV series)|The Middle]]''
+|-
+! colspan="2"| Best Acting in a Drama Series
+|-
+! [[Critics' Choice Television Award for Best Actor in a Drama Series|Best Actor]]
+! [[Critics' Choice Television Award for Best Actress in a Drama Series|Best Actress]]
+|-
+| valign="top" |
+'''[[Rami Malek]] as Elliot Alderson – ''[[Mr. Robot]]'''''
+* [[Hugh Dancy]] as [[Will Graham (character)|Will Graham]] – ''[[Hannibal (TV series)|Hannibal]]''
+* [[Clive Owen]] as Dr. John W. Thackery – ''[[The Knick]]''
+* [[Liev Schreiber]] as Ray Donovan – ''[[Ray Donovan]]''
+* [[Justin Theroux]] as Kevin Garvey Jr. – ''[[The Leftovers (TV series)|The Leftovers]]''
+* [[Aden Young]] as Daniel Holden – ''[[Rectify]]''
+| valign="top" |
+'''[[Carrie Coon]] as Nora Durst – ''[[The Leftovers (TV series)|The Leftovers]]'''''
+* [[Shiri Appleby]] as Rachel Goldberg – ''[[Unreal (TV series)|UnREAL]]''
+* [[Viola Davis]] as Professor [[Annalise Keating]], Esq. – ''[[How to Get Away with Murder]]''
+* [[Eva Green]] as [[Vanessa Ives]] – ''[[Penny Dreadful (TV series)|Penny Dreadful]]''
+* [[Taraji P. Henson]] as [[Cookie Lyon]] – ''[[Empire (2015 TV series)|Empire]]''
+* [[Krysten Ritter]] as [[Jessica Jones]] – ''[[Jessica Jones (TV series)|Jessica Jones]]''
+|-
+! [[Critics' Choice Television Award for Best Supporting Actor in a Drama Series|Best Supporting Actor]]
+! [[Critics' Choice Television Award for Best Supporting Actress in a Drama Series|Best Supporting Actress]]
+|-
+| valign="top" |
+'''[[Christian Slater]] as Mr. Robot – ''[[Mr. Robot]]'''''
+* [[Clayne Crawford]] as Ted Talbot Jr. – ''[[Rectify]]''
+* [[Christopher Eccleston]] as Matt Jamison – ''[[The Leftovers (TV series)|The Leftovers]]''
+* [[André Holland]] as Dr. Algernon Edwards – ''[[The Knick]]''
+* [[Jonathan Jackson (actor)|Jonathan Jackson]] as Avery Barkley – ''[[Nashville (TV series)|Nashville]]''
+* [[Rufus Sewell]] as John Smith – ''[[The Man in the High Castle (TV series)|The Man in the High Castle]]''
+| valign="top" |
+'''[[Constance Zimmer]] as Quinn King – ''[[Unreal (TV series)|UnREAL]]'''''
+* [[Ann Dowd]] as Patti Levin – ''[[The Leftovers (TV series)|The Leftovers]]''
+* [[Regina King]] as Erika Murphy – ''The Leftovers''
+* [[Helen McCrory]] as Evelyn Poole – ''[[Penny Dreadful (TV series)|Penny Dreadful]]''
+* [[Hayden Panettiere]] as [[Juliette Barnes]] – ''[[Nashville (TV series)|Nashville]]''
+* [[Maura Tierney]] as Helen Solloway – ''[[The Affair (TV series)|The Affair]]''
+|-
+! colspan="2"| Best Acting in a Movie Made for Television or Limited Series
+|-
+! [[Critics' Choice Television Award for Best Actor in a Movie/Miniseries|Best Actor]]
+! [[Critics' Choice Television Award for Best Actress in a Movie/Miniseries|Best Actress]]
+|-
+| valign="top" |
+'''[[Idris Elba]] as [[List of Luther characters#John Luther|John Luther]] – ''[[Luther (TV series)|Luther]]'''''
+* [[Wes Bentley]] as Det. John Lowe – ''[[American Horror Story: Hotel]]''
+* [[Martin Clunes]] as [[Arthur Conan Doyle]] – ''[[Arthur & George (TV series)|Arthur & George]]''
+* [[Oscar Isaac]] as [[Nick Wasicsko]] – ''[[Show Me a Hero]]''
+* [[Vincent Kartheiser]] as [[William Bradford (governor)|William Bradford]] – ''[[Saints & Strangers]]''
+* [[Patrick Wilson]] as State Trooper [[Lou Solverson]] – ''[[Fargo (TV series)|Fargo]]''
+| valign="top" |
+'''[[Kirsten Dunst]] as [[Peggy Blumquist]] – ''[[Fargo (TV series)|Fargo]]'''''
+* [[Kathy Bates]] as Iris – ''[[American Horror Story: Hotel]]''
+* [[Sarah Hay]] as Claire Robbins – ''[[Flesh and Bone (miniseries)|Flesh and Bone]]''
+* [[Alyvia Alyn Lind]] as [[Dolly Parton]] – ''[[Dolly Parton's Coat of Many Colors]]''
+* [[Rachel McAdams]] as Detective Sergeant Antigone "Ani" Bezzerides – ''[[True Detective]]''
+* [[Shanice Williams]] as [[Dorothy Gale]] – ''[[The Wiz Live!]]''
+|-
+! [[Critics' Choice Television Award for Best Supporting Actor in a Movie/Miniseries|Best Supporting Actor]]
+! [[Critics' Choice Television Award for Best Supporting Actress in a Movie/Miniseries|Best Supporting Actress]]
+|-
+| valign="top" |
+'''[[Jesse Plemons]] as [[Ed Blumquist]] – ''[[Fargo (TV series)|Fargo]]'''''
+* [[David Alan Grier]] as The [[Cowardly Lion]] / Farmhand #2 – ''[[The Wiz Live!]]''
+* [[Ne-Yo]] as [[Tin Woodman|Tin-Man]] / Farmhand #1 – ''The Wiz Live!''
+* [[Nick Offerman]] as Karl Weathers – ''Fargo''
+* [[Raoul Trujillo]] as [[Massasoit]] – ''[[Saints & Strangers]]''
+* [[Bokeem Woodbine]] as Mike Milligan – ''Fargo''
+| valign="top" |
+'''[[Jean Smart]] as [[Floyd Gerhardt]] – ''[[Fargo (TV series)|Fargo]]'''''
+* [[Mary J. Blige]] as [[Wicked Witch of the West]] – ''[[The Wiz Live!]]''
+* [[Laura Haddock]] as Megan Cantor – ''[[Luther (TV series)|Luther]]''
+* [[Cristin Milioti]] as Betsy Solverson – ''Fargo''
+* [[Sarah Paulson]] as Sally McKenna and Billie Dean Howard – ''[[American Horror Story: Hotel]]''
+* [[Winona Ryder]] as Vinni Restiano – ''[[Show Me a Hero]]''
+|-
+! colspan="2"| Best Guest Performing
+|-
+! [[Critics' Choice Television Award for Best Guest Performer in a Comedy Series|Best Guest Actor/Actress in a Comedy Series]]
+! [[Critics' Choice Television Award for Best Guest Performer in a Drama Series|Best Guest Actor/Actress in a Drama Series]]
+|-
+| valign="top" |
+'''[[Timothy Olyphant]] as Himself – ''[[The Grinder (TV series)|The Grinder]]'''''
+* [[Ellen Burstyn]] as Shirley Stabler – ''[[Mom (TV series)|Mom]]''
+* [[Anjelica Huston]] as Vicki – ''[[Transparent (TV series)|Transparent]]''
+* [[Cherry Jones]] as Leslie Mackinaw – ''Transparent''
+* [[Jenifer Lewis]] as Ruby Johnson – ''[[Black-ish]]''
+* [[John Slattery]] as Claude Dumet – ''[[Wet Hot American Summer: First Day of Camp]]''
+| valign="top" |
+'''[[Margo Martindale]] as Ruth Eastman – ''[[The Good Wife]]'''''
+* [[Richard Armitage (actor)|Richard Armitage]] as [[Francis Dolarhyde]] – ''[[Hannibal (TV series)|Hannibal]]''
+* [[Justin Kirk]] as Joseph Bucher – ''[[Manhattan (TV series)|MANH(A)TTAN]]''
+* [[Patti LuPone]] as Joan Clayton – ''[[Penny Dreadful (TV series)|Penny Dreadful]]''
+* [[Marisa Tomei]] as Mimi Whiteman – ''[[Empire (2015 TV series)|Empire]]''
+* [[BD Wong]] as Whiterose – ''[[Mr. Robot]]''
+|-
+! colspan="2"| Reality & Variety
+|-
+! [[Critics' Choice Television Award for Best Structured Reality Show|Best Structured Reality Show]]
+! [[Critics' Choice Television Award for Best Unstructured Reality Show|Best Unstructured Reality Show]]
+|-
+| valign="top" |
+'''''[[Shark Tank]]'' (ABC)'''
+* ''[[Antiques Roadshow (American TV program)|Antiques Roadshow]]'' ([[PBS]])
+* ''[[Inside the Actors Studio]]'' ([[Bravo (American TV network)|Bravo]])
+* ''[[MythBusters]]'' ([[Discovery Channel|Discovery]])
+* ''[[Project Greenlight]]'' (HBO)
+* ''[[Undercover Boss (American TV series)|Undercover Boss]]'' ([[CBS]])
+| valign="top" |
+'''''[[Anthony Bourdain: Parts Unknown]]'' ([[CNN]])'''
+* ''[[Cops (TV program)|Cops]]'' ([[Paramount Network|Spike]])
+* ''[[Deadliest Catch]]'' (Discovery)
+* ''[[Intervention (TV series)|Intervention]]'' ([[A&E (TV network)|A&E]])
+* ''[[Naked and Afraid]]'' (Discovery)
+* ''[[Pawn Stars]]'' ([[History Channel|History]])
+|-
+! [[Critics' Choice Television Award for Best Reality Series – Competition|Best Reality Show – Competition]]
+! [[Critics' Choice Television Award for Best Reality Show Host|Best Reality Show Host]]
+|-
+| valign="top" |
+'''''[[The Voice (American TV series)|The Voice]]'' (NBC)'''
+* ''[[The Amazing Race (American TV series)|The Amazing Race]]'' (CBS)
+* ''[[Chopped (TV series)|Chopped]]'' ([[Food Network]])
+* ''[[Face Off (American TV series)|Face Off]]'' (Syfy)
+* ''[[MasterChef Junior (American TV series)|MasterChef Junior]]'' (Fox)
+* ''[[Survivor (American TV series)|Survivor]]'' (CBS)
+| valign="top" |
+'''[[James Lipton]] – ''[[Inside the Actors Studio]]'''''
+* [[Ted Allen]] – ''[[Chopped (TV series)|Chopped]]''
+* [[Phil Keoghan]] – ''[[The Amazing Race (American TV series)|The Amazing Race]]''
+* [[Jane Lynch]] – ''[[Hollywood Game Night]]''
+* [[Jeff Probst]] – ''[[Survivor (American TV series)|Survivor]]''
+* [[Gordon Ramsay]] – ''[[Hell's Kitchen (American TV series)|Hell's Kitchen]]''
+|-
+! colspan="2"| [[Critics' Choice Television Award for Best Talk Show|Best Talk Show]]
+|-
+| valign="top" colspan="2"|
+'''''[[Last Week Tonight with John Oliver]]'' (HBO)'''
+* ''[[The Daily Show|The Daily Show with Jon Stewart]]'' (Comedy Central)
+* ''[[The Graham Norton Show]]'' (BBC America)
+* ''[[Jimmy Kimmel Live!]]'' (ABC)
+* ''[[The Late Late Show with James Corden]]'' (CBS)
+* ''[[The Tonight Show Starring Jimmy Fallon]]'' (NBC)
+|}
+
+===Louis XIII Genius Award===
+'''[[Industrial Light & Magic]]'''<ref>{{cite web |url=https://www.slashfilm.com/542177/bb-8-critics-choice-awards/ |title=VOTD: BB-8 Helps Industrial Light & Magic Accept Genius Award at Critics' Choice Awards |last=Anderton |first=Ethan |date=January 18, 2016 |work=[[/Film]] |access-date=January 18, 2016}}</ref>
+
+===Critics' Choice MVP Award===
+'''[[Amy Schumer]]'''<ref>{{cite web |url=https://www.hollywoodreporter.com/movies/movie-news/critics-choice-awards-amy-schumer-856589/ |title=Critics' Choice Awards: Amy Schumer Named MVP, Thanks Managers She Fired |last=Parker |first=Ryan |date=January 17, 2016 |work=[[The Hollywood Reporter]] |access-date=January 17, 2016}}</ref>
+
+==''Star Wars: The Force Awakens'' addition==
+The film ''[[Star Wars: The Force Awakens]]'' screened too late for the vast majority of the [[Critics Choice Association|Broadcast Film Critics Association]] to see it in time for consideration for the awards. But after what an email to members called "an unprecedented cry out" from its membership, the BFCA's board of directors called a "special [[referendum]]" on adding the film to the ten candidates for [[Critics' Choice Movie Award for Best Picture|Best Picture]], which it won.{{efn|A similar exception to the rules was made once before for the [[6th Critics' Choice Awards]] in 2001, in which the film ''[[Cast Away]]'' was voted by referendum to be included among the nominees for Best Picture after it also screened too late for normal consideration.<ref name="THR"/>}} The BFCA faced immediate criticism, including from its own members, over what many saw as an attempt to increase ratings for the awards ceremony's broadcast on [[A&E (TV network)|A&E]] (which is 50% owned by [[The Walt Disney Company|Disney]], the company behind ''[[Star Wars]]'') on January 17, 2016.<ref name="THR">{{cite web |url=https://www.hollywoodreporter.com/news/general-news/critics-choice-awards-star-wars-850711/ |title=Critics' Choice Awards: 'Star Wars' Added as 11th Best Pic Nominee |last=Feinberg |first=Scott |date=December 22, 2015 |work=[[The Hollywood Reporter]] |access-date=December 22, 2015}}</ref><ref>{{cite web |url=https://variety.com/2015/film/awards/star-wars-critics-choice-awards-1201666613/ |title='Star Wars' Added to Critics' Choice Awards Best Picture Race |last=Khatchatourian |first=Maane |date=December 22, 2015 |work=[[Variety (magazine)|Variety]] |access-date=December 22, 2015}}</ref><ref name="IndieWire">{{cite web |url=https://www.indiewire.com/news/general-news/broadcast-film-critics-association-faces-criticism-for-adding-the-force-awakens-to-best-picture-ballot-126972/ |title=Broadcast Film Critics Association Faces Criticism for Adding 'The Force Awakens' to Best Picture Ballot |last=Adams |first=Sam |date=December 22, 2015 |work=[[IndieWire]] |access-date=December 22, 2015}}</ref> Two members—Eric Melin ([[editor-in-chief]] of Scene-Stealers.com, a film critic of ''[[Lawrence Journal-World]]'', and the president of the [[Kansas City Film Critics Circle]]) and Scott Renshaw (editor of ''[[Salt Lake City Weekly]]'')—resigned in protest.
+
+Melin, in an open letter, wrote: {{Quote|text="In order for a professional critics body to have integrity, nomination and voting guidelines must be consistent with the way they were laid out at the beginning of the process. Nominating ''Star Wars: The Force Awakens'' for Best Picture does not follow those guidelines, and re-ignites a loophole for this kind of thing to happen every year... Unlike the other nominations, this was not decided upon using a weighted ballot of all possibilities, and it smells like a desperate ploy to get better TV ratings. Additionally, your insistence on billing the Critic's Choice Awards as the 'most accurate predictor of the Academy Awards' is antithetical to the purpose of having a 'critic's choice' award at all. The awards should not serve as another TV marketing arm to the studios. Rather, it should represent the views and opinions of film critics, which is a very different group from the [[Academy of Motion Picture Arts and Sciences]]. As [[film criticism]] continues to be devalued and the lines between journalist, critic, and studio shill continue to be blurred, the only thing we have is our integrity, and this smacks of a marketing ploy. Believe me, I know because my day job is a social media marketer. What I am not is an employee of [[A+E Global Media|A&E Networks]], and the only thing I have as a lowly paid film critic is the courage of my convictions."|author=Eric Melin|source=<ref>{{cite web |url=https://www.scene-stealers.com/blogs/why-i-resigned-from-the-bfca-over-star-wars-the-force-awakens/ |title=Why I Resigned from the BFCA over 'Star Wars: The Force Awakens' |last=Melin |first=Eric |date=December 22, 2015 |work=Scene-Stealers |access-date=December 22, 2015}}</ref>}}
+
+Similarly, in another open letter, Renshaw wrote: {{Quote|text="This decision has been a long time coming, but was made inevitable by the decision to change the voting process to allow ''Star Wars: Episode VII – The Force Awakens'' to be included as a nominee after the official nominating deadline. Irrespective of any precedent that may be invoked... it is obvious to me that this decision is based more on its marketing value than making sure that the best films are included. If that were the case, the entire nomination process would have been opened up again to allow ''The Force Awakens'' to be considered in all categories. Any suggestion that this decision was made primarily for any reason other than to improve ratings for the awards broadcast feels disingenuous at best. An awards voting body has nothing to stand on but its integrity. I no longer feel my own personal integrity is consistent with ongoing membership in this organization."|author=Scott Renshaw|source=<ref name="IndieWire"/><ref>{{cite tweet |number=679422886222819328 |title=Sent. Buh-bye, BFCA. |user=scottrenshaw |date=December 22, 2015 |access-date=December 22, 2015}}</ref><ref>{{cite web |url=https://collider.com/star-wars-the-force-awakens-critics-choice-awards-nomination-drama/ |title='Star Wars: The Force Awakens' Critics' Choice Awards Nomination Sparks Outcry |last=Romano |first=Nick |date=December 23, 2015 |work=[[Collider (website)|Collider]] |access-date=December 23, 2015}}</ref>}}
+
+==Films with multiple nominations and wins==
+The following twenty-six films received multiple nominations:
+
+{| class="wikitable" rowspan="2" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Film
+! scope="col" style="width:55px;"| Nominations
+|-
+| ''[[Mad Max: Fury Road]]''
+| 13
+|-
+| ''[[Carol (film)|Carol]]''
+| rowspan="3" style="text-align:center"| 9
+|-
+| ''[[The Martian (film)|The Martian]]''
+|-
+| ''[[The Revenant (2015 film)|The Revenant]]''
+|-
+| ''[[Spotlight (film)|Spotlight]]''
+| 8
+|-
+| ''[[The Big Short (film)|The Big Short]]''
+| 7
+|-
+| ''[[The Hateful Eight]]''
+| 6
+|-
+| ''[[Bridge of Spies (film)|Bridge of Spies]]''
+| rowspan="5" style="text-align:center"| 5
+|-
+| ''[[Brooklyn (film)|Brooklyn]]''
+|-
+| ''[[The Danish Girl (film)|The Danish Girl]]''
+|-
+| ''[[Jurassic World]]''
+|-
+| ''[[Sicario (2015 film)|Sicario]]''
+|-
+| ''[[Room (2015 film)|Room]]''
+| 4
+|-
+| ''[[Ex Machina (film)|Ex Machina]]''
+| rowspan="8" style="text-align:center"| 3
+|-
+| ''[[Inside Out]]''
+|-
+| ''[[Joy (2015 film)|Joy]]''
+|-
+| ''[[Mission: Impossible – Rogue Nation]]''
+|-
+| ''[[Spy (2015 film)|Spy]]''
+|-
+| ''[[Steve Jobs (film)|Steve Jobs]]''
+|-
+| ''[[Trainwreck (film)|Trainwreck]]''
+|-
+| ''[[Trumbo (2015 film)|Trumbo]]''
+|-
+| ''[[Black Mass (film)|Black Mass]]''
+| rowspan="5" style="text-align:center"| 2
+|-
+| ''[[Furious 7]]''
+|-
+| ''[[Love & Mercy (film)|Love & Mercy]]''
+|-
+| ''[[Sisters (2015 film)|Sisters]]''
+|-
+| ''[[Spectre (2015 film)|Spectre]]''
+|}
+
+The following five films received multiple awards:
+
+{| class="wikitable" rowspan="2" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Film
+! scope="col" style="width:55px;"| Awards
+|-
+| ''[[Mad Max: Fury Road]]''
+| style="text-align:center"| 9
+|-
+| ''[[The Big Short (film)|The Big Short]]''
+| rowspan="2" style="text-align:center"| 3
+|-
+| ''[[Spotlight (film)|Spotlight]]''
+|-
+| ''[[The Revenant (2015 film)|The Revenant]]''
+| rowspan="2" style="text-align:center"| 2
+|-
+| ''[[Room (2015 film)|Room]]''
+|}
+
+==Television programs with multiple nominations and wins==
+The following programs received multiple nominations:
+
+{| class="wikitable sortable" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Program
+! scope="col" style="text-align:center;"| Network
+! scope="col" style="text-align:center;"| Category
+! scope="col" style="width:55px;"| Nominations
+|-
+| ''[[Fargo (TV series)|Fargo]]''
+| [[FX (TV channel)|FX]]
+| Limited
+| style="text-align:center"| 8
+|-
+| ''[[The Leftovers (TV series)|The Leftovers]]''
+| [[HBO]]
+| Drama
+| rowspan="2" style="text-align:center"| 6
+|-
+| ''[[Transparent (TV series)|Transparent]]''
+| [[Amazon Prime Video|Amazon]]
+| Comedy
+|-
+| ''[[The Wiz Live!]]''
+| [[NBC]]
+| Movie
+| style="text-align:center"| 5
+|-
+| ''[[Black-ish]]''
+| [[American Broadcasting Company|ABC]]
+| Comedy
+| rowspan="4" style="text-align:center"| 4
+|-
+| ''[[Empire (2015 TV series)|Empire]]''
+| [[Fox Broadcasting Company|Fox]]
+| rowspan="3"| Drama
+|-
+| ''[[Mr. Robot]]''
+| [[USA Network|USA]]
+|-
+| ''[[Penny Dreadful (TV series)|Penny Dreadful]]''
+| [[Showtime (TV network)|Showtime]]
+|-
+| ''[[American Horror Story: Hotel]]''
+| FX
+| Limited
+| rowspan="9" style="text-align:center"| 3
+|-
+| ''[[Jane the Virgin]]''
+| [[The CW]]
+| Comedy
+|-
+| ''[[The Knick]]''
+| [[Cinemax]]
+| Drama
+|-
+| ''[[Luther (TV series)|Luther]]''
+| [[BBC America]]
+| Limited
+|-
+| ''[[Rectify]]''
+| [[Sundance TV|Sundance]]
+| Drama
+|-
+| ''[[Saints & Strangers]]''
+| [[National Geographic (American TV channel)|Nat Geo]]
+| rowspan="2"| Limited
+|-
+| ''[[Show Me a Hero]]''
+| HBO
+|-
+| ''[[Unreal (TV series)|UnREAL]]''
+| [[Lifetime (TV channel)|Lifetime]]
+| Drama
+|-
+| ''[[You're the Worst]]''
+| [[FXX]]
+| Comedy
+|-
+| ''[[The Amazing Race (American TV series)|The Amazing Race]]''
+| [[CBS]]
+| rowspan="2"| Reality – Competition
+| rowspan="13" style="text-align:center"| 2
+|-
+| ''[[Chopped (TV series)|Chopped]]''
+| [[Food Network]]
+|-
+| ''[[Fresh Off the Boat]]''
+| ABC
+| rowspan="3"| Comedy
+|-
+| ''[[Getting On (American TV series)|Getting On]]''
+| HBO
+|-
+| ''[[The Grinder (TV series)|The Grinder]]''
+| Fox
+|-
+| ''[[Hannibal (TV series)|Hannibal]]''
+| NBC
+| Drama
+|-
+| ''[[Inside the Actors Studio]]''
+| [[Bravo (American TV network)|Bravo]]
+| Reality – Structured
+|-
+| ''[[The Last Man on Earth (TV series)|The Last Man on Earth]]''
+| Fox
+| rowspan="4"| Comedy
+|-
+| ''[[Master of None]]''
+| [[Netflix]]
+|-
+| ''[[The Middle (TV series)|The Middle]]''
+| ABC
+|-
+| ''[[Mom (TV series)|Mom]]''
+| CBS
+|-
+| ''[[Nashville (TV series)|Nashville]]''
+| ABC
+| Drama
+|-
+| ''[[Survivor (American TV series)|Survivor]]''
+| CBS
+| Reality – Competition
+|}
+
+The following programs received multiple awards:
+
+{| class="wikitable sortable" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Program
+! scope="col" style="text-align:center;"| Network
+! scope="col" style="text-align:center;"| Category
+! scope="col" style="width:55px;"| Awards
+|-
+| ''[[Fargo (TV series)|Fargo]]''
+| [[FX (TV channel)|FX]]
+| Limited
+| style="text-align:center"| 4
+|-
+| ''[[Mr. Robot]]''
+| [[USA Network|USA]]
+| Drama
+| style="text-align:center"| 3
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://members.criticschoice.com/movie-awards/21st-annual-critics-choice-awards-winners/ 21st Annual Critics' Choice Awards – Winners]
+
+{{BFCA Awards Chron}}
+{{Critics' Choice Television Awards}}
+
+{{DEFAULTSORT:Critics' Choice Awards, 21}}
+[[Category:Broadcast Film Critics Association Awards]]
+[[Category:2015 film awards]]
+[[Category:2016 in California]]
+[[Category:January 2016 in the United States]]

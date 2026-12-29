@@ -1,0 +1,750 @@
+{{Short description|2024 US film and television awards}}
+{{Use American English|date=January 2024}}
+{{Use mdy dates|date=January 2024}}
+{{pp-sock|small=yes}}
+{{Infobox award
+| name             = 29th Critics' Choice Awards
+| image            = 29th Critics' Choice Awards logo.svg
+| date             = January 14, 2024
+| site             = [[Santa Monica Airport#Barker Hangar|Barker Hangar]], [[Santa Monica, California]], United States
+| host             = [[Chelsea Handler]]
+| most_wins        = Film:<br>''[[Oppenheimer (film)|Oppenheimer]]'' (8)<br>Television:<br>''[[The Bear (TV series)|The Bear]]'' / ''[[Beef (TV series)|Beef]]'' (4)
+| most_nominations = Film:<br>''[[Barbie (film)|Barbie]]'' (18)<br>Television:<br>''[[The Morning Show (American TV series)|The Morning Show]]'' (6)
+| award1_type      = [[Critics' Choice Movie Award for Best Picture|Best Picture]]
+| award1_winner    = ''Oppenheimer''
+| award2_type      = [[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+| award2_winner    = ''The Bear''
+| award3_type      = [[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+| award3_winner    = ''[[Succession (TV series)|Succession]]''
+| award4_type      = [[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]
+| award4_winner    = ''Beef''
+| award5_type      = [[Critics' Choice Television Award for Best Movie/Miniseries|Best Movie Made for Television]]
+| award5_winner    = ''[[Quiz Lady]]''
+| website          = {{url|https://www.criticschoice.com}}
+| network          = [[The CW]]
+| previous         = [[28th Critics' Choice Awards|28th]]
+| next             = [[30th Critics' Choice Awards|30th]]
+}}
+
+The '''29th Critics' Choice Awards''' were presented on January 14, 2024, at the [[Santa Monica Airport#Barker Hangar|Barker Hangar]] at the [[Santa Monica Airport]] in [[Santa Monica, California]], honoring the finest achievements of filmmaking and television programming in 2023.<ref>{{cite web |url=https://variety.com/2023/awards/news/critics-choice-awards-2024-date-1235617112/ |title=Critics Choice Awards Set 2024 Date |last=Shanfeld |first=Ethan |work=[[Variety (magazine)|Variety]] |date=May 18, 2023 |access-date=December 5, 2023}}</ref><ref name="Barker">{{cite web |url=https://variety.com/2023/awards/news/critics-choice-awards-barker-hangar-fairmont-century-plaza-hotel-strike-1235810170/ |title=Critics Choice Awards Moves to Barker Hangar, Exits Fairmont Century Plaza Due to Hotel Strikes |last=Schneider |first=Michael |work=[[Variety (magazine)|Variety]] |date=December 21, 2023 |access-date=December 22, 2023}}</ref><ref>{{cite web |url=https://deadline.com/2024/01/how-to-watch-2024-critics-choice-awards-online-1235693954/ |title=How to Watch the 2024 Critics Choice Awards Online & On TV |last=Hipes |first=Patrick |work=[[Deadline Hollywood]] |date=January 14, 2024 |access-date=January 15, 2024}}</ref><ref>{{cite web |url=https://variety.com/2024/film/news/critics-choice-awards-2024-winners-list-1235870581/ |title='Oppenheimer' Leads Critics Choice Awards with 8 wins, 'Barbie' Scores 6 — Full Winners List |last=Shanfeld |first=Ethan |work=[[Variety (magazine)|Variety]] |date=January 14, 2024 |access-date=January 15, 2024}}</ref><ref name="Winners">{{cite web |url=https://deadline.com/2024/01/critics-choice-awards-2024-winners-list-1235729526/ |title='Oppenheimer' Wins Best Picture & Director at Critics Choice Awards, Leads Field with Eight; 'Barbie' Gets Six – Full List |last=Pedersen |first=Erik |work=[[Deadline Hollywood]] |date=January 14, 2024 |access-date=January 15, 2024}}</ref> The ceremony was broadcast on [[The CW]] and hosted by stand-up comedian [[Chelsea Handler]] for the second consecutive year.<ref>{{cite web |url=https://variety.com/2023/awards/news/chelsea-handler-host-critics-choice-awards-1235816015/ |title=Chelsea Handler to Host Critics Choice Awards for Second Consecutive Year |last=Shafer |first=Ellise |work=[[Variety (magazine)|Variety]] |date=December 1, 2023 |access-date=December 5, 2023}}</ref><ref>{{cite web |url=https://deadline.com/2023/12/chelsea-handler-critics-choice-awards-host-1235647925/ |title=Chelsea Handler Returning to Host Critics Choice Awards |last=Hipes |first=Patrick |work=[[Deadline Hollywood]] |date=December 1, 2023 |access-date=December 5, 2023}}</ref><ref>{{cite web |url=https://variety.com/2024/awards/actors/chelsea-handler-hosting-critics-choice-awards-celebrating-women-horny-movies-1235869271/ |title=Chelsea Handler on Hosting the Critics Choice Awards and Celebrating an 'Incredible Year' for Women and 'Horny' Movies |last=Riley |first=Jenelle |work=[[Variety (magazine)|Variety]] |date=January 11, 2024 |access-date=January 11, 2024}}</ref><ref>{{cite web |url=https://www.hollywoodreporter.com/movies/movie-features/chelsea-handler-interview-hosting-critics-choice-awards-2-1235783256/ |title=Chelsea Handler is Excited to Host the Critics Choice Awards During 'The Year of Women' |last=Victorian |first=Brande |work=[[The Hollywood Reporter]] |date=January 12, 2024 |access-date=January 13, 2024}}</ref><ref>{{cite web |url=https://deadline.com/2024/01/chelsea-handler-critics-choice-monologue-2024-1235791011/ |title=Chelsea Handler Trolls Jo Koy's Golden Globes Hosting Stint During Her Critics Choice Monologue |last=Pedersen |first=Erik |work=[[Deadline Hollywood]] |date=January 14, 2024 |access-date=January 15, 2024}}</ref><ref>{{cite web |url=https://variety.com/2024/film/awards/chelsea-handler-goes-rogue-critics-choice-greta-gerwig-margot-robbie-critics-choice-1235871727/ |title=Chelsea Handler 'Goes Rogue' at Critics Choice Awards, Invites Greta Gerwig and Margot Robbie to Give Impromptu Acceptance Speech for 'Barbie' |last=Jackson |first=Angelique |work=[[Variety (magazine)|Variety]] |date=January 14, 2024 |access-date=January 15, 2024}}</ref>
+
+Like in the previous three years, film and television nominations were announced separately.<ref>{{cite web |url=https://variety.com/feature/awards-season-calendar-2024-oscars-1235744019/ |title=Awards Season Calendar (2023–2024): Key Dates and Timeline for Oscars, DGA, WGA, and More |last=Davis |first=Clayton |work=[[Variety (magazine)|Variety]] |date=November 1, 2023 |access-date=December 5, 2023}}</ref> The television nominations were announced on December 5, 2023.<ref name="TV Nominations">{{cite web |url=https://deadline.com/2023/12/critics-choice-awards-2023-tv-nominations-list-1235652591/ |title='The Morning Show' & 'Succession' Lead Critics Choice Awards TV Nominations |last=Pedersen |first=Erik |work=[[Deadline Hollywood]] |date=December 5, 2023 |access-date=December 5, 2023}}</ref> The film nominations were announced on December 13, 2023.<ref name="Film Nominations">{{cite web |url=https://deadline.com/2023/12/critics-choice-film-nominations-2023-1235665954/ |title=The Critics Choice is 'Barbie' with 18 CCA Nominations; 'Oppenheimer', 'Poor Things' Follow with 13 Each |last=Hammond |first=Pete |work=[[Deadline Hollywood]] |date=December 13, 2023 |access-date=December 13, 2023}}</ref>
+
+The ceremony was originally due to take place at the [[Fairmont Century Plaza]], the Critics Choice Awards' home base which the [[Critics Choice Association]] (CCA) helped re-open in 2022, but was later moved to [[Santa Monica, California|Santa Monica]]'s [[Santa Monica Airport#Barker Hangar|Barker Hangar]], due to a [[labor dispute]] at the Fairmont Century Plaza.<ref name="Barker"/>
+
+''[[Barbie (film)|Barbie]]'' led the film nominations with a record-breaking eighteen, followed by ''[[Oppenheimer (film)|Oppenheimer]]'' and ''[[Poor Things (film)|Poor Things]]'' with thirteen each.<ref name="Film Nominations"/> ''[[The Morning Show (American TV series)|The Morning Show]]'' led the television nominations with six, followed by ''[[Succession (TV series)|Succession]]'' with five.<ref name="TV Nominations"/> Additionally, the cultural phenomenon of "[[Barbenheimer]]" received a total of 31 nominations, winning fourteen: 8 for ''Oppenheimer'' and 6 for ''Barbie''.<ref name="Winners"/><ref name="Film Nominations"/><ref>{{cite web |url=https://www.forbes.com/sites/siladityaray/2024/01/15/critics-choice-awards-barbenheimer-win-big-once-again-as-harrison-ford-delivers-nights-most-memorable-speech/ |title='Barbie' and 'Oppenheimer' Dominate Critics Choice Awards |last=Ray |first=Siladitya |work=[[Forbes]] |date=January 15, 2024 |access-date=January 15, 2024}}</ref>
+
+Overall, [[Warner Bros. Pictures]] received a total of 25 nominations for film, the most for any studio this year; [[HBO]] / [[HBO Max|Max]] received a total of 23 nominations for television, the most for any network this year.
+
+==Winners and nominees==
+[[File:Christopher Nolan Cannes 2018.jpg|right|thumb|150px|[[Christopher Nolan]], Best Director winner]]
+[[File:Paul Giamatti MFF 2024.jpg|right|thumb|150px|[[Paul Giamatti]], Best Actor winner]]
+[[File:Emma Stone at the 2024 New York Film Festival 1 (cropped).jpg|right|thumb|150px|[[Emma Stone]], Best Actress winner]]
+[[File:Robert Downey Jr 2014 Comic Con (cropped).jpg|right|thumb|150px|[[Robert Downey Jr.]], Best Supporting Actor winner]]
+[[File:Da'Vine Joy Randolph The Holdovers Q&A BFI Southbank, January 2024.jpg|right|thumb|150px|[[Da'Vine Joy Randolph]], Best Supporting Actress winner]]
+[[File:Greta Gerwig at Barbie Movie Reception (headshot).jpg|right|thumb|150px|[[Greta Gerwig]], Best Original Screenplay co-winner]]
+[[File:Cord Jefferson at TIFF.jpg|right|thumb|150px|[[Cord Jefferson]], Best Adapted Screenplay winner]]
+[[File:Ludwig Göransson in 2018.jpg|right|thumb|150px|[[Ludwig Göransson]], Best Score winner]]
+
+===Film===
+{| class="wikitable"
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Picture|Best Picture]]}}
+* '''''[[Oppenheimer (film)|Oppenheimer]]'''''
+** ''[[American Fiction (film)|American Fiction]]''
+** ''[[Barbie (film)|Barbie]]''
+** ''[[The Color Purple (2023 film)|The Color Purple]]''
+** ''[[The Holdovers]]''
+** ''[[Killers of the Flower Moon]]''
+** ''[[Maestro (2023 film)|Maestro]]''
+** ''[[Past Lives (film)|Past Lives]]''
+** ''[[Poor Things (film)|Poor Things]]''{{efn|name="BestScienceFictionFantasyMovie"|Nominated for [[Critics' Choice Super Award for Best Science Fiction/Fantasy Movie|Best Science Fiction/Fantasy Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Nominations">{{cite press release |url=https://www.criticschoice.com/2024/03/07/nominations-announced-for-the-critics-choice-associations-4th-annual-critics-choice-super-awards-honoring-superhero-science-fiction-fantasy-horror-and-action-movies-and-s/ |title=Nominations Announced for the Critics Choice Association's 4th Annual Critics Choice Super Awards Honoring Superhero, Science Fiction/Fantasy, Horror, and Action Movies and Series |publisher=[[Critics Choice Association]] |date=March 7, 2024 |access-date=March 8, 2024 |archive-url=https://web.archive.org/web/20240307193119/https://www.criticschoice.com/2024/03/07/nominations-announced-for-the-critics-choice-associations-4th-annual-critics-choice-super-awards-honoring-superhero-science-fiction-fantasy-horror-and-action-movies-and-s/ |archive-date=March 7, 2024 |url-status=dead}}</ref>}}
+** ''[[Saltburn (film)|Saltburn]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Director|Best Director]]}}
+* '''[[Christopher Nolan]] – ''[[Oppenheimer (film)|Oppenheimer]]'''''
+** [[Bradley Cooper]] – ''[[Maestro (2023 film)|Maestro]]''
+** [[Greta Gerwig]] – ''[[Barbie (film)|Barbie]]''
+** [[Yorgos Lanthimos]] – ''[[Poor Things (film)|Poor Things]]''
+** [[Alexander Payne]] – ''[[The Holdovers]]''
+** [[Martin Scorsese]] – ''[[Killers of the Flower Moon]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Actor|Best Actor]]}}
+* '''[[Paul Giamatti]] – ''[[The Holdovers]]'' as Paul Hunham'''
+** [[Bradley Cooper]] – ''[[Maestro (2023 film)|Maestro]]'' as [[Leonard Bernstein]]
+** [[Leonardo DiCaprio]] – ''[[Killers of the Flower Moon]]'' as [[Ernest Burkhart]]
+** [[Colman Domingo]] – ''[[Rustin (film)|Rustin]]'' as [[Bayard Rustin]]
+** [[Cillian Murphy]] – ''[[Oppenheimer (film)|Oppenheimer]]'' as [[J. Robert Oppenheimer]]
+** [[Jeffrey Wright]] – ''[[American Fiction (film)|American Fiction]]'' as Thelonious "Monk" Ellison
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Actress|Best Actress]]}}
+* '''[[Emma Stone]] – ''[[Poor Things (film)|Poor Things]]'' as Bella Baxter'''{{efn|Won [[Critics' Choice Super Award for Best Actress in a Science Fiction/Fantasy Movie|Best Actress in a Science Fiction/Fantasy Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Winners">{{cite press release |url=https://www.criticschoice.com/2024/04/04/winners-announced-for-4th-annual-critics-choice-super-awards-honoring-superhero-science-fiction-fantasy-horror-and-action-movies-and-series/ |title=Winners Announced for 4th Annual Critics Choice Super Awards Honoring Superhero, Science Fiction/Fantasy, Horror, and Action Movies and Series |publisher=[[Critics Choice Association]] |date=April 4, 2024 |access-date=April 5, 2024 |archive-url=https://web.archive.org/web/20240404165637/https://www.criticschoice.com/2024/04/04/winners-announced-for-4th-annual-critics-choice-super-awards-honoring-superhero-science-fiction-fantasy-horror-and-action-movies-and-series/ |archive-date=April 4, 2024 |url-status=dead}}</ref>}}
+** [[Lily Gladstone]] – ''[[Killers of the Flower Moon]]'' as [[Mollie Kyle|Mollie Burkhart]]
+** [[Sandra Hüller]] – ''[[Anatomy of a Fall]]'' as Sandra Voyter
+** [[Greta Lee]] – ''[[Past Lives (film)|Past Lives]]'' as Nora Moon
+** [[Carey Mulligan]] – ''[[Maestro (2023 film)|Maestro]]'' as [[Felicia Montealegre Bernstein|Felicia Montealegre]]
+** [[Margot Robbie]] – ''[[Barbie (film)|Barbie]]'' as [[Barbie]]
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Supporting Actor|Best Supporting Actor]]}}
+* '''[[Robert Downey Jr.]] – ''[[Oppenheimer (film)|Oppenheimer]]'' as [[Lewis Strauss]]'''
+** [[Sterling K. Brown]] – ''[[American Fiction (film)|American Fiction]]'' as Clifford "Cliff" Ellison
+** [[Robert De Niro]] – ''[[Killers of the Flower Moon]]'' as [[William King Hale]]
+** [[Ryan Gosling]] – ''[[Barbie (film)|Barbie]]'' as [[Ken (doll)|Ken]]
+** [[Charles Melton]] – ''[[May December]]'' as Joe Yoo
+** [[Mark Ruffalo]] – ''[[Poor Things (film)|Poor Things]]'' as Duncan Wedderburn{{efn|Won [[Critics' Choice Super Award for Best Actor in a Science Fiction/Fantasy Movie|Best Actor in a Science Fiction/Fantasy Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Supporting Actress|Best Supporting Actress]]}}
+* '''[[Da'Vine Joy Randolph]] – ''[[The Holdovers]]'' as Mary Lamb'''
+** [[Emily Blunt]] – ''[[Oppenheimer (film)|Oppenheimer]]'' as [[Kitty Oppenheimer]]
+** [[Danielle Brooks]] – ''[[The Color Purple (2023 film)|The Color Purple]]'' as Sofia
+** [[America Ferrera]] – ''[[Barbie (film)|Barbie]]'' as Gloria
+** [[Jodie Foster]] – ''[[Nyad (film)|Nyad]]'' as [[Bonnie Stoll]]
+** [[Julianne Moore]] – ''[[May December]]'' as Gracie
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Young Performer|Best Young Actor/Actress]]}}
+* '''[[Dominic Sessa]] – ''[[The Holdovers]]'' as Angus Tully'''
+** [[Abby Ryder Fortson]] – ''[[Are You There God? It's Me, Margaret. (film)|Are You There God? It's Me, Margaret.]]'' as Margaret Simon
+** [[Ariana Greenblatt]] – ''[[Barbie (film)|Barbie]]'' as Sasha
+** [[Calah Lane]] – ''[[Wonka (film)|Wonka]]'' as Noodle
+** [[Milo Machado-Graner]] – ''[[Anatomy of a Fall]]'' as Daniel Maleski
+** [[Madeleine Yuna Voyles]] – ''[[The Creator (2023 film)|The Creator]]'' as Alpha-O / "Alphie"{{efn|name="ScienceFictionFantasyActress"|Nominated for [[Critics' Choice Super Award for Best Actress in a Science Fiction/Fantasy Movie|Best Actress in a Science Fiction/Fantasy Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Acting Ensemble|Best Acting Ensemble]]}}
+* '''''[[Oppenheimer (film)|Oppenheimer]]'''''
+** ''[[Air (2023 American film)|Air]]''
+** ''[[Barbie (film)|Barbie]]''
+** ''[[The Color Purple (2023 film)|The Color Purple]]''
+** ''[[The Holdovers]]''
+** ''[[Killers of the Flower Moon]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Original Screenplay|Best Original Screenplay]]}}
+* '''[[Greta Gerwig]] and [[Noah Baumbach]] – ''[[Barbie (film)|Barbie]]'''''
+** [[Samy Burch]] – ''[[May December]]''
+** Alex Convery – ''[[Air (2023 American film)|Air]]''
+** [[Bradley Cooper]] and [[Josh Singer]] – ''[[Maestro (2023 film)|Maestro]]''
+** [[David Hemingson]] – ''[[The Holdovers]]''
+** [[Celine Song]] – ''[[Past Lives (film)|Past Lives]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Adapted Screenplay|Best Adapted Screenplay]]}}
+* '''[[Cord Jefferson]] – ''[[American Fiction (film)|American Fiction]]'''''
+** [[Kelly Fremon Craig]] – ''[[Are You There God? It's Me, Margaret. (film)|Are You There God? It's Me, Margaret.]]''
+** [[Andrew Haigh]] – ''[[All of Us Strangers]]''
+** [[Tony McNamara (writer)|Tony McNamara]] – ''[[Poor Things (film)|Poor Things]]''
+** [[Christopher Nolan]] – ''[[Oppenheimer (film)|Oppenheimer]]''
+** [[Eric Roth]] and [[Martin Scorsese]] – ''[[Killers of the Flower Moon]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Cinematography|Best Cinematography]]}}
+* '''[[Hoyte van Hoytema]] – ''[[Oppenheimer (film)|Oppenheimer]]'''''
+** [[Matthew Libatique]] – ''[[Maestro (2023 film)|Maestro]]''
+** [[Rodrigo Prieto]] – ''[[Barbie (film)|Barbie]]''
+** Rodrigo Prieto – ''[[Killers of the Flower Moon]]''
+** [[Robbie Ryan (cinematographer)|Robbie Ryan]] – ''[[Poor Things (film)|Poor Things]]''
+** [[Linus Sandgren]] – ''[[Saltburn (film)|Saltburn]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Editing|Best Editing]]}}
+* '''[[Jennifer Lame]] – ''[[Oppenheimer (film)|Oppenheimer]]'''''
+** [[William Goldenberg]] – ''[[Air (2023 American film)|Air]]''
+** Nick Houy – ''[[Barbie (film)|Barbie]]''
+** [[Yorgos Mavropsaridis]] – ''[[Poor Things (film)|Poor Things]]''
+** [[Thelma Schoonmaker]] – ''[[Killers of the Flower Moon]]''
+** [[Michelle Tesoro]] – ''[[Maestro (2023 film)|Maestro]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Costume Design|Best Costume Design]]}}
+* '''[[Jacqueline Durran]] – ''[[Barbie (film)|Barbie]]'''''
+** [[Lindy Hemming]] – ''[[Wonka (film)|Wonka]]''
+** Francine Jamison-Tanchuck – ''[[The Color Purple (2023 film)|The Color Purple]]''
+** [[Holly Waddington]] – ''[[Poor Things (film)|Poor Things]]''
+** [[Jacqueline West]] – ''[[Killers of the Flower Moon]]''
+** [[Janty Yates]] and [[David Crossman (costume designer)|David Crossman]] – ''[[Napoleon (2023 film)|Napoleon]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Production Design|Best Production Design]]}}
+* '''[[Sarah Greenwood]] and [[Katie Spencer]] – ''[[Barbie (film)|Barbie]]'''''
+** [[Suzie Davies]] and Charlotte Dirickx – ''[[Saltburn (film)|Saltburn]]''
+** [[Ruth De Jong]] and [[Claire Kaufman]] – ''[[Oppenheimer (film)|Oppenheimer]]''
+** [[Jack Fisk]] and [[Adam Willis (set decorator)|Adam Willis]] – ''[[Killers of the Flower Moon]]''
+** [[Shona Heath]], [[Zsuzsa Mihalek]], and [[James Price (art director)|James Price]] – ''[[Poor Things (film)|Poor Things]]''
+** [[Adam Stockhausen]] and Kris Moran – ''[[Asteroid City]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Score|Best Score]]}}
+* '''[[Ludwig Göransson]] – ''[[Oppenheimer (film)|Oppenheimer]]'''''
+** [[Jerskin Fendrix]] – ''[[Poor Things (film)|Poor Things]]''
+** [[Michael Giacchino]] – ''[[Society of the Snow]]''
+** [[Daniel Pemberton]] – ''[[Spider-Man: Across the Spider-Verse]]''
+** [[Robbie Robertson]] – ''[[Killers of the Flower Moon]]'' <small>(posthumous)</small>
+** [[Mark Ronson]] and [[Andrew Wyatt]] – ''[[Barbie (film)|Barbie]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Song|Best Song]]}}
+* '''"[[I'm Just Ken]]" – ''[[Barbie (film)|Barbie]]'''''
+** "[[Dance the Night]]" – ''Barbie''
+** "[[Peaches (Jack Black song)|Peaches]]" – ''[[The Super Mario Bros. Movie]]''
+** "Road to Freedom" – ''[[Rustin (film)|Rustin]]''
+** "This Wish" – ''[[Wish (film)|Wish]]''
+** "[[What Was I Made For?]]" – ''Barbie''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Makeup|Best Hair and Makeup]]}}
+* '''''[[Barbie (film)|Barbie]]'''''
+** ''[[The Color Purple (2023 film)|The Color Purple]]''
+** ''[[Maestro (2023 film)|Maestro]]''
+** ''[[Oppenheimer (film)|Oppenheimer]]''
+** ''[[Poor Things (film)|Poor Things]]''
+** ''[[Priscilla (film)|Priscilla]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Visual Effects|Best Visual Effects]]}}
+* '''''[[Oppenheimer (film)|Oppenheimer]]'''''
+** ''[[The Creator (2023 film)|The Creator]]''
+** ''[[Guardians of the Galaxy Vol. 3]]''{{efn|name="BestSuperheroMovie"|Nominated for [[Critics' Choice Super Award for Best Science Fiction/Fantasy Movie|Best Science Fiction/Fantasy Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** ''[[Mission: Impossible – Dead Reckoning Part One]]''{{efn|Nominated for [[Critics' Choice Super Award for Best Action Movie|Best Action Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** ''[[Poor Things (film)|Poor Things]]''
+** ''[[Spider-Man: Across the Spider-Verse]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Comedy|Best Comedy]]}}
+* '''''[[Barbie (film)|Barbie]]'''''
+** ''[[American Fiction (film)|American Fiction]]''
+** ''[[Bottoms (film)|Bottoms]]''
+** ''[[The Holdovers]]''
+** ''[[No Hard Feelings (2023 film)|No Hard Feelings]]''
+** ''[[Poor Things (film)|Poor Things]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Animated Feature|Best Animated Feature]]}}
+* '''''[[Spider-Man: Across the Spider-Verse]]'''''{{efn|Won [[Critics' Choice Super Award for Best Superhero Movie|Best Superhero Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+** ''[[The Boy and the Heron]]''{{efn|name="BestScienceFictionFantasyMovie"}}
+** ''[[Elemental (2023 film)|Elemental]]''
+** ''[[Nimona (film)|Nimona]]''{{efn|name="BestSuperheroMovie"}}
+** ''[[Teenage Mutant Ninja Turtles: Mutant Mayhem]]''{{efn|name="BestSuperheroMovie"}}
+** ''[[Wish (film)|Wish]]''
+|-
+| colspan="2" valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Foreign Language Film|Best Foreign Language Film]]}}
+* '''''[[Anatomy of a Fall]]'' • France'''
+** ''[[Godzilla Minus One]]''{{efn|Won [[Critics' Choice Super Award for Best Science Fiction/Fantasy Movie|Best Science Fiction/Fantasy Movie]] at the 4th Critics' Choice Awards<ref name="Super Winners"/>}} • Japan
+** ''[[Perfect Days]]'' • Japan
+** ''[[Society of the Snow]]'' • Spain
+** ''[[The Taste of Things]]'' • France
+** ''[[The Zone of Interest (film)|The Zone of Interest]]'' • United Kingdom
+|}
+
+====#SeeHer Award====
+* '''[[America Ferrera]]'''<ref>{{cite web |url=https://deadline.com/2024/01/america-ferrera-speech-importance-representation-critics-choice-awards-1235791366/ |title=America Ferrera Delivers Powerful Speech About Importance of Representation at Critics Choice Awards |last=Tinoco |first=Amanda |work=[[Deadline Hollywood]] |date=January 14, 2024 |access-date=January 15, 2024}}</ref>
+
+====Career Achievement Award====
+* '''[[Harrison Ford]]'''<ref>{{cite web |url=https://deadline.com/2024/01/harrison-ford-reaction-jason-segel-heartfelt-speech-critics-choice-awards-1235791564/ |title=Harrison Ford Has Funny Reaction to Jason Segel at the Critics Choice Awards & Delivers Heartfelt Speech for Career Achievement |last=Tinoco |first=Amanda |work=[[Deadline Hollywood]] |date=January 14, 2024 |access-date=January 15, 2024}}</ref>
+
+===Television===
+[[File:Kieran Culkin at the 2024 New York Film Festival 2 (cropped II).jpg|right|thumb|150px|[[Kieran Culkin]], Best Actor in a Drama Series winner]]
+[[File:Sarah Snook 2024 Emmys 02 cropped.png|right|thumb|150px|[[Sarah Snook]], Best Actress in a Drama Series winner]]
+[[File:Billy Crudup Jay Kelly-10 (cropped).jpg|right|thumb|150px|[[Billy Crudup]], Best Supporting Actor in a Drama Series winner]]
+[[File:Elizabeth Debicki 3, 2013.jpg|right|thumb|150px|[[Elizabeth Debicki]], Best Supporting Actress in a Drama Series winner]]
+[[File:Jeremy Allen White Springsteen-33 (cropped).jpg|right|thumb|150px|[[Jeremy Allen White]], Best Actor in a Comedy Series winner]]
+[[File:Ayo Edebiri After The Hunt-43 (cropped).jpg|right|thumb|150px|[[Ayo Edebiri]], Best Lead Actress in a Comedy Series winner]]
+[[File:Ebon Moss-Bachrach by Gage Skidmore.jpg|right|thumb|150px|[[Ebon Moss-Bachrach]], Best Supporting Actor in a Comedy Series winner]]
+[[File:Meryl Streep December 2018.jpg|right|thumb|150px|[[Meryl Streep]], Best Supporting Actress in a Comedy Series winner]]
+[[File:SDCC 2015 - Steven Yeun (19674345441) (cropped).jpg|right|thumb|150px|[[Steven Yeun]], Best Actor in a Limited Series or Movie Made for Television winner]]
+[[File:Ali Wong 2012.jpg|right|thumb|150px|[[Ali Wong]], Best Actress in a Limited Series or Movie Made for Television winner]]
+[[File:Jonathan Bailey 2015.jpg|right|thumb|150px|[[Jonathan Bailey]], Best Supporting Actor in a Limited Series or Movie Made for Television winner]]
+[[File:MariaBelloSept2013TIFF.jpg|right|thumb|150px|[[Maria Bello]], Best Supporting Actress in a Limited Series or Movie Made for Television winner]]
+
+{| class="wikitable"
+|-
+| colspan="2" valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]}}
+* '''''[[Succession (TV series)|Succession]]'' ([[HBO]] / [[HBO Max|Max]])'''
+** ''[[The Crown (TV series)|The Crown]]'' ([[Netflix]])
+** ''[[The Diplomat (American TV series)|The Diplomat]]'' (Netflix)
+** ''[[The Last of Us (TV series)|The Last of Us]]'' (HBO / Max){{efn|Won [[Critics' Choice Super Award for Best Horror Series|Best Horror Series, Limited Series or Made-for-TV Movie]] and [[Critics' Choice Super Award for Best Superhero Series|Best Superhero Series, Limited Series or Made-for-TV Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+** ''[[Loki (TV series)|Loki]]'' ([[Disney+]]){{efn|Nominated for [[Critics' Choice Super Award for Best Superhero Series|Best Superhero Series, Limited Series or Made-for-TV Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** ''[[The Morning Show (American TV series)|The Morning Show]]'' ([[Apple TV (streaming service)|Apple TV+]])
+** ''[[Star Trek: Strange New Worlds]]'' ([[Paramount+]]){{efn|Nominated for [[Critics' Choice Super Award for Best Science Fiction/Fantasy Series|Best Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** ''[[Winning Time: The Rise of the Lakers Dynasty]]'' (HBO / Max)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Drama Series|Best Actor in a Drama Series]]}}
+* '''[[Kieran Culkin]] – ''[[Succession (TV series)|Succession]]'' as [[Roman Roy]] (HBO / Max)'''
+** [[Tom Hiddleston]] – ''[[Loki (TV series)|Loki]]'' as [[Loki (Marvel Cinematic Universe)|Loki]] (Disney+){{efn|name="BestSuperheroTVActor"|Nominated for [[Critics' Choice Super Award for Best Actor in a Superhero Series|Best Actor in a Superhero Series, Limited Series or Made-for-TV Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** [[Timothy Olyphant]] – ''[[Justified: City Primeval]]'' as [[Raylan Givens]] ([[FX (TV channel)|FX]])
+** [[Pedro Pascal]] – ''[[The Last of Us (TV series)|The Last of Us]]'' as [[Joel (The Last of Us)|Joel Miller]] (HBO / Max){{efn|Won [[Critics' Choice Super Award for Best Actor in a Horror Series|Best Actor in a Horror Series, Limited Series or Made-for-TV Movie]] and [[Critics' Choice Super Award for Best Actor in a Superhero Series|Best Actor in a Superhero Series, Limited Series or Made-for-TV Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+** [[Ramón Rodríguez (actor)|Ramón Rodríguez]] – ''[[Will Trent]]'' as Will Trent ([[American Broadcasting Company|ABC]])
+** [[Jeremy Strong]] – ''Succession'' as [[Kendall Roy]] (HBO / Max)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Drama Series|Best Actress in a Drama Series]]}}
+* '''[[Sarah Snook]] – ''[[Succession (TV series)|Succession]]'' as [[Shiv Roy]] (HBO / Max)'''
+** [[Jennifer Aniston]] – ''[[The Morning Show (American TV series)|The Morning Show]]'' as Alex Levy (Apple TV+)
+** [[Aunjanue Ellis-Taylor|Aunjanue Ellis]] – ''[[Justified: City Primeval]]'' as Carolyn Wilder (FX)
+** [[Bella Ramsey]] – ''[[The Last of Us (TV series)|The Last of Us]]'' as [[Ellie (The Last of Us)|Ellie]] (HBO / Max){{efn|Won [[Critics' Choice Super Award for Best Actress in a Horror Series|Best Actress in a Horror Series, Limited Series or Made-for-TV Movie]] and [[Critics' Choice Super Award for Best Actress in a Superhero Series|Best Actress in a Superhero Series, Limited Series or Made-for-TV Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+** [[Keri Russell]] – ''[[The Diplomat (American TV series)|The Diplomat]]'' as Kate Wyler (Netflix)
+** [[Reese Witherspoon]] – ''The Morning Show'' as Bradley Jackson (Apple TV+)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Drama Series|Best Supporting Actor in a Drama Series]]}}
+* '''[[Billy Crudup]] – ''[[The Morning Show (American TV series)|The Morning Show]]'' as Cory Ellison (Apple TV+)'''
+** [[Khalid Abdalla]] – ''[[The Crown (TV series)|The Crown]]'' as [[Dodi Fayed]] (Netflix)
+** [[Ron Cephas Jones]] – ''[[Truth Be Told (2019 TV series)|Truth Be Told]]'' as Lukather "Shreve" Scoville (Apple TV+) <small>(posthumous)</small>
+** [[Matthew Macfadyen]] – ''[[Succession (TV series)|Succession]]'' as Tom Wambsgans (HBO / Max)
+** [[Ke Huy Quan]] – ''[[Loki (TV series)|Loki]]'' as [[Mobius M. Mobius#O.B.|O.B. / A.D. Doug, Ph.D]] (Disney+){{efn|name="BestSuperheroTVActor"}}
+** [[Rufus Sewell]] – ''[[The Diplomat (American TV series)|The Diplomat]]'' as Hal Wyler (Netflix)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Drama Series|Best Supporting Actress in a Drama Series]]}}
+* '''[[Elizabeth Debicki]] – ''[[The Crown (TV series)|The Crown]]'' as [[Diana, Princess of Wales]] (Netflix)'''
+** [[Nicole Beharie]] – ''[[The Morning Show (American TV series)|The Morning Show]]'' as Christine Hunter (Apple TV+)
+** [[Sophia Di Martino]] – ''[[Loki (TV series)|Loki]]'' as [[Sylvie (Marvel Cinematic Universe)|Sylvie]] (Disney+){{efn|Nominated for [[Critics' Choice Super Award for Best Actress in a Superhero Series|Best Actress in a Superhero  Series Limited Series or Made-for-TV Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** [[Celia Rose Gooding]] – ''[[Star Trek: Strange New Worlds]]'' as [[Nyota Uhura]] (Paramount+){{efn|Nominated for [[Critics' Choice Super Award for Best Actress in a Science Fiction/Fantasy Series|Best Actress in a Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** [[Karen Pittman]] – ''The Morning Show'' as Mia Jordan (Apple TV+)
+** [[Christina Ricci]] – ''[[Yellowjackets (TV series)|Yellowjackets]]'' as Misty Quigley ([[Showtime (TV network)|Showtime]])
+|-
+| colspan="2" valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]}}
+* '''''[[The Bear (TV series)|The Bear]]'' (FX)'''
+** ''[[Abbott Elementary]]'' (ABC)
+** ''[[Barry (TV series)|Barry]]'' (HBO / Max)
+** ''[[The Marvelous Mrs. Maisel]]'' ([[Amazon Prime Video|Prime Video]])
+** ''[[Poker Face (TV series)|Poker Face]]'' ([[Peacock (streaming service)|Peacock]])
+** ''[[Reservation Dogs]]'' (FX)
+** ''[[Shrinking (TV series)|Shrinking]]'' (Apple TV+)
+** ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]'' (FX){{efn|Nominated for [[Critics' Choice Super Award for Best Horror Series|Best Horror Series, Limited Series or Made-for-TV Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Comedy Series|Best Actor in a Comedy Series]]}}
+* '''[[Jeremy Allen White]] – ''[[The Bear (TV series)|The Bear]]'' as [[Carmy Berzatto|Carmen "Carmy" Berzatto]] (FX)'''
+** [[Bill Hader]] – ''[[Barry (TV series)|Barry]]'' as Barry Berkman (HBO / Max)
+** [[Steve Martin]] – ''[[Only Murders in the Building]]'' as Charles-Haden Savage ([[Hulu]])
+** [[Kayvan Novak]] – ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]'' as Nandor the Relentless (FX)
+** [[Drew Tarver]] – ''[[The Other Two]]'' as Cary Dubek (HBO / Max)
+** [[D'Pharaoh Woon-A-Tai]] – ''[[Reservation Dogs]]'' as Bear Smallhill (FX)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Comedy Series|Best Actress in a Comedy Series]]}}
+* '''[[Ayo Edebiri]] – ''[[The Bear (TV series)|The Bear]]'' as [[Sydney Adamu]] (FX)'''
+** [[Rachel Brosnahan]] – ''[[The Marvelous Mrs. Maisel]]'' as Miriam "Midge" Maisel (Prime Video)
+** [[Quinta Brunson]] – ''[[Abbott Elementary]]'' as Janine Teagues (ABC)
+** [[Bridget Everett]] – ''[[Somebody Somewhere (TV series)|Somebody Somewhere]]'' as Sam (HBO / Max)
+** [[Devery Jacobs]] – ''[[Reservation Dogs]]'' as Elora Danan Postoak (FX)
+** [[Natasha Lyonne]] – ''[[Poker Face (TV series)|Poker Face]]'' as Charlie Cale (Peacock)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Comedy Series|Best Supporting Actor in a Comedy Series]]}}
+* '''[[Ebon Moss-Bachrach]] – ''[[The Bear (TV series)|The Bear]]'' as [[Richie Jerimovich|Richard "Richie" Jerimovich]] (FX)'''
+** [[Phil Dunster]] – ''[[Ted Lasso]]'' as Jamie Tartt (Apple TV+)
+** [[Harrison Ford]] – ''[[Shrinking (TV series)|Shrinking]]'' as Dr. Paul Rhoades (Apple TV+)
+** [[Harvey Guillén]] – ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]'' as Guillermo de la Cruz (FX)
+** [[James Marsden]] – ''[[Jury Duty (2023 TV series)|Jury Duty]]'' as Himself ([[Amazon Freevee]])
+** [[Henry Winkler]] – ''[[Barry (TV series)|Barry]]'' as Gene Cousineau (HBO / Max)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Comedy Series|Best Supporting Actress in a Comedy Series]]}}
+* '''[[Meryl Streep]] – ''[[Only Murders in the Building]]'' as Loretta Durkin (Hulu)'''
+** [[Paulina Alexis]] – ''[[Reservation Dogs]]'' as Willie Jack (FX)
+** [[Alex Borstein]] – ''[[The Marvelous Mrs. Maisel]]'' as Susie Myerson (Prime Video)
+** [[Janelle James]] – ''[[Abbott Elementary]]'' as Ava Coleman (ABC)
+** [[Sheryl Lee Ralph]] – ''Abbott Elementary'' as Barbara Howard (ABC)
+** [[Jessica Williams (actress)|Jessica Williams]] – ''[[Shrinking (TV series)|Shrinking]]'' as Gaby (Apple TV+)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]}}
+* '''''[[Beef (TV series)|Beef]]'' (Netflix)'''
+** ''[[Daisy Jones & the Six]]'' (Prime Video)
+** ''[[Fargo (TV series)|Fargo]]'' (FX)
+** ''[[Fellow Travelers (miniseries)|Fellow Travelers]]'' (Showtime)
+** ''[[Lessons in Chemistry (miniseries)|Lessons in Chemistry]]'' (Apple TV+)
+** ''[[Love & Death (miniseries)|Love & Death]]'' (HBO / Max)
+** ''[[A Murder at the End of the World]]'' (FX)
+** ''[[A Small Light]]'' ([[National Geographic (American TV channel)|National Geographic]])
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Movie/Miniseries|Best Movie Made for Television]]}}
+* '''''[[Quiz Lady]]'' (Hulu)'''
+** ''[[The Caine Mutiny Court-Martial (2023 film)|The Caine Mutiny Court-Martial]]'' (Showtime)
+** ''[[Finestkind]]'' (Paramount+)
+** ''[[Mr. Monk's Last Case: A Monk Movie]]'' (Peacock)
+** ''[[No One Will Save You]]'' (Hulu)
+** ''[[Reality (2023 film)|Reality]]'' (HBO / Max)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Movie/Miniseries|Best Actor in a Limited Series or Movie Made for Television]]}}
+* '''[[Steven Yeun]] – ''[[Beef (TV series)|Beef]]'' as Danny Cho (Netflix)'''
+** [[Matt Bomer]] – ''[[Fellow Travelers (miniseries)|Fellow Travelers]]'' as Hawkins "Hawk" Fuller (Showtime)
+** [[Tom Holland]] – ''[[The Crowded Room]]'' as Danny Sullivan (Apple TV+)
+** [[David Oyelowo]] – ''[[Lawmen: Bass Reeves]]'' as [[Bass Reeves]] (Paramount+)
+** [[Tony Shalhoub]] – ''[[Mr. Monk's Last Case: A Monk Movie]]'' as [[Adrian Monk]] (Peacock)
+** [[Kiefer Sutherland]] – ''[[The Caine Mutiny Court-Martial (2023 film)|The Caine Mutiny Court-Martial]]'' as Lt. Commander Queeg (Showtime)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Movie/Miniseries|Best Actress in a Limited Series or Movie Made for Television]]}}
+* '''[[Ali Wong]] – ''[[Beef (TV series)|Beef]]'' as Amy Lau (Netflix)'''
+** [[Kaitlyn Dever]] – ''[[No One Will Save You]]'' as Brynn (Hulu){{efn|name="ScienceFictionFantasyActress"}}
+** [[Carla Gugino]] – ''[[The Fall of the House of Usher (miniseries)|The Fall of the House of Usher]]'' as Verna (Netflix)
+** [[Brie Larson]] – ''[[Lessons in Chemistry (miniseries)|Lessons in Chemistry]]'' as Elizabeth Zott (Apple TV+)
+** [[Bel Powley]] – ''[[A Small Light]]'' as [[Miep Gies]] (National Geographic)
+** [[Sydney Sweeney]] – ''[[Reality (2023 film)|Reality]]'' as [[Reality Winner]] (HBO / Max)
+** [[Juno Temple]] – ''[[Fargo (TV series)|Fargo]]'' as Dorothy "Dot" Lyon (FX)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Movie/Miniseries|Best Supporting Actor in a Limited Series or Movie Made for Television]]}}
+* '''[[Jonathan Bailey]] – ''[[Fellow Travelers (miniseries)|Fellow Travelers]]'' as Tim Laughlin (Showtime)'''
+** [[Taylor Kitsch]] – ''[[Painkiller (TV series)|Painkiller]]'' as Glen Kryger (Netflix)
+** [[Jesse Plemons]] – ''[[Love & Death (miniseries)|Love & Death]]'' as Allan Gore (HBO / Max)
+** [[Lewis Pullman]] – ''[[Lessons in Chemistry (miniseries)|Lessons in Chemistry]]'' as Calvin Evans (Apple TV+)
+** [[Liev Schreiber]] – ''[[A Small Light]]'' as [[Otto Frank]] (National Geographic)
+** [[Justin Theroux]] – ''[[White House Plumbers (miniseries)|White House Plumbers]]'' as [[G. Gordon Liddy]] (HBO / Max)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Movie/Miniseries|Best Supporting Actress in a Limited Series or Movie Made for Television]]}}
+* '''[[Maria Bello]] – ''[[Beef (TV series)|Beef]]'' as Jordan Forster (Netflix)'''
+** [[Billie Boullet]] – ''[[A Small Light]]'' as [[Anne Frank]] (National Geographic)
+** [[Willa Fitzgerald]] – ''[[The Fall of the House of Usher (miniseries)|The Fall of the House of Usher]]'' as Young Madeline (Netflix)
+** [[Aja Naomi King]] – ''[[Lessons in Chemistry (miniseries)|Lessons in Chemistry]]'' as Harriet Sloane (Apple TV+)
+** [[Mary McDonnell]] – ''The Fall of the House of Usher'' as Madeline Usher (Netflix){{efn|Nominated for [[Critics' Choice Super Award for Best Villain in a Series|Best Villain in a Series, Limited Series or Made-for-TV Movie]] at the 4th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** [[Camila Morrone]] – ''[[Daisy Jones & the Six]]'' as Camila Alvarez (Prime Video)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Animated Series|Best Animated Series]]}}
+* '''''[[Scott Pilgrim Takes Off]]'' (Netflix)'''
+** ''[[Bluey (TV series)|Bluey]]'' (Disney+)
+** ''[[Bob's Burgers]]'' ([[Fox Broadcasting Company|Fox]])
+** ''[[Harley Quinn (TV series)|Harley Quinn]]'' (HBO / Max)
+** ''[[Star Trek: Lower Decks]]'' (Paramount+)
+** ''[[Young Love (TV series)|Young Love]]'' (HBO / Max)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Foreign Language Series|Best Foreign Language Series]]}}
+* '''''[[Lupin (French TV series)|Lupin]]'' (Netflix) • France'''
+** ''[[Bargain (TV series)|Bargain]]'' (Paramount+) • South Korea
+** ''[[The Glory (TV series)|The Glory]]'' (Netflix) • South Korea
+** ''[[The Good Mothers]]'' (Apple TV+) • Italy / United Kingdom
+** ''[[The Interpreter of Silence]]'' (Hulu) • Germany / Poland
+** ''[[Mask Girl]]'' (Netflix) • South Korea
+** ''[[Moving (South Korean TV series)|Moving]]'' (Hulu) • South Korea
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Talk Show|Best Talk Show]]}}
+* '''''[[Last Week Tonight with John Oliver]]'' (HBO / Max)'''
+** ''[[The Graham Norton Show]]'' ([[BBC America]])
+** ''[[Jimmy Kimmel Live!]]'' (ABC)
+** ''[[The Kelly Clarkson Show]]'' ([[NBC]])
+** ''[[Late Night with Seth Meyers]]'' (NBC)
+** ''[[The Late Show with Stephen Colbert]]'' ([[CBS]])
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Comedy Special}}
+* '''''[[John Mulaney: Baby J]]'' (Netflix)'''
+** ''[[Alex Borstein: Corsets & Clown Suits]]'' (Prime Video)
+** ''[[John Early (comedian)|John Early]]: Now More Than Ever'' (HBO / Max)
+** ''[[Mike Birbiglia]]: The Old Man and the Pool'' (Netflix)
+** ''[[Trevor Noah]]: Where Was I'' (Netflix)
+** ''[[Wanda Sykes]]: I'm an Entertainer'' (Netflix)
+|}
+
+==Films with multiple nominations and wins==
+The following twenty films received multiple nominations:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center"| Film
+! scope="col" style="width:55px"| Nominations
+|-
+| ''[[Barbie (film)|Barbie]]''
+| style="text-align:center"| 18
+|-
+| ''[[Oppenheimer (film)|Oppenheimer]]''
+| rowspan="2" style="text-align:center"| 13
+|-
+| ''[[Poor Things (film)|Poor Things]]''
+|-
+| ''[[Killers of the Flower Moon]]''
+| style="text-align:center"| 12
+|-
+| ''[[The Holdovers]]''
+| rowspan="2" style="text-align:center"| 8
+|-
+| ''[[Maestro (2023 film)|Maestro]]''
+|-
+| ''[[American Fiction (film)|American Fiction]]''
+| rowspan="2" style="text-align:center"| 5
+|-
+| ''[[The Color Purple (2023 film)|The Color Purple]]''
+|-
+| ''[[Air (2023 American film)|Air]]''
+| rowspan="6" style="text-align:center"| 3
+|-
+| ''[[Anatomy of a Fall]]''
+|-
+| ''[[May December]]''
+|-
+| ''[[Past Lives (film)|Past Lives]]''
+|-
+| ''[[Saltburn (film)|Saltburn]]''
+|-
+| ''[[Spider-Man: Across the Spider-Verse]]''
+|-
+| ''[[Are You There God? It's Me, Margaret. (film)|Are You There God? It's Me, Margaret.]]''
+| rowspan="6" style="text-align:center"| 2
+|-
+| ''[[The Creator (2023 film)|The Creator]]''
+|-
+| ''[[Rustin (film)|Rustin]]''
+|-
+| ''[[Society of the Snow]]''
+|-
+| ''[[Wish (film)|Wish]]''
+|-
+| ''[[Wonka (film)|Wonka]]''
+|}
+
+The following three films received multiple awards:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center"| Film
+! scope="col" style="width:55px"| Awards
+|-
+| ''[[Oppenheimer (film)|Oppenheimer]]''
+| style="text-align:center"| 8
+|-
+| ''[[Barbie (film)|Barbie]]''
+| style="text-align:center"| 6
+|-
+| ''[[The Holdovers]]''
+| style="text-align:center"| 3
+|}
+
+==Television programs with multiple nominations and wins==
+The following twenty-nine series received multiple nominations:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Series
+! scope="col" style="text-align:center;"| Network(s)
+! scope="col" style="text-align:center;"| Category
+! scope="col" style="width:55px"| Nominations
+|-
+| ''[[The Morning Show (American TV series)|The Morning Show]]''
+| [[Apple TV (streaming service)|Apple TV+]]
+| rowspan="2"| Drama
+| style="text-align:center"| 6
+|-
+| ''[[Succession (TV series)|Succession]]''
+| [[HBO]] / [[HBO Max|Max]]
+| style="text-align:center"| 5
+|-
+| ''[[Abbott Elementary]]''
+| [[American Broadcasting Company|ABC]]
+| rowspan="2"| Comedy
+| rowspan="7" style="text-align:center"| 4
+|-
+| ''[[The Bear (TV series)|The Bear]]''
+| [[FX (TV channel)|FX]]
+|-
+| ''[[Beef (TV series)|Beef]]''
+| [[Netflix]]
+| rowspan="2"| Limited
+|-
+| ''[[Lessons in Chemistry (miniseries)|Lessons in Chemistry]]''
+| Apple TV+
+|-
+| ''[[Loki (TV series)|Loki]]''
+| [[Disney+]]
+| Drama
+|-
+| ''[[Reservation Dogs]]''
+| FX
+| Comedy
+|-
+| ''[[A Small Light]]''
+| [[National Geographic (American TV channel)|National Geographic]]
+| Limited
+|-
+| ''[[Barry (TV series)|Barry]]''
+| HBO / Max
+| Comedy
+| rowspan="9" style="text-align:center"| 3
+|-
+| ''[[The Crown (TV series)|The Crown]]''
+| rowspan="3"| Netflix
+| rowspan="2"| Drama
+|-
+| ''[[The Diplomat (American TV series)|The Diplomat]]''
+|-
+| ''[[The Fall of the House of Usher (miniseries)|The Fall of the House of Usher]]''
+| rowspan="2"| Limited
+|-
+| ''[[Fellow Travelers (miniseries)|Fellow Travelers]]''
+| [[Showtime (TV network)|Showtime]]
+|-
+| ''[[The Last of Us (TV series)|The Last of Us]]''
+| HBO / Max
+| Drama
+|-
+| ''[[The Marvelous Mrs. Maisel]]''
+| [[Amazon Prime Video|Prime Video]]
+| rowspan="3"| Comedy
+|-
+| ''[[Shrinking (TV series)|Shrinking]]''
+| Apple TV+
+|-
+| ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]''
+| FX
+|-
+| ''[[The Caine Mutiny Court-Martial (2023 film)|The Caine Mutiny Court-Martial]]''
+| Showtime
+| Movie
+| rowspan="11" style="text-align:center"| 2
+|-
+| ''[[Daisy Jones & the Six]]''
+| Prime Video
+| rowspan="2"| Limited
+|-
+| ''[[Fargo (TV series)|Fargo]]''
+| rowspan="2"| FX
+|-
+| ''[[Justified: City Primeval]]''
+| Drama
+|-
+| ''[[Love & Death (miniseries)|Love & Death]]''
+| HBO / Max
+| Limited
+|-
+| ''[[Mr. Monk's Last Case: A Monk Movie]]''
+| [[Peacock (streaming service)|Peacock]]
+| rowspan="2"| Movie
+|-
+| ''[[No One Will Save You]]''
+| rowspan="2"| [[Hulu]]
+|-
+| ''[[Only Murders in the Building]]''
+| rowspan="2"| Comedy
+|-
+| ''[[Poker Face (TV series)|Poker Face]]''
+| Peacock
+|-
+| ''[[Reality (2023 film)|Reality]]''
+| HBO / Max
+| Movie
+|-
+| ''[[Star Trek: Strange New Worlds]]''
+| [[Paramount+]]
+| Drama
+|}
+
+The following three series received multiple awards:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Series
+! scope="col" style="text-align:center;"| Network(s)
+! scope="col" style="text-align:center;"| Category
+! scope="col" style="width:55px"| Awards
+|-
+| ''[[The Bear (TV series)|The Bear]]''
+| [[FX (TV channel)|FX]]
+| Comedy
+| rowspan="2" style="text-align:center"| 4
+|-
+| ''[[Beef (TV series)|Beef]]''
+| [[Netflix]]
+| Limited
+|-
+| ''[[Succession (TV series)|Succession]]''
+| [[HBO]] / [[HBO Max|Max]]
+| Drama
+| style="text-align:center"| 3
+|}
+
+==Presenters==
+{| class="wikitable"
+|-
+! Name(s)<ref>{{cite press release |url=https://www.criticschoice.com/2024/01/11/presenters-announced-for-the-29th-annual-critics-choice-awards/ |title=Presenters Announced for the 29th Annual Critics Choice Awards |publisher=[[Critics Choice Association]] |date=January 11, 2024 |access-date=January 12, 2024}}</ref>
+! Role
+|-
+| [[Kaley Cuoco]]<br>[[David Oyelowo]]
+| Presented the award for [[Critics' Choice Movie Award for Best Supporting Actress|Best Supporting Actress]]
+|-
+| [[Angela Bassett]]
+| Presented the award for [[Critics' Choice Movie Award for Best Supporting Actor|Best Supporting Actor]]
+|-
+| [[Phil Dunster]]<br>[[Jessica Williams (actress)|Jessica Williams]]
+| Presented the awards for [[Critics' Choice Television Award for Best Supporting Actor in a Movie/Miniseries|Best Supporting Actor in a Limited Series or Movie Made for Television]] and [[Critics' Choice Television Award for Best Supporting Actress in a Movie/Miniseries|Best Supporting Actress in a Limited Series or Movie Made for Television]]
+|-
+| [[Giacomo Gianniotti]]<br>[[Vanessa Morgan]]
+| Presented the awards for [[Critics' Choice Television Award for Best Supporting Actor in a Drama Series|Best Supporting Actor in a Drama Series]] and [[Critics' Choice Television Award for Best Supporting Actress in a Drama Series|Best Supporting Actress in a Drama Series]]
+|-
+| [[Jenny Slate]]<br>[[Ramy Youssef]]
+| Presented the awards for [[Critics' Choice Television Award for Best Supporting Actor in a Comedy Series|Best Supporting Actor in a Comedy Series]] and [[Critics' Choice Television Award for Best Supporting Actress in a Comedy Series|Best Supporting Actress in a Comedy Series]]
+|-
+| [[Jason Segel]]
+| Presented the award for [[Critics' Choice Television Award for Best Actress in a Movie/Miniseries|Best Actress in a Limited Series or Movie Made for Television]]
+|-
+| [[Natasha Lyonne]]
+| Presented the award for [[Critics' Choice Television Award for Best Actor in a Movie/Miniseries|Best Actor in a Limited Series or Movie Made for Television]]
+|-
+| [[Margot Robbie]]
+| Presented the #SeeHer Award to [[America Ferrera]]
+|-
+| [[Anthony Ramos]]<br>[[Bella Ramsey]]
+| Presented the award for [[Critics' Choice Movie Award for Best Song|Best Song]]
+|-
+| [[Nicholas Braun]]
+| Presented the award for [[Critics' Choice Television Award for Best Actress in a Comedy Series|Best Actress in a Comedy Series]]
+|-
+| [[Ashley Madekwe]]<br>[[Mandy Moore]]
+| Presented the award for [[Critics' Choice Television Award for Best Actor in a Comedy Series|Best Actor in a Comedy Series]]
+|-
+| [[David Duchovny]]<br>[[Meg Ryan]]
+| Presented the award for [[Critics' Choice Movie Award for Best Acting Ensemble|Best Acting Ensemble]]
+|-
+| [[James Mangold]]
+| Presented the Career Achievement Award to [[Harrison Ford]]
+|-
+| [[Ke Huy Quan]]
+| Presented the award for [[Critics' Choice Television Award for Best Actress in a Drama Series|Best Actress in a Drama Series]]
+|-
+| [[Gael García Bernal]]<br>[[Carla Gugino]]
+| Presented the award for [[Critics' Choice Television Award for Best Actor in a Drama Series|Best Actor in a Drama Series]]
+|-
+| [[Sandra Oh]]<br>[[Awkwafina]]
+| Presented the award for [[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+|-
+| [[Dan Levy (Canadian actor)|Daniel Levy]]
+| Presented the award for [[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+|-
+| [[Jon Cryer]]<br>[[Donald Faison]]<br>[[Abigail Spencer]]
+| Presented the award for [[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]
+|-
+| [[Brendan Fraser]]
+| Presented the award for [[Critics' Choice Movie Award for Best Actress|Best Actress]]
+|-
+| [[Oprah Winfrey]]
+| Presented the award for [[Critics' Choice Movie Award for Best Actor|Best Actor]]
+|-
+| [[John Krasinski]]
+| Presented the award for [[Critics' Choice Movie Award for Best Director|Best Director]]
+|-
+| [[Chelsea Handler]]
+| Presented the award for [[Critics' Choice Movie Award for Best Picture|Best Picture]]
+|}
+
+==Notes==
+{{notelist}}
+
+==See also==
+* [[96th Academy Awards]]
+* [[75th Primetime Emmy Awards]]
+* [[4th Critics' Choice Super Awards]]
+* [[8th Critics' Choice Documentary Awards]]
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://www.criticschoice.com/2024/01/15/oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards/ "Oppenheimer" Wins Best Picture at the 29th Annual Critics Choice Awards] at [[Critics Choice Association]]
+
+{{Critics' Choice Movie Awards}}
+{{Critics' Choice Television Awards}}
+
+{{DEFAULTSORT:Critics' Choice Awards, 29}}
+[[Category:Broadcast Film Critics Association Awards]]
+[[Category:2023 film awards]]
+[[Category:2024 in Los Angeles]]
+[[Category:2023 television awards]]
+[[Category:2024 awards in the United States]]
+[[Category:January 2024 in the United States]]

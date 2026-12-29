@@ -1,0 +1,83 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox film award
+| name          = 35th LAFCA Awards
+| date          = December 14, 2009
+| award1_type   = Best Picture
+| award1_winner = ''[[The Hurt Locker]]''
+| previous      = [[2008 Los Angeles Film Critics Association Awards|34th]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2010 Los Angeles Film Critics Association Awards|36th]]
+}}
+
+The '''35th Los Angeles Film Critics Association Awards''', given by the [[Los Angeles Film Critics Association]] (LAFCA), honored the best in film for [[2009 in film|2009]].<ref name="Hurt Locker” Tops LA Critics Awards">{{cite web|url=http://www.indiewire.com/2009/12/hurt-locker-tops-la-critics-awards-55623/|last=Hernandez|first=Eugene|title="Hurt Locker" Tops LA Critics Awards|website=[[IndieWire]]|date=13 December 2009|accessdate=28 December 2017}}</ref>
+
+==Winners==
+<ref>{{Cite web |last=Chang |first=Justin |date=2009-12-13 |title='Hurt Locker' tops with L.A. critics |url=https://variety.com/2009/film/awards/hurt-locker-tops-with-l-a-critics-1118012671/ |access-date=2025-02-08 |website=Variety |language=en-US}}</ref><ref>{{Cite web |last=Barshad |first=Amos |date=2009-12-14 |title=Los Angeles Film Critics Awards: The Complete Winners |url=https://www.vulture.com/2009/12/los_angeles_film_critics_award.html |access-date=2025-02-08 |website=Vulture |language=en}}</ref><ref>{{Cite web |last=Thompson |first=Anne |date=2009-12-13 |title=LA Film Critics Part II: The Hurt Locker Wins Best Picture. Director |url=https://www.indiewire.com/news/general/la-film-critics-part-ii-the-hurt-locker-wins-best-picture-director-239252/ |access-date=2025-02-08 |website=IndieWire |language=en-US}}</ref>
+[[File:Kathryn Bigelow by David Shankbone.jpg|thumb|right|150px|[[Kathryn Bigelow]], Best Director winner]]
+[[File:Jeff Bridges by Gage Skidmore 2.jpg|thumb|right|150px|[[Jeff Bridges]], Best Actor winner]]
+[[File:Yolande Moreau 2014.jpg|thumb|right|150px|[[Yolande Moreau]], Best Actress winner]]
+[[File:ChristophWaltz82AAMar10.jpg|thumb|right|150px|[[Christoph Waltz]], Best Supporting Actor winner]]
+[[File:Mo'Nique attending the 82nd Academy Awards 2010.jpg|thumb|right|150px|[[Mo'Nique]], Best Supporting Actress winner]]
+[[File:Jason Reitman 2013 TIFF.jpg|thumb|right|150px|[[Jason Reitman]], Best Screenplay co-winner]]
+
+*'''Best Picture:'''
+**'''''[[The Hurt Locker]]'''''
+**Runner-up: ''[[Up in the Air (2009 film)|Up in the Air]]''
+*'''Best Director:'''
+**[[Kathryn Bigelow]] – ''[[The Hurt Locker]]''
+**Runner-up: [[Michael Haneke]] – ''[[The White Ribbon]]'' (''Das weiße Band'')
+*'''Best Actor:'''
+**[[Jeff Bridges]] – ''[[Crazy Heart]]''
+**Runner-up: [[Colin Firth]] – ''[[A Single Man]]''
+*'''Best Actress:'''
+**[[Yolande Moreau]] – ''[[Séraphine (film)|Séraphine]]''
+**Runner-up: [[Carey Mulligan]] – ''[[An Education]]''
+*'''Best Supporting Actor:'''
+**[[Christoph Waltz]] – ''[[Inglourious Basterds]]''
+**Runner-up: [[Peter Capaldi]] – ''[[In the Loop]]''
+*'''Best Supporting Actress:'''
+**[[Mo'Nique]] – ''[[Precious (film)|Precious]]''
+**Runner-up: [[Anna Kendrick]] – ''[[Up in the Air (2009 film)|Up in the Air]]''
+*'''Best Screenplay:'''
+**[[Jason Reitman]] and [[Sheldon Turner]] – ''[[Up in the Air (2009 film)|Up in the Air]]''
+**Runner-up: [[Jesse Armstrong]], [[Simon Blackwell]], [[Armando Iannucci]], and [[Tony Roche (writer)|Tony Roche]] – ''[[In the Loop]]''
+*'''Best Cinematography:'''
+**[[Christian Berger]] – ''[[The White Ribbon]]'' (''Das weiße Band'')
+**Runner-up: [[Barry Ackroyd]] – ''[[The Hurt Locker]]''
+*'''Best Production Design:'''
+**Philip Ivey – ''[[District 9]]''
+**Runner-up: [[Rick Carter]] and [[Robert Stromberg]] – ''[[Avatar (2009 film)|Avatar]]''
+*'''Best Music Score:'''
+**[[T Bone Burnett]] and [[Stephen Bruton]] – ''[[Crazy Heart (soundtrack)|Crazy Heart]]''
+**Runner-up: [[Alexandre Desplat]] – ''[[Fantastic Mr. Fox (soundtrack)|Fantastic Mr. Fox]]''
+*'''Best Foreign-Language Film:'''
+**''[[Summer Hours]]'' (''L'heure d'été'') • [[France]]
+**Runner-up: ''[[The White Ribbon]]'' (''Das weiße Band'') • [[Germany]]
+*'''Best Documentary/Non-Fiction Film (TIE):'''
+**''[[The Beaches of Agnès]]'' (''Les plages d'Agnès'')
+**''[[The Cove (film)|The Cove]]''
+*'''Best Animation:'''
+**''[[Fantastic Mr. Fox (film)|Fantastic Mr. Fox]]''
+**Runner-up: ''[[Up (2009 film)|Up]]''
+*'''New Generation Award:'''
+**[[Neill Blomkamp]] – ''[[District 9]]''
+*'''Career Achievement Award:'''
+**[[Jean-Paul Belmondo]]
+*'''The Douglas Edwards Experimental/Independent Film/Video Award:'''
+**[[Anders Edström]] and C. W. Winter – ''The Anchorage''
+*'''Special Citation:'''
+**In honor of the 50th anniversary of the [[French New Wave]]
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://web.archive.org/web/20130706032417/http://www.lafca.net/years/2009.html 35th Annual Los Angeles Film Critics Association Awards]
+
+{{LAFCA Awards Chron}}
+
+[[Category:Los Angeles Film Critics Association Awards|2009]]
+[[Category:2009 film awards|Los Angeles Film Critics Association Awards]]
+[[Category:2009 in American cinema|Los Angeles Film Critics Association Awards]]
+[[Category:2009 in Los Angeles|Los Angeles Film Critics Association Awards]]
+[[Category:December 2009 in the United States|Los Angeles Film Critics Association Awards]]

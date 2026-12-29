@@ -1,0 +1,733 @@
+{{Short description|2020 US film and television awards}}
+{{Use American English|date=July 2022}}
+{{Use mdy dates|date=August 2022}}
+{{Infobox award
+| name             = 25th [[Critics' Choice Awards]]
+| date             = January 12, 2020
+| site             = [[Barker Hangar]], [[Santa Monica, California]], United States
+| host             = [[Taye Diggs]]
+| most_wins        = Film:<br>''[[Once Upon a Time in Hollywood]]'' (4)<br/>Television:<br>''[[Fleabag]]'' (3)
+| most_nominations = Film:<br>''[[The Irishman]]'' (14)<br/>Television:<br>''[[When They See Us]]'' (6)
+| award1_type      = [[Critics' Choice Movie Award for Best Picture|Best Picture]]
+| award1_winner    = ''Once Upon a Time in Hollywood''
+| award2_type      = [[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+| award2_winner    = ''Fleabag''
+| award3_type      = [[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+| award3_winner    = ''[[Succession (TV series)|Succession]]''
+| award4_type      = Best Limited Series
+| award4_winner    = ''When They See Us''
+| award5_type      = Best Movie Made for Television
+| award5_winner    = ''[[El Camino: A Breaking Bad Movie]]''
+| website          = {{URL|http://www.criticschoice.com}}
+| network          = [[The CW]]
+| previous         = [[24th Critics' Choice Awards|24th]]
+| next             = [[26th Critics' Choice Awards|26th]]
+}}
+
+The '''25th Critics' Choice Awards''' were presented on January 12, 2020, at the [[Barker Hangar]] at the [[Santa Monica Airport]], honoring the finest achievements of filmmaking and television programming in 2019.<ref>{{cite web |url=https://deadline.com/2020/01/critics-choice-awards-2020-winners-list-1202828353/ |title=Critics' Choice Awards: 'Once Upon A Time In Hollywood' Wins Best Picture, Netflix And HBO Among Top Honorees – Full Winners List |last2=Boucher |last1=Ramos |first2=Geoff |first1=Dino-Ray |date=January 12, 2020 |work=[[Deadline Hollywood]] |access-date=January 12, 2020}}</ref> The ceremony was broadcast on [[The CW]] and [[Taye Diggs]] returned to host for the second consecutive time.<ref>{{cite web |url=https://deadline.com/2019/04/critics-choice-awards-2020-date-taye-diggs-the-cw-1202591147/ |title=Critics' Choice Awards Returns To The CW In 2020 For Silver Anniversary Show |last=Hipes |first=Patrick |date=April 8, 2019 |work=[[Deadline Hollywood]] |access-date=April 8, 2019}}</ref> The nominations were announced on December 8, 2019.<ref>{{cite web |url=https://deadline.com/2019/12/critics-choice-nominations-film-tv-nominees-list-1202803785/ |title='The Irishman', 'Once Upon A Time In Hollywood' Lead Critics' Choice Nominations; Netflix Dominates With 61 Noms In Movies And TV |last=Hammond |first=Pete |date=December 8, 2019 |work=[[Deadline Hollywood]] |access-date=December 8, 2019}}</ref> [[HBO]] led with 33 nominations, followed by [[Netflix]] with 31.
+
+==Winners and nominees==
+===Film===
+[[File:Bong Joon-ho 2017.jpg|right|thumb|150px|[[Bong Joon-ho]], Best Director co-winner]]
+[[File:Sam Mendes, Charlie and the Chocolate Factory, 2013 (cropped).jpg|right|thumb|150px|[[Sam Mendes]], Best Director co-winner]]
+[[File:Joaquin Phoenix at the 2018 Berlin Film Festival.jpg|right|thumb|150px|[[Joaquin Phoenix]], Best Actor winner]]
+[[File:Renée Zellweger Berlinale 2010 (cropped).jpg|right|thumb|150px|[[Renée Zellweger]], Best Actress winner]]
+[[File:Brad Pitt 2019 by Glenn Francis.jpg|right|thumb|150px|[[Brad Pitt]], Best Supporting Actor winner]]
+[[File:Laura Dern Deauville 2017.jpg|right|thumb|150px|[[Laura Dern]], Best Supporting Actress winner]]
+[[File:Quentin Tarantino by Gage Skidmore.jpg|right|thumb|150px|[[Quentin Tarantino]], Best Original Screenplay winner]]
+[[File:Greta Gerwig Berlinale 2018.jpg|right|thumb|150px|[[Greta Gerwig]], Best Adapted Screenplay winner]]
+[[File:Hildur Guðnadóttir (cropped).jpg|right|thumb|150px|[[Hildur Guðnadóttir]], Best Score winner]]
+
+{| class=wikitable
+|-
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Picture|Best Picture]]}}
+* '''''[[Once Upon a Time in Hollywood]]'''''
+** ''[[1917 (2019 film)|1917]]''
+** ''[[Ford v Ferrari]]''
+** ''[[The Irishman]]''
+** ''[[Jojo Rabbit]]''
+** ''[[Joker (2019 film)|Joker]]''
+** ''[[Little Women (2019 film)|Little Women]]''
+** ''[[Marriage Story]]''
+** ''[[Parasite (2019 film)|Parasite]]''
+** ''[[Uncut Gems]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Director|Best Director]]}}
+* '''[[Sam Mendes]] – ''[[1917 (2019 film)|1917]]'' (TIE)'''
+* '''[[Bong Joon-ho]] – ''[[Parasite (2019 film)|Parasite]]'' (TIE)'''
+** [[Noah Baumbach]] – ''[[Marriage Story]]''
+** [[Greta Gerwig]] – ''[[Little Women (2019 film)|Little Women]]''
+** [[Safdie brothers|Josh Safdie and Benny Safdie]] – ''[[Uncut Gems]]''
+** [[Martin Scorsese]] – ''[[The Irishman]]''
+** [[Quentin Tarantino]] – ''[[Once Upon a Time in Hollywood]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Actor|Best Actor]]}}
+* '''[[Joaquin Phoenix]] – ''[[Joker (2019 film)|Joker]]'' as [[Joker (character)|Arthur Fleck / Joker]]'''
+** [[Antonio Banderas]] – ''[[Pain and Glory]]'' as Salvador Mallo
+** [[Robert De Niro]] – ''[[The Irishman]]'' as [[Frank Sheeran]]
+** [[Leonardo DiCaprio]] – ''[[Once Upon a Time in Hollywood]]'' as Rick Dalton
+** [[Adam Driver]] – ''[[Marriage Story]]'' as Charlie Barber
+** [[Eddie Murphy]] – ''[[Dolemite Is My Name]]'' as [[Rudy Ray Moore]]
+** [[Adam Sandler]] – ''[[Uncut Gems]]'' as Howard Ratner
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Actress|Best Actress]]}}
+* '''[[Renée Zellweger]] – ''[[Judy (film)|Judy]]'' as [[Judy Garland]]'''
+** [[Awkwafina]] – ''[[The Farewell (2019 film)|The Farewell]]'' as Billi Wang
+** [[Cynthia Erivo]] – ''[[Harriet (film)|Harriet]]'' as [[Harriet Tubman]]
+** [[Scarlett Johansson]] – ''[[Marriage Story]]'' as Nicole Barber
+** [[Lupita Nyong'o]] – ''[[Us (2019 film)|Us]]'' as Adelaide Wilson / Red
+** [[Saoirse Ronan]] – ''[[Little Women (2019 film)|Little Women]]'' as Josephine "Jo" March
+** [[Charlize Theron]] – ''[[Bombshell (2019 film)|Bombshell]]'' as [[Megyn Kelly]]
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Supporting Actor|Best Supporting Actor]]}}
+* '''[[Brad Pitt]] – ''[[Once Upon a Time in Hollywood]]'' as Cliff Booth'''
+** [[Willem Dafoe]] – ''[[The Lighthouse (2019 film)|The Lighthouse]]'' as Thomas Wake
+** [[Tom Hanks]] – ''[[A Beautiful Day in the Neighborhood]]'' as [[Fred Rogers]]
+** [[Anthony Hopkins]] – ''[[The Two Popes]]'' as [[Pope Benedict XVI]]
+** [[Al Pacino]] – ''[[The Irishman]]'' as [[Jimmy Hoffa]]
+** [[Joe Pesci]] – ''The Irishman'' as [[Russell Bufalino]]
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Supporting Actress|Best Supporting Actress]]}}
+* '''[[Laura Dern]] – ''[[Marriage Story]]'' as Nora Fanshaw'''
+** [[Scarlett Johansson]] – ''[[Jojo Rabbit]]'' as Rosie Betzler
+** [[Jennifer Lopez]] – ''[[Hustlers (film)|Hustlers]]'' as Ramona Vega
+** [[Florence Pugh]] – ''[[Little Women (2019 film)|Little Women]]'' as Amy March
+** [[Margot Robbie]] – ''[[Bombshell (2019 film)|Bombshell]]'' as Kayla Pospisil
+** [[Zhao Shu-zhen]] – ''[[The Farewell (2019 film)|The Farewell]]'' as Nai Nai
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Young Performer|Best Young Actor/Actress]]}}
+* '''[[Roman Griffin Davis]] – ''[[Jojo Rabbit]]'' as Johannes "Jojo" Betzler'''
+** [[Julia Butters]] – ''[[Once Upon a Time in Hollywood]]'' as Trudi Frazer
+** [[Shahadi Wright Joseph]] – ''[[Us (2019 film)|Us]]'' as Zora Wilson / Umbrae
+** [[Noah Jupe]] – ''[[Honey Boy (film)|Honey Boy]]'' as Otis Lort (age 12)
+** [[Thomasin McKenzie]] – ''Jojo Rabbit'' as Elsa Korr
+** [[Archie Yates]] – ''Jojo Rabbit'' as Yorki
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Acting Ensemble|Best Acting Ensemble]]}}
+* '''''[[The Irishman]]'''''
+** ''[[Bombshell (2019 film)|Bombshell]]''
+** ''[[Knives Out]]''
+** ''[[Little Women (2019 film)|Little Women]]''
+** ''[[Marriage Story]]''
+** ''[[Once Upon a Time in Hollywood]]''
+** ''[[Parasite (2019 film)|Parasite]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Original Screenplay|Best Original Screenplay]]}}
+* '''[[Quentin Tarantino]] – ''[[Once Upon a Time in Hollywood]]'''''
+** [[Noah Baumbach]] – ''[[Marriage Story]]''
+** [[Bong Joon-ho]] and [[Han Jin-won]] – ''[[Parasite (2019 film)|Parasite]]''
+** [[Rian Johnson]] – ''[[Knives Out]]''
+** [[Lulu Wang (filmmaker)|Lulu Wang]] – ''[[The Farewell (2019 film)|The Farewell]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Adapted Screenplay|Best Adapted Screenplay]]}}
+* '''[[Greta Gerwig]] – ''[[Little Women (2019 film)|Little Women]]'''''
+** [[Noah Harpster]] and Micah Fitzerman-Blue – ''[[A Beautiful Day in the Neighborhood]]''
+** [[Anthony McCarten]] – ''[[The Two Popes]]''
+** [[Todd Phillips]] and [[Scott Silver]] – ''[[Joker (2019 film)|Joker]]''
+** [[Taika Waititi]] – ''[[Jojo Rabbit]]''
+** [[Steven Zaillian]] – ''[[The Irishman]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Animated Feature|Best Animated Feature]]}}
+* '''''[[Toy Story 4]]'''''
+** ''[[Abominable (2019 film)|Abominable]]''
+** ''[[Frozen 2]]''
+** ''[[How to Train Your Dragon: The Hidden World]]''
+** ''[[I Lost My Body]]''
+** ''[[Missing Link (2019 film)|Missing Link]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Action Movie|Best Action Movie]]}}
+* '''''[[Avengers: Endgame]]'''''
+** ''[[1917 (2019 film)|1917]]''
+** ''[[Ford v Ferrari]]''
+** ''[[John Wick: Chapter 3 – Parabellum]]''
+** ''[[Spider-Man: Far From Home]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Comedy|Best Comedy]]}}
+* '''''[[Dolemite Is My Name]]'''''
+** ''[[Booksmart]]''
+** ''[[The Farewell (2019 film)|The Farewell]]''
+** ''[[Jojo Rabbit]]''
+** ''[[Knives Out]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Sci-Fi/Horror Movie|Best Sci-Fi/Horror Movie]]}}
+* '''''[[Us (2019 film)|Us]]'''''
+** ''[[Ad Astra (film)|Ad Astra]]''
+** ''[[Avengers: Endgame]]''
+** ''[[Midsommar]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Cinematography|Best Cinematography]]}}
+* '''[[Roger Deakins]] – ''[[1917 (2019 film)|1917]]'''''
+** [[Jarin Blaschke]] – ''[[The Lighthouse (2019 film)|The Lighthouse]]''
+** [[Phedon Papamichael]] – ''[[Ford v Ferrari]]''
+** [[Rodrigo Prieto]] – ''[[The Irishman]]''
+** [[Robert Richardson (cinematographer)|Robert Richardson]] – ''[[Once Upon a Time in Hollywood]]''
+** [[Lawrence Sher]] – ''[[Joker (2019 film)|Joker]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Editing|Best Editing]]}}
+* '''[[Lee Smith (film editor)|Lee Smith]] – ''[[1917 (2019 film)|1917]]'''''
+** [[Ronald Bronstein]] and [[Safdie brothers|Benny Safdie]] – ''[[Uncut Gems]]''
+** Andrew Buckland and [[Michael McCusker]] – ''[[Ford v Ferrari]]''
+** [[Yang Jin-mo]] – ''[[Parasite (2019 film)|Parasite]]''
+** [[Fred Raskin]] – ''[[Once Upon a Time in Hollywood]]''
+** [[Thelma Schoonmaker]] – ''[[The Irishman]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Costume Design|Best Costume Design]]}}
+* '''[[Ruth E. Carter]] – ''[[Dolemite Is My Name]]'''''
+** Julian Day – ''[[Rocketman (film)|Rocketman]]''
+** [[Jacqueline Durran]] – ''[[Little Women (2019 film)|Little Women]]''
+** [[Arianne Phillips]] – ''[[Once Upon a Time in Hollywood]]''
+** [[Sandy Powell (costume designer)|Sandy Powell]] and [[Christopher Peterson (costume designer)|Christopher Peterson]] – ''[[The Irishman]]''
+** Anna Robbins – ''[[Downton Abbey (film)|Downton Abbey]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Production Design|Best Production Design]]}}
+* '''[[Barbara Ling]] and [[Nancy Haigh]] – ''[[Once Upon a Time in Hollywood]]'''''
+** Mark Friedberg and Kris Moran – ''[[Joker (2019 film)|Joker]]''
+** [[Dennis Gassner]] and [[Lee Sandales]] – ''[[1917 (2019 film)|1917]]''
+** [[Jess Gonchor]] and Claire Kaufman – ''[[Little Women (2019 film)|Little Women]]''
+** [[Lee Ha-jun]] – ''[[Parasite (2019 film)|Parasite]]''
+** [[Bob Shaw (production designer)|Bob Shaw]] and [[Regina Graves]] – ''[[The Irishman]]''
+** Donal Woods and Gina Cromwell – ''[[Downton Abbey (film)|Downton Abbey]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Score|Best Score]]}}
+* '''[[Hildur Guðnadóttir]] – ''[[Joker (2019 film)|Joker]]'''''
+** [[Michael Abels]] – ''[[Us (2019 film)|Us]]''
+** [[Alexandre Desplat]] – ''[[Little Women (2019 film)|Little Women]]''
+** [[Randy Newman]] – ''[[Marriage Story]]''
+** [[Thomas Newman]] – ''[[1917 (2019 film)|1917]]''
+** [[Robbie Robertson]] – ''[[The Irishman]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Song|Best Song]]}}
+* '''"Glasgow (No Place Like Home)" – ''[[Wild Rose (2018 film)|Wild Rose]]'' (TIE)'''
+* '''"[[(I'm Gonna) Love Me Again]]" – ''[[Rocketman (film)|Rocketman]]'' (TIE)'''
+** "I'm Standing With You" – ''[[Breakthrough (2019 film)|Breakthrough]]''
+** "[[Into the Unknown (Disney song)|Into the Unknown]]" – ''[[Frozen 2]]''
+** "Speechless" – ''[[Aladdin (2019 film)|Aladdin]]''
+** "[[Spirit (Beyoncé song)|Spirit]]" – ''[[The Lion King (2019 film)|The Lion King]]''
+** "[[Stand Up (Cynthia Erivo song)|Stand Up]]" – ''[[Harriet (film)|Harriet]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Makeup|Best Hair and Makeup]]}}
+* '''''[[Bombshell (2019 film)|Bombshell]]'''''
+** ''[[Dolemite Is My Name]]''
+** ''[[The Irishman]]''
+** ''[[Joker (2019 film)|Joker]]''
+** ''[[Judy (film)|Judy]]''
+** ''[[Once Upon a Time in Hollywood]]''
+** ''[[Rocketman (film)|Rocketman]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Visual Effects|Best Visual Effects]]}}
+* '''''[[Avengers: Endgame]]'''''
+** ''[[1917 (2019 film)|1917]]''
+** ''[[Ad Astra (film)|Ad Astra]]''
+** ''[[The Aeronauts (film)|The Aeronauts]]''
+** ''[[Ford v Ferrari]]''
+** ''[[The Irishman]]''
+** ''[[The Lion King (2019 film)|The Lion King]]''
+|-
+| valign="top" colspan="2" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Foreign Language Film|Best Foreign Language Film]]}}
+* '''''[[Parasite (2019 film)|Parasite]]'' • South Korea'''
+** ''[[Atlantics]]'' • Belgium / France / Senegal
+** ''[[Les Misérables (2019 film)|Les Misérables]]'' • France
+** ''[[Pain and Glory]]'' • Spain
+** ''[[Portrait of a Lady on Fire]]'' • France
+|}
+
+====#SeeHer Award====
+* '''[[Kristen Bell]]'''<ref>{{cite web |url=https://www.hollywoodreporter.com/movies/movie-news/critics-choice-award-2020-kristen-bell-accepts-seeher-award-1268803/ |title=Critics' Choice Awards: #SeeHer Winner Kristen Bell on What It Means "to Be a Woman Today" |last=Crist |first=Allison |date=January 12, 2020 |work=[[The Hollywood Reporter]] |access-date=January 12, 2020}}</ref>
+
+====Lifetime Achievement Award====
+* '''[[Eddie Murphy]]'''<ref>{{cite web |url=https://www.hollywoodreporter.com/movies/movie-news/critics-choice-awards-eddie-murphy-accepts-lifetime-achievement-award-1268800/ |title=Eddie Murphy Reflects on Varied Career While Accepting Lifetime Achievement Award |last=Crist |first=Allison |date=January 12, 2020 |work=[[The Hollywood Reporter]] |access-date=January 12, 2020}}</ref>
+
+===Television===
+[[File:Bill Hader, 2013 San Diego Comic Con-cropped-2.jpg|thumb|right|150px|[[Bill Hader]], Best Actor in a Comedy Series winner]]
+[[File:Phoebe Waller-Bridge on MTV International (May 2018).jpg|thumb|right|150px|[[Phoebe Waller-Bridge]], Best Actress in a Comedy Series winner]]
+[[File:Pride 04 (15269391641).jpg|thumb|right|150px|[[Andrew Scott (actor)|Andrew Scott]], Best Supporting Actor in a Comedy Series winner]]
+[[File:Alex Borstein by Gage Skidmore 4 (retouched).jpg|thumb|right|150px|[[Alex Borstein]], Best Supporting Actress in a Comedy Series winner]]
+[[File:Jeremy Strong 2014.jpg|thumb|right|150px|[[Jeremy Strong (actor)|Jeremy Strong]], Best Actor in a Drama Series winner]]
+[[File:Regina King by Gage Skidmore.jpg|thumb|right|150px|[[Regina King]], Best Actress in a Drama Series winner]]
+[[File:Billy Crudup 2015 1b.jpg|thumb|right|150px|[[Billy Crudup]], Best Supporting Actor in a Drama Series winner]]
+[[File:Jean Smart (2008).jpg|thumb|right|150px|[[Jean Smart]], Best Supporting Actress in a Drama Series winner]]
+[[File:Jharrel Jerome (47948009887) (cropped).jpg|thumb|right|150px|[[Jharrel Jerome]], Best Actor in a Movie/Limited Series winner]]
+[[File:Michelle Williams 2012 Shankbone 3 (cropped).JPG|thumb|right|150px|[[Michelle Williams (actress)|Michelle Williams]], Best Actress in a Movie/Limited Series winner]]
+[[File:Stellan Skarsgård at the 2017 Berlinalevds.jpg|thumb|right|150px|[[Stellan Skarsgård]], Best Supporting Actor in a Movie/Limited Series winner]]
+[[File:Toni Collette (8968233309).jpg|thumb|right|150px|[[Toni Collette]], Best Supporting Actress in a Movie/Limited Series winner]]
+
+{| class=wikitable style="width=72%"
+|-
+! colspan="2"|Best Series
+|-
+!style="width=50%"|[[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+!style="width=50%"|[[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+|-
+| valign="top" |
+* '''''[[Fleabag]]'' ([[Amazon Prime Video]])'''
+** ''[[Barry (TV series)|Barry]]'' ([[HBO]])
+** ''[[The Marvelous Mrs. Maisel]]'' (Prime Video)
+** ''[[Mom (TV series)|Mom]]'' ([[CBS]])
+** ''[[One Day at a Time (2017 TV series)|One Day at a Time]]'' ([[Netflix]])
+** ''[[PEN15]]'' ([[Hulu]])
+** ''[[Schitt's Creek]]'' ([[Pop (American TV channel)|Pop TV]])
+| valign="top" |
+* '''''[[Succession (TV series)|Succession]]'' (HBO)'''
+** ''[[The Crown (TV series)|The Crown]]'' (Netflix)
+** ''[[David Makes Man]]'' ([[Oprah Winfrey Network|OWN]])
+** ''[[Game of Thrones]]'' (HBO)
+** ''[[The Good Fight]]'' ([[Paramount+|CBS All Access]])
+** ''[[Pose (TV series)|Pose]]'' ([[FX (TV channel)|FX]])
+** ''[[This Is Us]]'' ([[NBC]])
+** ''[[Watchmen (TV series)|Watchmen]]'' (HBO)
+|-
+![[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]
+![[Critics' Choice Television Award for Best Movie/Miniseries|Best TV Movie]]
+|-
+| valign="top" |
+* '''''[[When They See Us]]'' (Netflix)'''
+** ''[[Catch-22 (miniseries)|Catch-22]]'' (Hulu)
+** ''[[Chernobyl (miniseries)|Chernobyl]]'' (HBO)
+** ''[[Fosse/Verdon]]'' (FX)
+** ''[[The Loudest Voice]]'' ([[Showtime (TV network)|Showtime]])
+** ''[[Unbelievable (miniseries)|Unbelievable]]'' (Netflix)
+** ''[[Years and Years (TV series)|Years and Years]]'' (HBO)
+| valign="top" |
+* '''''[[El Camino: A Breaking Bad Movie]]'' (Netflix)'''
+** ''[[Brexit: The Uncivil War|Brexit]]'' (HBO)
+** ''[[Deadwood: The Movie]]'' (HBO)
+** ''[[Guava Island]]'' (Prime Video)
+** ''[[Native Son (2019 film)|Native Son]]'' (HBO)
+** ''[[Patsy & Loretta]]'' ([[Lifetime (TV network)|Lifetime]])
+|-
+![[Critics' Choice Television Award for Best Animated Series|Best Animated Series]]
+![[Critics' Choice Television Award for Best Talk Show|Best Talk Show]]
+|-
+| valign="top" |
+* '''''[[BoJack Horseman]]'' (Netflix)'''
+** ''[[Big Mouth (American TV series)|Big Mouth]]'' (Netflix)
+** ''[[Family Guy]]'' (Fox)
+** ''[[She-Ra and the Princesses of Power]]'' (Netflix)
+** ''[[The Simpsons]]'' ([[Fox Broadcasting Company|Fox]])
+** ''[[Undone (TV series)|Undone]]'' (Prime Video)
+| valign="top" |
+* '''''[[The Late Late Show with James Corden]]'' (CBS) (TIE)'''
+* '''''[[Late Night with Seth Meyers]]'' (NBC) (TIE)'''
+** ''[[Desus & Mero (2019 TV series)|Desus & Mero]]'' (Showtime)
+** ''[[Full Frontal with Samantha Bee]]'' ([[TBS (American TV channel)|TBS]])
+** ''[[The Kelly Clarkson Show]]'' (NBC)
+** ''[[Last Week Tonight with John Oliver]]'' (HBO)
+|-
+! colspan="2"|Best Comedy Special
+|-
+| valign="top" colspan="2" |
+* '''''[[Live in Front of a Studio Audience|Live in Front of a Studio Audience: Norman Lear's All in the Family and The Jeffersons]]'' ([[American Broadcasting Company|ABC]])'''
+** ''[[Amy Schumer]]: Growing'' (Netflix)
+** ''[[Jenny Slate]]: Stage Fright'' (Netflix)
+** ''[[Ramy Youssef]]: Feelings'' (HBO)
+** ''[[Seth Meyers]]: Lobby Baby'' (Netflix)
+** ''[[Trevor Noah]]: Son of Patricia'' (Netflix)
+** ''[[Wanda Sykes]]: Not Normal'' (Netflix)
+|-
+! colspan="2"|Best Acting in a Comedy Series
+|-
+![[Critics' Choice Television Award for Best Actor in a Comedy Series|Best Actor]]
+![[Critics' Choice Television Award for Best Actress in a Comedy Series|Best Actress]]
+|-
+| valign="top" |
+* '''[[Bill Hader]] – ''[[Barry (TV series)|Barry]]'' as Barry Berkman / Barry Block'''
+** [[Ted Danson]] – ''[[The Good Place]]'' as Michael
+** [[Walton Goggins]] – ''[[The Unicorn (TV series)|The Unicorn]]'' as Wade
+** [[Eugene Levy]] – ''[[Schitt's Creek]]'' as [[Johnny Rose]]
+** [[Paul Rudd]] – ''[[Living with Yourself]]'' as Miles Elliot / Miles Elliot Clone
+** [[Bashir Salahuddin]] – ''[[Sherman's Showcase]]'' as Sherman McDaniel
+** [[Ramy Youssef]] – ''[[Ramy (TV series)|Ramy]]'' as Ramy Hassan
+| valign="top" |
+* '''[[Phoebe Waller-Bridge]] – ''[[Fleabag]]'' as Fleabag'''
+** [[Christina Applegate]] – ''[[Dead to Me (TV series)|Dead to Me]]'' as Jen Harding
+** [[Alison Brie]] – ''[[GLOW (TV series)|GLOW]]'' as Ruth "Zoya the Destroya" Wilder
+** [[Rachel Brosnahan]] – ''[[The Marvelous Mrs. Maisel]]'' as Miriam "Midge" Maisel
+** [[Kirsten Dunst]] – ''[[On Becoming a God in Central Florida]]'' as Krystal Stubbs
+** [[Allison Janney]] – ''[[Mom (TV series)|Mom]]'' as Bonnie Plunkett
+** [[Julia Louis-Dreyfus]] – ''[[Veep]]'' as [[Selina Meyer]]
+** [[Catherine O'Hara]] – ''[[Schitt's Creek]]'' as [[Moira Rose]]
+|-
+![[Critics' Choice Television Award for Best Supporting Actor in a Comedy Series|Best Supporting Actor]]
+![[Critics' Choice Television Award for Best Supporting Actress in a Comedy Series|Best Supporting Actress]]
+|-
+| valign="top" |
+* '''[[Andrew Scott (actor)|Andrew Scott]] – ''[[Fleabag]]'' as The Priest'''
+** [[Andre Braugher]] – ''[[Brooklyn Nine-Nine]]'' as Captain Raymond Holt
+** [[Anthony Carrigan (actor)|Anthony Carrigan]] – ''[[Barry (TV series)|Barry]]'' as NoHo Hank
+** [[William Jackson Harper]] – ''[[The Good Place]]'' as Chidi Anagonye
+** [[Dan Levy (Canadian actor)|Dan Levy]] – ''[[Schitt's Creek]]'' as [[David Rose (Schitt's Creek)|David Rose]]
+** [[Nico Santos (actor)|Nico Santos]] – ''[[Superstore (TV series)|Superstore]]'' as Mateo Fernando Aquino Liwanag
+** [[Henry Winkler]] – ''Barry'' as Gene Cousineau
+| valign="top" |
+* '''[[Alex Borstein]] – ''[[The Marvelous Mrs. Maisel]]'' as Susie Myerson'''
+** [[D'Arcy Carden]] – ''[[The Good Place]]'' as Janet
+** [[Sian Clifford]] – ''[[Fleabag]]'' as Claire
+** [[Betty Gilpin]] – ''[[GLOW (TV series)|GLOW]]'' as Debbie "Liberty Belle" Eagan
+** [[Rita Moreno]] – ''[[One Day at a Time (2017 TV series)|One Day at a Time]]'' as Lydia Riera
+** [[Annie Murphy]] – ''[[Schitt's Creek]]'' as [[Alexis Rose]]
+** [[Molly Shannon]] – ''[[The Other Two (TV series)|The Other Two]]'' as Pat Dubek
+|-
+! colspan="2"|Best Acting in a Drama Series
+|-
+![[Critics' Choice Television Award for Best Actor in a Drama Series|Best Actor]]
+![[Critics' Choice Television Award for Best Actress in a Drama Series|Best Actress]]
+|-
+| valign="top" |
+* '''[[Jeremy Strong (actor)|Jeremy Strong]] – ''[[Succession (TV series)|Succession]]'' as Kendall Roy'''
+** [[Sterling K. Brown]] – ''[[This Is Us]]'' as Randall Pearson
+** [[Mike Colter]] – ''[[Evil (American TV series)|Evil]]'' as David Acosta
+** [[Paul Giamatti]] – ''[[Billions (TV series)|Billions]]'' as Charles "Chuck" Rhoades Jr.
+** [[Kit Harington]] – ''[[Game of Thrones]]'' as [[Jon Snow (character)|Jon Snow]]
+** [[Freddie Highmore]] – ''[[The Good Doctor (American TV series)|The Good Doctor]]'' as Dr. Shaun Murphy
+** [[Tobias Menzies]] – ''[[The Crown (TV series)|The Crown]]'' as [[Prince Philip, Duke of Edinburgh]]
+** [[Billy Porter (actor)|Billy Porter]] – ''[[Pose (TV series)|Pose]]'' as Pray Tell
+| valign="top" |
+* '''[[Regina King]] – ''[[Watchmen (TV series)|Watchmen]]'' as Angela Abar / Sister Night'''
+** [[Christine Baranski]] – ''[[The Good Fight]]'' as [[Diane Lockhart]]
+** [[Olivia Colman]] – ''[[The Crown (TV series)|The Crown]]'' as [[Elizabeth II|Queen Elizabeth II]]
+** [[Jodie Comer]] – ''[[Killing Eve]]'' as [[Villanelle (character)|Villanelle]] / Oksana Astankova
+** [[Nicole Kidman]] – ''[[Big Little Lies (TV series)|Big Little Lies]]'' as Celeste Wright
+** [[Michaela Jaé Rodriguez]] – ''[[Pose (TV series)|Pose]]'' as Blanca Rodriguez-Evangelista
+** [[Sarah Snook]] – ''[[Succession (TV series)|Succession]]'' as Siobhan "Shiv" Roy
+** [[Zendaya]] – ''[[Euphoria (American TV series)|Euphoria]]'' as [[Rue Bennett]]
+|-
+![[Critics' Choice Television Award for Best Supporting Actor in a Drama Series|Best Supporting Actor]]
+![[Critics' Choice Television Award for Best Supporting Actress in a Drama Series|Best Supporting Actress]]
+|-
+| valign="top" |
+* '''[[Billy Crudup]] – ''[[The Morning Show (American TV series)|The Morning Show]]'' as Cory Ellison'''
+** [[Asante Blackk]] – ''[[This Is Us]]'' as Malik Hodges
+** [[Asia Kate Dillon]] – ''[[Billions (TV series)|Billions]]'' as Taylor Amber Mason
+** [[Peter Dinklage]] – ''[[Game of Thrones]]'' as [[Tyrion Lannister]]
+** [[Justin Hartley]] – ''This Is Us'' as Kevin Pearson
+** [[Delroy Lindo]] – ''[[The Good Fight]]'' as Adrian Boseman
+** [[Tim Blake Nelson]] – ''[[Watchmen (TV series)|Watchmen]]'' as Wade Tillman / Looking Glass
+| valign="top" |
+* '''[[Jean Smart]] – ''[[Watchmen (TV series)|Watchmen]]'' as [[Silk Spectre|Laurie Blake]]'''
+** [[Helena Bonham Carter]] – ''[[The Crown (TV series)|The Crown]]'' as [[Princess Margaret, Countess of Snowdon|Princess Margaret]]
+** [[Gwendoline Christie]] – ''[[Game of Thrones]]'' as [[Brienne of Tarth]]
+** [[Laura Dern]] – ''[[Big Little Lies (TV series)|Big Little Lies]]'' as Renata Klein
+** [[Audra McDonald]] – ''[[The Good Fight]]'' as Liz Lawrence
+** [[Meryl Streep]] – ''Big Little Lies'' as Mary Louise Wright
+** [[Susan Kelechi Watson]] – ''[[This Is Us]]'' as Beth Pearson
+|-
+! colspan="2"|Best Acting in a Movie/Limited Series
+|-
+![[Critics' Choice Television Award for Best Actor in a Movie/Miniseries|Best Actor]]
+![[Critics' Choice Television Award for Best Actress in a Movie/Miniseries|Best Actress]]
+|-
+| valign="top" |
+* '''[[Jharrel Jerome]] – ''[[When They See Us]]'' as [[Korey Wise]]'''
+** [[Christopher Abbott]] – ''[[Catch-22 (miniseries)|Catch-22]]'' as [[Yossarian|Capt. John Yossarian]]
+** [[Mahershala Ali]] – ''[[True Detective]]'' as [[Wayne Hays (True Detective)|Wayne Hays]]
+** [[Russell Crowe]] – ''[[The Loudest Voice]]'' as [[Roger Ailes]]
+** [[Jared Harris]] – ''[[Chernobyl (miniseries)|Chernobyl]]'' as [[Valery Legasov]]
+** [[Sam Rockwell]] – ''[[Fosse/Verdon]]'' as [[Bob Fosse]]
+** [[Noah Wyle]] – ''[[The Red Line (TV series)|The Red Line]]'' as Daniel Calder
+| valign="top" |
+* '''[[Michelle Williams (actress)|Michelle Williams]] – ''[[Fosse/Verdon]]'' as [[Gwen Verdon]]'''
+** [[Kaitlyn Dever]] – ''[[Unbelievable (miniseries)|Unbelievable]]'' as Marie Adler
+** [[Anne Hathaway]] – ''[[Modern Love (TV series)|Modern Love]]'' as Lexi
+** [[Megan Hilty]] – ''[[Patsy & Loretta]]'' as [[Patsy Cline]]
+** [[Joey King]] – ''[[The Act (TV series)|The Act]]'' as Gypsy Blanchard
+** [[Jessie Mueller]] – ''Patsy & Loretta'' as [[Loretta Lynn]]
+** [[Merritt Wever]] – ''Unbelievable'' as Det. Karen Duvall
+|-
+![[Critics' Choice Television Award for Best Supporting Actor in a Movie/Miniseries|Best Supporting Actor]]
+![[Critics' Choice Television Award for Best Supporting Actress in a Movie/Miniseries|Best Supporting Actress]]
+|-
+| valign="top" |
+* '''[[Stellan Skarsgård]] – ''[[Chernobyl (miniseries)|Chernobyl]]'' as [[Boris Shcherbina]]'''
+** [[Asante Blackk]] – ''[[When They See Us]]'' as Kevin Richardson
+** [[George Clooney]] – ''[[Catch-22 (miniseries)|Catch-22]]'' as [[Scheisskopf]]
+** [[John Leguizamo]] – ''When They See Us'' as Raymond Santana Sr.
+** [[Dev Patel]] – ''[[Modern Love (TV series)|Modern Love]]'' as Joshua
+** [[Jesse Plemons]] – ''[[El Camino: A Breaking Bad Movie]]'' as [[Todd Alquist]]
+** [[Russell Tovey]] – ''[[Years and Years (TV series)|Years and Years]]'' as Daniel Lyons
+| valign="top" |
+* '''[[Toni Collette]] – ''[[Unbelievable (miniseries)|Unbelievable]]'' as Det. Grace Rasmussen'''
+** [[Patricia Arquette]] – ''[[The Act (TV series)|The Act]]'' as [[Murder of Dee Dee Blanchard|Dee Dee Blanchard]]
+** [[Marsha Stephanie Blake]] – ''[[When They See Us]]'' as Linda McCray
+** [[Niecy Nash]] – ''When They See Us'' as Delores Wise
+** [[Margaret Qualley]] – ''[[Fosse/Verdon]]'' as [[Ann Reinking]]
+** [[Emma Thompson]] – ''[[Years and Years (TV series)|Years and Years]]'' as Vivienne Rook MP
+** [[Emily Watson]] – ''[[Chernobyl (miniseries)|Chernobyl]]'' as Ulana Khomyuk
+|}
+
+==Films with multiple nominations and wins==
+{{col-begin}}
+
+{{col-1-of-2}}
+
+The following twenty-seven films received multiple nominations:
+
+{| class="wikitable" rowspan="2" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Film
+! scope="col" style="width:55px;"| Nominations
+|-
+| ''[[The Irishman]]''
+| style="text-align:center" | 14
+|-
+| ''[[Once Upon a Time in Hollywood]]''
+| style="text-align:center" | 12
+|-
+| ''[[Little Women (2019 film)|Little Women]]''
+| style="text-align:center" | 9
+|-
+| ''[[Marriage Story]]''
+| rowspan=2 style="text-align:center" | 8
+|-
+| ''[[1917 (2019 film)|1917]]''
+|-
+| ''[[Jojo Rabbit]]''
+| rowspan=3 style="text-align:center" | 7
+|-
+| ''[[Joker (2019 film)|Joker]]''
+|-
+| ''[[Parasite (2019 film)|Parasite]]''
+|-
+| ''[[Ford v Ferrari]]''
+| style="text-align:center" | 5
+|-
+| ''[[Bombshell (2019 film)|Bombshell]]''
+| rowspan=5 style="text-align:center" | 4
+|-
+| ''[[Dolemite Is My Name]]''
+|-
+| ''[[The Farewell (2019 film)|The Farewell]]''
+|-
+| ''[[Uncut Gems]]''
+|-
+| ''[[Us (2019 film)|Us]]''
+|-
+| ''[[Avengers: Endgame]]''
+| rowspan=3 style="text-align:center" | 3
+|-
+| ''[[Knives Out]]''
+|-
+| ''[[Rocketman (film)|Rocketman]]''
+|-
+| ''[[Ad Astra (film)|Ad Astra]]''
+| rowspan=10 style="text-align:center" | 2
+|-
+| ''[[A Beautiful Day in the Neighborhood]]''
+|-
+| ''[[Downton Abbey (film)|Downton Abbey]]''
+|-
+| ''[[Frozen II]]''
+|-
+| ''[[Harriet (film)|Harriet]]''
+|-
+| ''[[Judy (film)|Judy]]''
+|-
+| ''[[The Lighthouse (2019 film)|The Lighthouse]]''
+|-
+| ''[[The Lion King (2019 film)|The Lion King]]''
+|-
+| ''[[Pain and Glory]]''
+|-
+| ''[[The Two Popes]]''
+|}
+
+{{col-2-of-2}}
+
+The following six films received multiple awards:
+
+{| class="wikitable" rowspan="2" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Film
+! scope="col" style="width:55px;"| Wins
+|-
+| ''[[Once Upon a Time in Hollywood]]''
+| style="text-align:center" | 4
+|-
+| ''[[1917 (2019 film)|1917]]''
+| style="text-align:center" | 3
+|-
+| ''[[Avengers: Endgame]]''
+| rowspan=4 style="text-align:center" | 2
+|-
+| ''[[Dolemite Is My Name]]''
+|-
+| ''[[Joker (2019 film)|Joker]]''
+|-
+| ''[[Parasite (2019 film)|Parasite]]''
+|}
+
+{{col-end}}
+
+==Television programs with multiple nominations and wins==
+{{col-begin}}
+
+{{col-1-of-2}}
+
+The following programs received multiple nominations:
+
+{| class="wikitable sortable" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Program
+! scope="col" style="text-align:center;"| Network
+! scope="col" style="text-align:center;"| Category
+! scope="col" style="width:55px;"| Nominations
+|-
+| ''[[When They See Us]]''
+| [[Netflix]]
+| Limited
+| style="text-align:center"| 6
+|-
+| ''[[Schitt's Creek]]''
+| [[Pop (American TV channel)|Pop TV]]
+| Comedy
+| rowspan="2" style="text-align:center"| 5
+|-
+| ''[[This Is Us]]''
+| [[NBC]]
+| Drama
+|-
+| ''[[Barry (TV series)|Barry]]''
+| rowspan="2"|[[HBO]]
+| Comedy
+| rowspan="9" style="text-align:center"| 4
+|-
+| ''[[Chernobyl (miniseries)|Chernobyl]]''
+| Limited
+|-
+| ''[[The Crown (TV series)|The Crown]]''
+| Netflix
+| Drama
+|-
+| ''[[Fleabag]]''
+| [[Amazon Prime Video]]
+| Comedy
+|-
+| ''[[Fosse/Verdon]]''
+| [[FX (TV channel)|FX]]
+| Limited
+|-
+| ''[[Game of Thrones]]''
+| HBO
+| rowspan="2"|Drama
+|-
+| ''[[The Good Fight]]''
+| [[Paramount+|CBS All Access]]
+|-
+| ''[[Unbelievable (miniseries)|Unbelievable]]''
+| Netflix
+| Limited
+|-
+| ''[[Watchmen (TV series)|Watchmen]]''
+| rowspan="2"|HBO
+| rowspan="2"|Drama
+|-
+| ''[[Big Little Lies (TV series)|Big Little Lies]]''{{efn|Previously categorized as Limited}}
+| rowspan="8" style="text-align:center"| 3
+|-
+| ''[[Catch-22 (miniseries)|Catch-22]]''
+| [[Hulu]]
+| Limited
+|-
+| ''[[The Good Place]]''
+| NBC
+| rowspan="2"|Comedy
+|-
+| ''[[The Marvelous Mrs. Maisel]]''
+| Amazon Prime Video
+|-
+| ''[[Patsy & Loretta]]''
+| [[Lifetime (TV network)|Lifetime]]
+| Movie
+|-
+| ''[[Pose (TV series)|Pose]]''
+| FX
+| rowspan="2"|Drama
+|-
+| ''[[Succession (TV series)|Succession]]''
+| rowspan="2"|HBO
+|-
+| ''[[Years and Years (TV series)|Years and Years]]''
+| rowspan="2"|Limited
+|-
+| ''[[The Act (TV series)|The Act]]''
+| Hulu
+| rowspan="7" style="text-align:center"| 2
+|-
+| ''[[Billions (TV series)|Billions]]''
+| [[Showtime (TV network)|Showtime]]
+| Drama
+|-
+| ''[[El Camino: A Breaking Bad Movie]]''
+| rowspan="2"|Netflix
+| Movie
+|-
+| ''[[GLOW (TV series)|GLOW]]''
+| Comedy
+|-
+| ''[[The Loudest Voice]]''
+| Showtime
+| rowspan="2"|Limited
+|-
+| ''[[Modern Love (TV series)|Modern Love]]''
+| Amazon Prime Video
+|-
+| ''[[One Day at a Time (2017 TV series)|One Day at a Time]]''
+| Netflix
+| Comedy
+|}
+{{notelist}}
+
+{{col-2-of-2}}
+
+The following programs received multiple awards:
+
+{| class="wikitable sortable" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Program
+! scope="col" style="text-align:center;"| Network
+! scope="col" style="text-align:center;"| Category
+! scope="col" style="width:55px;"| Wins
+|-
+| ''[[Fleabag]]''
+| [[Amazon Prime Video]]
+| Comedy
+| style="text-align:center"| 3
+|-
+| ''[[Succession (TV series)|Succession]]''
+| rowspan="2"|[[HBO]]
+| rowspan="2"|Drama
+| rowspan="3" style="text-align:center"| 2
+|-
+| ''[[Watchmen (TV series)|Watchmen]]''
+|-
+| ''[[When They See Us]]''
+| [[Netflix]]
+| Limited
+|}
+
+{{col-end}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://www.criticschoice.com/movie-awards/25th-annual-critics-choice-awards-winners-2/ 25th Annual Critics Choice Awards – Winners]
+
+{{Critics' Choice Movie Awards}}
+{{Critics' Choice Television Awards}}
+
+{{DEFAULTSORT:Critics' Choice Awards, 25}}
+[[Category:Broadcast Film Critics Association Awards]]
+[[Category:2019 film awards]]
+[[Category:2020 in Los Angeles County, California]]
+[[Category:January 2020 in the United States]]

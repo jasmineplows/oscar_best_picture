@@ -1,0 +1,65 @@
+{{Short description|86th New York Film Critics Circle Awards}}
+{{Use mdy dates|date=February 2025}}
+
+{{Infobox award
+| name          = 86th NYFCC Awards
+| date          = December 18, 2020
+| previous      = [[2019 New York Film Critics Circle Awards|85th]] 
+| award1_type   = Best Picture
+| award1_winner = ''[[First Cow]]'' 
+| award2_type   = Best Director
+| award2_winner = ''[[Chloé Zhao]]'' 
+| main          = [[New York Film Critics Circle|NYFCC]] Awards
+| next          = [[2021 New York Film Critics Circle Awards|87th]] 
+}}
+
+The '''86th New York Film Critics Circle Awards''', honoring the best in film for [[2020 in film|2020]], were announced on December 18, 2020.<ref>{{cite web |url=https://www.indiewire.com/2020/12/new-york-film-critics-circle-awards-2020-winners-1234605471/ |title=New York Film Critics Circle 2020 Winners: 'First Cow,' Chadwick Boseman, and More |first1=Chris |first2=Christian |last1=Lindahl |last2=Blauvelt |date=December 18, 2020 |publisher=[[IndieWire]] |access-date=December 18, 2020}}</ref> Winners accepted their awards in a ceremony streamed online on January 24, 2021, which was held virtually due to the [[COVID-19 pandemic]].<ref>{{cite web|url = https://www.nyfcc.com/2021/01/watch-new-york-film-critics-2020-awards/|title = Watch: New York Film Critics 2020 Awards|website = New York Film Critics Circle|date = January 23, 2021|accessdate = December 4, 2024}}</ref>
+
+==Winners==
+[[File:Chloe Zhao by Gage Skidmore.jpg|thumb|right|150px|[[Chloé Zhao]], Best Director winner]]
+[[File:Delroy Lindo cropped.jpg|thumb|right|150px|[[Delroy Lindo]], Best Actor winner]]
+[[File:Sidney Flanigan-0556.jpg|thumb|right|150px|[[Sidney Flanigan]], Best Actress winner]]
+[[File:Chadwick Boseman (28017825484) (cropped 2).jpg|thumb|right|150px|[[Chadwick Boseman]], Best Supporting Actor winner]]
+[[File:Bakalova Paris Fashion Week (cropped 2).jpg|thumb|right|150px|[[Maria Bakalova]], Best Supporting Actress winner]]
+[[File:Eliza Hittman-0549.jpg|thumb|right|150px|[[Eliza Hittman]], Best Screenplay winner]]
+
+*'''Best Film:'''
+**''[[First Cow]]''
+*'''Best Director:'''
+**[[Chloé Zhao]] – ''[[Nomadland (film)|Nomadland]]''
+*'''Best Actor:'''
+**[[Delroy Lindo]] – ''[[Da 5 Bloods]]''
+*'''Best Actress:'''
+**[[Sidney Flanigan]] – ''[[Never Rarely Sometimes Always]]''
+*'''Best Supporting Actor:'''
+**[[Chadwick Boseman]] – ''[[Da 5 Bloods]]'' '''<small>(posthumous)</small>'''
+*'''Best Supporting Actress:'''
+**[[Maria Bakalova]] – ''[[Borat Subsequent Moviefilm]]''
+*'''Best Screenplay:'''
+**[[Eliza Hittman]] – ''[[Never Rarely Sometimes Always]]''
+*'''Best Animated Film:'''
+**''[[Wolfwalkers]]''
+*'''Best Cinematography:'''
+**[[Shabier Kirchner]] – ''[[Small Axe (anthology)|Small Axe]]''
+*'''Best Non-Fiction Film:'''
+**''[[Time (2020 film)|Time]]''
+*'''Best Foreign Language Film:'''
+**''[[Bacurau]]'' • [[Brazil]]
+*'''Best First Film:'''
+**[[Radha Blank]] – ''[[The Forty-Year-Old Version]]''
+*'''Special Award:'''
+**[[Spike Lee]] and [[Kino Lorber]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|http://www.nyfcc.com/awards/}}
+
+{{NYFCC Awards Chron}}
+
+[[Category:2020 in New York City]]
+[[Category:2020 in American cinema]]
+[[Category:2020 film awards|New York]]
+[[Category:New York Film Critics Circle Awards]]
+[[Category:2020 awards in the United States|New]]

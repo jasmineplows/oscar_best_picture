@@ -1,0 +1,108 @@
+{{Short description|American film awards}}
+{{Use mdy dates|date=December 2025}}
+{{Infobox award
+| name          = 51st LAFCA Awards
+| date          = December 7, 2025
+| award1_type   = Best Picture
+| award1_winner = ''[[One Battle After Another]]''
+| previous      = [[2024 Los Angeles Film Critics Association Awards|50th]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2026 Los Angeles Film Critics Association Awards|52nd]]
+}}
+
+The '''51st Los Angeles Film Critics Association Awards''', given by the [[Los Angeles Film Critics Association]] (LAFCA), honored the best in film for [[2025 in film|2025]]. The awards were announced on December 7, 2025. [[Paul Thomas Anderson]]'s action thriller ''[[One Battle After Another]]'' led the awards with three wins, including [[Los Angeles Film Critics Association Award for Best Film|Best Film]], [[Los Angeles Film Critics Association Award for Best Director|Best Director]] and [[Los Angeles Film Critics Association Award for Best Supporting Performance|Best Supporting Performance]] ([[Teyana Taylor]]).<ref>{{cite web |url=https://variety.com/2025/film/awards/los-angeles-film-critics-lafca-winners-1236602469/ |title='One Battle After Another' Wins Big at LA Film Critics with Best Picture, Ethan Hawke and Rose Byrne Take Lead Acting Prizes |last=Davis |first=Clayton |work=[[Variety (magazine)|Variety]] |date=December 7, 2025 |access-date=December 7, 2025}}</ref><ref>{{cite web |url=https://deadline.com/2025/12/los-angeles-film-critics-association-2025-award-winners-1236640769/ |title='One Battle After Another' Wins Best Film at Los Angeles Film Critics Association 2025 Awards — Full Winners List |last=Garner |first=Glenn |work=[[Deadline Hollywood]] |date=December 7, 2025 |access-date=December 7, 2025}}</ref><ref>{{cite web |url=https://www.indiewire.com/awards/results/2025-la-film-critics-awards-winners-list-1235165631/ |title=Los Angeles Film Critics Association Names 'One Battle After Another' Best Picture of 2025 (Winners List) |last=Zilko |first=Christian |work=[[IndieWire]] |date=December 7, 2025 |access-date=December 7, 2025}}</ref>
+
+The winners were honored at the association's annual banquet in the [[The Biltmore Los Angeles|Biltmore Hotel]] on January 10, 2026. On October 22, 2025, it was announced that American filmmaker [[Philip Kaufman]] would be honored with the Career Achievement Award.<ref>{{cite press release |url=http://www.lafca.net/pressReleases/23Oct25.php |title=Los Angeles Film Critics Association Selects Philip Kaufman for Career Achievement Award |publisher=[[Los Angeles Film Critics Association]] |date=October 22, 2025 |access-date=December 8, 2025}}</ref>
+
+==Winners==
+[[File:Paul Thomas Anderson in 2025.jpg|thumb|right|150px|[[Paul Thomas Anderson]], Best Director winner]]
+{{Multiple image
+<!-- Essential parameters -->
+| align     = right
+| direction = vertical
+| footer    = [[Rose Byrne]] and [[Ethan Hawke]], Best Lead Performance winners
+<!-- Image 1 -->
+| image1    = Rose Byrne Blue Moon-21 (cropped).jpg
+| width1    = 150
+<!-- Image 2 -->
+| image2    = Ethan Hawke Blue Moon-28 (cropped).jpg
+| width2    = 150
+}}
+{{Multiple image
+<!-- Essential parameters -->
+| align     = right
+| direction = vertical
+| footer    = [[Stellan Skarsgård]] and [[Teyana Taylor]], Best Supporting Performance winners
+<!-- Image 1 -->
+| image1    = Stellan Skarsgård-9707 (cropped).jpg
+| width1    = 150
+<!-- Image 2 -->
+| image2    = Teyana Taylor (cropped).jpg
+| width2    = 150
+}}
+
+* '''Best Film:'''
+** '''''[[One Battle After Another]]'''''
+*** Runner-up: ''[[The Secret Agent (2025 film)|The Secret Agent]]''
+* '''Best Director:'''
+** '''[[Paul Thomas Anderson]] – ''[[One Battle After Another]]'''''
+*** Runner-up: [[Ryan Coogler]] – ''[[Sinners (2025 film)|Sinners]]''
+* '''Best Lead Performance:'''
+** '''[[Rose Byrne]] – ''[[If I Had Legs I'd Kick You]]'''''
+** '''[[Ethan Hawke]] – ''[[Blue Moon (2025 film)|Blue Moon]]'''''
+*** Runner-up: [[Timothée Chalamet]] – ''[[Marty Supreme]]''
+*** Runner-up: [[Wagner Moura]] – ''[[The Secret Agent (2025 film)|The Secret Agent]]''
+* '''Best Supporting Performance:'''
+** '''[[Stellan Skarsgård]] – ''[[Sentimental Value]]'''''
+** '''[[Teyana Taylor]] – ''[[One Battle After Another]]'''''
+*** Runner-up: [[Inga Ibsdotter Lilleaas]] – ''[[Sentimental Value]]''
+*** Runner-up: [[Andrew Scott (actor)|Andrew Scott]] – ''[[Blue Moon (2025 film)|Blue Moon]]''
+* '''Best Screenplay:'''
+** '''[[Jafar Panahi]] – ''[[It Was Just an Accident]]'''''
+*** Runner-up: [[Eva Victor]] – ''[[Sorry, Baby (2025 film)|Sorry, Baby]]''
+* '''Best Cinematography:'''
+** '''[[Adolpho Veloso]] – ''[[Train Dreams (film)|Train Dreams]]'''''
+*** Runner-up: [[Autumn Durald Arkapaw]] – ''[[Sinners (2025 film)|Sinners]]''
+* '''Best Editing:'''
+** '''[[Ronald Bronstein]] and [[Josh Safdie]] – ''[[Marty Supreme]]'''''
+*** Runner-up: [[Andy Jurgensen]] – ''[[One Battle After Another]]''
+* '''Best Music Score:'''
+** '''[[Kangding Ray]] – ''[[Sirāt (film)|Sirāt]]'''''
+*** Runner-up: [[Ludwig Göransson]] – ''[[Sinners (2025 film)|Sinners]]''
+* '''Best Production Design:'''
+** '''[[Hannah Beachler]] – ''[[Sinners (2025 film)|Sinners]]'''''
+*** Runner-up: [[Tamara Deverell]] – ''[[Frankenstein (2025 film)|Frankenstein]]''
+* '''Best Foreign Language Film:'''
+** '''''[[The Secret Agent (2025 film)|The Secret Agent]]'''''
+*** Runner-up: ''[[It Was Just an Accident]]''
+* '''Best Documentary/Non-Fiction Film:'''
+** '''''[[My Undesirable Friends: Part I — Last Air in Moscow]]'''''
+*** Runner-up: ''[[The Perfect Neighbor]]''
+* '''Best Animation:'''
+** '''''[[Little Amélie or the Character of Rain]]'''''
+*** Runner-up: ''[[KPop Demon Hunters]]''
+* '''New Generation Award:'''
+** [[Eva Victor]] – ''[[Sorry, Baby (2025 film)|Sorry, Baby]]''
+* '''Career Achievement Award:'''
+** [[Philip Kaufman]]
+* '''The Douglas Edwards Experimental Film Award:'''
+** [[Albert Serra]] – ''[[Afternoons of Solitude]]''
+** [[Thom Andersen]] (for his body of work)
+* '''Special Citation:'''
+** Judy Kim of Gardena Cinema, a historic 800-seat, single-screen movie palace that has operated as an independent cinema and beacon of community since the Kim family took ownership in 1976
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://www.lafca.net/Years/2025.php 51st Annual Los Angeles Film Critics Association Awards]
+
+{{LAFCA Awards Chron}}
+
+{{DEFAULTSORT:Los Angeles Film Critics Association Awards, 2025}}
+[[Category:Los Angeles Film Critics Association Awards|2025]]
+[[Category:2025 film awards]]
+[[Category:2025 in Los Angeles]]
+[[Category:2025 in American cinema]]
+[[Category:2025 film critics awards]]
+[[Category:2025 awards in the United States]]

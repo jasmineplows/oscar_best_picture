@@ -1,0 +1,159 @@
+{{Use mdy dates|date=February 2025}}
+{{DGA awards short description|works-year=2015}}
+{{Infobox award
+| name          = 68th Directors Guild of America Awards
+| date          = {{start date|2016|02|06}}
+| location      = [[Hyatt Regency Century Plaza]], [[Los Angeles, California]]
+| country       = United States
+| presenter     = [[Directors Guild of America]]
+| host          = [[Jane Lynch]]
+| award1_type   = Best Director Feature Film:
+| award1_winner = ''[[The Revenant (2015 film)|The Revenant]]'' – [[Alejandro González Iñárritu|Alejandro G. Iñárritu]]
+| award2_type   = Best Director Documentary:
+| award2_winner = ''[[Cartel Land]]'' – [[Matthew Heineman]]
+| award3_type   = Best Director First-Time Feature Film:
+| award3_winner = ''[[Ex Machina (film)|Ex Machina]]'' – [[Alex Garland]]
+| previous      = [[67th Directors Guild of America Awards|67th]]
+| main          = [[Directors Guild of America Awards|DGA Awards]]
+| next          = [[69th Directors Guild of America Awards|69th]]
+}}
+
+The '''68th Directors Guild of America Awards''', honoring the outstanding directorial achievements in [[film director|film]]s, [[documentary film|documentary]] and [[television director|television]] in 2015, were presented on February 6, 2016, at the [[Hyatt Regency Century Plaza]].<ref>{{cite news|last1=Kilday|first1=Gregg|title=2016 DGA Awards: The Complete Winners List|url=https://www.hollywoodreporter.com/lists/2016-dga-winners-complete-list-856953|access-date=January 19, 2018|work=The Hollywood Reporter|date=February 6, 2016}}</ref><ref>{{cite news|title=68th Annual DGA Awards Winners|url=https://www.dga.org/News/PressReleases/2016/160206-DGA-Awards-Winners.aspx|access-date=January 19, 2018|publisher=Directors Guild of America|date=February 6, 2016}}</ref> [[Jane Lynch]] hosted the ceremony for the third time.<ref>{{cite web|last1=Petski|first1=Denise|title=DGA Awards 2016 Timeline Announced|url=https://deadline.com/2015/07/dga-awards-2016-timeline-directors-guild-1201483472/|website=Deadline Hollywood|access-date=February 8, 2018|date=July 22, 2015}}</ref> The nominees for the feature film categories were announced on January 12, 2016.<ref>{{cite news|last1=Tapley|first1=Kristopher|title=Alejandro G. Inarritu, Tom McCarthy, Adam McKay, George Miller, Ridley Scott Land DGA Nominations|url=https://variety.com/2016/film/in-contention/alejandro-g-inarritu-tom-mccarthy-adam-mckay-george-miller-ridley-scott-land-dga-nominations-1201677599/|access-date=January 12, 2016|work=[[Variety (magazine)|Variety]]|date=January 12, 2016|language=en-US}}</ref><ref>{{cite web|title=DGA Announces Nominees for Outstanding Directorial Achievement in Feature Film for 2015|url=https://www.dga.org/News/PressReleases/2016/160112-Awards-Feature-Film-Noms.aspx|publisher=Directors Guild of America|access-date=January 19, 2018|date=January 12, 2016}}</ref> The nominations for directing achievements in television, documentaries and commercials were announced on January 13, 2016.<ref>{{cite web|last1=Hipes|first1=Patrick|title=DGA Awards Nominations Set For TV & Documentaries|url=https://deadline.com/2016/01/dga-awards-2016-tv-documentaries-directors-guild-full-list-1201682056/|website=Deadline Hollywood|access-date=January 19, 2018|date=January 13, 2016}}</ref><ref>{{cite web|title=DGA Announces Nominees for Outstanding Directorial Achievement in Television, Commercials and Documentary for 2015|url=https://www.dga.org/News/PressReleases/2016/160113-68th-Annual-DGA-Awards-Television-Commercial-and-Documentary-Nominees-Announced.aspx|publisher=Directors Guild of America|access-date=January 19, 2018|date=January 13, 2016}}</ref>
+
+==Winners and nominees==
+
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Feature Film|Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Alejandro González Iñárritu|Alejandro G. Iñárritu]] – ''[[The Revenant (2015 film)|The Revenant]]'''''
+* [[Tom McCarthy (director)|Tom McCarthy]] – ''[[Spotlight (film)|Spotlight]]''
+* [[Adam McKay]] – ''[[The Big Short (film)|The Big Short]]''
+* [[George Miller (filmmaker)|George Miller]] – ''[[Mad Max: Fury Road]]''
+* [[Ridley Scott]] – ''[[The Martian (film)|The Martian]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Documentaries|Documentaries]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Matthew Heineman]] – ''[[Cartel Land]]'''''
+* [[Jimmy Chin]] and [[Elizabeth Chai Vasarhelyi]] – ''[[Meru (film)|Meru]]''
+* [[Liz Garbus]] – ''[[What Happened, Miss Simone?]]''
+* [[Alex Gibney]] – ''[[Going Clear (film)|Going Clear: Scientology and the Prison of Belief]]''
+* [[Asif Kapadia]] – ''[[Amy (2015 film)|Amy]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – First-Time Feature Film|First-Time Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Alex Garland]] – ''[[Ex Machina (film)|Ex Machina]]'''''
+* [[Fernando Coimbra]] – ''[[A Wolf at the Door (film)|A Wolf at the Door]]''
+* [[Joel Edgerton]] – ''[[The Gift (2015 American film)|The Gift]]''
+* [[Marielle Heller]] – ''[[The Diary of a Teenage Girl]]''
+* [[László Nemes]] – ''[[Son of Saul]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Drama Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[David Nutter]] – ''[[Game of Thrones]]'' for "[[Mother's Mercy]]"'''
+* [[Michael Engler]] – ''[[Downton Abbey]]'' for "Episode Eight"
+* [[Lesli Linka Glatter]] – ''[[Homeland (TV series)|Homeland]]'' for "[[The Tradition of Hospitality]]"
+* [[Steven Soderbergh]] – ''[[The Knick]]'' for "Williams and Walker"
+* [[Matthew Weiner]] – ''[[Mad Men]]'' for "[[Person to Person (Mad Men)|Person to Person]]"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Chris Addison]] – ''[[Veep]]'' for [[Election Night (Veep)|"Election Night"]]'''
+* [[Louis C.K.]] – ''[[Louie (U.S. TV series)|Louie]]'' for "Sleepover"
+* [[Mike Judge]] – ''[[Silicon Valley (TV series)|Silicon Valley]]'' for "Binding Arbitration"
+* [[Gail Mancuso]] – ''[[Modern Family]]'' for "[[White Christmas (Modern Family)|White Christmas]]"
+* [[Joey Soloway]] – ''[[Transparent (TV series)|Transparent]]'' for "Kina Hora"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Television Film|Miniseries or TV Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Dee Rees]] – ''[[Bessie (film)|Bessie]]'''''
+* [[Angela Bassett]] – ''[[Whitney (2015 film)|Whitney]]''
+* [[Laurie Collyer]] – ''[[The Secret Life of Marilyn Monroe]]''
+* [[Paul Haggis]] – ''[[Show Me a Hero]]''
+* [[Kenny Leon]] and [[Matthew Diamond]] – ''[[The Wiz Live!]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Series|Variety/Talk/News/Sports – Regularly Scheduled Programming]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Dave Diomedi – ''[[The Tonight Show Starring Jimmy Fallon]]'' for "Episode #325"'''
+* Paul G. Casey – ''[[Real Time with Bill Maher]]'' for "#1334"
+* Ryan McFaul and [[Amy Schumer]] – ''[[Inside Amy Schumer]]'' for "12 Angry Men"
+* Chuck O'Neil – ''[[The Daily Show|The Daily Show with John Stewart]]'' for "Episode #20142"
+* [[Don Roy King]] – ''[[Saturday Night Live]]'' for "Host Tracy Morgan/Musical Guest Demi Lovato"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Specials|Variety/Talk/News/Sports – Specials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Don Roy King]] – ''[[Saturday Night Live 40th Anniversary Special]]'''''
+* [[Sofia Coppola]] – ''[[A Very Murray Christmas]]''
+* [[Hamish Hamilton (director)|Hamish Hamilton]] – ''[[87th Academy Awards|The 87th Annual Academy Awards]]''
+* [[Beth McCarthy-Miller]] – ''[[Adele Live in New York City]]''
+* [[Chris Rock]] – ''[[Amy Schumer: Live at the Apollo]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Reality Programs|Reality Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Adam Vetri – ''[[Steve Austin's Broken Skull Challenge]]'' for "Gods of War"'''
+* Brady Connell – ''[[The Great Christmas Light Fight]]'' for "Episode 304"
+* Ken Fuchs – ''[[Shark Tank]]'' for "702"
+* Steve Hryniewicz – ''[[Cutthroat Kitchen]]'' for "Superstar Sabotage Finale: It's Raining Ramen"
+* [[Bertram van Munster]] – ''[[The Amazing Race (U.S. TV series)|The Amazing Race]]'' for "Bring the Fun, Baby!"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Children's Programs|Children's Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Kenny Ortega]] – ''[[Descendants (2015 film)|Descendants]]'''''
+* [[Paul Hoen]] – ''[[Invisible Sister]]''
+* [[Joey Mazzarino]] – ''[[Sesame Street]]'' for "The Cookie Thief"
+* [[Amy Schatz]] – ''[[Saving My Tomorrow]]'' for "Part 3"
+* Sasie Sealy – ''[[Gortimer Gibbon's Life on Normal Street]]'' for "Gortimer and the Vengeful Violinist"
+|}
+
+===Commercials===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Commercials|Commercials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Andreas Nilsson (film director)|Andreas Nilsson]] – [[Comcast]]'s "Emily's Oz", [[General Electric]]'s "Time Upon a Once", and [[Old Spice]]'s "Dad Song"'''
+* [[Juan Cabral (director)|Juan Cabral]] – [[IKEA]]'s "Monkeys" and [[Lurpak]]'s "Freestyle"
+* [[Miles Jay]] – [[ESPN]]'s "It Can Wait"
+* [[Tom Kuntz]] – Old Spice's "So It Begins", [[Heineken]]'s "The Chase", and [[Clash of Clans]]' "Revenge"
+* Steve Rogers – [[Nike, Inc.|Nike Golf]]'s "Ripple" and [[Nike, Inc.|Nike]]'s "Snow Day"
+|}
+
+===Lifetime Achievement in Television===
+* [[Joe Pytka]]
+
+===[[Frank Capra Achievement Award]]===
+* Mary Rae Thewlis
+
+===Franklin J. Schaffner Achievement Award===
+* Tom McDermott
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://www.dga.org/Awards/History/2010s/2015.aspx?value=2015|name=68th Annual Directors Guild of America Awards}}
+
+{{DGA Awards Chron}}
+
+{{DEFAULTSORT:Directors Guild Of America Awards, 68}}
+[[Category:Directors Guild of America Awards]]
+[[Category:2015 film awards]]
+[[Category:2015 television awards]]
+[[Category:2015 in American cinema|Direct]]
+[[Category:2015 in American television|Direct]]
+[[Category:2016 awards in the United States]]

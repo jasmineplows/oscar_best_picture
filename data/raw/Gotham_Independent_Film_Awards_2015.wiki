@@ -1,0 +1,132 @@
+{{Short description|Independent award show}}
+{{Infobox award
+| name          = 25th Annual Gotham Independent Film Awards
+| date          = {{start date|2015|11|30}}
+| host          = [[Abbi Jacobson]] and [[Ilana Glazer]]
+| location      = 
+| country       = United States
+| presenter     = [[Independent Filmmaker Project]]
+| most_wins     = ''[[Spotlight (film)|Spotlight]]'' and ''[[Tangerine (film)|Tangerine]]'' (2)
+| most_nominations = ''[[The Diary of a Teenage Girl]]'' (5)
+| award1_type   = Best Feature
+| award1_winner = ''Spotlight''
+| award2_type   = Breakthrough Director
+| award2_winner = [[Jonas Carpignano]] – ''[[Mediterranea (film)|Mediterranea]]''
+| previous      = [[Gotham Independent Film Awards 2014|24th]]
+| main          = [[Gotham Awards]]
+| next          = [[Gotham Independent Film Awards 2016|26th]]
+}}
+
+The '''25th Annual Gotham Independent Film Awards''', presented by the [[Independent Filmmaker Project]], were held on November 30, 2015.<ref>{{cite news|last1=Cox|first1=Gordon|title=''Spotlight'' Wins Big at 2015 Gotham Awards (Full List)|url=https://variety.com/2015/film/awards/gotham-awards-winners-2015-full-list-1201650371/|accessdate=January 1, 2018|work=Variety|date=November 30, 2015|archive-date=January 29, 2023|archive-url=https://web.archive.org/web/20230129053718/https://variety.com/2015/film/awards/gotham-awards-winners-2015-full-list-1201650371/|url-status=live}}</ref><ref>{{cite news |title=''Spotlight'' Tops Gotham Awards; Full Winners List |url=https://www.hollywoodreporter.com/news/spotlight-tops-gotham-awards-full-844570 |accessdate=October 6, 2018 |work=The Hollywood Reporter |date=November 30, 2015 |archive-date=November 26, 2020 |archive-url=https://web.archive.org/web/20201126131341/https://www.hollywoodreporter.com/news/spotlight-tops-gotham-awards-full-844570 |url-status=live }}</ref><ref>{{cite press release |title=25th Annual IFP Gotham Independent Film Award Winners Announced |url=https://thegotham.org/press/25th-annual-ifp-gotham-independent-film-award-winners-announced/ |website=Independent Filmmaker Project |access-date=October 27, 2022 |date=November 30, 2015 |archive-date=October 27, 2022 |archive-url=https://web.archive.org/web/20221027050220/https://thegotham.org/press/25th-annual-ifp-gotham-independent-film-award-winners-announced/ |url-status=live }}</ref> The nominees were announced on October 22, 2015.<ref>{{cite news |last1=Lewis |first1=Hilary |title=Gotham Award Nominations: ''Diary of a Teenage Girl'' Leads with Four |url=https://www.hollywoodreporter.com/news/general-news/2015-gotham-award-nominations-announced-833905/ |access-date=October 27, 2022 |work=The Hollywood Reporter |date=October 22, 2015 |archive-date=October 26, 2022 |archive-url=https://web.archive.org/web/20221026235802/https://www.hollywoodreporter.com/news/general-news/2015-gotham-award-nominations-announced-833905/ |url-status=live }}</ref><ref>{{cite web|last1=Cox|first1=Gordon|url=https://variety.com/2015/film/news/gotham-awards-nominations-2015-1201624034/|title=Gotham Awards Nominations: ''Diary of a Teenage Girl'', ''Carol'' Lead the Pack|work=[[Variety (magazine)|Variety]]|date=October 22, 2015|accessdate=October 22, 2015|archive-date=October 23, 2015|archive-url=https://web.archive.org/web/20151023123248/http://variety.com/2015/film/news/gotham-awards-nominations-2015-1201624034/|url-status=live}}</ref><ref>{{cite web |last1=D'Alessandro |first1=Anthony |title=''Diary Of A Teenage Girl'' Leads Gotham Independent Film Award Nominations – Full List |url=https://deadline.com/2015/10/gotham-independent-film-awards-nominations-2015-full-list-1201590240/ |website=Deadline |access-date=October 27, 2022 |date=October 22, 2015 |archive-date=October 27, 2022 |archive-url=https://web.archive.org/web/20221027050212/https://deadline.com/2015/10/gotham-independent-film-awards-nominations-2015-full-list-1201590240/ |url-status=live }}</ref> The ceremony was hosted by [[Abbi Jacobson]] and [[Ilana Glazer]].<ref>{{cite web|last1=Lewis|first1=Hilary|title=Gotham Awards: ''Broad City'' Stars Ilana Glazer and Abbi Jacobson to Host|url=https://www.hollywoodreporter.com/news/ilana-glazer-abbi-jacobson-host-836364|website=The Hollywood Reporter|accessdate=February 19, 2017|date=November 3, 2015|archive-date=February 11, 2021|archive-url=https://web.archive.org/web/20210211171250/https://www.hollywoodreporter.com/news/ilana-glazer-abbi-jacobson-host-836364|url-status=live}}</ref>
+
+==Winners and nominees==
+===Film===
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Feature|Best Feature]]}}
+* '''''[[Spotlight (film)|Spotlight]]'''''
+** ''[[Carol (film)|Carol]]''
+** ''[[The Diary of a Teenage Girl]]''
+** ''[[Heaven Knows What]]''
+** ''[[Tangerine (film)|Tangerine]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Documentary|Best Documentary Feature]]}}
+* '''''[[The Look of Silence]]'''''
+** ''Approaching the Elephant''
+** ''[[Cartel Land]]''
+** ''[[Heart of a Dog (2015 film)|Heart of a Dog]]''
+** ''[[Listen to Me Marlon]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Director|Breakthrough Director]]}}
+* '''[[Jonas Carpignano]] – ''[[Mediterranea (film)|Mediterranea]]'''''
+** [[Desiree Akhavan]] – ''[[Appropriate Behavior]]''
+** [[Marielle Heller]] – ''[[The Diary of a Teenage Girl]]''
+** [[John Magary]] – ''[[The Mend (film)|The Mend]]''
+** [[Josh Mond]] – ''[[James White (film)|James White]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Performer|Breakthrough Actor]]}}
+* '''[[Mya Taylor]] – ''[[Tangerine (film)|Tangerine]]'' as Alexandra'''
+** [[Rory Culkin]] – ''[[Gabriel (2014 film)|Gabriel]]'' as Gabriel
+** [[Arielle Holmes]] – ''[[Heaven Knows What]]'' as Harley
+** [[Lola Kirke]] – ''[[Mistress America]]'' as Tracy Fishko
+** [[Kitana Kiki Rodriguez]] – ''[[Tangerine (film)|Tangerine]]'' as Sin-Dee Rella
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actor|Best Actor]]}}
+* '''[[Paul Dano]] – ''[[Love & Mercy (film)|Love & Mercy]]'' as [[Brian Wilson]]'''
+** [[Christopher Abbott]] – ''[[James White (film)|James White]]'' as James White
+** [[Kevin Corrigan]] – ''[[Results (film)|Results]]'' as Danny Flynn
+** [[Peter Sarsgaard]] – ''[[Experimenter (film)|Experimenter]]'' as [[Stanley Milgram]]
+** [[Michael Shannon]] – ''[[99 Homes]]'' as Rick Carver
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actress|Best Actress]]}}
+* '''[[Bel Powley]] – ''[[The Diary of a Teenage Girl]]'' as Minnie Goetze'''
+** [[Cate Blanchett]] – ''[[Carol (film)|Carol]]'' as Carol Aird
+** [[Blythe Danner]] – ''[[I'll See You in My Dreams (2015 film)|I'll See You in My Dreams]]'' as Carol Petersen
+** [[Brie Larson]] – ''[[Room (2015 film)|Room]]'' as Joy "Ma" Newsome
+** [[Lily Tomlin]] – ''[[Grandma (2015 film)|Grandma]]'' as Elle Reid
+** [[Kristen Wiig]] – ''[[Welcome to Me]]'' as Alice Klieg
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Screenplay|Best Screenplay]]}}
+* '''[[Tom McCarthy (director)|Tom McCarthy]] and [[Josh Singer]] – ''[[Spotlight (film)|Spotlight]]'''''
+** [[Noah Baumbach]] – ''[[While We're Young (film)|While We're Young]]''
+** [[Marielle Heller]] – ''[[The Diary of a Teenage Girl]]''
+** [[Michael Alan Lerner]] and [[Oren Moverman]] – ''[[Love & Mercy (film)|Love & Mercy]]''
+** [[Phyllis Nagy]] – ''[[Carol (film)|Carol]]''
+| style="vertical-align:top; width:50%;"|  {{Award category|#ccccff|[[Gotham Independent Film Audience Award|Audience Award]]}}
+* '''''[[Tangerine (film)|Tangerine]]'''''
+** ''Approaching the Elephant''
+** ''[[Appropriate Behavior]]''
+** ''[[Carol (film)|Carol]]''
+** ''[[Cartel Land]]''
+** ''[[The Diary of a Teenage Girl]]''
+** ''[[Heart of a Dog (2015 film)|Heart of a Dog]]''
+** ''[[Heaven Knows What]]''
+** ''[[Listen to Me Marlon]]''
+** ''[[The Look of Silence]]''
+** ''[[The Mend (film)|The Mend]]''
+** ''[[Mediterranea (film)|Mediterranea]]''
+** ''[[Spotlight (film)|Spotlight]]''
+** ''[[James White (film)|James White]]''
+|}
+
+===Television===
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Series – Long Form|Breakthrough Series – Long Form]]}}
+* '''''[[Mr. Robot (TV series)|Mr. Robot]]'''''
+** ''[[Jane the Virgin]]''
+** ''[[Transparent (TV series)|Transparent]]''
+** ''[[Unbreakable Kimmy Schmidt]]''
+** ''[[Unreal (TV series)|UnREAL]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Series – Short Form|Breakthrough Series – Short Form]]}}
+* '''''Shugs and Fats'''''
+** ''[[Bee and PuppyCat]]''
+** ''The Impossibilities''
+** ''Qraftish''
+** ''You're So Talented''
+|-
+|}
+
+==Special awards==
+===Special Jury Award – Ensemble Performance===
+* '''''[[Spotlight (film)|Spotlight]]'' – [[Mark Ruffalo]], [[Michael Keaton]], [[Rachel McAdams]], [[John Slattery]], [[Stanley Tucci]], [[Brian d'Arcy James]], [[Liev Schreiber]], and [[Billy Crudup]]'''
+
+===Spotlight on Women Filmmakers "Live the Dream" Grant===
+* '''[[Chanelle Aponte Pearson]] – ''[[195 Lewis]]'''''
+** Claire Carré – ''Embers''
+** Deb Shoval – ''AWOL''
+
+===Gotham Appreciation Award===
+* Ellen Cotter of [[Angelika Film Center|Angelika Film Center Theaters]]
+
+===Gotham Tributes===
+* [[Steve Golin]]
+* [[Todd Haynes]]
+* [[Helen Mirren]]
+* [[Robert Redford]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://gotham.ifp.org/}}
+
+{{Gotham Awards}}
+
+[[Category:2015 film awards]]
+[[Category:Gotham Awards|2015]]

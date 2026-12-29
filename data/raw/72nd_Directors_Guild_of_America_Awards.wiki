@@ -1,0 +1,156 @@
+{{Use mdy dates|date=February 2025}}
+{{Infobox award
+| name          = 72nd Directors Guild of America Awards
+| date          = {{start date|2020|01|25}}
+| location      = Ritz-Carlton Hotel, [[Downtown Los Angeles]], California
+| country       = United States
+| presenter     = [[Directors Guild of America]]
+| host          = [[Judd Apatow]]
+| award1_type   = Best Director Feature Film:
+| award1_winner = ''[[1917 (2019 film)|1917]]'' – [[Sam Mendes]]
+| award2_type   = Best Director Documentary:
+| award2_winner = ''[[American Factory]]'' – [[Steven Bognar]] and [[Julia Reichert]]
+| award3_type   = Best Director First-Time Feature Film:
+| award3_winner = ''[[Honey Boy (film)|Honey Boy]]'' – [[Alma Har'el]]
+| previous      = [[71st Directors Guild of America Awards|71st]]
+| main          = [[Directors Guild of America Awards|DGA Awards]]
+| next          = [[73rd Directors Guild of America Awards|73rd]]
+}}
+{{DGA awards short description|works-year=2019}}
+
+The '''72nd Directors Guild of America Awards''', honoring the outstanding directorial achievement in feature [[Film director|films]], [[Documentary film|documentary]], [[Television director|television]] and [[Television advertisement|commercials]] of 2019, were presented on January 25, 2020, at the [[Ritz-Carlton]] in Downtown Los Angeles, California.<ref>{{cite news |title=DGA Awards: Sam Mendes and '1917' Win Best Feature Film |url=https://www.hollywoodreporter.com/lists/dga-awards-2020-winners-list-full-1270007 |access-date=January 26, 2020 |work=The Hollywood Reporter |date=January 25, 2020}}</ref><ref>{{cite news |last1=Vary |first1=Adam |title=Sam Mendes Wins Top DGA Award for '1917' |url=https://variety.com/2020/film/awards/dga-winners-list-directors-guild-2020-1203478781/ |access-date=January 26, 2020 |work=Variety |date=January 25, 2020}}</ref><ref>{{cite web |title=72nd Annual DGA Awards Winners |url=https://www.dga.org/News/PressReleases/2020/200125-DGA-Awards-Winners.aspx |publisher=Directors Guild of America |access-date=January 26, 2020 |date=January 25, 2020}}</ref> The ceremony was hosted by [[Judd Apatow]], who also hosted the [[70th Directors Guild of America Awards|ceremony in 2018]].<ref>{{cite web |last1=Evans |first1=Greg |title=Judd Apatow Returns To Host 72nd DGA Awards |url=https://deadline.com/2020/01/judd-apatow-dga-awards-host-don-mischer-awards-chair-1202825914/ |website=Deadline Hollywood |access-date=January 10, 2020 |date=January 9, 2020}}</ref> The nominations for most of the television and documentary categories were announced on January 6, 2020,<ref>{{cite news |last1=Nordyke |first1=Kimberly |title=DGA Awards Unveils Partial List of TV, Documentary and Commercial Nominations |url=https://www.hollywoodreporter.com/lists/dga-awards-2020-nominations-tv-documentary-commercial-nominees-1265675 |access-date=January 7, 2020 |work=The Hollywood Reporter |date=January 6, 2020}}</ref><ref>{{cite web |title=DGA Announces 2019 Awards Nominees for: Movies for Television & Limited Series; Variety/Talk/News/Sports – Regularly Scheduled Programming; Reality Programs; Children's Programs; Commercials; and Documentary |url=https://www.dga.org/News/PressReleases/2020/200106-72nd-Annual-DGA-Awards-Television-Nominees-Announced.aspx |publisher=Directors Guild of America |access-date=January 7, 2020 |date=January 6, 2020}}</ref> while the nominations for the feature film categories were announced on January 7, 2020.<ref>{{cite web |last1=Sharf |first1=Zack |title=Directors Guild of America 2020 Nominees Include Taika Waititi, Bong Joon Ho, and More |url=https://www.indiewire.com/2020/01/dga-nominations-best-director-2020-1202201273/ |website=IndieWire |access-date=January 7, 2020 |date=January 7, 2020}}</ref><ref>{{cite web |title=DGA Announces Nominees for Outstanding Directorial Achievement in Theatrical Feature Film for 2019 |url=https://www.dga.org/News/PressReleases/2020/200107-72nd-Annual-DGA-Awards-Feature-Film-Nominees-Announced.aspx |publisher=Directors Guild of America |access-date=January 7, 2020 |date=January 7, 2020}}</ref> The nominations announcement for three television awards (Comedy Series, Drama Series, and Variety/Talk/News/Sports – Specials) was moved to January 10, 2020, due to a re-vote delay.<ref>{{cite web |last1=Pedersen |first1=Erik |title=DGA Awards TV Series Nominations: 'Thrones', 'Watchmen', 'Succession', 'Mrs. Maisel' 'Veep' & 'Barry' |url=https://deadline.com/2020/01/director-guild-awards-tv-nominations-2020-game-of-thrones-marvelous-mrs-maisel-watchmen-veep-barry-succession-1202826894/ |website=Deadline Hollywood |access-date=January 11, 2020 |date=January 10, 2020}}</ref>
+
+==Winners and nominees==
+
+===Film===
+{| class=wikitable style="width="100%"
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Feature Film|Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Sam Mendes]] – ''[[1917 (2019 film)|1917]]'''''
+* [[Bong Joon-ho]] – ''[[Parasite (2019 film)|Parasite]]''
+* [[Martin Scorsese]] – ''[[The Irishman]]''
+* [[Quentin Tarantino]] – ''[[Once Upon a Time in Hollywood]]''
+* [[Taika Waititi]] – ''[[Jojo Rabbit]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Documentaries|Documentaries]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Steven Bognar]] and [[Julia Reichert]] – ''[[American Factory]]'''''
+* [[Feras Fayyad]] – ''[[The Cave (2019 Syrian film)|The Cave]]''
+* Alex Holmes – ''[[Maiden (film)|Maiden]]''
+* [[Ljubomir Stefanov]] and [[Tamara Kotevska]] – ''[[Honeyland (2019 film)|Honeyland]]''
+* [[Nanfu Wang]] and Jialing Zhang – ''[[One Child Nation]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – First-Time Feature Film|First-Time Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Alma Har'el]] – ''[[Honey Boy (film)|Honey Boy]]'''''
+* [[Mati Diop]] – ''[[Atlantics]]''
+* [[Melina Matsoukas]] – ''[[Queen & Slim]]''
+* Tyler Nilson and Michael Schwartz – ''[[The Peanut Butter Falcon]]''
+* [[Joe Talbot (filmmaker)|Joe Talbot]] – ''[[The Last Black Man in San Francisco]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Drama Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Nicole Kassell]] – ''[[Watchmen (TV series)|Watchmen]]'' for "[[It's Summer and We're Running Out of Ice]]"'''
+* [[Mark Mylod]] – ''[[Succession (TV series)|Succession]]'' for "[[This Is Not for Tears]]"
+* [[David Nutter]] – ''[[Game of Thrones]]'' for "[[The Last of the Starks]]"
+* [[Miguel Sapochnik]] – ''Game of Thrones'' for "[[The Long Night (Game of Thrones)|The Long Night]]"
+* [[Stephen Williams (director)|Stephen Williams]] – ''Watchmen'' for "[[This Extraordinary Being]]"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Bill Hader]] – ''[[Barry (TV series)|Barry]]'' for "[[ronny/lily]]"'''
+* [[Dan Attias]] – ''[[The Marvelous Mrs. Maisel]]'' for "It's the Sixties, Man!"
+* [[David Mandel]] – ''[[Veep]]'' for "Veep"
+* [[Daniel Palladino]] – ''The Marvelous Mrs. Maisel'' for "Marvelous Radio"
+* [[Amy Sherman-Palladino]] – ''The Marvelous Mrs. Maisel'' for "It's Comedy or Cabbage"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Miniseries or TV Film|Movies for Television and Limited Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Johan Renck]] – ''[[Chernobyl (miniseries)|Chernobyl]]'''''
+* [[Ava DuVernay]] – ''[[When They See Us]]''
+* [[Vince Gilligan]] – ''[[El Camino: A Breaking Bad Movie]]''
+* [[Thomas Kail]] – ''[[Fosse/Verdon]]'' for "Nowadays"
+* [[Minkie Spiro]] – ''Fosse/Verdon'' for "All I Care About Is Love"
+* [[Jessica Yu]] – ''Fosse/Verdon'' for "Glory"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Series|Variety/Talk/News/Sports – Regularly Scheduled Programming]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Don Roy King]] – ''[[Saturday Night Live]]'' for "Eddie Murphy/Lizzo"'''
+* Paul G. Casey – ''[[Real Time with Bill Maher]]'' for "#1730"
+* Nora S. Gerard – ''[[CBS Sunday Morning]]'' for "40th Anniversary"
+* [[Jim Hoskinson]] – ''[[The Late Show with Stephen Colbert]]'' for "Alexandria Ocasio-Cortez/Incubus"
+* Paul Pennolino and Christopher Werner – ''[[Last Week Tonight with John Oliver]]'' for "SLAPP Suits"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Specials|Variety/Talk/News/Sports – Specials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[James Burrows]] and Andy Fisher – ''[[Live in Front of a Studio Audience|Live in Front of a Studio Audience: Norman Lear's All in the Family and The Jeffersons]]'''''
+* [[Spike Jonze]] – ''[[Aziz Ansari: Right Now]]''
+* [[Stan Lathan]] – ''[[Sticks & Stones (2019 film)|Dave Chappelle: Sticks & Stones]]''
+* [[Linda Mendoza]] – ''Wanda Sykes: Not Normal''
+* [[Glenn Weiss]] – ''[[91st Academy Awards|The 91st Annual Academy Awards]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Reality Programs|Reality Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Jason Cohen]] – ''[[Encore! (TV series)|Encore!]]'' for "Annie"'''
+* Hisham Abed – ''[[Queer Eye (2018 TV series)|Queer Eye]]'' for "Black Girl Magic"
+* [[Jon Favreau]] – ''[[The Chef Show]]'' for "Hog Island" 
+* Ashley S. Gorman – ''First Responders Live'' for "#103" 
+* Patrick McManus – ''[[American Ninja Warrior]]'' for "#1116: Las Vegas National Finals Night 4" 
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Children's Programs|Children's Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Amy Schatz]] – ''[[Song of Parkland]]'''''
+* [[Dean Israelite]] – ''[[Are You Afraid of the Dark?]]'' for "Part One: Submitted for Your Approval"
+* Jack Jameson – ''Sesame Street’s 50th Anniversary Special'' 
+* [[Luke Matheny]] – ''[[Ghostwriter (1992 TV series)|Ghostwriter]]'' for "Ghost in Wonderland: Part 1"
+* [[Barry Sonnenfeld]] – ''[[A Series of Unfortunate Events (TV series)|A Series of Unfortunate Events]]'' for "Penultimate Peril: Part 1"
+|}
+
+===Commercials===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Commercials|Commercials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Spike Jonze]] – [[Squarespace]]'s "Dream It" and [[MedMen]]'s "The New Normal"'''
+* Fredrik Bond – [[Hewlett-Packard]]'s "Lighter Than Air", [[Coca-Cola]]'s "Take it Lightly", and [[Apple Inc.|Apple]]'s "Nap"
+* [[Mark Molloy]] – Apple's "Underdogs"
+* [[Ridley Scott]] – [[Hennessy]]'s "The Seven Worlds"
+* [[Dougal Wilson]] – [[AT&T]]'s "Train" 
+|}
+
+===[[Frank Capra Achievement Award]]===
+* [[Duncan Henderson]]<ref name="DeadlineSpecialAwards">{{cite web |last1=Robb |first1=David |title=DGA Awards: Duncan Henderson & Arthur Lewis Set For Career Honors |url=https://deadline.com/2019/12/dga-awards-duncan-henderson-arthur-lewis-career-awards-1202801189/ |website=Deadline Hollywood |access-date=January 5, 2020 |date=December 5, 2019}}</ref>
+
+===Franklin J. Schaffner Achievement Award===
+* Arthur Lewis<ref name="DeadlineSpecialAwards" />
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://www.dga.org/Awards/Annual.aspx}}
+
+{{DGA Awards Chron}}
+
+{{DEFAULTSORT:Directors Guild Of America Awards, 72}}
+[[Category:Directors Guild of America Awards]]
+[[Category:2019 film awards]]
+[[Category:2019 television awards]]
+[[Category:2019 in American cinema]]
+[[Category:2019 in American television]]
+[[Category:2020 awards in the United States]]

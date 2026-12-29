@@ -1,0 +1,333 @@
+{{SAG awards short description|perform-year=2009}}
+{{Use mdy dates|date=January 2025}}
+{{Infobox award
+| name = 16th Screen Actors Guild Awards
+| subheader = 
+| current_awards =  
+| image = 
+| image_size =
+| alt = 
+| caption =
+| awarded_for = Outstanding motion picture and primetime television performances
+| date = {{start date|2010|1|23}} <!-- {{start date|YYYY|MM|DD}} -->
+| location = [[Shrine Auditorium]]<br/>[[Los Angeles]], [[California]]
+| country = United States
+| presenter = [[Screen Actors Guild]]
+| reward = 
+| holder = 
+| host = 
+| preshow_host = 
+| acts =  
+| network = [[TNT (American TV network)|TNT]] and [[TBS (American TV channel)|TBS]]<br/>''<small>simultaneous broadcast</small>''
+| runtime = 
+| viewership = 
+| producer = 
+| director = 
+| most_awards = 
+| most_nominations = 
+| website = {{URL|www.sagawards.org}} <!-- {{URL|example.com}} -->
+| image2 = 
+| image2size = 
+| alt2 = 
+| caption2 = 
+| previous = [[15th Screen Actors Guild Awards|15th]]
+| main = [[Screen Actors Guild Awards]]
+| next = [[17th Screen Actors Guild Awards|17th]]
+}}
+
+The 16th Annual [[Screen Actors Guild Awards]], honoring the best achievements in film and television performances for the year 2009, were presented on January 23, 2010, at the [[Shrine Auditorium|Shrine Exposition Center]] in [[Los Angeles]], California, for the fourteenth consecutive year. It was broadcast live simultaneously by [[TNT (American TV network)|TNT]] and [[TBS (American TV channel)|TBS]].<ref>{{cite press release|author1=<!--Not stated--> |title=Screen Actors Guild Honors Outstanding Film And Television Performances at the 16th Annual Screen Actors Guild Awards |url=http://www.sagawards.org/media-pr/press-releases/16th-annual-screen-actors-guild-awards%C2%AE-recipients |publisher=[[Screen Actors Guild]] |access-date=January 9, 2025 |archive-url=https://web.archive.org/web/20150922053359/http://www.sagawards.org/media-pr/press-releases/16th-annual-screen-actors-guild-awards%C2%AE-recipients |archive-date=September 22, 2015 |location=Los Angeles |date=January 23, 2010 |url-status=dead}}</ref><ref>{{cite news|last1=Kilday|first1=Gregg|title=''Inglourious'' leads SAG Awards|url=https://www.hollywoodreporter.com/news/inglourious-leads-sag-awards-19869|access-date=January 8, 2025|work=[[The Hollywood Reporter]]|date=January 23, 2010}}</ref>
+
+The nominees were announced on December 17, 2009, by [[Michelle Monaghan]] and [[Chris O'Donnell]] at Los Angeles' Pacific Design Center's Silver Screen Theater.<ref>{{cite press release|title=Nominations announced for the 16th Annual Screen Actors Guild Awards|url=http://www.sagawards.org/media-pr/press-releases/nominations-announced-16th-annual-screen-actors-guild-awards%C2%AE|publisher=[[Screen Actors Guild]]|access-date=June 23, 2017|archive-url=https://web.archive.org/web/20160716172419/http://www.sagawards.org/media-pr/press-releases/nominations-announced-16th-annual-screen-actors-guild-awards%C2%AE|archive-date=July 16, 2016|date=December 17, 2009|url-status=dead}}</ref><ref>{{cite web |last1=Finke |first1=Nikki |title=16th Annual SAG Awards Nominations |url=https://deadline.com/2009/12/sag-awards-20384/ |website=[[Deadline Hollywood]] |access-date=January 8, 2025 |date=December 17, 2009}}</ref><ref>{{cite news|last1=Dobuzinskis|first1=Alex|title=Factbox: List of winners at Screen Actors Guild Awards|url=https://www.reuters.com/article/us-sagawards-winners-idUSTRE60N07C20100124|access-date=June 23, 2017|work=Reuters|date=January 24, 2010}}</ref>
+
+==Winners and nominees==
+Winners are listed first and highlighted in '''boldface'''.
+
+[[File:Jeff Bridges by Gage Skidmore 3.jpg|right|thumb|150px|[[Jeff Bridges]], Outstanding Performance by a Male Actor in a Leading Role winner]]
+[[File:Sandra Bullock 2010.jpg|right|thumb|150px|[[Sandra Bullock]], Outstanding Performance by a Female Actor in a Leading Role winner]]
+[[File:ChristophWaltz82AAMar10.jpg|right|thumb|150px|[[Christoph Waltz]], Outstanding Performance by a Male Actor in a Supporting Role winner]]
+[[File:Mo'Nique SAG Awards.jpg|right|thumb|150px|[[Mo'Nique]], Outstanding Performance by a Female Actor in a Supporting Role winner]]
+[[File:Kevin Bacon at the 2010 SAG Awards.jpg|right|thumb|150px|[[Kevin Bacon]], Outstanding Performance by a Male Actor in a Miniseries or Television Movie winner]]
+[[File:Drew Barrymore Berlin 2014.jpg|right|thumb|150px|[[Drew Barrymore]], Outstanding Performance by a Female Actor in a Miniseries or Television Movie winner]]
+[[File:Michael C. Hall 2011.jpg|right|thumb|150px|[[Michael C. Hall]], Outstanding Performance by a Male Actor in a Drama Series winner]]
+[[File:Julianna Margulies at 2015 PaleyFest.jpg|right|thumb|150px|[[Julianna Margulies]], Outstanding Performance by a Female Actor in a Drama Series winner]]
+[[File:Tina Fey by Gage Skidmore.jpg|right|thumb|150px|[[Tina Fey]], Outstanding Performance by a Female Actor in a Comedy Series winner]]
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! style="background:#FAEB86;" width="50%"| [[Screen Actors Guild Award for Outstanding Performance by a Male Actor in a Leading Role|Outstanding Performance by a Male Actor in a Leading Role]]
+! style="background:#FAEB86;" width="50%"| [[Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Leading Role|Outstanding Performance by a Female Actor in a Leading Role]]
+|-
+| valign="top" |
+* '''[[Jeff Bridges]] – ''[[Crazy Heart]]'' as Otis "Bad" Blake'''
+** [[George Clooney]] – ''[[Up in the Air (2009 film)|Up in the Air]]'' as Ryan Bingham
+** [[Colin Firth]] – ''[[A Single Man]]'' as George Falconer
+** [[Morgan Freeman]] – ''[[Invictus (film)|Invictus]]'' as [[Nelson Mandela]]
+** [[Jeremy Renner]] – ''[[The Hurt Locker]]'' as Sgt. First Class William James
+| valign="top" |
+* '''[[Sandra Bullock]] – ''[[The Blind Side (film)|The Blind Side]]'' as [[Leigh Anne Tuohy]]'''
+** [[Helen Mirren]] – ''[[The Last Station]]'' as [[Sophia Tolstaya|Sofya Tolstoy]]
+** [[Carey Mulligan]] – ''[[An Education]]'' as Jenny Miller
+** [[Gabourey Sidibe]] – ''[[Precious (film)|Precious: Based on the Novel 'Push' by Sapphire]]'' as Claireece "Precious" Jones
+** [[Meryl Streep]] – ''[[Julie & Julia]]'' as [[Julia Child]]
+|-
+! style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Male Actor in a Supporting Role|Outstanding Performance by a Male Actor in a Supporting Role]]
+! style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Supporting Role|Outstanding Performance by a Female Actor in a Supporting Role]]
+|-
+| valign="top" |
+* '''[[Christoph Waltz]] – ''[[Inglourious Basterds]]'' as Col. [[Hans Landa]]'''
+** [[Matt Damon]] – ''[[Invictus (film)|Invictus]]'' as [[Francois Pienaar]]
+** [[Woody Harrelson]] – ''[[The Messenger (2009 film)|The Messenger]]'' as Cpt. Tony Stone
+** [[Christopher Plummer]] – ''[[The Last Station]]'' as [[Leo Tolstoy]]
+** [[Stanley Tucci]] – ''[[The Lovely Bones (film)|The Lovely Bones]]'' as George Harvey
+| valign="top" |
+* '''[[Mo'Nique]] – ''[[Precious (film)|Precious: Based on the Novel 'Push' by Sapphire]]'' as Mary Lee Johnston'''
+** [[Penélope Cruz]] – ''[[Nine (2009 live-action film)|Nine]]'' as Carla Albanese
+** [[Vera Farmiga]] – ''[[Up in the Air (2009 film)|Up in the Air]]'' as Alex Goran
+** [[Anna Kendrick]] – ''[[Up in the Air (2009 film)|Up in the Air]]'' as Natalie Keener
+** [[Diane Kruger]] – ''[[Inglourious Basterds]]'' as Bridget von Hammersmark
+|-
+! colspan="2" style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Cast in a Motion Picture|Outstanding Performance by a Cast in a Motion Picture]]
+|-
+| colspan="2" style="vertical-align:top;"|
+*'''''[[Inglourious Basterds]]'' – [[Daniel Brühl]], [[August Diehl]], [[Julie Dreyfus]], [[Michael Fassbender]], [[Sylvester Groth]], [[Jacky Ido]], [[Diane Kruger]], [[Mélanie Laurent]], [[Denis Ménochet]], [[Mike Myers]], [[Brad Pitt]], [[Eli Roth]], [[Til Schweiger]], [[Rod Taylor]], [[Christoph Waltz]], and [[Martin Wuttke]]'''
+** ''[[An Education]]'' – [[Dominic Cooper]], [[Alfred Molina]], [[Carey Mulligan]], [[Rosamund Pike]], [[Peter Sarsgaard]], [[Emma Thompson]], and [[Olivia Williams]]
+** ''[[The Hurt Locker]]'' – [[Christian Camargo]], [[Brian Geraghty]], [[Evangeline Lilly]], [[Anthony Mackie]], and [[Jeremy Renner]]
+** ''[[Nine (2009 live-action film)|Nine]]'' – [[Marion Cotillard]], [[Penélope Cruz]], [[Daniel Day-Lewis]], [[Judi Dench]], [[Fergie (singer)|Fergie]], [[Kate Hudson]], [[Nicole Kidman]], and [[Sophia Loren]]
+** ''[[Precious (film)|Precious: Based on the Novel 'Push' by Sapphire]]'' – [[Mariah Carey]], [[Lenny Kravitz]], [[Mo'Nique]], [[Paula Patton]], [[Sherri Shepherd]], and [[Gabourey Sidibe]]
+|-
+! colspan="2" style="background:#FAEB86"| [[Screen Actors Guild Award for Outstanding Performance by a Stunt Ensemble in a Motion Picture|Outstanding Performance by a Stunt Ensemble in a Motion Picture]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Star Trek (2009 film)|Star Trek]]'''''
+** ''[[Public Enemies (2009 film)|Public Enemies]]''
+** ''[[Transformers: Revenge of the Fallen]]''
+|-
+|}
+
+=== Television ===
+{| class=wikitable style="width="100%"
+|-
+! style="background:#FAEB86;" width="50%"| [[Screen Actors Guild Award for Outstanding Performance by a Male Actor in a Miniseries or Television Movie|Outstanding Performance by a Male Actor in a Miniseries or Television Movie]]
+! style="background:#FAEB86;" width="50%"| [[Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Miniseries or Television Movie|Outstanding Performance by a Female Actor in a Miniseries or Television Movie]]
+|-
+| valign="top" |
+* '''[[Kevin Bacon]] – ''[[Taking Chance]]'' ([[HBO]]) as Lt. Col. [[Michael Strobl|Mike Strobl]]'''
+** [[Cuba Gooding Jr.]] – ''[[Gifted Hands: The Ben Carson Story]]'' ([[TNT (American TV network)|TNT]]) as [[Ben Carson]]
+** [[Jeremy Irons]] – ''[[Georgia O'Keeffe (2009 film)|Georgia O'Keeffe]]'' ([[Lifetime (TV network)|Lifetime]]) as [[Alfred Stieglitz]]
+** [[Kevin Kline]] – ''[[Cyrano de Bergerac (2008 film)|Great Performances: Cyrano de Bergerac]]'' ([[PBS]]) as [[Cyrano de Bergerac]]
+** [[Tom Wilkinson]] – ''A Number'' ([[HBO]]) as Salter
+| valign="top" |
+* '''[[Drew Barrymore]] – ''[[Grey Gardens (2009 film)|Grey Gardens]]'' ([[HBO]]) as "Little" [[Edith Bouvier Beale]]'''
+** [[Joan Allen]] – ''[[Georgia O'Keeffe (2009 film)|Georgia O'Keeffe]]'' ([[Lifetime (TV network)|Lifetime]]) as [[Georgia O'Keeffe]]
+** [[Ruby Dee]] – ''[[America (2009 film)|America]]'' ([[Lifetime (TV network)|Lifetime]]) as Mrs. Harper
+** [[Jessica Lange]] – ''[[Grey Gardens (2009 film)|Grey Gardens]]'' ([[HBO]]) as "Big" [[Edith Ewing Bouvier Beale|Edith Bovier Beale]]
+** [[Sigourney Weaver]] – ''[[Prayers for Bobby]]'' ([[Lifetime (TV network)|Lifetime]]) as Mary Griffith
+|-
+! style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Male Actor in a Drama Series|Outstanding Performance by a Male Actor in a Drama Series]]
+! style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Drama Series|Outstanding Performance by a Female Actor in a Drama Series]]
+|-
+| valign="top" |
+* '''[[Michael C. Hall]] – ''[[Dexter (TV series)|Dexter]]'' ([[Showtime (TV network)|Showtime]]) as [[Dexter Morgan]]'''
+** [[Simon Baker]] – ''[[The Mentalist]]'' ([[CBS]]) as [[Patrick Jane]]
+** [[Bryan Cranston]] – ''[[Breaking Bad]]'' ([[AMC (TV channel)|AMC]]) as [[Walter White (Breaking Bad)|Walter White]]
+** [[Jon Hamm]] – ''[[Mad Men]]'' ([[AMC (TV channel)|AMC]]) as [[Don Draper]]
+** [[Hugh Laurie]] – ''[[House (TV series)|House]]'' ([[Fox Broadcasting Company|Fox]]) as Dr. [[Gregory House]]
+| valign="top" |
+* '''[[Julianna Margulies]] – ''[[The Good Wife]]'' ([[CBS]]) as [[Alicia Florrick]]'''
+** [[Patricia Arquette]] – ''[[Medium (TV series)|Medium]]'' ([[CBS]]) as [[Allison DuBois]]
+** [[Glenn Close]] – ''[[Damages (TV series)|Damages]]'' ([[FX (TV channel)|FX]]) as [[Patty Hewes]]
+** [[Mariska Hargitay]] – ''[[Law & Order: Special Victims Unit]]'' ([[NBC]]) as Det. [[Olivia Benson]]
+** [[Holly Hunter]] – ''[[Saving Grace (American TV series)|Saving Grace]]'' ([[TNT (American TV network)|TNT]]) as Grace Hanadarko
+** [[Kyra Sedgwick]] – ''[[The Closer]]'' ([[TNT (American TV network)|TNT]]) as Det. [[Brenda Leigh Johnson]]
+|-
+! style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Male Actor in a Comedy Series|Outstanding Performance by a Male Actor in a Comedy Series]]
+! style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Comedy Series|Outstanding Performance by a Female Actor in a Comedy Series]]
+|-
+| valign="top" |
+* '''[[Alec Baldwin]] – ''[[30 Rock]]'' ([[NBC]]) as [[Jack Donaghy]]'''
+** [[Steve Carell]] – ''[[The Office (American TV series)|The Office]]'' ([[NBC]]) as [[Michael Scott (The Office)|Michael Scott]]
+** [[Larry David]] – ''[[Curb Your Enthusiasm]]'' ([[HBO]]) as himself
+** [[Tony Shalhoub]] – ''[[Monk (TV series)|Monk]]'' ([[USA Network]]) as [[Adrian Monk]]
+** [[Charlie Sheen]] – ''[[Two and a Half Men]]'' ([[CBS]]) as [[Charlie Harper (Two and a Half Men)|Charlie Harper]]
+| valign="top" |
+* '''[[Tina Fey]] – ''[[30 Rock]]'' ([[NBC]]) as [[Liz Lemon]]'''
+** [[Christina Applegate]] – ''[[Samantha Who?]]'' ([[American Broadcasting Company|ABC]]) as Samantha Newly
+** [[Toni Collette]] – ''[[United States of Tara]]'' ([[Showtime (TV network)|Showtime]]) as Tara Gregson
+** [[Edie Falco]] – ''[[Nurse Jackie]]'' ([[Showtime (TV network)|Showtime]]) as Jackie Peyton
+** [[Julia Louis-Dreyfus]] – ''[[The New Adventures of Old Christine]]'' ([[CBS]]) as Christine Campbell
+|-
+! colspan="2" style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by an Ensemble in a Drama Series|Outstanding Performance by an Ensemble in a Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Mad Men]]'' ([[AMC (TV channel)|AMC]])''' – [[Alexa Alemanni]], [[Bryan Batt]], [[Jared Gilmore]], [[Michael Gladis]], [[Jon Hamm]], [[Jared Harris]], [[Christina Hendricks]], [[January Jones]], [[Vincent Kartheiser]], [[Robert Morse]], [[Elisabeth Moss]], [[Kiernan Shipka]], [[John Slattery]], [[Rich Sommer]], [[Christopher Stanley]], and [[Aaron Staton]]
+** ''The Closer'' ([[TNT (American TV network)|TNT]]) – [[G. W. Bailey]], [[Michael Paul Chan]], [[Raymond Cruz]], [[Tony Denison]], [[Robert Gossett]], [[Phillip P. Keene]], [[Corey Reynolds]], [[Kyra Sedgwick]], [[J. K. Simmons]], and [[Jon Tenney]]
+** ''[[Dexter (TV series)|Dexter]]'' ([[Showtime (TV network)|Showtime]]) – [[Preston Bailey]], [[Julie Benz]], [[Jennifer Carpenter]], [[Brando Eaton]], [[Courtney Ford]], [[Michael C. Hall]], [[Desmond Harrington]], [[C. S. Lee]], [[John Lithgow]], [[Rick Peters]], [[James Remar]], [[Christina Robinson (actress)|Christina Robinson]], [[Lauren Vélez]], and [[David Zayas]]
+** ''[[The Good Wife]]'' ([[CBS]]) – [[Christine Baranski]], [[Josh Charles]], [[Matt Czuchry]], [[Julianna Margulies]], [[Archie Panjabi]], [[Graham Phillips (actor)|Graham Phillips]], and [[Makenzie Vega]]
+** ''[[True Blood]]'' ([[HBO]]) – [[Chris Bauer]], [[Mehcad Brooks]], [[Anna Camp]], [[Nelsan Ellis]], [[Michelle Forbes]], [[Mariana Klaveno]], [[Ryan Kwanten]], [[Todd Lowe]], [[Michael McMillian]], [[Stephen Moyer]], [[Anna Paquin]], [[Jim Parrack]], [[Carrie Preston]], [[William Sanderson]], [[Alexander Skarsgård]], [[Sam Trammell]], [[Rutina Wesley]], and [[Deborah Ann Woll]]
+|-
+! colspan="2" style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by an Ensemble in a Comedy Series|Outstanding Performance by an Ensemble in a Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Glee (TV series)|Glee]]'' ([[Fox Broadcasting Company|Fox]])''' – [[Dianna Agron]], [[Chris Colfer]], [[Patrick Gallagher (actor)|Patrick Gallagher]], [[Jessalyn Gilsig]], [[Jane Lynch]], [[Jayma Mays]], [[Kevin McHale (actor)|Kevin McHale]], [[Lea Michele]], [[Cory Monteith]], [[Heather Morris]], [[Matthew Morrison]], [[Amber Riley]], [[Naya Rivera]], [[Mark Salling]], [[Harry Shum Jr.]], [[Josh Sussman]], [[Dijon Talton]], [[Iqbal Theba]], and [[Jenna Ushkowitz]]
+** ''[[30 Rock]]'' ([[NBC]]) – [[Scott Adsit]], [[Alec Baldwin]], [[Katrina Bowden]], [[Kevin Brown (actor)|Kevin Brown]], [[Grizz Chapman]], [[Tina Fey]], [[Judah Friedlander]], [[Jane Krakowski]], [[John Lutz]], [[Jack McBrayer]], [[Tracy Morgan]], and [[Keith Powell]]
+** ''[[Curb Your Enthusiasm]]'' ([[HBO]]) – [[Larry David]], [[Susie Essman]], [[Jeff Garlin]], and [[Cheryl Hines]]
+** ''[[Modern Family]]'' ([[American Broadcasting Company|ABC]]) – [[Julie Bowen]], [[Ty Burrell]], [[Jesse Tyler Ferguson]], [[Nolan Gould]], [[Sarah Hyland]], [[Ed O'Neill]], [[Rico Rodriguez (actor)|Rico Rodriguez]], [[Eric Stonestreet]], [[Sofia Vergara]], and [[Ariel Winter]]
+** ''[[The Office (American TV series)|The Office]]'' ([[NBC]]) – [[Leslie David Baker]], [[Brian Baumgartner]], [[Creed Bratton]], [[Steve Carell]], [[Jenna Fischer]], [[Kate Flannery]], [[Ed Helms]], [[Mindy Kaling]], [[Ellie Kemper]], [[Angela Kinsey]], [[John Krasinski]], [[Paul Lieberstein]], [[B. J. Novak]], [[Oscar Nuñez]], [[Craig Robinson (actor)|Craig Robinson]], [[Phyllis Smith]], and [[Rainn Wilson]]
+|-
+! colspan="2" style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Stunt Ensemble in a Television Series|Outstanding Performance by a Stunt Ensemble in a Television Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[24 (TV series)|24]]'' ([[Fox Broadcasting Company|Fox]])'''
+** ''[[The Closer]]'' ([[TNT (American TV network)|TNT]])
+** ''[[Dexter (TV series)|Dexter]]'' ([[Showtime (TV network)|Showtime]])
+** ''[[Heroes (American TV series)|Heroes]]'' ([[NBC]])
+** ''[[The Unit]]'' ([[CBS]])
+|}
+
+=== Screen Actors Guild Life Achievement Award ===
+* [[Betty White]]
+
+==Multiple nominations==
+{{col-begin|width=70%}}
+{{col-1-of-2}}
+===Film===
+{| class="wikitable plainrowheaders" style="text-align: center"
+|-
+! scope="col" style="width:55px;"| Nominations
+! scope="col"| Film
+|-
+| rowspan=3| 3
+| ''[[Inglourious Basterds]]''
+|-
+| ''[[Precious (film)|Precious: Based on the Novel 'Push' by Sapphire]]''
+|-
+| ''[[Up in the Air (2009 film)|Up in the Air]]''
+|-
+| rowspan=5| 2
+| ''[[An Education]]''
+|-
+| ''[[The Hurt Locker]]''
+|-
+| ''[[Invictus (film)|Invictus]]''
+|-
+| ''[[The Last Station]]''
+|-
+| ''[[Nine (2009 live-action film)|Nine]]''
+|}
+{{col-2-of-2}}
+===Television===
+{| class="wikitable plainrowheaders" style="text-align: center"
+|-
+! scope="col" style="width:55px;"| Nominations
+! scope="col"| Program
+|-
+| rowspan=3| 3
+| ''[[30 Rock]]''
+|-
+| ''[[The Closer]]''
+|-
+| ''[[Dexter (TV series)|Dexter]]''
+|-
+| rowspan=6| 2
+| ''[[Curb Your Enthusiasm]]''
+|-
+| ''[[Georgia O'Keeffe (2009 film)|Georgia O'Keeffe]]''
+|-
+| ''[[The Good Wife]]''
+|-
+| ''[[Grey Gardens (2009 film)|Grey Gardens]]''
+|-
+| ''[[Mad Men]]''
+|-
+| ''[[The Office (American TV series)|The Office]]''
+|}
+{{col-end}}
+
+==Multiple wins==
+{{col-begin|width=70%}}
+{{col-1-of-2}}
+===Film===
+{| class="wikitable plainrowheaders" style="text-align: center"
+|-
+! scope="col" style="width:55px;"| Wins
+! scope="col"| Film
+|-
+| 2
+| ''[[Inglourious Basterds]]''
+|}
+{{col-2-of-2}}
+===Television===
+{| class="wikitable plainrowheaders" style="text-align: center"
+|-
+! scope="col" style="width:55px;"| Wins
+! scope="col"| Program
+|-
+| 2
+| ''[[30 Rock]]''
+|}
+{{col-end}}
+
+==In Memoriam==
+[[Sigourney Weaver]] introduced the "In Memoriam" segment which honored:
+
+{{div col}}
+*[[Natasha Richardson]]
+*[[Monte Hale]]
+*[[Henry Gibson]]
+*[[Betsy Blair]]
+*[[Robert Ginty]]
+*[[Ed McMahon]]
+*[[Philip Carey]]
+*[[Dom DeLuise]]
+*[[Brittany Murphy]]
+*[[Carl Ballantine]]
+*[[Ron Silver]]
+*[[Dennis Cole]]
+*[[John Quade]]
+*[[Richard Todd]]
+*[[Fred Travalena]]
+*[[Cheryl Holdridge]]
+*[[Joseph Wiseman]]
+*[[Arnold Stang]]
+*[[Gene Barry]]
+*[[Collin Wilcox (actress)|Collin Wilcox Paxton]]
+*[[Farrah Fawcett]]
+*Russ Conway
+*[[Soupy Sales]]
+*[[Gale Storm]]
+*[[Steven Gilborn]]
+*[[Lou Jacobi]]
+*[[Dick Durock]]
+*[[Michael Jackson]]
+*[[Wayne Tippit]]
+*[[Harve Presnell]]
+*[[Alaina Reed Hall]]
+*[[James Whitmore]]
+*Jim Hutchison
+*[[Karl Malden]]
+*[[Paul Burke (actor)|Paul Burke]]
+*[[Edward Woodward]]
+*[[Frank Aletter]]
+*[[Bea Arthur]]
+*[[David Carradine]]
+*[[Jennifer Jones]]
+*[[Patrick Swayze]]
+{{div col end}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+*{{official website|http://www.sagawards.org/}}
+
+{{SAG Awards Chron}}
+
+{{DEFAULTSORT:Screen Actors Guild Awards 2009}}
+[[Category:Screen Actors Guild Awards|*2009]]
+[[Category:2009 film awards]]
+[[Category:2009 television awards]]
+[[Category:2009 guild awards]]
+[[Category:2009 in American television|Screen]]
+[[Category:2009 in Los Angeles|Screen Actors Guild]]
+[[Category:2009 in American cinema|Screen]]
+[[Category:January 2010 in the United States]]

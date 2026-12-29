@@ -1,0 +1,193 @@
+{{pp-sock|small=yes}}
+{{Short description|Annual US film awards ceremony}}
+{{Use mdy dates|date=May 2026}}
+{{Infobox award
+| name             = 34th Annual Gotham Awards
+| date             = {{start date|2024|12|02}}
+| location         = Cipriani Wall Street, New York
+| country          = United States
+| presenter        = [[The Gotham Film & Media Institute]]
+| award1_type      = Best Feature
+| award1_winner    = ''[[A Different Man]]''
+| award2_type      = Best Director
+| award2_winner    = [[RaMell Ross]] – ''[[Nickel Boys]]''
+| most_wins        = ''[[Nickel Boys]]'' and ''[[Sing Sing (2023 film)|Sing Sing]]'' (2)
+| most_nominations = ''[[Anora (film)|Anora]]'' (4)
+| previous         = [[Gotham Independent Film Awards 2023|33rd]]
+| main             = [[Gotham Awards]]
+| next             = [[Gotham Independent Film Awards 2025|35th]]
+}}
+
+The '''34th Annual Gotham Awards''', presented by [[the Gotham Film & Media Institute]], were held on December 2, 2024.<ref>{{cite news |last1=Lewis |first1=Hilary |last2=Chuba |first2=Kirsten |title=2024 Gotham Awards: ''A Different Man'' Wins Best Feature as ''Nickel Boys'', ''Sing Sing'' Each Take Two |url=https://www.hollywoodreporter.com/movies/movie-news/gotham-awards-2024-winners-list-1236074890/ |access-date=December 3, 2024 |work=[[The Hollywood Reporter]] |date=December 2, 2024}}</ref><ref>{{cite news |last1=Davis |first1=Clayton |title=''A Different Man'' Takes Best Feature at Gotham Awards: Full Winners List |url=https://variety.com/2024/film/awards/gotham-awards-2024-winners-1236225524/ |access-date=December 3, 2024 |work=[[Variety (magazine)|Variety]] |date=December 2, 2024}}</ref><ref>{{cite web |last=Lewis |first=Hilary |date=June 20, 2024 |title=2024 Gotham Awards Date Revealed (Exclusive) |url=https://www.hollywoodreporter.com/movies/movie-news/gotham-awards-2024-gotham-tv-awards-2025-dates-1235928361/ |access-date=September 19, 2024 |work=[[The Hollywood Reporter]]}}</ref> The nominees were announced on October 29, 2024.<ref name="CeremonyChanges">{{cite web |date=August 13, 2024 |title=Gotham Awards Adds Best Director & Breakthrough Performer Categories |url=https://filmmakermagazine.com/126888-gotham-awards-adds-best-director-breakthrough-performer-categories/ |access-date=September 19, 2024 |work=[[Filmmaker (magazine)|Filmmaker Magazine]]}}</ref><ref>{{cite press release |date=August 13, 2024 |title=34th Annual Gotham Awards Submissions Now Open |url=https://thegotham.org/press/34th-gotham-awards-submissions-now-open/ |access-date=September 19, 2024 |publisher=[[The Gotham Film & Media Institute]]}}</ref><ref>{{cite web |last=Pond |first=Steve |date=October 29, 2024 |title=''Anora'' Leads Nominations for the 2024 Gotham Awards |url=https://www.thewrap.com/anora-babygirl-challengers-nickel-boys-gotham-awards-nominees-2024/ |access-date=October 30, 2024 |work=[[TheWrap]]}}</ref><ref>{{cite press release |date=October 29, 2024 |title=The Gothams Announce Award Nominees for 34th Edition |url=https://thegotham.org/press/the-gothams-announce-award-nominees-for-34th-edition/ |access-date=October 30, 2024 |publisher=[[The Gotham Film & Media Institute]]}}</ref>
+
+[[Angelina Jolie]], [[Denis Villeneuve]], [[Timothée Chalamet]], [[James Mangold]], [[Zendaya]], the cast of the film ''[[The Piano Lesson (2024 film)|The Piano Lesson]]'', [[Franklin Leonard]] and his company [[The Black List (survey)|The Black List]], and the cast of the film ''[[Sing Sing (2023 film)|Sing Sing]]'' received tribute awards.<ref name="PerformerTribute">{{cite web |last=Buenahora |first=Andrés |date=October 31, 2024 |title=Angelina Jolie to Receive Performer Tribute at the Gothams for ''Maria'' |url=https://variety.com/2024/film/news/angelina-jolie-performer-tribute-gothams-maria-1236195600/ |access-date=October 31, 2024 |work=[[Variety (magazine)|Variety]]}}</ref><ref name="DirectorTribute">{{cite web |last=Goldsmith |first=Jill |date=September 24, 2024 |title=Denis Villeneuve to Receive Director Tribute at Gotham Awards for ''Dune: Part Two'' |url=https://deadline.com/2024/09/denis-villeneuve-director-tribute-gotham-awards-dune-part-two-1236098149/ |access-date=September 24, 2024 |work=[[Deadline Hollywood]]}}</ref><ref name="EnsembleTribute">{{cite web |last=Feinberg |first=Scott |date=September 18, 2024 |title=Gotham Awards: ''The Piano Lesson'' Cast Set for Ensemble Tribute (Exclusive) |url=https://www.hollywoodreporter.com/movies/movie-news/the-piano-lesson-gotham-awards-ensemble-tribute-1236004939/ |access-date=September 19, 2024 |work=[[The Hollywood Reporter]]}}</ref><ref name="AnniversaryTribute">{{cite web |last=Hayes |first=Dade |date=October 24, 2024 |title=Franklin Leonard & The Black List to Receive Gotham Anniversary Tribute, Marking 20th Year |url=https://deadline.com/2024/10/franklin-leonard-the-black-list-gotham-anniversary-tribute-1236157554/ |access-date=October 30, 2024 |work=[[Deadline Hollywood]]}}</ref><ref name="SocialJusticeTribute">{{cite web |last=Grobar |first=Matt |date=October 30, 2024 |title=''Sing Sing'' Cast Set for Social Justice Tribute at 2024 Gothams |url=https://deadline.com/2024/10/sing-sing-cast-set-social-justice-tribute-gothams-1236161599/ |access-date=October 30, 2024 |work=[[Deadline Hollywood]]}}</ref>
+
+==Ceremony information==
+Compared to the previous year, this ceremony included two additional competitive categories: An award for [[Gotham Independent Film Award for Best Director|Best Director]] was given out for the first time, while the [[Gotham Independent Film Award for Breakthrough Performer|award for Breakthrough Performer]], which had already been presented between 1998 and 2022, returned. Additionally, with the creation of the separate [[Gotham TV Awards]] in 2024, the [[Gotham Awards]] exclusively include film awards; all TV award categories, which were presented at the Gotham Awards until last year's ceremony, are given out at the Gotham TV Awards going forward.<ref name="CeremonyChanges"/>
+
+==Winners and nominees==
+<!--[[File:.jpg|right|thumb|150px|[[]], Best Director winner]]
+[[File:.jpg|right|thumb|150px|[[]], Best Screenplay winner]]
+[[File:.jpg|right|thumb|150px|[[]], Outstanding Lead Performance winner]]
+[[File:.jpg|right|thumb|150px|[[]], Outstanding Supporting Performance winner]]-->
+
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Feature|Best Feature]]}}
+* '''''[[A Different Man]]'''''
+** ''[[Anora (film)|Anora]]''
+** ''[[Babygirl]]''
+** ''[[Challengers (film)|Challengers]]''
+** ''[[Nickel Boys]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Screenplay|Best Screenplay]]}}
+* '''''[[His Three Daughters]]'' – [[Azazel Jacobs]]'''
+** ''[[Between the Temples]]'' – [[C. Mason Wells]] and [[Nathan Silver]]
+** ''[[Evil Does Not Exist]]'' – [[Ryusuke Hamaguchi]]
+** ''[[Femme (film)|Femme]]'' – Sam H. Freeman and Ng Choon Ping
+** ''[[Janet Planet]]'' – [[Annie Baker]]
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Documentary|Best Documentary Feature]]}}
+* '''''[[No Other Land]]'''''
+** ''[[Dahomey (film)|Dahomey]]''
+** ''[[Intercepted (film)|Intercepted]]''
+** ''[[Soundtrack to a Coup d'Etat]]''
+** ''[[Sugarcane (film)|Sugarcane]]''
+** ''[[Union (film)|Union]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best International Feature|Best International Feature]]}}
+* '''''[[All We Imagine as Light]]'''''
+** ''[[Green Border]]''
+** ''[[Hard Truths]]''
+** ''[[Inside the Yellow Cocoon Shell]]''
+** ''[[Vermiglio (film)|Vermiglio]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Director|Best Director]]}}
+* '''[[RaMell Ross]] – ''[[Nickel Boys]]'''''
+** [[Payal Kapadia (filmmaker)|Payal Kapadia]] – ''[[All We Imagine as Light]]''
+** [[Sean Baker (filmmaker)|Sean Baker]] – ''[[Anora (film)|Anora]]''
+** [[Guan Hu]] – ''[[Black Dog (2024 film)|Black Dog]]''
+** [[Jane Schoenbrun]] – ''[[I Saw the TV Glow]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Director|Breakthrough Director]]}}
+* '''[[Vera Drew]] – ''[[The People's Joker]]'''''
+** [[Shuchi Talati]] – ''[[Girls Will Be Girls (2024 film)|Girls Will Be Girls]]''
+** [[India Donaldson]] – ''[[Good One (film)|Good One]]''
+** [[Alessandra Lacorazza Samudio|Alessandra Lacorazza]] – ''[[In the Summers]]''
+** [[Mahdi Fleifel]] – ''[[To a Land Unknown]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Outstanding Lead Performance|Outstanding Lead Performance]]}}
+* '''[[Colman Domingo]] – ''[[Sing Sing (2023 film)|Sing Sing]]'' as John "Divine G" Whitfield'''
+** [[Pamela Anderson]] – ''[[The Last Showgirl]]'' as Shelley
+** [[Adrien Brody]] – ''[[The Brutalist]]'' as László Tóth
+** [[Marianne Jean-Baptiste]] – ''[[Hard Truths]]'' as Pansy
+** [[Nicole Kidman]] – ''[[Babygirl]]'' as Romy Mathis
+** Keith Kupferer – ''[[Ghostlight (2024 film)|Ghostlight]]'' as Dan Mueller
+** [[Mikey Madison]] – ''[[Anora (film)|Anora]]'' as Anora "Ani" Mikheeva
+** [[Demi Moore]] – ''[[The Substance]]'' as Elisabeth Sparkle
+** [[Saoirse Ronan]] – ''[[The Outrun (film)|The Outrun]]'' as Rona
+** [[Justice Smith]] – ''[[I Saw the TV Glow]]'' as Owen
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Outstanding Supporting Performance|Outstanding Supporting Performance]]}}
+* '''[[Clarence Maclin]] – ''[[Sing Sing (2023 film)|Sing Sing]]'' as himself'''
+** [[Yura Borisov]] – ''[[Anora (film)|Anora]]'' as Igor
+** [[Kieran Culkin]] – ''[[A Real Pain]]'' as Benji Kaplan
+** [[Danielle Deadwyler]] – ''[[The Piano Lesson (2024 film)|The Piano Lesson]]'' as Berniece Charles
+** [[Jack Haven]] – ''[[I Saw the TV Glow]]'' as Maddy
+** [[Brian Tyree Henry]] – ''[[The Fire Inside (film)|The Fire Inside]]'' as Jason Crutchfield
+** [[Natasha Lyonne]] – ''[[His Three Daughters]]'' as Rachel Brodsky
+** [[Katy O'Brian]] – ''[[Love Lies Bleeding (2024 film)|Love Lies Bleeding]]'' as Jackie Cleaver
+** [[Guy Pearce]] – ''[[The Brutalist]]'' as Harrison Lee Van Buren
+** [[Adam Pearson (actor)|Adam Pearson]] – ''[[A Different Man]]'' as Oswald
+|-
+| colspan="2" style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Performer|Breakthrough Performer]]}}
+* '''[[Brandon Wilson (actor)|Brandon Wilson]] – ''[[Nickel Boys]]'' as Turner'''
+** Lily Collias – ''[[Good One (film)|Good One]]'' as Sam
+** [[Ryan Destiny]] – ''[[The Fire Inside (film)|The Fire Inside]]'' as [[Claressa Shields|Claressa "T-Rex" Shields]]
+** [[Maisy Stella]] – ''[[My Old Ass]]'' as Elliott
+** [[Izaac Wang]] – ''[[Dìdi]]'' as Chris Wang
+|}
+
+=== Films with multiple wins and nominations ===
+{{col-float}}
+
+{| class="wikitable" rowspan=2 border=2 style="text-align:center;"
+|+ Film that received multiple wins
+|-
+! scope="col" width="50" | Wins
+! scope="col" width="170"| Film
+|-
+| rowspan="2"| 2
+| ''[[Nickel Boys]]''
+|-
+| ''[[Sing Sing (2023 film)|Sing Sing]]''
+|}
+
+{{col-float-break}}
+
+{| class="wikitable" rowspan=2 border=2 style="text-align:center;"
+|+ Films that received multiple nominations
+|-
+! scope="col" width="50" | Nominations
+! scope="col" width="170"| Film
+|-
+| 4
+| ''[[Anora (film)|Anora]]''
+|-
+| rowspan="2"| 3
+| ''[[I Saw the TV Glow]]''
+|-
+| ''[[Nickel Boys]]''
+|-
+| rowspan="9"| 2
+| ''[[All We Imagine as Light]]''
+|-
+| ''[[Babygirl]]''
+|-
+| ''[[The Brutalist]]''
+|-
+| ''[[A Different Man]]''
+|-
+| ''[[The Fire Inside (film)|The Fire Inside]]''
+|-
+| ''[[Good One (film)|Good One]]''
+|-
+| ''[[Hard Truths]]''
+|-
+| ''[[His Three Daughters]]''
+|-
+| ''[[Sing Sing (2023 film)|Sing Sing]]''
+|}
+{{col-float-end}}
+
+==Special awards==
+
+===Director Tribute===
+* '''[[Denis Villeneuve]] – ''[[Dune: Part Two]]'''''<ref name="DirectorTribute"/>
+
+===Performer Tribute===
+* '''[[Angelina Jolie]] – ''[[Maria (2024 film)|Maria]]'''''<ref name="PerformerTribute"/>
+
+===Ensemble Tribute===
+* '''''[[The Piano Lesson (2024 film)|The Piano Lesson]]'' – [[John David Washington]], [[Samuel L. Jackson]], [[Ray Fisher (actor)|Ray Fisher]], [[Danielle Deadwyler]], [[Michael Potts (actor)|Michael Potts]], [[Corey Hawkins]], and [[Erykah Badu]]'''<ref name="EnsembleTribute"/>
+
+===Anniversary Tribute===
+* '''[[Franklin Leonard]] and [[The Black List (survey)|The Black List]]'''<ref name="AnniversaryTribute"/>
+
+===Social Justice Tribute===
+* '''''[[Sing Sing (2023 film)|Sing Sing]]'''''<ref name="SocialJusticeTribute"/>
+
+===Visionary Tribute===
+* '''[[Timothée Chalamet]] and [[James Mangold]] – ''[[A Complete Unknown]]'''''<ref>{{cite web |last=Lewis |first=Hilary |date=November 19, 2024 |title=Gotham Awards: ''Complete Unknown'' Star Timothée Chalamet and Director James Mangold Set for Visionary Tribute |url=https://www.hollywoodreporter.com/movies/movie-news/timothee-chalamet-james-mangold-gotham-awards-tribute-1236065488/ |access-date=November 19, 2024 |work=[[The Hollywood Reporter]]}}</ref>
+
+=== Spotlight Tribute ===
+
+* '''[[Zendaya]] – ''[[Challengers (film)|Challengers]]'''''<ref>{{Cite web |last=Dunn |first=Jack |date=November 20, 2024 |title=Zendaya to Receive Spotlight Tribute at 2024 Gotham Awards |url=https://variety.com/2024/film/news/zendaya-spotlight-tribute-2024-gotham-awards-1236214992/ |access-date=November 24, 2024 |website=Variety |language=en-US}}</ref>
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{Official website|url=https://awards.thegotham.org}}
+
+{{Gotham Awards}}
+
+[[Category:2024 film awards]]
+[[Category:Gotham Awards|2024]]
+[[Category:2024 in American cinema]]
+[[Category:2024 awards in the United States]]

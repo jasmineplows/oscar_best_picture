@@ -1,0 +1,67 @@
+{{Short description|87th New York Film Critics Circle Awards}}
+{{Use mdy dates|date=February 2025}}
+{{Infobox award
+| name          = 87th NYFCC Awards
+| date          = December 3, 2021
+| previous      = [[2020 New York Film Critics Circle Awards|86th]]
+| award1_type   = Best Picture
+| award1_winner = ''[[Drive My Car (film)|Drive My Car]]''
+| main          = [[New York Film Critics Circle|NYFCC]] Awards
+| next          = [[2022 New York Film Critics Circle Awards|88th]]
+}}
+
+The '''87th New York Film Critics Circle Awards''', honoring the best in film for [[2021 in film|2021]], were announced on December 3, 2021.<ref>{{cite web |url=https://www.indiewire.com/features/general/new-york-film-critics-circle-winners-2021-awards-1234683139/ |title=NYFCC Winners 2021: 'Drive My Car' Named Best Film, 'The Power of the Dog' Dominates |first=Zack |last=Sharf |work=[[IndieWire]] |date=December 3, 2021 |access-date=December 3, 2021}}</ref><ref>{{cite web |url=https://variety.com/2021/film/news/new-york-film-critics-circle-winers-full-list-2021-1235125545/ |title='Drive My Car' and Lady Gaga Among Surprise Winners at New York Film Critics Circle (Full List) |first=Clayton |last=Davis |work=[[Variety (magazine)|Variety]] |date=December 3, 2021 |access-date=December 3, 2021}}</ref><ref>{{cite web |url=https://deadline.com/2021/12/new-york-film-critics-circle-awards-winners-2021-nyfcc-1234883931/ |title='Drive My Car' Named Best Film by New York Film Critics Circle; Benedict Cumberbatch, Lady Gaga, 'West Side Story' and 'Licorice Pizza' Take Other Prizes – The Complete Winners List |first1=Patrick |last1=Hipes |first2=Greg |last2=Evans |work=[[Deadline Hollywood]] |date=December 3, 2021 |access-date=December 3, 2021}}</ref>
+
+The ceremony, which was originally scheduled to take place on January 10, 2022, was postponed due to [[COVID-19]]-related concerns involving the then-[[SARS-CoV-2 Omicron variant|Omicron variant]] widespread surge throughout the United States; it ultimately took place at [[Tao Asian Bistro|Tao Downtown]] in [[New York (state)|New York]] on March 16, 2022.<ref>{{cite web |url=https://variety.com/2021/film/news/film-news-in-brief-dec-17-2021-1235137163/ |title=NYFCC Postpones 2022 Awards Ceremony Due to COVID Concerns – Film News in Brief |first=Jennifer |last=Yuma |work=[[Variety (magazine)|Variety]] |date=December 20, 2021 |access-date=December 22, 2021}}</ref><ref>{{cite web |url=https://deadline.com/2022/01/new-york-film-critics-circle-awards-postponed-due-to-covid-19-surge-1234900264/ |title=New York Film Critics Circle Sets March Date for Previously Postponed Awards Ceremony – Update |first=Matt |last=Grobar |work=[[Deadline Hollywood]] |date=January 24, 2022 |access-date=January 25, 2022}}</ref><ref>{{cite web |url=https://www.indiewire.com/features/general/nyfcc-awards-2022-lady-gaga-martin-scorsese-1234708859/ |title=Inside the NYFCC Awards, from Lady Gaga's 13-Minute Speech to Martin Scorsese's 'The Power of the Dog' Love |first=Ryan |last=Lattanzio |work=[[IndieWire]] |date=March 17, 2022 |access-date=March 18, 2022}}</ref>
+
+==Winners==
+[[File:Jane Campion DNZM (cropped).jpg|thumb|right|150px|[[Jane Campion]], Best Director winner]]
+[[File:Benedict Cumberbatch crop.jpg|thumb|right|150px|[[Benedict Cumberbatch]], Best Actor winner]]
+[[File:Lady Gaga at Joe Biden's inauguration (cropped 3).jpg|thumb|right|150px|[[Lady Gaga]], Best Actress winner]]
+[[File:Kodi Smit-McPhee by Gage Skidmore.jpg|thumb|right|150px|[[Kodi Smit-McPhee]], Best Supporting Actor winner]]
+[[File:Kathryn Hunter (cropped).jpg|thumb|right|150px|[[Kathryn Hunter]], Best Supporting Actress winner]]
+[[File:Paul Thomas Anderson 2007 crop.jpg|thumb|right|150px|[[Paul Thomas Anderson]], Best Screenplay winner]]
+
+* '''Best Film:'''
+** ''[[Drive My Car (film)|Drive My Car]]''
+* '''Best Director:'''
+** [[Jane Campion]] – ''[[The Power of the Dog (film)|The Power of the Dog]]''
+* '''Best Actor:'''
+** [[Benedict Cumberbatch]] – ''[[The Power of the Dog (film)|The Power of the Dog]]''
+* '''Best Actress:'''
+** [[Lady Gaga]] – ''[[House of Gucci]]''
+* '''Best Supporting Actor:'''
+** [[Kodi Smit-McPhee]] – ''[[The Power of the Dog (film)|The Power of the Dog]]''
+* '''Best Supporting Actress:'''
+** [[Kathryn Hunter]] – ''[[The Tragedy of Macbeth (2021 film)|The Tragedy of Macbeth]]''
+* '''Best Screenplay:'''
+** [[Paul Thomas Anderson]] – ''[[Licorice Pizza]]''
+* '''Best Animated Film:'''
+** ''[[The Mitchells vs. the Machines]]''
+* '''Best Cinematography:'''
+** [[Janusz Kamiński]] – ''[[West Side Story (2021 film)|West Side Story]]''
+* '''Best Non-Fiction Film:'''
+** ''[[Flee (film)|Flee]]''
+* '''Best Foreign Language Film:'''
+** ''[[The Worst Person in the World]]'' • [[Norway]]
+* '''Best First Film:'''
+** ''[[The Lost Daughter (film)|The Lost Daughter]]''
+* '''Special Awards:'''
+** Maya Cade, "for the creation of the [[Black Film Archive]]".
+** [[Marshall Fine]], "for his years of service as NYFCC's General Manager and decades on the NY film scene".
+** [[Diane Weyermann]] (posthumous), "for supporting daring and impactful [[filmmaking]] at [[Sundance Institute|Sundance]] and [[Participant (company)|Participant]]".
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|https://www.nyfcc.com/awards/}}
+
+{{NYFCC Awards Chron}}
+
+[[Category:New York Film Critics Circle Awards]]
+[[Category:2021 film awards|New York]]
+[[Category:2021 awards in the United States|New]]
+[[Category:Events postponed due to the COVID-19 pandemic]]
+[[Category:2021 in New York City|Film Critics Circle Awards]]
+[[Category:2021 in American cinema|New York Film Critics Circle Awards]]

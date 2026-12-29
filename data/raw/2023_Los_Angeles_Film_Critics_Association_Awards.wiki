@@ -1,0 +1,97 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox film award
+| name          = 49th LAFCA Awards
+| date          = December 10, 2023
+| award1_type   = Best Picture
+| award1_winner = ''[[The Zone of Interest (film)|The Zone of Interest]]''
+| previous      = [[2022 Los Angeles Film Critics Association Awards|48th]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2024 Los Angeles Film Critics Association Awards|50th]]
+}}
+
+The '''49th Los Angeles Film Critics Association Awards,''' given by the [[Los Angeles Film Critics Association]] (LAFCA), honoured the best in film for [[2023 in film|2023]]. The awards were announced on December 10, 2023. ''[[The Zone of Interest (film)|The Zone of Interest]]'' received the most awards with four wins, including [[Los Angeles Film Critics Association Award for Best Film|Best Film]], [[Los Angeles Film Critics Association Award for Best Director|Best Director]] and [[Los Angeles Film Critics Association Award for Best Lead Performance|Best Lead Performance]].<ref>{{cite web |url=https://deadline.com/2023/12/los-angeles-film-critics-association-awards-2023-winners-1235660801/ |title='The Zone of Interest' is Best Picture at Los Angeles Film Critics Association Awards – Complete Winners List |last1=Pedersen |first1=Erik |last2=Haring |first2=Bruce |work=[[Deadline Hollywood]] |date=December 10, 2023 |access-date=December 11, 2023}}</ref><ref>{{cite web |url=https://variety.com/2023/film/awards/los-angeles-film-critics-lafca-2023-winners-1235832312/ |title='The Zone of Interest' Wins Best Picture at Los Angeles Film Critics Awards, Four Women Take Acting Prizes (Full Winners List) |last=Davis |first=Clayton |work=[[Variety (magazine)|Variety]] |date=December 10, 2023 |access-date=December 11, 2023}}</ref><ref>{{cite web |url=https://www.hollywoodreporter.com/movies/movie-news/2023-la-film-critics-award-winners-1235732168/ |title='The Zone of Interest' Named Best Picture of 2023 by L.A. Film Critics Association |last=Piña |first=Christy |work=[[The Hollywood Reporter]] |date=December 10, 2023 |access-date=December 11, 2023}}</ref> The winners were honored at the association's annual banquet, which was dedicated to "beloved friends of film Bérénice Reynaud and Doug Jones", in the [[Millennium Biltmore Hotel|Los Angeles Millennium Hotels & Resorts]] on January 13, 2024.<ref>{{cite tweet |number=1746350386406211757 |title=Preparing to toast the movies and performances of the year at the @LAFilmCritics Awards Banquet. #LAFCA |user=JustinCChang |author-link=Justin Chang |date=January 13, 2024 |access-date=January 15, 2024}}</ref><ref>{{cite web |url=https://www.awardsdaily.com/2023/10/24/lafca-selects-agnieszka-holland-for-career-achievement-award/ |title=LAFCA Selects Agnieszka Holland for Career Achievement Award |last=Moye |first=Clarence |publisher=[[Awards Daily]] |date=October 23, 2023 |access-date=January 15, 2024}}</ref><ref>{{cite tweet |number=1746379098270879951 |title=Tonight's @LAFilmCritics Awards, dedicated to the memories of Bérénice Reynaud and Doug Jones ❤️ #LAFCA |user=jenyamato |date=January 13, 2024 |access-date=January 15, 2024}}</ref>
+
+==Winners==
+[[File:ZoneIntrestBFILFF121023 (7 of 31) (53255110321) (cropped) 2.jpg|thumb|right|150px|[[Jonathan Glazer]], Best Director winner]]
+{{multiple image
+<!-- Essential parameters -->
+| align     = right
+| direction = vertical
+| footer    = [[Sandra Hüller]] and [[Emma Stone]], Best Lead Performance winners
+<!-- Image 1 -->
+| image1    = Sandra Hüller 2023 (cropped).jpg
+| width1    = 150
+<!-- Image 2 -->
+| image2    = Emma Stone at the 39th Mill Valley Film Festival (cropped).jpg
+| width2    = 150
+}}
+{{multiple image
+<!-- Essential parameters -->| align             = right
+| direction         = vertical
+| footer            = [[Rachel McAdams]] and [[Da'Vine Joy Randolph]], Best Supporting Performance winners
+<!-- Image 1 -->| image1            = Rachel McAdams - Walk of Fame.jpg
+| width1            = 150
+<!-- Image 2 -->| image2            = Da'Vine Joy Randolph The Holdovers Q&A BFI Southbank, January 2024.jpg
+| width2            = 150
+}}
+
+* '''Best Film:'''
+** '''''[[The Zone of Interest (film)|The Zone of Interest]]'''''
+*** Runner-up: ''[[Oppenheimer (film)|Oppenheimer]]''
+* '''Best Director:'''
+** '''[[Jonathan Glazer]]''' – '''''[[The Zone of Interest (film)|The Zone of Interest]]'''''
+*** Runner-up: [[Yorgos Lanthimos]] – ''[[Poor Things (film)|Poor Things]]''
+* '''Best Lead Performance:'''
+** '''[[Sandra Hüller]]''' – '''''[[Anatomy of a Fall]]'' and ''[[The Zone of Interest (film)|The Zone of Interest]]'''''
+** '''[[Emma Stone]]''' – '''''[[Poor Things (film)|Poor Things]]'''''
+*** Runner-up: [[Andrew Scott (actor)|Andrew Scott]] – ''[[All of Us Strangers]]''
+*** Runner-up: [[Jeffrey Wright]] – ''[[American Fiction (film)|American Fiction]]''
+* '''Best Supporting Performance:'''
+** '''[[Rachel McAdams]]''' – '''''[[Are You There God? It's Me, Margaret. (film)|Are You There God? It's Me, Margaret.]]'''''
+** '''[[Da'Vine Joy Randolph]]''' – '''''[[The Holdovers]]'''''
+*** Runner-up: [[Lily Gladstone]] – ''[[Killers of the Flower Moon]]''
+*** Runner-up: [[Ryan Gosling]] – ''[[Barbie (film)|Barbie]]''
+* '''Best Screenplay:'''
+** '''[[Andrew Haigh]]''' – '''''[[All of Us Strangers]]'''''
+*** Runner-up: [[Samy Burch]] – ''[[May December]]''
+* '''Best Cinematography:'''
+** '''[[Robbie Ryan (cinematographer)|Robbie Ryan]]''' – '''''[[Poor Things (film)|Poor Things]]'''''
+*** Runner-up: [[Rodrigo Prieto]] – ''[[Barbie (film)|Barbie]]'' and ''[[Killers of the Flower Moon]]''
+* '''Best Editing:'''
+** '''[[Laurent Sénéchal]]''' – '''''[[Anatomy of a Fall]]'''''
+*** Runner-up: [[Jonathan Alberts]] – ''[[All of Us Strangers]]''
+* '''Best Music Score:'''
+** '''[[Mica Levi]]''' – '''''[[The Zone of Interest (film)|The Zone of Interest]]''''' <small>(with special recognition of the contribution of sound designer [[Johnnie Burn]])</small>
+*** Runner-up: [[Mark Ronson]] and [[Andrew Wyatt]] – ''[[Barbie (film)|Barbie]]''
+* '''Best Production Design:'''
+** '''[[Sarah Greenwood]]''' – '''''[[Barbie (film)|Barbie]]'''''
+*** Runner-up: [[Shona Heath]] and [[James Price (art director)|James Price]] – ''[[Poor Things (film)|Poor Things]]''
+* '''Best Foreign Language Film:'''
+** '''''[[Anatomy of a Fall]]'''''
+*** Runner-up: ''[[Tótem (film)|Tótem]]''
+* '''Best Documentary/Non-Fiction Film:'''
+** '''''[[Menus-Plaisirs – Les Troisgros]]'''''
+*** Runner-up: ''[[The Eternal Memory]]''
+* '''Best Animation:'''
+** '''''[[The Boy and the Heron]]'''''
+*** Runner-up: ''[[Robot Dreams (film)|Robot Dreams]]''
+* '''New Generation Award:'''
+** [[Celine Song]] – ''[[Past Lives (film)|Past Lives]]''
+* '''Career Achievement Award:'''
+** [[Agnieszka Holland]]
+* '''The Douglas Edwards Experimental/Independent Film/Video Award:'''
+** [[Wang Bing (director)|Wang Bing]]'s ''[[Youth (Spring)]]''
+
+==References==
+{{reflist|2}}
+
+==External links==
+* [http://www.lafca.net/Years/2023.php 49th Annual Los Angeles Film Critics Association Awards]
+
+{{LAFCA Awards Chron}}
+
+[[Category:Los Angeles Film Critics Association Awards|2023]]
+[[Category:2023 film awards|Los Angeles Film Critics Association Awards]]
+[[Category:2023 in Los Angeles|Los Angeles Film Critics Association Awards]]
+[[Category:2023 in American cinema|Los Angeles Film Critics Association Awards]]
+[[Category:December 2023 in the United States|Los Angeles Film Critics Association Awards]]

@@ -1,0 +1,146 @@
+{{Short description|Awards ceremony}}
+{{Infobox award
+|name= 30th Annual Gotham Independent Film Awards
+|date= {{start date|2021|01|11}}
+|location=
+|country= United States
+|presenter= [[Independent Filmmaker Project]]
+|host=
+|award1_type=Best Feature
+|award1_winner=''Nomadland''
+|award2_type=Breakthrough Director 
+|award2_winner=[[Andrew Patterson (film director)|Andrew Patterson]] – ''[[The Vast of Night]]''
+|most_wins=''[[Nomadland (film)|Nomadland]]'' (2)
+|most_nominations=''[[First Cow]]'' (5)
+|previous= [[Gotham Independent Film Awards 2019|29th]]
+|main= [[Gotham Awards]]
+|next= [[Gotham Independent Film Awards 2021|31st]]
+}}
+
+The '''30th Annual Gotham Independent Film Awards''', presented by the [[Independent Filmmaker Project]], were held on January 11, 2021.<ref>{{cite web |last1=Sharf |first1=Zach |title=Gotham Award Winners: ''Nomadland'' Wins Best Feature, Riz Ahmed Takes Best Actor |url=https://www.indiewire.com/2021/01/gotham-awards-2020-winners-list-1234608345/ |website=IndieWire |access-date=January 11, 2021 |date=January 11, 2021 |archive-date=January 14, 2021 |archive-url=https://web.archive.org/web/20210114003625/https://www.indiewire.com/2021/01/gotham-awards-2020-winners-list-1234608345/ |url-status=live }}</ref><ref>{{cite news |last1=Lewis |first1=Hilary |title=Gotham Awards: ''Nomadland'' Wins Best Feature, Audience Award |url=https://www.hollywoodreporter.com/news/gotham-awards-2021-winners-list-full |access-date=January 11, 2021 |work=The Hollywood Reporter |date=January 11, 2021 |archive-date=January 12, 2021 |archive-url=https://web.archive.org/web/20210112061601/https://www.hollywoodreporter.com/news/gotham-awards-2021-winners-list-full |url-status=live }}</ref> The nominations were announced on November 12, 2020.<ref>{{cite web |title=Nominations Announced for 30th IFP Gotham Awards |url=https://www.ifp.org/press/nominations-announced-for-30th-ifp-gotham-awards/ |publisher=Independent Filmmaker Project |accessdate=November 16, 2020 |date=November 12, 2020 |archive-date=December 8, 2020 |archive-url=https://web.archive.org/web/20201208153602/https://www.ifp.org/press/nominations-announced-for-30th-ifp-gotham-awards/ |url-status=dead }}</ref><ref>{{cite web |last1=Sharf |first1=Zach |title=Gotham Award Nominations 2020: ''First Cow'', ''Nomadland'', and all Best Picture Noms by Women |url=https://www.indiewire.com/2020/11/gotham-award-nominations-2020-1234598012/ |website=IndieWire |accessdate=November 13, 2020 |date=November 12, 2020 |archive-date=November 14, 2020 |archive-url=https://web.archive.org/web/20201114183535/https://www.indiewire.com/2020/11/gotham-award-nominations-2020-1234598012/ |url-status=live }}</ref><ref>{{cite web |last1=Hayes |first1=Dade |title=''First Cow'' Leads Field in Gotham Awards Nominations |url=https://deadline.com/2020/11/first-cow-leads-field-gotham-awards-nominations-1234613454/ |website=Deadline |accessdate=November 13, 2020 |date=November 12, 2020 |archive-date=November 12, 2020 |archive-url=https://web.archive.org/web/20201112234731/https://deadline.com/2020/11/first-cow-leads-field-gotham-awards-nominations-1234613454/ |url-status=live }}</ref> Actors [[Chadwick Boseman]] and [[Viola Davis]], director [[Steve McQueen (director)|Steve McQueen]], writer [[Ryan Murphy (producer)|Ryan Murphy]], and the cast of ''[[The Trial of the Chicago 7]]'' received tribute awards.<ref>{{cite news |last1=Lewis |first1=Hilary |title=Ryan Murphy, Steve McQueen Set to Receive Gotham Awards Tributes |url=https://www.hollywoodreporter.com/news/steve-mcqueen-ryan-murphy-set-to-receive-gotham-awards-tributes |access-date=December 9, 2020 |work=The Hollywood Reporter |date=December 9, 2020 |archive-date=December 9, 2020 |archive-url=https://web.archive.org/web/20201209174735/https://www.hollywoodreporter.com/news/steve-mcqueen-ryan-murphy-set-to-receive-gotham-awards-tributes |url-status=live }}</ref>
+
+The awards honored the best independent filmmaking released between January 2020 and February 2021. Originally scheduled to take place on November 20, 2020, the ceremony was pushed back by two months due to the [[COVID-19 pandemic|coronavirus pandemic]].<ref name="GothamCriteria">{{cite web|url=https://gotham.ifp.org/criteria/|title=Award Criteria|website=Gotham Awards|publisher=[[Independent Filmmaker Project]]|accessdate=October 7, 2020|archive-date=December 2, 2020|archive-url=https://web.archive.org/web/20201202140659/https://gotham.ifp.org/criteria/|url-status=dead}}</ref>
+
+==Ceremony information==
+Originally scheduled to take place in November 2020, the ceremony was pushed back due to the [[COVID-19 pandemic|coronavirus pandemic]]. The eligibility period for releases was extended to include films released between January 1 and February 28, 2021. Films that were scheduled to release theatrically, but had to be released via [[Video on demand|VOD]], are also eligible for the awards. The submission deadline for films was on October 1, 2020.<ref name="GothamCriteria" /> To be eligible for the film awards, the films must be over 70 minutes, have a budget of under $35 million and must have been written, directed, and produced by a United States citizen (except for films qualifying for the Best International Feature category).
+
+==Winners and nominees==
+===Film===
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Feature|Best Feature]]}}
+* '''''[[Nomadland (film)|Nomadland]]'''''
+** ''[[The Assistant (2019 film)|The Assistant]]''
+** ''[[First Cow]]''
+** ''[[Never Rarely Sometimes Always]]''
+** ''[[Relic (2020 film)|Relic]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Screenplay|Best Screenplay]]}}
+* '''[[Radha Blank]] – ''[[The Forty-Year-Old Version]]'' (TIE)'''
+* '''[[Dan Sallitt]] – ''[[Fourteen (film)|Fourteen]]'' (TIE)'''
+** [[Mike Makowsky]] – ''[[Bad Education (2019 film)|Bad Education]]''
+** [[Jon Raymond]] and [[Kelly Reichardt]] – ''First Cow''
+** [[Andrew Patterson (film director)|James Montague]] and Craig W. Sander – ''[[The Vast of Night]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Documentary|Best Documentary Feature]]}}
+* '''''[[A Thousand Cuts (2020 film)|A Thousand Cuts]]'' (TIE)'''
+* '''''[[Time (2020 film)|Time]]'' (TIE)'''
+** ''[[76 Days]]''
+** ''[[City Hall (2020 film)|City Hall]]''
+** ''Our Time Machine''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best International Feature|Best International Feature]]}}
+* '''''[[Identifying Features]]'''''
+** ''[[Bacurau]]''
+** ''[[Beanpole (film)|Beanpole]]''
+** ''[[Cuties]]''
+** ''[[Martin Eden (2019 film)|Martin Eden]]''
+** ''[[Wolfwalkers]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Director|Breakthrough Director]]}}
+* '''[[Andrew Patterson (film director)|Andrew Patterson]] – ''The Vast of Night'''''
+** Radha Blank – ''The Forty-Year-Old Version''
+** [[Channing Godfrey Peoples]] – ''Miss Juneteenth''
+** Carlo Mirabella-Davis – ''[[Swallow (2019 film)|Swallow]]''
+** Alex Thompson – ''Saint Frances''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Performer|Breakthrough Actor]]}}
+* '''[[Kingsley Ben-Adir]] – ''[[One Night in Miami...]]'' as [[Malcolm X]]'''
+** Jasmine Batchelor – ''[[The Surrogate (2020 film)|The Surrogate]]'' as Jess Harris
+** [[Sidney Flanigan]] – ''Never Rarely Sometimes Always'' as Autumn Callahan
+** [[Orion Lee]] – ''First Cow'' as King-Lu
+** [[Kelly O'Sullivan]] – ''[[Saint Frances (film)|Saint Frances]]'' as Bridget
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actor|Best Actor]]}}
+* '''[[Riz Ahmed]] – ''[[Sound of Metal]]'' as Ruben Stone'''
+** [[Chadwick Boseman]] (posthumously) – ''[[Ma Rainey's Black Bottom (film)|Ma Rainey's Black Bottom]]'' as Levee
+** [[Jude Law]] – ''[[The Nest (2020 film)|The Nest]]'' as Rory O'Hara
+** [[John Magaro]] – ''First Cow'' as Otis "Cookie" Figowitz
+** [[Jesse Plemons]] – ''[[I'm Thinking of Ending Things (film)|I'm Thinking of Ending Things]]'' as Jake
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actress|Best Actress]]}}
+* '''[[Nicole Beharie]] – ''[[Miss Juneteenth]]'' as Turquoise Jones'''
+** [[Jessie Buckley]] – ''I'm Thinking of Ending Things'' as Young Woman
+** [[Carrie Coon]] – ''The Nest'' as Allison O'Hara
+** [[Frances McDormand]] – ''Nomadland'' as Fern
+** [[Youn Yuh-jung|Yuh-jung Youn]] – ''[[Minari (film)|Minari]]'' as Soon-ja
+|-
+| colspan="2" style="vertical-align:top;"| {{Award category|#ccccff|[[Gotham Independent Film Audience Award|Audience Award]]}}
+* '''''[[Nomadland (film)|Nomadland]]'''''
+** ''[[76 Days]]''
+** ''[[The Assistant (2019 film)|The Assistant]]''
+** ''[[Bacurau]]''
+** ''[[Beanpole (film)|Beanpole]]''
+** ''[[City Hall (2020 film)|City Hall]]''
+** ''[[Cuties]]''
+** ''[[First Cow]]''
+** ''[[The Forty-Year-Old Version]]''
+** ''[[Identifying Features]]''
+** ''[[Martin Eden (2019 film)|Martin Eden]]''
+** ''[[Miss Juneteenth]]''
+** ''[[Never Rarely Sometimes Always]]''
+** ''Our Time Machine''
+** ''[[Relic (2020 film)|Relic]]''
+** ''[[Saint Frances (film)|Saint Frances]]''
+** ''[[Swallow (2019 film)|Swallow]]''
+** ''[[A Thousand Cuts (2020 film)|A Thousand Cuts]]''
+** ''[[Time (2020 film)|Time]]''
+** ''[[The Vast of Night]]''
+** ''[[Wolfwalkers]]''
+|}
+
+===Television===
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Series – Long Form|Breakthrough Series – Long Form]]}}
+* '''''[[Watchmen (TV series)|Watchmen]]'''''
+** ''[[The Great (2020 TV series)|The Great]]''
+** ''[[Immigration Nation]]''
+** ''[[P-Valley]]''
+** ''[[Unorthodox (miniseries)|Unorthodox]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Series – Short Form|Breakthrough Series – Short Form]]}}
+* '''''[[I May Destroy You]]'''''
+** ''[[Betty (TV series)|Betty]]''
+** ''[[Dave (TV series)|Dave]]''
+** ''[[Taste the Nation with Padma Lakshmi]]''
+** ''[[Work in Progress (TV series)|Work in Progress]]''
+|-
+|}
+
+==Special awards==
+===Ensemble Tribute===
+* '''''[[The Trial of the Chicago 7]]'' – [[Yahya Abdul-Mateen II]], [[Sacha Baron Cohen]], [[Caitlin FitzGerald]], [[Joseph Gordon-Levitt]], [[Kelvin Harrison Jr.]], [[Michael Keaton]], [[Alice Kremelberg]], [[Frank Langella]], [[Eddie Redmayne]], [[Mark Rylance]], [[Ben Shenkman]] and [[Jeremy Strong (actor)|Jeremy Strong]]'''<ref>{{cite news |last1=Lewis |first1=Hilary |title=''Trial of the Chicago 7'' Cast to Receive Gotham Awards' First Ensemble Tribute |url=https://www.hollywoodreporter.com/news/trial-of-the-chicago-7-cast-to-receive-gotham-awards-first-ensemble-tribute |access-date=December 17, 2020 |work=The Hollywood Reporter |date=December 17, 2020 |archive-date=December 17, 2020 |archive-url=https://web.archive.org/web/20201217200716/https://www.hollywoodreporter.com/news/trial-of-the-chicago-7-cast-to-receive-gotham-awards-first-ensemble-tribute |url-status=live }}</ref>
+
+===Made in NY Award===
+* '''[[Jeffrey Wright]]'''
+
+===Gotham Tributes===
+* [[Chadwick Boseman]] (posthumously)
+* [[Viola Davis]]
+* [[Steve McQueen (director)|Steve McQueen]]
+* [[Ryan Murphy (producer)|Ryan Murphy]]
+
+==References==
+{{Reflist|1}}
+
+==External links==
+* {{Official website|url=https://awards.thegotham.org/}}
+
+{{Gotham Awards}}
+
+[[Category:2020 film awards]]
+[[Category:Gotham Awards|2020]]

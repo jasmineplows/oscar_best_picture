@@ -1,0 +1,789 @@
+{{Short description|2025 US film and television awards}}
+{{Use American English|date=February 2024}}
+{{Use mdy dates|date=May 2026}}
+{{pp-sock|small=yes}}
+{{Infobox award
+| name             = 30th Critics' Choice Awards
+| image            = 30th Critics' Choice Awards.jpg
+| image_size       = 252px
+| caption          = Official poster
+| date             = {{Start date|2025|02|07}}
+| site             = [[Santa Monica Airport#Barker Hangar|Barker Hangar]], [[Santa Monica, California]], United States
+| host             = [[Chelsea Handler]]
+| most_wins        = Film:<br/>''[[Emilia Pérez]]'' / ''[[The Substance]]'' / ''[[Wicked (2024 film)|Wicked]]'' (3)<br/>Television:<br/>''[[Shōgun (2024 TV series)|Shōgun]]'' (4)
+| most_nominations = Film:<br/>''[[Conclave (film)|Conclave]]'' / ''[[Wicked (2024 film)|Wicked]]'' (11)<br/>Television:<br/>''[[Shōgun (2024 TV series)|Shōgun]]'' (6)
+| award1_type      = [[Critics' Choice Movie Award for Best Picture|Best Picture]]
+| award1_winner    = ''[[Anora]]''
+| award2_type      = [[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+| award2_winner    = ''[[Hacks (TV series)|Hacks]]''
+| award3_type      = [[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+| award3_winner    = ''[[Shōgun (2024 TV series)|Shōgun]]''
+| award4_type      = [[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]
+| award4_winner    = ''[[Baby Reindeer]]''
+| award5_type      = [[Critics' Choice Television Award for Best Movie/Miniseries|Best Movie Made for Television]]
+| award5_winner    = ''[[Rebel Ridge]]''
+| website          = {{URL|https://www.criticschoice.com}}
+| network          = [[E!]] / [[Peacock (streaming service)|Peacock]] (streaming)
+| previous         = [[29th Critics' Choice Awards|29th]]
+| next             = [[31st Critics' Choice Awards|31st]]
+}}
+
+The '''30th Critics' Choice Awards''' were presented on February 7, 2025, at the [[Santa Monica Airport#Barker Hangar|Barker Hangar]] at the [[Santa Monica Airport]] in [[Santa Monica, California]], honoring the finest achievements of filmmaking and television programming in 2024.<ref name="Critics">{{cite press release |url=https://www.criticschoice.com/2024/10/10/critics-choice-association-partners-with-e-for-30th-annual-critics-choice-awards-taking-place-on-sunday-january-12-2025/ |title=Critics Choice Association Partners with E! for 30th Annual Critics Choice Awards Taking Place on Sunday, January 12, 2025 |publisher=[[Critics Choice Association]] |date=October 10, 2024 |access-date=December 5, 2024 |archive-url=https://web.archive.org/web/20241214004614/https://www.criticschoice.com/2024/10/10/critics-choice-association-partners-with-e-for-30th-annual-critics-choice-awards-taking-place-on-sunday-january-12-2025/ |archive-date=December 14, 2024 |url-status=dead}}</ref><ref>{{cite web |url=https://variety.com/2024/awards/news/critics-choice-awards-2025-voters-guide-late-tv-releases-1236207057/ |title=Critics Choice Awards 2025 Voters' Guide: November and December TV Releases Could Shake Up the Race |last=Longeretta |first=Emily |work=[[Variety (magazine)|Variety]] |date=November 13, 2024 |access-date=December 5, 2024}}</ref><ref name="E!">{{cite web |url=https://www.eonline.com/news/1408485/the-2025-critics-choice-awards-is-coming-to-e-all-the-details |title=The 2025 Critics Choice Awards is Coming to E!: All the Details |last=Lee |first=Tionah |publisher=[[E!]] |date=October 10, 2024 |access-date=December 5, 2024}}</ref><ref>{{cite web |url=https://deadline.com/2025/02/critics-choice-awards-winners-2025-1236281548/ |title=Critics Choice Awards: 'Anora' Takes Best Picture; 'Shōgun', 'Hacks', 'Baby Reindeer' Lead TV – Full Winners List |last=Hipes |first=Patrick |work=[[Deadline Hollywood]] |date=February 7, 2025 |access-date=February 8, 2025}}</ref><ref name="Anora">{{cite web |url=https://people.com/anora-critics-choice-awards-2025-best-picture-winner-8770128 |title='Anora' Surprises as Best Picture Winner at 2025 Critics Choice Awards: 'So Unexpected' |last1=McArdle |first1=Tommy |last2=Brunner |first2=Raven |work=[[People (magazine)|People]] |date=February 7, 2025 |access-date=February 8, 2025}}</ref> The ceremony was originally scheduled to be held on January 12, but was postponed twice due to the [[January 2025 Southern California wildfires|series of wildfires in Southern California]].<ref>{{cite web |url=https://variety.com/2025/awards/news/critics-choice-awards-canceled-fire-1236269968/ |title=Critics Choice Awards Postponed to January 26 Due to Southern California Fires |last=Stephan |first=Katcy |work=[[Variety (magazine)|Variety]] |date=January 8, 2025 |access-date=January 8, 2025}}</ref><ref>{{cite web |url=https://deadline.com/2025/01/critics-choice-awards-postponed-la-fires-1236257169/ |title=Critics Choice Awards Sets New February Date After Being Postponed Due to L.A. Wildfires |last=Andreeva |first=Nellie |work=[[Deadline Hollywood]] |date=January 14, 2025 |access-date=January 15, 2025}}</ref><ref>{{cite press release |url=https://www.criticschoice.com/2025/01/17/30th-annual-critics-choice-awards-moves-to-friday-february-7th/ |title=30th Annual Critics Choice Awards Moves to Friday, February 7th |publisher=[[Critics Choice Association]] |date=February 17, 2025 |access-date=February 18, 2025 |archive-url=https://web.archive.org/web/20250215094102/https://www.criticschoice.com/2025/01/17/30th-annual-critics-choice-awards-moves-to-friday-february-7th/ |archive-date=February 15, 2025 |url-status=dead}}</ref> It was broadcast on [[E!]] and was made available to stream the next day on [[Peacock (streaming service)|Peacock]].<ref name="Critics"/><ref name="E!"/><ref>{{cite web |url=https://deadline.com/2025/02/critics-choice-awards-2025-livestream-how-to-watch-1236281470/ |title=How to Watch Tonight's Critics Choice Awards Online & On TV |last=Hipes |first=Patrick |work=[[Deadline Hollywood]] |date=February 7, 2025 |access-date=February 8, 2025}}</ref> [[Chelsea Handler]] returned as host for the third consecutive year.<ref>{{cite web |url=https://deadline.com/2024/10/critics-choice-awards-e-peacock-broadcast-partners-chelsea-handler-host-1236112434/ |title=Critics Choice Awards Lands E! and Peacock as New Broadcast Partners; Chelsea Handler to Return as Host for Third Year |last=Hammond |first=Pete |work=[[Deadline Hollywood]] |date=October 10, 2024 |access-date=December 5, 2024}}</ref><ref>{{cite web |url=https://www.hollywoodreporter.com/tv/tv-features/chelsea-handler-interview-critics-choice-awards-1236104433/ |title=Chelsea Handler is Back with Her 'Ex Lover', Cable TV |last=O'Connell |first=Mikey |work=[[The Hollywood Reporter]] |date=February 7, 2025 |access-date=February 8, 2025}}</ref><ref>{{cite web |url=https://deadline.com/2025/02/critics-choice-awards-chelsea-handler-opening-monologue-2025-blake-lively-justin-baldoni-1236281704/ |title=Critics Choice Awards Host Chelsea Handler Roasts Blake Lively, Justin Baldoni, Ralph Fiennes & Colin Farrell in Opening Monologue |last=D'Alessandro |first=Anthony |work=[[Deadline Hollywood]] |date=February 7, 2025 |access-date=February 8, 2025}}</ref>
+
+Like in the previous four years, film and television nominations were announced separately. The television nominations were announced on December 5, 2024.<ref name="TV Nominations">{{cite web |url=https://deadline.com/2024/12/critics-choice-awards-2024-tv-nominations-shogun-1236195173/ |title='Shōgun' Leads with Six Critics Choice Awards TV Nominations – Full List |last=Pedersen |first=Erik |work=[[Deadline Hollywood]] |date=December 5, 2024 |access-date=December 6, 2024}}</ref> The film nominations were announced on December 12, 2024.<ref name="Film Nominations">{{cite web |url=https://deadline.com/2024/12/critics-choice-awards-2024-film-nominations-1236201448/ |title='Conclave' and 'Wicked' Lead Critics Choice Awards Film Nominations – Full List |last=Evans |first=Greg |work=[[Deadline Hollywood]] |date=December 12, 2024 |access-date=December 12, 2024}}</ref>
+
+''[[Conclave (film)|Conclave]]'' and ''[[Wicked (2024 film)|Wicked]]'' led the film nominations with eleven each, followed by ''[[Dune: Part Two]]'' and ''[[Emilia Pérez]]'' with ten apiece.<ref name="Film Nominations"/> ''[[Shōgun (2024 TV series)|Shōgun]]'' led the television nominations with six, followed by ''[[Abbott Elementary]]'', ''[[The Diplomat (American TV series)|The Diplomat]]'', ''[[Disclaimer (TV series)|Disclaimer]]'', ''[[Hacks (TV series)|Hacks]]'', ''[[The Penguin (TV series)|The Penguin]]'' and ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]'' with four each.<ref name="TV Nominations"/>
+
+With its win, ''[[Anora]]'' became the first ever film in CCA history to win [[Critics' Choice Movie Award for Best Picture|Best Picture]] as its only award.<ref name="Anora"/>
+
+==Winners and nominees==
+[[File:Jon Chu - Wicked.jpg|right|thumb|150px|[[Jon M. Chu]], Best Director winner]]
+[[File:Adrien Brody-61584.jpg|right|thumb|150px|[[Adrien Brody]], Best Actor winner]]
+[[File:Demi Moore at the 2024 Toronto International Film Festival 3 (cropped) (cropped).jpg|right|thumb|150px|[[Demi Moore]], Best Actress winner]]
+[[File:Kieran Culkin at the 2024 New York Film Festival 2 (cropped II).jpg|right|thumb|150px|[[Kieran Culkin]], Best Supporting Actor winner]]
+[[File:Zoe Saldaña at the 2024 Toronto International Film Festival (cropped).jpg|right|thumb|150px|[[Zoe Saldaña]], Best Supporting Actress winner]]
+[[File:Coralie Fargeat-2207.jpg|right|thumb|150px|[[Coralie Fargeat]], Best Original Screenplay winner]]
+[[File:PaulTazewell-byPhilipRomano.jpg|right|thumb|150px|[[Paul Tazewell]], Best Costume Design winner]]
+[[File:Reznor Ross G5 setup cropped tight.jpg|right|thumb|150px|[[Trent Reznor]] and [[Atticus Ross]], Best Score winners]]
+[[File:Jacques Audiard Cannes 2017.jpg|right|thumb|150px|[[Jacques Audiard]], Best Song co-winner]]
+
+===Film===
+{| class="wikitable"
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Picture|Best Picture]]}}
+* '''''[[Anora]]'''''
+** ''[[The Brutalist]]''
+** ''[[A Complete Unknown]]''
+** ''[[Conclave (film)|Conclave]]''
+** ''[[Dune: Part Two]]''{{efn|Won [[Critics' Choice Super Award for Best Science Fiction/Fantasy Movie|Best Science Fiction/Fantasy Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Winners">{{cite press release |url=https://www.criticschoice.com/2025/08/07/winners-announced-for-the-critics-choice-associations-5th-annual-critics-choice-super-awards-honoring-superhero-science-fiction-fantasy-horror-and-action-movies-and-series/ |title=Winners Announced for the Critics Choice Association's 5th Annual Critics Choice Super Awards Honoring Superhero, Science Fiction/Fantasy, Horror, and Action Movies and Series |publisher=[[Critics Choice Association]] |date=August 8, 2025 |access-date=August 8, 2025}}</ref>}}
+** ''[[Emilia Pérez]]''
+** ''[[Nickel Boys]]''
+** ''[[Sing Sing (2023 film)|Sing Sing]]''
+** ''[[The Substance]]''{{efn|Nominated for [[Critics' Choice Super Award for Best Horror Movie|Best Horror Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations">{{cite press release |url=https://www.criticschoice.com/2025/06/11/nominations-announced-for-the-critics-choice-associations-5th-annual-critics-choice-super-awards/ |title=Nominations Announced for the Critics Choice Association's 5th Annual Critics Choice Super Awards |publisher=[[Critics Choice Association]] |date=June 11, 2025 |access-date=June 11, 2025}}</ref>}}
+** ''[[Wicked (2024 film)|Wicked]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Director|Best Director]]}}
+* '''[[Jon M. Chu]] – ''[[Wicked (2024 film)|Wicked]]'''''
+** [[Jacques Audiard]] – ''[[Emilia Pérez]]''
+** [[Sean Baker]] – ''[[Anora]]''
+** [[Edward Berger]] – ''[[Conclave (film)|Conclave]]''
+** [[Brady Corbet]] – ''[[The Brutalist]]''
+** [[Coralie Fargeat]] – ''[[The Substance]]''
+** [[RaMell Ross]] – ''[[Nickel Boys]]''
+** [[Denis Villeneuve]] – ''[[Dune: Part Two]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Actor|Best Actor]]}}
+* '''[[Adrien Brody]] – ''[[The Brutalist]]'' as László Tóth'''
+** [[Timothée Chalamet]] – ''[[A Complete Unknown]]'' as [[Bob Dylan]]
+** [[Daniel Craig]] – ''[[Queer (film)|Queer]]'' as [[William S. Burroughs|William Lee]]
+** [[Colman Domingo]] – ''[[Sing Sing (2023 film)|Sing Sing]]'' as John "Divine G" Whitfield
+** [[Ralph Fiennes]] – ''[[Conclave (film)|Conclave]]'' as Cardinal Thomas Lawrence
+** [[Hugh Grant]] – ''[[Heretic (film)|Heretic]]'' as Mr. Reed{{efn|Nominated for [[Critics' Choice Super Award for Best Actor in a Horror Movie|Best Actor in a Horror Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations"/>}}{{efn|Won [[Critics' Choice Super Award for Best Villain in a Movie|Best Villain in a Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Actress|Best Actress]]}}
+* '''[[Demi Moore]] – ''[[The Substance]]'' as Elisabeth Sparkle'''{{efn|Won [[Critics' Choice Super Award for Best Actress in a Horror Movie|Best Actress in a Horror Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+** [[Cynthia Erivo]] – ''[[Wicked (2024 film)|Wicked]]'' as [[Elphaba|Elphaba Thropp]]
+** [[Karla Sofía Gascón]] – ''[[Emilia Pérez]]'' as Emilia Pérez / Juan "Manitas" Del Monte
+** [[Marianne Jean-Baptiste]] – ''[[Hard Truths]]'' as Pansy Deacon
+** [[Angelina Jolie]] – ''[[Maria (2024 film)|Maria]]'' as [[Maria Callas]]
+** [[Mikey Madison]] – ''[[Anora]]'' as Anora "Ani" Mikheeva
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Supporting Actor|Best Supporting Actor]]}}
+* '''[[Kieran Culkin]] – ''[[A Real Pain]]'' as Benji Kaplan'''
+** [[Yura Borisov]] – ''[[Anora]]'' as Igor
+** [[Clarence Maclin]] – ''[[Sing Sing (2023 film)|Sing Sing]]'' as Clarence "Divine Eye" Maclin
+** [[Edward Norton]] – ''[[A Complete Unknown]]'' as [[Pete Seeger]]
+** [[Guy Pearce]] – ''[[The Brutalist]]'' as Harrison Lee Van Buren Sr.
+** [[Denzel Washington]] – ''[[Gladiator II]]'' as [[Macrinus#In popular culture|Macrinus]]{{efn|Nominated for [[Critics' Choice Super Award for Best Villain in a Movie|Best Villain in a Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Supporting Actress|Best Supporting Actress]]}}
+* '''[[Zoe Saldaña]] – ''[[Emilia Pérez]]'' as Rita Mora Castro'''
+** [[Danielle Deadwyler]] – ''[[The Piano Lesson (2024 film)|The Piano Lesson]]'' as Berniece Charles
+** [[Aunjanue Ellis-Taylor]] – ''[[Nickel Boys]]'' as Hattie Curtis
+** [[Ariana Grande]] – ''[[Wicked (2024 film)|Wicked]]'' as [[Glinda|Galinda "Glinda" Upland]]
+** [[Margaret Qualley]] – ''[[The Substance]]'' as Sue
+** [[Isabella Rossellini]] – ''[[Conclave (film)|Conclave]]'' as Sister Agnes
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Young Performer|Best Young Actor/Actress]]}}
+* '''[[Maisy Stella]] – ''[[My Old Ass]]'' as Elliott LaBrant'''
+** [[Alyla Browne]] – ''[[Furiosa: A Mad Max Saga]]'' as Young [[Imperator Furiosa|Furiosa]]
+** [[Elliott Heffernan]] – ''[[Blitz (2024 film)|Blitz]]'' as George
+** [[Izaac Wang]] – ''[[Dìdi]]'' as Chris Wang
+** [[Alisha Weir]] – ''[[Abigail (2024 film)|Abigail]]'' as Abigail Lazaar
+** Zoe Ziegler – ''[[Janet Planet]]'' as Lacy
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Acting Ensemble|Best Acting Ensemble]]}}
+* '''''[[Conclave (film)|Conclave]]'''''
+** ''[[Anora]]''
+** ''[[Emilia Pérez]]''
+** ''[[Saturday Night (2024 film)|Saturday Night]]''
+** ''[[Sing Sing (2023 film)|Sing Sing]]''
+** ''[[Wicked (2024 film)|Wicked]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Original Screenplay|Best Original Screenplay]]}}
+* '''[[Coralie Fargeat]] – ''[[The Substance]]'''''
+** [[Sean Baker]] – ''[[Anora]]''
+** [[Moritz Binder]], [[Tim Fehlbaum]], and Alex David – ''[[September 5 (film)|September 5]]''
+** [[Brady Corbet]] and [[Mona Fastvold]] – ''[[The Brutalist]]''
+** [[Jesse Eisenberg]] – ''[[A Real Pain]]''
+** [[Justin Kuritzkes]] – ''[[Challengers (film)|Challengers]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Adapted Screenplay|Best Adapted Screenplay]]}}
+* '''[[Peter Straughan]] – ''[[Conclave (film)|Conclave]]'''''
+** [[Jacques Audiard]] – ''[[Emilia Pérez]]''
+** [[Winnie Holzman]] and [[Dana Fox]] – ''[[Wicked (2024 film)|Wicked]]''
+** [[Greg Kwedar]] and [[Clint Bentley]] – ''[[Sing Sing (2023 film)|Sing Sing]]''
+** [[RaMell Ross]] and [[Joslyn Barnes]] – ''[[Nickel Boys]]''
+** [[Denis Villeneuve]] and [[Jon Spaihts]] – ''[[Dune: Part Two]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Cinematography|Best Cinematography]]}}
+* '''[[Jarin Blaschke]] – ''[[Nosferatu (2024 film)|Nosferatu]]'''''
+** [[Alice Brooks]] – ''[[Wicked (2024 film)|Wicked]]''
+** [[Lol Crawley]] – ''[[The Brutalist]]''
+** [[Stéphane Fontaine]] – ''[[Conclave (film)|Conclave]]''
+** [[Greig Fraser]] – ''[[Dune: Part Two]]''
+** [[Jomo Fray]] – ''[[Nickel Boys]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Editing|Best Editing]]}}
+* '''Marco Costa – ''[[Challengers (film)|Challengers]]'''''
+** [[Sean Baker]] – ''[[Anora]]''
+** [[Nick Emerson]] – ''[[Conclave (film)|Conclave]]''
+** [[Dávid Jancsó]] – ''[[The Brutalist]]''
+** [[Joe Walker (film editor)|Joe Walker]] – ''[[Dune: Part Two]]''
+** [[Hansjörg Weißbrich]] – ''[[September 5 (film)|September 5]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Costume Design|Best Costume Design]]}}
+* '''[[Paul Tazewell]] – ''[[Wicked (2024 film)|Wicked]]'''''
+** [[Lisy Christl]] – ''[[Conclave (film)|Conclave]]''
+** [[Linda Muir ]] – ''[[Nosferatu (2024 film)|Nosferatu]]''
+** [[Massimo Cantini Parrini]] – ''[[Maria (2024 film)|Maria]]''
+** [[Jacqueline West]] – ''[[Dune: Part Two]]''
+** [[Janty Yates]] and [[David Crossman (costume designer)|Dave Crossman]] – ''[[Gladiator II]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Production Design|Best Production Design]]}}
+* '''[[Nathan Crowley]] and [[Lee Sandales]] – ''[[Wicked (2024 film)|Wicked]]'''''
+** [[Judy Becker]] and [[Patricia Cuccia]] – ''[[The Brutalist]]''
+** [[Suzie Davies]] and [[Cynthia Sleiter]] – ''[[Conclave (film)|Conclave]]''
+** [[Craig Lathrop]] and [[Beatrice Brentnerová]] – ''[[Nosferatu (2024 film)|Nosferatu]]''
+** [[Arthur Max]], Jille Azis, and [[Elli Griff]] – ''[[Gladiator II]]''
+** [[Patrice Vermette]] and [[Shane Vieau]] – ''[[Dune: Part Two]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Score|Best Score]]}}
+* '''[[Trent Reznor]] and [[Atticus Ross]] – ''[[Challengers (film)|Challengers]]'''''
+** [[Volker Bertelmann]] – ''[[Conclave (film)|Conclave]]''
+** [[Daniel Blumberg]] – ''[[The Brutalist]]''
+** [[Kris Bowers]] – ''[[The Wild Robot]]''
+** [[Clément Ducol]] and [[Camille (French singer)|Camille]] – ''[[Emilia Pérez]]''
+** [[Hans Zimmer]] – ''[[Dune: Part Two]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Song|Best Song]]}}
+* '''"[[El Mal (song)|El Mal]]" (Written by [[Clément Ducol]], [[Camille (French singer)|Camille]], and [[Jacques Audiard]]; performed by [[Zoe Saldaña]], [[Karla Sofía Gascón]], and Camille) – ''[[Emilia Pérez]]'''''
+** "Beautiful That Way" (Written by [[Andrew Wyatt]], [[Miley Cyrus]], and [[Lykke Li]]; performed by Cyrus) – ''[[The Last Showgirl]]''
+** "Compress / Repress" (Written by [[Trent Reznor]], [[Atticus Ross]], and [[Luca Guadagnino]]; performed by Reznor and Ross) – ''[[Challengers (film)|Challengers]]''
+** "Harper and Will Go West" (Written by [[Sean Douglas (songwriter)|Sean Douglas]], [[Josh Greenbaum]], and [[Kristen Wiig]]; performed by Wiig) – ''[[Will & Harper]]''
+** "[[Kiss the Sky (Maren Morris song)|Kiss the Sky]]" (Written by [[Delacey]], [[The Monsters & Strangerz|Jordan K. Johnson, Stefan Johnson]], [[Maren Morris]], [[Michael Pollack (songwriter)|Michael Pollack]], and [[Ali Tamposi]]; performed by Morris) – ''[[The Wild Robot]]''
+** "[[Mi camino]]" (Written by Clément Ducol and Camille; performed by [[Selena Gomez]]) – ''Emilia Pérez''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Makeup|Best Hair and Makeup]]}}
+* '''[[Stéphanie Guillon]], [[Frédérique Arguello]], and [[Pierre-Olivier Persin]] – ''[[The Substance]]'''''
+** [[Christine Blundell]], Lesa Warrener, and [[Neal Scanlan]] – ''[[Beetlejuice Beetlejuice]]''
+** Hair and Makeup Team – ''[[Dune: Part Two]]''
+** [[Frances Hannon]], [[Sarah Nuth]], and [[Laura Blount]] – ''[[Wicked (2024 film)|Wicked]]''
+** [[Traci Loader]], [[Suzanne Stokes-Munton]], and [[David White (make-up artist)|David White]] – ''[[Nosferatu (2024 film)|Nosferatu]]''
+** [[Mike Marino (make-up artist)|Mike Marino]], Sarah Graalman, and Aaron Saucier – ''[[A Different Man]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Visual Effects|Best Visual Effects]]}}
+* '''[[Paul Lambert (special effects artist)|Paul Lambert]], [[Stephen James (visual effects artist)|Stephen James]], [[Rhys Salcombe]], and [[Gerd Nefzer]] – ''[[Dune: Part Two]]'''''
+** Mark Bakowski, Pietro Ponti, Nikki Penny, and [[Neil Corbould]] – ''[[Gladiator II]]''
+** [[Pablo Helman]], [[Jonathan Fawkner]], [[Paul Corbould]], and [[Dave Shirk|David Shirk]] – ''[[Wicked (2024 film)|Wicked]]''
+** [[Luke Millar]], [[David Clayton (visual effects)|David Clayton]], [[Keith Herft]], and Peter Stubbs – ''[[Better Man (film)|Better Man]]''
+** Bryan Jones, Chervin Shafaghi, [[Pierre-Olivier Persin]], and Jean Miel – ''[[The Substance]]''
+** [[Erik Winquist]], [[Stephen Unterfranz]], [[Paul Story]], and [[Rodney Burke]] – ''[[Kingdom of the Planet of the Apes]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Comedy|Best Comedy]]}}
+* '''''[[Deadpool & Wolverine]]'' (TIE)'''{{efn|Won [[Critics' Choice Super Award for Best Superhero Movie|Best Superhero Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+* '''''[[A Real Pain]]'' (TIE)'''
+** ''[[Hit Man (2023 film)|Hit Man]]''
+** ''[[My Old Ass]]''
+** ''[[Saturday Night (2024 film)|Saturday Night]]''
+** ''[[Thelma (2024 film)|Thelma]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Animated Feature|Best Animated Feature]]}}
+* '''''[[The Wild Robot]]'''''{{efn|Nominated for [[Critics' Choice Super Award for Best Science Fiction/Fantasy Movie|Best Science Fiction/Fantasy Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** ''[[Flow (2024 film)|Flow]]''
+** ''[[Inside Out 2]]''
+** ''[[Memoir of a Snail]]''
+** ''[[Wallace & Gromit: Vengeance Most Fowl]]''
+|-
+| colspan="2" valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Foreign Language Film|Best Foreign Language Film]]}}
+* '''''[[Emilia Pérez]]'' • France'''
+** ''[[All We Imagine as Light]]'' • India
+** ''[[Flow (2024 film)|Flow]]'' • Latvia
+** ''[[I'm Still Here (2024 film)|I'm Still Here]]'' • Brazil
+** ''[[Kneecap (film)|Kneecap]]'' • Ireland
+** ''[[The Seed of the Sacred Fig]]'' • Germany
+|}
+
+===Television===
+[[File:Hiroyuki Sanada 20240220.jpg|right|thumb|150px|[[Hiroyuki Sanada]], Best Actor in a Drama Series winner]]
+[[File:Kathy Bates by Gage Skidmore.jpg|right|thumb|150px|[[Kathy Bates]], Best Actress in a Drama Series winner]]
+[[File:Asano Tadanobu from "Ravens" at Red Carpet of the Tokyo International Film Festival 2024 (54577962659).jpg|right|thumb|150px|[[Tadanobu Asano]], Best Supporting Actor in a Drama Series winner]]
+[[File:Adam Brody - Everyone Is Lying to You for Money.jpg|right|thumb|150px|[[Adam Brody]], Best Actor in a Comedy Series winner]]
+[[File:Jean Smart by Gage Skidmore.jpg|right|thumb|150px|[[Jean Smart]], Best Actress in a Comedy Series winner]]
+[[File:MichaelUrie-byPhilipRomano2.jpg|right|thumb|150px|[[Michael Urie]], Best Supporting Actor in a Comedy Series winner]]
+[[File:Hannah Einbinder at the 2026 Cannes Film Festival-64547 (cropped).jpg|right|thumb|150px|[[Hannah Einbinder]], Best Supporting Actress in a Comedy Series winner]]
+[[File:BansheesBFI131022 (21 of 22) (52447275762) (cropped).jpg|right|thumb|150px|[[Colin Farrell]], Best Actor in a Limited Series or Movie Made for Television winner]]
+[[File:Cristin Milioti at Vulture Festival 2024.jpg|right|thumb|150px|[[Cristin Milioti]], Best Actress in a Limited Series or Movie Made for Television winner]]
+[[File:MJK 08465 Liev Schreiber (Berlinale 2018).jpg|right|thumb|150px|[[Liev Schreiber]], Best Supporting Actor in a Limited Series or Movie Made for Television winner]]
+[[File:Jessica Gunning at the 2025 Toronto International Film Festival (cropped).jpg|right|thumb|150px|[[Jessica Gunning]], Best Supporting Actress in a Limited Series or Movie Made for Television winner]]
+
+{| class="wikitable"
+|-
+| colspan="2" valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]}}
+* '''''[[Shōgun (2024 TV series)|Shōgun]]'' ([[FX (TV channel)|FX]] / [[Hulu]])'''{{efn|Won [[Critics' Choice Super Award for Best Action Series|Best Action Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+** ''[[Interview with the Vampire (TV series)|Anne Rice's Interview with the Vampire]]'' ([[AMC (TV channel)|AMC]]){{efn|name="Best Horror Series"|Nominated for [[Critics' Choice Super Award for Best Horror Series|Best Horror Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** ''[[The Day of the Jackal (TV series)|The Day of the Jackal]]'' ([[Peacock (streaming service)|Peacock]]){{efn|Nominated for [[Critics' Choice Super Award for Best Action Series|Best Action Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** ''[[The Diplomat (American TV series)|The Diplomat]]'' ([[Netflix]])
+** ''[[Evil (American TV series)|Evil]]'' ([[Paramount+]]){{efn|name="Best Horror Series"}}
+** ''[[Industry (TV series)|Industry]]'' ([[HBO]] / [[HBO Max|Max]])
+** ''[[The Old Man (TV series)|The Old Man]]'' (FX)
+** ''[[Slow Horses]]'' ([[Apple TV (streaming service)|Apple TV+]])
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Drama Series|Best Actor in a Drama Series]]}}
+* '''[[Hiroyuki Sanada]] – ''[[Shōgun (2024 TV series)|Shōgun]]'' as Lord Yoshii Toranaga (FX / Hulu)'''{{efn|Won [[Critics' Choice Super Award for Best Actor in an Action Series|Best Actor in an Action Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+** [[Jeff Bridges]] – ''[[The Old Man (TV series)|The Old Man]]'' as Dan Chase (FX)
+** [[Ncuti Gatwa]] – ''[[Doctor Who]]'' as The [[Fifteenth Doctor]] ([[Disney+]]){{efn|Nominated for [[Critics' Choice Super Award for Best Actor in a Science Fiction/Fantasy Series|Best Actor in a Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** [[Eddie Redmayne]] – ''[[The Day of the Jackal (TV series)|The Day of the Jackal]]'' as [[Jackal (The Day of the Jackal)|The Jackal]] (Peacock){{efn|Nominated for [[Critics' Choice Super Award for Best Actor in an Action Series|Best Actor in an Action Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** [[Rufus Sewell]] – ''[[The Diplomat (American TV series)|The Diplomat]]'' as Hal Wyler (Netflix)
+** [[Antony Starr]] – ''[[The Boys (TV series)|The Boys]]'' as [[Homelander]] ([[Amazon Prime Video|Prime Video]]){{efn|Nominated for [[Critics' Choice Super Award for Best Actor in a Superhero Series|Best Actor in a Superhero Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Drama Series|Best Actress in a Drama Series]]}}
+* '''[[Kathy Bates]] – ''[[Matlock (2024 TV series)|Matlock]]'' as Madeline "Matty" Matlock ([[CBS]])'''
+** [[Caitríona Balfe]] – ''[[Outlander (TV series)|Outlander]]'' as [[Claire Fraser (character)|Claire Fraser]] ([[Starz]]){{efn|Nominated for [[Critics' Choice Super Award for Best Actress in a Science Fiction/Fantasy Series|Best Actress in a Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** [[Shanola Hampton]] – ''[[Found (TV series)|Found]]'' as Gabrielle "Gabi" Mosely ([[NBC]])
+** [[Keira Knightley]] – ''[[Black Doves]]'' as Helen Webb (Netflix){{efn|Nominated for [[Critics' Choice Super Award for Best Actress in an Action Series|Best Actress in an Action Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** [[Keri Russell]] – ''[[The Diplomat (American TV series)|The Diplomat]]'' as Katherine "Kate" Wyler (Netflix)
+** [[Anna Sawai]] – ''[[Shōgun (2024 TV series)|Shōgun]]'' as Toda Mariko (FX / Hulu){{efn|Won [[Critics' Choice Super Award for Best Actress in an Action Series|Best Actress in an Action Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Drama Series|Best Supporting Actor in a Drama Series]]}}
+* '''[[Tadanobu Asano]] – ''[[Shōgun (2024 TV series)|Shōgun]]'' as Kashigi Yabushige (FX / Hulu)'''
+** [[Michael Emerson]] – ''[[Evil (American TV series)|Evil]]'' as Leland Townsend (Paramount+){{efn|Nominated for [[Critics' Choice Super Award for Best Actor in a Horror Series|Best Actor in a Horror Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations"/>}}{{efn|name="Best Villain in a Series"|Nominated for [[Critics' Choice Super Award for Best Villain in a Series|Best Villain in a Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** [[Mark-Paul Gosselaar]] – ''[[Found (TV series)|Found]]'' as Hugh "Sir" Evans (NBC)
+** [[Takehiro Hira]] – ''Shōgun'' as Ishido Kazunari (FX / Hulu){{efn|name="Best Villain in a Series"}}
+** [[John Lithgow]] – ''[[The Old Man (TV series)|The Old Man]]'' as Harold Harper (FX)
+** [[Sam Reid (actor)|Sam Reid]] – ''[[Interview with the Vampire (TV series)|Anne Rice's Interview with the Vampire]]'' as [[Lestat de Lioncourt]] (AMC)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Drama Series|Best Supporting Actress in a Drama Series]]}}
+* '''Moeka Hoshi – ''[[Shōgun (2024 TV series)|Shōgun]]'' as Usami Fuji (FX / Hulu)'''
+** [[Allison Janney]] – ''[[The Diplomat (American TV series)|The Diplomat]]'' as Vice President Grace Penn (Netflix)
+** [[Nicole Kidman]] – ''[[Lioness (American TV series)|Lioness]]'' as Kaitlyn Meade (Paramount+)
+** [[Skye P. Marshall]] – ''[[Matlock (2024 TV series)|Matlock]]'' as Olympia Lawrence (CBS)
+** [[Anna Sawai]] – ''[[Pachinko (TV series)|Pachinko]]'' as Naomi Ichizaki (Apple TV+)
+** [[Fiona Shaw]] – ''[[Bad Sisters]]'' as Angelica Muldoon (Apple TV+)
+|-
+| colspan="2" valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]}}
+* '''''[[Hacks (TV series)|Hacks]]'' (HBO / Max)'''
+** ''[[Abbott Elementary]]'' ([[American Broadcasting Company|ABC]])
+** ''[[English Teacher (TV series)|English Teacher]]'' (FX)
+** ''[[Nobody Wants This]]'' (Netflix)
+** ''[[Only Murders in the Building]]'' (Hulu)
+** ''[[Somebody Somewhere (TV series)|Somebody Somewhere]]'' (HBO / Max)
+** ''[[St. Denis Medical]]'' (NBC)
+** ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]'' (FX){{efn|name="Best Horror Series"}}
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Comedy Series|Best Actor in a Comedy Series]]}}
+* '''[[Adam Brody]] – ''[[Nobody Wants This]]'' as Noah Roklov (Netflix)'''
+** [[Brian Jordan Alvarez]] – ''[[English Teacher (TV series)|English Teacher]]'' as Evan Marquez (FX)
+** [[David Alan Grier]] – ''[[St. Denis Medical]]'' as Ron (NBC)
+** [[Steve Martin]] – ''[[Only Murders in the Building]]'' as Charles-Haden Savage (Hulu)
+** [[Kayvan Novak]] – ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]'' as Nandor the Relentless (FX)
+** [[Martin Short]] – ''Only Murders in the Building'' as Oliver Putnam (Hulu)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Comedy Series|Best Actress in a Comedy Series]]}}
+* '''[[Jean Smart]] – ''[[Hacks (TV series)|Hacks]]'' as Deborah Vance (HBO / Max)'''
+** [[Kristen Bell]] – ''[[Nobody Wants This]]'' as Joanne Williams (Netflix)
+** [[Quinta Brunson]] – ''[[Abbott Elementary]]'' as Janine Teagues (ABC)
+** [[Natasia Demetriou]] – ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]'' as Nadja (FX){{efn|Nominated for [[Critics' Choice Super Award for Best Actress in a Horror Series|Best Actress in a Horror Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** [[Bridget Everett]] – ''[[Somebody Somewhere (TV series)|Somebody Somewhere]]'' as Sam (HBO / Max)
+** [[Kristen Wiig]] – ''[[Palm Royale]]'' as Maxine Dellacorte-Simmons (Apple TV+)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Comedy Series|Best Supporting Actor in a Comedy Series]]}}
+* '''[[Michael Urie]] – ''[[Shrinking (TV series)|Shrinking]]'' as Brian Lorenzo (Apple TV+)'''
+** [[Paul W. Downs]] – ''[[Hacks (TV series)|Hacks]]'' as Jimmy LuSaque Jr. (HBO / Max)
+** [[Asher Grodman]] – ''[[Ghosts (American TV series)|Ghosts]]'' as Trevor Lefkowitz (CBS)
+** [[Harvey Guillén]] – ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]'' as Guillermo de la Cruz (FX)
+** [[Brandon Scott Jones]] – ''Ghosts'' as Captain Isaac Higgintoot (CBS)
+** [[Tyler James Williams]] – ''[[Abbott Elementary]]'' as Gregory Eddie (ABC)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Comedy Series|Best Supporting Actress in a Comedy Series]]}}
+* '''[[Hannah Einbinder]] – ''[[Hacks (TV series)|Hacks]]'' as Ava Daniels (HBO / Max)'''
+** [[Liza Colón-Zayas]] – ''[[The Bear (TV series)|The Bear]]'' as [[Tina Marrero]] (FX / Hulu)
+** [[Janelle James]] – ''[[Abbott Elementary]]'' as Ava Coleman (ABC)
+** [[Stephanie Koenig]] – ''[[English Teacher (TV series)|English Teacher]]'' as Gwen Sanders (FX)
+** [[Patti LuPone]] – ''[[Agatha All Along]]'' as [[Lilia Calderu (Marvel Cinematic Universe)|Lilia Calderu]] (Disney+)
+** [[Annie Potts]] – ''[[Young Sheldon]]'' as Constance "Connie" Tucker (CBS)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]}}
+* '''''[[Baby Reindeer]]'' (Netflix)'''
+** ''[[Disclaimer (TV series)|Disclaimer]]'' (Apple TV+)
+** ''[[Masters of the Air]]'' (Apple TV+)
+** ''[[Mr Bates vs The Post Office]]'' ([[PBS]])
+** ''[[The Penguin (TV series)|The Penguin]]'' (HBO / Max){{efn|Won [[Critics' Choice Super Award for Best Superhero Series|Best Superhero Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+** ''[[Ripley (TV series)|Ripley]]'' (Netflix)
+** ''[[True Detective season 4|True Detective: Night Country]]'' (HBO / Max){{efn|name="Best Horror Series"}}
+** ''[[We Were the Lucky Ones]]'' (Hulu)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Movie/Miniseries|Best Movie Made for Television]]}}
+* '''''[[Rebel Ridge]]'' (Netflix)'''{{efn|Nominated for [[Critics' Choice Super Award for Best Action Movie|Best Action Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Nominations"/>}}
+** ''[[The Great Lillian Hall]]'' (HBO / Max)
+** ''[[It's What's Inside]]'' (Netflix)
+** ''[[Música (2024 film)|Música]]'' (Prime Video)
+** ''[[Out of My Mind (film)|Out of My Mind]]'' (Disney+)
+** ''[[V/H/S/Beyond]]'' ([[Shudder (streaming service)|Shudder]])
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Movie/Miniseries|Best Actor in a Limited Series or Movie Made for Television]]}}
+* '''[[Colin Farrell]] – ''[[The Penguin (TV series)|The Penguin]]'' as [[Penguin in other media#Live-action 2|Oswald "Oz" Cobb / The Penguin]] (HBO / Max)'''{{efn|Won [[Critics' Choice Super Award for Best Actor in a Superhero Series|Best Actor in a Superhero Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Winners"/>}}{{efn|Won [[Critics' Choice Super Award for Best Villain in a Series|Best Villain in a Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+** [[Richard Gadd]] – ''[[Baby Reindeer]]'' as Donny Dunn (Netflix)
+** [[Tom Hollander]] – ''[[Feud: Capote vs. The Swans]]'' as [[Truman Capote]] (FX)
+** [[Kevin Kline]] – ''[[Disclaimer (TV series)|Disclaimer]]'' as Stephen Brigstocke (Apple TV+)
+** [[Ewan McGregor]] – ''[[A Gentleman in Moscow (TV series)|A Gentleman in Moscow]]'' as Count Alexander Ilyich Rostov (Paramount+)
+** [[Andrew Scott (actor)|Andrew Scott]] – ''[[Ripley (TV series)|Ripley]]'' as [[Tom Ripley]] (Netflix)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Movie/Miniseries|Best Actress in a Limited Series or Movie Made for Television]]}}
+* '''[[Cristin Milioti]] – ''[[The Penguin (TV series)|The Penguin]]'' as [[Sofia Falcone]] (HBO / Max)'''{{efn|Won [[Critics' Choice Super Award for Best Actress in a Superhero Series|Best Actress in a Superhero Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+** [[Cate Blanchett]] – ''[[Disclaimer (TV series)|Disclaimer]]'' as Catherine Ravenscroft (Apple TV+)
+** [[Jodie Foster]] – ''[[True Detective season 4|True Detective: Night Country]]'' as Chief Liz Danvers (HBO / Max){{efn|Won [[Critics' Choice Super Award for Best Actress in a Horror Series|Best Actress in a Horror Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="Super Winners"/>}}
+** [[Jessica Lange]] – ''[[The Great Lillian Hall]]'' as Lillian Hall (HBO / Max)
+** Phoebe-Rae Taylor – ''[[Out of My Mind (film)|Out of My Mind]]'' as Melody Brooks (Disney+)
+** [[Naomi Watts]] – ''[[Feud: Capote vs. The Swans]]'' as [[Babe Paley]] (FX)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Movie/Miniseries|Best Supporting Actor in a Limited Series or Movie Made for Television]]}}
+* '''[[Liev Schreiber]] – ''[[The Perfect Couple (TV series)|The Perfect Couple]]'' as Tag Winbury (Netflix)'''
+** [[Robert Downey Jr.]] – ''[[The Sympathizer (miniseries)|The Sympathizer]]'' as Claude / Robert Hammer / Ned Godwin / Niko Damianos / The Priest (HBO / Max)
+** [[Hugh Grant]] – ''[[The Regime (miniseries)|The Regime]]'' as Edward Keplinger (HBO / Max)
+** [[Ron Cephas Jones]] – ''[[Genius (American TV series)|Genius: MLK/X]]'' as [[Elijah Muhammad]] ([[National Geographic (American TV channel)|National Geographic]]) {{small|(posthumous)}}
+** [[Logan Lerman]] – ''[[We Were the Lucky Ones]]'' as Addy Kurc (Hulu)
+** [[Treat Williams]] – ''[[Feud: Capote vs. The Swans]]'' as [[William S. Paley|William "Bill" Paley]] (FX) {{small|(posthumous)}}
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Movie/Miniseries|Best Supporting Actress in a Limited Series or Movie Made for Television]]}}
+* '''[[Jessica Gunning]] – ''[[Baby Reindeer]]'' as Martha Scott (Netflix)'''
+** [[Dakota Fanning]] – ''[[Ripley (TV series)|Ripley]]'' as Marjorie "Marge" Sherwood (Netflix)
+** [[Leila George]] – ''[[Disclaimer (TV series)|Disclaimer]]'' as Young Catherine (Apple TV+)
+** [[Betty Gilpin]] – ''[[Three Women (TV series)|Three Women]]'' as Lina Parish (Starz)
+** [[Deirdre O'Connell (actress)|Deirdre O'Connell]] – ''[[The Penguin (TV series)|The Penguin]]'' as Francis Cobb (HBO / Max)
+** [[Kali Reis]] – ''[[True Detective season 4|True Detective: Night Country]]'' as Detective Evangeline Navarro (HBO / Max)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Animated Series|Best Animated Series]]}}
+* '''''[[X-Men '97]]'' (Disney+)'''
+** ''[[Batman: Caped Crusader]]'' (Prime Video)
+** ''[[Bluey (TV series)|Bluey]]'' (Disney+)
+** ''[[Bob's Burgers]]'' ([[Fox Broadcasting Company|Fox]])
+** ''[[Invincible (TV series)|Invincible]]'' (Prime Video)
+** ''[[The Simpsons]]'' (Fox)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Foreign Language Series|Best Foreign Language Series]]}}
+* '''''[[Squid Game]]'' (Netflix) • South Korea'''
+** ''[[Acapulco (2021 TV series)|Acapulco]]'' (Apple TV+) • United States
+** ''[[Citadel: Honey Bunny]]'' (Prime Video) • India
+** ''La Máquina'' (Hulu) • Mexico / United States
+** ''[[The Law According to Lidia Poët]]'' (Netflix) • Italy
+** ''[[My Brilliant Friend (TV series)|My Brilliant Friend]]'' (HBO / Max) • Italy / United States
+** ''[[Pachinko (TV series)|Pachinko]]'' (Apple TV+) • United States
+** ''[[Senna (miniseries)|Senna]]'' (Netflix) • Brazil
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Talk Show|Best Talk Show]]}}
+* '''''[[John Mulaney Presents: Everybody's in LA]]'' (Netflix)'''
+** ''[[The Daily Show]]'' ([[Comedy Central]])
+** ''[[The Graham Norton Show]]'' ([[BBC America]])
+** ''[[Hot Ones]]'' ([[YouTube]])
+** ''[[The Kelly Clarkson Show]]'' (NBC / [[Broadcast syndication|Syndicated]])
+** ''[[The Late Show with Stephen Colbert]]'' (CBS)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Comedy Special}}
+* '''''[[Ali Wong]]: Single Lady'' (Netflix)'''
+** ''[[Jim Gaffigan]]: The Skinny'' (Hulu)
+** ''[[Kevin James]]: Irregardless'' (Prime Video)
+** ''[[Nikki Glaser]]: Someday You'll Die'' (HBO / Max)
+** ''[[Rachel Bloom]]: Death, Let Me Do My Special'' (Netflix)
+** ''[[Ramy Youssef]]: More Feelings'' (HBO / Max)
+|}
+
+==Multiple nominations==
+
+===Films===
+The following twenty films received multiple nominations:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Film
+! scope="col" style="text-align:center;"| Distributor
+! scope="col" style="width:55px"| Nominations
+|-
+| ''[[Conclave (film)|Conclave]]''
+| [[Focus Features]]
+| rowspan="2"| 11
+|-
+| ''[[Wicked (2024 film)|Wicked]]''
+| [[Universal Pictures]]
+|-
+| ''[[Dune: Part Two]]''
+| [[Warner Bros. Pictures]]
+| rowspan="2"| 10
+|-
+| ''[[Emilia Pérez]]''
+| [[Netflix]]
+|-
+| ''[[The Brutalist]]''
+| [[A24]]
+| 9
+|-
+| ''[[Anora]]''
+| [[Neon (company)|Neon]]
+| rowspan="2"| 7
+|-
+| ''[[The Substance]]''
+| [[Mubi (streaming service)|MUBI]]
+|-
+| ''[[Nickel Boys]]''
+| [[Amazon MGM Studios]]
+| rowspan="2"| 5
+|-
+| ''[[Sing Sing (2023 film)|Sing Sing]]''
+| A24
+|-
+| ''[[Challengers (film)|Challengers]]''
+| Amazon MGM Studios
+| rowspan="3"| 4
+|-
+| ''[[Gladiator II]]''
+| [[Paramount Pictures]]
+|-
+| ''[[Nosferatu (2024 film)|Nosferatu]]''
+| Focus Features
+|-
+| ''[[A Complete Unknown]]''
+| rowspan="2"| [[Searchlight Pictures]]
+| rowspan="3"| 3
+|-
+| ''[[A Real Pain]]''
+|-
+| ''[[The Wild Robot]]''
+| Universal Pictures
+|-
+| ''[[Flow (2024 film)|Flow]]''
+| [[Janus Films]]
+| rowspan="5"| 2
+|-
+| ''[[Maria (2024 film)|Maria]]''
+| Netflix
+|-
+| ''[[My Old Ass]]''
+| Amazon MGM Studios
+|-
+| ''[[Saturday Night (2024 film)|Saturday Night]]''
+| [[Sony Pictures Motion Picture Group#Sony Pictures Releasing|Sony Pictures Releasing]]
+|-
+| ''[[September 5 (film)|September 5]]''
+| Paramount Pictures
+|}
+
+===Television===
+The following twenty-seven series received multiple nominations:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Series
+! scope="col" style="text-align:center;"| Network(s)
+! scope="col" style="text-align:center;"| Category
+! scope="col" style="width:55px"| Nominations
+|-
+| ''[[Shōgun (2024 TV series)|Shōgun]]''
+| [[FX (TV channel)|FX]] / [[Hulu]]
+| Drama
+| 6
+|-
+| ''[[Abbott Elementary]]''
+| [[American Broadcasting Company|ABC]]
+| Comedy
+| rowspan="6" style="text-align:center"| 4
+|-
+| ''[[The Diplomat (American TV series)|The Diplomat]]''
+| [[Netflix]]
+| Drama
+|-
+| ''[[Disclaimer (TV series)|Disclaimer]]''
+| [[Apple TV (streaming service)|Apple TV+]]
+| Limited
+|-
+| ''[[Hacks (TV series)|Hacks]]''
+| rowspan="2"| [[HBO]] / [[HBO Max|Max]]
+| Comedy
+|-
+| ''[[The Penguin (TV series)|The Penguin]]''
+| Limited
+|-
+| ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]''
+| FX
+| Comedy
+|-
+| ''[[Baby Reindeer]]''
+| Netflix
+| Limited
+| rowspan="8" style="text-align:center"| 3
+|-
+| ''[[English Teacher (TV series)|English Teacher]]''
+| rowspan="2"| FX
+| Comedy
+|-
+| ''[[Feud: Capote vs. The Swans]]''
+| Limited
+|-
+| ''[[Nobody Wants This]]''
+| Netflix
+| Comedy
+|-
+| ''[[The Old Man (TV series)|The Old Man]]''
+| FX
+| Drama
+|-
+| ''[[Only Murders in the Building]]''
+| Hulu
+| Comedy
+|-
+| ''[[Ripley (TV series)|Ripley]]''
+| Netflix
+| rowspan="2"| Limited
+|-
+| ''[[True Detective season 4|True Detective: Night Country]]''
+| HBO / Max
+|-
+| ''[[Interview with the Vampire (TV series)|Anne Rice's Interview with the Vampire]]''
+| [[AMC (TV channel)|AMC]]
+| rowspan="4"| Drama
+| rowspan="12" style="text-align:center"| 2
+|-
+| ''[[The Day of the Jackal (TV series)|The Day of the Jackal]]''
+| [[Peacock (streaming service)|Peacock]]
+|-
+| ''[[Evil (American TV series)|Evil]]''
+| [[Paramount+]]
+|-
+| ''[[Found (TV series)|Found]]''
+| [[NBC]]
+|-
+| ''[[Ghosts (American TV series)|Ghosts]]''
+| [[CBS]]
+| Comedy
+|-
+| ''[[The Great Lillian Hall]]''
+| HBO / Max
+| Movie
+|-
+| ''[[Matlock (2024 TV series)|Matlock]]''
+| CBS
+| Drama
+|-
+| ''[[Out of My Mind (film)|Out of My Mind]]''
+| [[Disney+]]
+| Movie
+|-
+| ''[[Pachinko (TV series)|Pachinko]]''
+| Apple TV+
+| Drama
+|-
+| ''[[Somebody Somewhere (TV series)|Somebody Somewhere]]''
+| HBO / Max
+| rowspan="2"| Comedy
+|-
+| ''[[St. Denis Medical]]''
+| NBC
+|-
+| ''[[We Were the Lucky Ones]]''
+| Hulu
+| Limited
+|}
+
+==Multiple wins==
+
+===Films===
+The following six films received multiple awards:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Film
+! scope="col" style="text-align:center;"| Distributor
+! scope="col" style="width:55px"| Wins
+|-
+| ''[[Emilia Pérez]]''
+| [[Netflix]]
+| rowspan="3" style="text-align:center"| 3
+|-
+| ''[[The Substance]]''
+| [[Mubi (streaming service)|MUBI]]
+|-
+| ''[[Wicked (2024 film)|Wicked]]''
+| [[Universal Pictures]]
+|-
+| ''[[Challengers (film)|Challengers]]''
+| [[Amazon MGM Studios]]
+| rowspan="3" style="text-align:center"| 2
+|-
+| ''[[Conclave (film)|Conclave]]''
+| [[Focus Features]]
+|-
+| ''[[A Real Pain]]''
+| [[Searchlight Pictures]]
+|}
+
+===Television===
+The following four series received multiple awards:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Series
+! scope="col" style="text-align:center;"| Network(s)
+! scope="col" style="text-align:center;"| Category
+! scope="col" style="width:55px"| Wins
+|-
+| ''[[Shōgun (2024 TV series)|Shōgun]]''
+| [[FX (TV channel)|FX]] / [[Hulu]]
+| Drama
+| style="text-align:center"| 4
+|-
+| ''[[Hacks (TV series)|Hacks]]''
+| [[HBO]] / [[HBO Max|Max]]
+| Comedy
+| style="text-align:center"| 3
+|-
+| ''[[Baby Reindeer]]''
+| [[Netflix]]
+| rowspan="2"|Limited
+| rowspan="2" style="text-align:center"| 2
+|-
+| ''[[The Penguin (TV series)|The Penguin]]''
+| HBO / Max
+|}
+
+==Presenters==
+{| class="wikitable"
+|-
+! Name(s)
+! Role
+|-
+| [[Kate Hudson]]<br/>[[Meredith Hagner]]
+| Presented the award for [[Critics' Choice Movie Award for Best Acting Ensemble|Best Ensemble]]
+|-
+| [[Allison Tolman]]<br/>[[Chase Stokes]]
+| Presented the award for [[Critics' Choice Television Award for Best Supporting Actor in a Comedy Series|Best Supporting Actor]] and [[Critics' Choice Television Award for Best Supporting Actress in a Comedy Series|Best Supporting Actress in a Comedy Series]]
+|-
+| [[Mark-Paul Gosselaar]]<br/>[[Shanola Hampton]]
+| Presented the award for [[Critics' Choice Television Award for Best Supporting Actor in a Movie/Miniseries|Best Supporting Actor]] and [[Critics' Choice Television Award for Best Supporting Actress in a Movie/Miniseries|Best Supporting Actress in a Limited Series or Movie Made for Television]]
+|-
+| [[Aldis Hodge]]<br/>[[Melissa Rauch]]
+| Presented the award for [[Critics' Choice Television Award for Best Supporting Actor in a Drama Series|Best Supporting Actor]] and [[Critics' Choice Television Award for Best Supporting Actress in a Drama Series|Best Supporting Actress in a Drama Series]]
+|-
+| [[Craig Robinson (actor)|Craig Robinson]]
+| Presented the award for [[Critics' Choice Movie Award for Best Animated Feature|Best Animated Feature]]
+|-
+| [[Rufus Sewell]]<br/>[[Keri Russell]]
+| Presented the award for [[Critics' Choice Television Award for Best Actor in a Movie/Miniseries|Best Actor in a Limited Series]]
+|-
+| [[Kathryn Hahn]]<br/>[[David Harbour]]
+| Presented the award for [[Critics' Choice Television Award for Best Actress in a Movie/Miniseries|Best Actress in a Limited Series]]
+|-
+| [[Kristen Bell]]<br/>[[Justine Lupe]]
+| Presented the award for [[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]
+|-
+| [[Jesse Eisenberg]]
+| Presented the award for [[Critics' Choice Movie Award for Best Supporting Actress|Best Supporting Actress]]
+|-
+| [[Rachel Brosnahan]]
+| Presented the award for [[Critics' Choice Television Award for Best Actor in a Comedy Series|Best Actor in a Comedy Series]]
+|-
+| [[Jimmy O. Yang]]
+| Presented the award for [[Critics' Choice Television Award for Best Actress in a Comedy Series|Best Actress in a Comedy Series]]
+|-
+| [[Randall Park]]
+| Presented the award for [[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+|-
+| [[Lupita Nyong'o]]
+| Presented the award for [[Critics' Choice Movie Award for Best Supporting Actor|Best Supporting Actor]]
+|-
+| [[Sarah Michelle Gellar]]
+| Presented the award for [[Critics' Choice Television Award for Best Actor in a Drama Series|Best Actor in a Drama Series]]
+|-
+| [[Matt Bomer]]
+| Presented the award for [[Critics' Choice Television Award for Best Actress in a Drama Series|Best Actress in a Drama Series]]
+|-
+| [[David Alan Grier]]<br/>[[Wendi McLendon-Covey]]
+| Presented the award for [[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+|-
+| [[Jackie Chan]]
+| Presented the award for [[Critics' Choice Movie Award for Best Foreign Language Film|Best Foreign Language Film]]
+|-
+| [[Natasha Lyonne]]
+| Presented the award for [[Critics' Choice Movie Award for Best Original Screenplay|Best Original Screenplay]] and [[Critics' Choice Movie Award for Best Adapted Screenplay|Best Adapted Screenplay]]
+|-
+| [[Josh Groban]]
+| Presented the award for [[Critics' Choice Movie Award for Best Song|Best Song]]
+|-
+| [[Orlando Bloom]]
+| Presented the award for [[Critics' Choice Movie Award for Best Director|Best Director]]
+|-
+| [[Ewan McGregor]]
+| Presented the award for [[Critics' Choice Movie Award for Best Actress|Best Actress]]
+|-
+| [[Michelle Yeoh]]
+| Presented the award for [[Critics' Choice Movie Award for Best Actor|Best Actor]]
+|-
+| [[Sacha Baron Cohen]]
+| Presented the award for [[Critics' Choice Movie Award for Best Picture|Best Picture]]
+|}
+
+==Notes==
+{{notelist}}
+
+==See also==
+* [[97th Academy Awards]]
+* [[76th Primetime Emmy Awards]]
+* [[5th Critics' Choice Super Awards]]
+* [[9th Critics' Choice Documentary Awards]]
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://www.criticschoice.com/2025/02/07/anora-wins-best-picture-at-the-30th-annual-critics-choice-awards/ "Anora" Wins Best Picture at the 30th Annual Critics Choice Awards] at [[Critics Choice Association]]
+
+{{Critics' Choice Movie Awards}}
+{{Critics' Choice Television Awards}}
+
+{{DEFAULTSORT:Critics' Choice Awards, 30}}
+[[Category:Broadcast Film Critics Association Awards]]
+[[Category:2024 film awards]]
+[[Category:2025 in Los Angeles]]
+[[Category:2024 television awards]]
+[[Category:2025 awards in the United States]]
+[[Category:February 2025 in the United States]]

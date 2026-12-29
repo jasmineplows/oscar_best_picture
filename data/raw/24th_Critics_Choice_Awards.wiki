@@ -1,0 +1,724 @@
+{{Short description|2019 US film and television awards}}
+{{Pp-sock|small=yes}}
+{{Use American English|date=August 2022}}
+{{Use mdy dates|date=August 2022}}
+{{Infobox award
+| name             = 24th [[Critics' Choice Awards]]
+| date             = January 13, 2019
+| site             = Barker Hangar, [[Santa Monica, California]], United States
+| host             = [[Taye Diggs]]
+| most_awards      = Film:<br>''[[Roma (2018 film)|Roma]]'' (4)<br/>Television:<br>''[[The Americans]]'' / ''[[The Marvelous Mrs. Maisel]]'' (3)
+| most_nominations = Film:<br>''[[The Favourite (2018 film)|The Favourite]]'' (14)<br/>Television:<br>''The Americans'' / ''[[The Assassination of Gianni Versace: American Crime Story]]'' / ''[[Escape at Dannemora]]'' (5)
+| award1_type      = [[Critics' Choice Movie Award for Best Picture|Best Picture]]
+| award1_winner    = ''Roma''
+| award2_type      = [[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+| award2_winner    = ''The Marvelous Mrs. Maisel''
+| award3_type      = [[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+| award3_winner    = ''The Americans''
+| award4_type      = Best Limited Series
+| award4_winner    = ''The Assassination of Gianni Versace: American Crime Story''
+| award5_type      = Best Movie Made for Television
+| award5_winner    = ''[[Jesus Christ Superstar Live in Concert]]''
+| website          = {{URL|http://www.criticschoice.com}}
+| network          = [[The CW]]
+| previous         = [[23rd Critics' Choice Awards|23rd]]
+| next             = [[25th Critics' Choice Awards|25th]]
+}}
+
+The '''24th Critics' Choice Awards''' were presented on January 13, 2019, at the [[Barker Hangar]] at the [[Santa Monica Airport]], honoring the finest achievements of filmmaking and television programming in 2018.<ref>{{cite web |url=https://deadline.com/2019/01/critics-choice-awards-2019-winners-list-live-blog-1202534016/ |title=Critics' Choice Awards: 'Roma' Wins Best Picture To Lead Night; 'The Americans' & 'Mrs. Maisel' Top TV – The Complete Winners List |last3=Hipes |first3=Patrick |last2=Blyth |first2=Antonia |last1=de Moraes |first1=Lisa |date=January 13, 2019 |work=[[Deadline Hollywood]] |access-date=January 13, 2019}}</ref><ref>{{cite web |url=https://variety.com/2019/film/awards/2019-critics-choice-awards-winners-nominees-full-list-1203106702/ |title='Roma,' 'The Americans' and 'The Marvelous Mrs. Maisel' Win Top Critics' Choice Honors |last=Tapley |first=Kristopher |date=January 13, 2019 |work=[[Variety (magazine)|Variety]] |access-date=January 13, 2019}}</ref> The ceremony was broadcast on [[The CW]] and hosted by [[Taye Diggs]].<ref>{{cite web |url=https://deadline.com/2019/01/taye-diggs-critics-choice-awards-host-1202528362/ |title=Taye Diggs Set As Critics' Choice Awards Host |last=Ramos |first=Dino-Ray |date=January 3, 2019 |work=[[Deadline Hollywood]] |access-date=January 3, 2019}}</ref> The nominations were announced on December 10, 2018.<ref>{{cite web |url=https://variety.com/2018/film/awards/2018-critics-choice-awards-film-nominees-list-1203085441/|title='The Favourite,' 'Black Panther,' 'First Man' Lead Critics' Choice Movie Nominations |last=Tapley |first=Kristopher |date=December 10, 2018 |work=[[Variety (magazine)|Variety]] |access-date=December 10, 2018}}</ref><ref>{{cite web |url=https://www.hollywoodreporter.com/lists/2019-critics-choice-awards-nominations-list-full-1166282/item/best-picture-critics-choice-nominations-2019-1166283 |title=Critics' Choice Awards: 'The Favourite' Leads With 14 Nominations |last=Nordyke |first=Kimberley |date=December 10, 2018 |work=[[The Hollywood Reporter]] |access-date=December 10, 2018}}</ref> [[HBO]] and [[Netflix]] co-led with 20 nominations, followed by [[FX (TV channel)|FX]] with 16.
+
+==Winners and nominees==
+===Film===
+[[File:Alfonso Cuarón (2013) cropped.jpg|right|thumb|150px|[[Alfonso Cuarón]], Best Director And Best Cinematography winner]]
+[[File:Christian Bale 2009.jpg|right|thumb|150px|[[Christian Bale]], Best Actor and Best Actor in a Comedy Movie winner]]
+[[File:Glenn Close - Guardians of the Galaxy premiere - July 2014 (cropped).jpg|right|thumb|150px|[[Glenn Close]], Best Actress co-winner]]
+[[File:Lady Gaga interview 2016.jpg|right|thumb|150px|[[Lady Gaga]], Best Actress co-winner]]
+[[File:Mahershala Ali (29953410761).jpg|right|thumb|150px|[[Mahershala Ali]], Best Supporting Actor winner]]
+[[File:Regina King by Gage Skidmore.jpg|right|thumb|150px|[[Regina King]], Best Supporting Actress winner]]
+[[File:Paul Schrader.jpg|right|thumb|150px|[[Paul Schrader]], Best Original Screenplay winner]]
+[[File:Barry Jenkins (cropped).jpg|right|thumb|150px|[[Barry Jenkins]], Best Adapted Screenplay winner]]
+[[File:Olivia Colman at Moet BIFA 2014 (cropped).jpg|right|thumb|150px|[[Olivia Colman]], Best Actress in a Comedy Movie winner]]
+[[File:Justin Hurwitz (30116702391) (cropped).jpg|right|thumb|150px|[[Justin Hurwitz]], Best Score winner|alt=Photo of Justin Hurwitz.]]
+
+{| class=wikitable
+|-
+| valign="top" width="50%"|{{Award category|#EEDD82|Best Picture}}
+* '''''[[Roma (2018 film)|Roma]]'''''
+** ''[[Black Panther (film)|Black Panther]]''
+** ''[[BlacKkKlansman]]''
+** ''[[The Favourite (2018 film)|The Favourite]]''
+** ''[[First Man (film)|First Man]]''
+** ''[[Green Book (film)|Green Book]]''
+** ''[[If Beale Street Could Talk (film)|If Beale Street Could Talk]]''
+** ''[[Mary Poppins Returns]]''
+** ''[[A Star Is Born (2018 film)|A Star Is Born]]''
+** ''[[Vice (2018 film)|Vice]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Director}}
+* '''[[Alfonso Cuarón]] – ''[[Roma (2018 film)|Roma]]'''''
+** [[Damien Chazelle]] – ''[[First Man (film)|First Man]]''
+** [[Bradley Cooper]] – ''[[A Star Is Born (2018 film)|A Star Is Born]]''
+** [[Peter Farrelly]] – ''[[Green Book (film)|Green Book]]''
+** [[Yorgos Lanthimos]] – ''[[The Favourite (2018 film)|The Favourite]]''
+** [[Spike Lee]] – ''[[BlacKkKlansman]]''
+** [[Adam McKay]] – ''[[Vice (2018 film)|Vice]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Actor}}
+* '''[[Christian Bale]] – ''[[Vice (2018 film)|Vice]]'' as [[Dick Cheney]]'''
+** [[Bradley Cooper]] – ''[[A Star Is Born (2018 film)|A Star Is Born]]'' as Jackson Maine
+** [[Willem Dafoe]] – ''[[At Eternity's Gate (film)|At Eternity's Gate]]'' as [[Vincent van Gogh]]
+** [[Ryan Gosling]] – ''[[First Man (film)|First Man]]'' as [[Neil Armstrong]]
+** [[Ethan Hawke]] – ''[[First Reformed]]'' as Reverend Ernst Toller
+** [[Rami Malek]] – ''[[Bohemian Rhapsody (film)|Bohemian Rhapsody]]'' as [[Freddie Mercury]]
+** [[Viggo Mortensen]] – ''[[Green Book (film)|Green Book]]'' as [[Tony Lip|Frank "Tony Lip" Vallelonga]]
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Actress}}
+* '''[[Glenn Close]] – ''[[The Wife (2017 film)|The Wife]]'' as Joan Castleman (TIE)'''
+* '''[[Lady Gaga]] – ''[[A Star Is Born (2018 film)|A Star Is Born]]'' as Ally Maine (TIE)'''
+** [[Yalitza Aparicio]] – ''[[Roma (2018 film)|Roma]]'' as Cleodegaria "Cleo" Gutiérrez
+** [[Emily Blunt]] – ''[[Mary Poppins Returns]]'' as [[Mary Poppins (character)|Mary Poppins]]
+** [[Toni Collette]] – ''[[Hereditary (film)|Hereditary]]'' as Annie Graham 
+** [[Olivia Colman]] – ''[[The Favourite (2018 film)|The Favourite]]'' as [[Anne, Queen of Great Britain|Queen Anne]]
+** [[Melissa McCarthy]] – ''[[Can You Ever Forgive Me?]]'' as [[Lee Israel]]
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Supporting Actor}}
+* '''[[Mahershala Ali]] – ''[[Green Book (film)|Green Book]]'' as [[Don Shirley]]'''
+** [[Timothée Chalamet]] – ''[[Beautiful Boy (2018 film)|Beautiful Boy]]'' as Nic Sheff
+** [[Adam Driver]] – ''[[BlacKkKlansman]]'' as Flip Zimmerman
+** [[Sam Elliott]] – ''[[A Star Is Born (2018 film)|A Star Is Born]]'' as Bobby Maine
+** [[Richard E. Grant]] – ''[[Can You Ever Forgive Me?]]'' as Jack Hock
+** [[Michael B. Jordan]] – ''[[Black Panther (film)|Black Panther]]'' as [[Erik Killmonger|N'Jadaka / Erik "Killmonger" Stevens]]
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Supporting Actress}}
+* '''[[Regina King]] – ''[[If Beale Street Could Talk (film)|If Beale Street Could Talk]]'' as Sharon Rivers'''
+** [[Amy Adams]] – ''[[Vice (2018 film)|Vice]]'' as [[Lynne Cheney]]
+** [[Claire Foy]] – ''[[First Man (film)|First Man]]'' as [[Neil Armstrong#College years|Janet Shearon Armstrong]]
+** [[Nicole Kidman]] – ''[[Boy Erased]]'' as Nancy Eamons
+** [[Emma Stone]] – ''[[The Favourite (2018 film)|The Favourite]]'' as [[Abigail Masham, Baroness Masham|Abigail Hill]]
+** [[Rachel Weisz]] – ''The Favourite'' as [[Sarah Churchill, Duchess of Marlborough|Sarah Churchill]]
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Young Actor/Actress}}
+* '''[[Elsie Fisher]] – ''[[Eighth Grade (film)|Eighth Grade]]'' as Kayla Day'''
+** [[Thomasin McKenzie]] – ''[[Leave No Trace (film)|Leave No Trace]]'' as Tom
+** [[Ed Oxenbould]] – ''[[Wildlife (film)|Wildlife]]'' as Joe Brinson
+** [[Millicent Simmonds]] – ''[[A Quiet Place]]'' as Regan Abbott
+** [[Amandla Stenberg]] – ''[[The Hate U Give (film)|The Hate U Give]]'' as Starr Carter
+** [[Sunny Suljic]] – ''[[Mid90s]]'' as Stevie
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Acting Ensemble}}
+* '''''[[The Favourite (2018 film)|The Favourite]]'''''
+** ''[[Black Panther (film)|Black Panther]]''
+** ''[[Crazy Rich Asians (film)|Crazy Rich Asians]]''
+** ''[[Vice (2018 film)|Vice]]''
+** ''[[Widows (2018 film)|Widows]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Original Screenplay}}
+* '''[[Paul Schrader]] – ''[[First Reformed]]''''' 
+** [[Bo Burnham]] – ''[[Eighth Grade (film)|Eighth Grade]]''
+** [[Alfonso Cuarón]] – ''[[Roma (2018 film)|Roma]]''
+** Deborah Davis and [[Tony McNamara (writer)|Tony McNamara]] – ''[[The Favourite (2018 film)|The Favourite]]''
+** [[Adam McKay]] – ''[[Vice (2018 film)|Vice]]''
+** [[Nick Vallelonga]], Brian Hayes Currie, and [[Peter Farrelly]] – ''[[Green Book (film)|Green Book]]''
+** [[Bryan Woods]], [[Scott Beck]], and [[John Krasinski]] – ''[[A Quiet Place]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Adapted Screenplay}}
+* '''[[Barry Jenkins]] – ''[[If Beale Street Could Talk (film)|If Beale Street Could Talk]]'''''
+** [[Ryan Coogler]] and [[Joe Robert Cole]] – ''[[Black Panther (film)|Black Panther]]''
+** [[Nicole Holofcener]] and [[Jeff Whitty]] – ''[[Can You Ever Forgive Me?]]''
+** [[Eric Roth]], [[Bradley Cooper]], and Will Fetters – ''[[A Star Is Born (2018 film)|A Star Is Born]]''
+** [[Josh Singer]] – ''[[First Man (film)|First Man]]''
+** Charlie Wachtel, David Rabinowitz, [[Kevin Willmott]], and [[Spike Lee]] – ''[[BlacKkKlansman]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Cinematography}}
+* '''[[Alfonso Cuarón]] – ''[[Roma (2018 film)|Roma]]'''''
+** [[James Laxton]] – ''[[If Beale Street Could Talk (film)|If Beale Street Could Talk]]''
+** [[Matthew Libatique]] – ''[[A Star Is Born (2018 film)|A Star Is Born]]''
+** [[Rachel Morrison]] – ''[[Black Panther (film)|Black Panther]]''
+** [[Robbie Ryan (cinematographer)|Robbie Ryan]] – ''[[The Favourite (2018 film)|The Favourite]]''
+** [[Linus Sandgren]] – ''[[First Man (film)|First Man]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Production Design}}
+* '''[[Hannah Beachler]] and [[Jay Hart (set decorator)|Jay Hart]] – ''[[Black Panther (film)|Black Panther]]'''''
+** [[Eugenio Caballero]] and Barbara Enriquez – ''[[Roma (2018 film)|Roma]]''
+** [[Nelson Coates]] and Andrew Baseman – ''[[Crazy Rich Asians (film)|Crazy Rich Asians]]''
+** [[Fiona Crombie]] and [[Alice Felton]] – ''[[The Favourite (2018 film)|The Favourite]]''
+** [[Nathan Crowley]] and Kathy Lucas – ''[[First Man (film)|First Man]]''
+** [[John Myhre]] and [[Gordon Sim]] – ''[[Mary Poppins Returns]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Editing}}
+* '''[[Tom Cross (film editor)|Tom Cross]] – ''[[First Man (film)|First Man]]'''''
+** [[Jay Cassidy]] – ''[[A Star Is Born (2018 film)|A Star Is Born]]''
+** [[Hank Corwin]] – ''[[Vice (2018 film)|Vice]]''
+** [[Alfonso Cuarón]] and Adam Gough – ''[[Roma (2018 film)|Roma]]''
+** Yorgos Mavropsaridis – ''[[The Favourite (2018 film)|The Favourite]]''
+** [[Joe Walker (film editor)|Joe Walker]] – ''[[Widows (2018 film)|Widows]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Costume Design}}
+* '''[[Ruth E. Carter]] – ''[[Black Panther (film)|Black Panther]]'''''
+** [[Alexandra Byrne]] – ''[[Mary Queen of Scots (2018 film)|Mary Queen of Scots]]''
+** Julian Day – ''[[Bohemian Rhapsody (film)|Bohemian Rhapsody]]''
+** [[Sandy Powell (costume designer)|Sandy Powell]] – ''[[The Favourite (2018 film)|The Favourite]]''
+** Sandy Powell – ''[[Mary Poppins Returns]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Hair and Makeup}}
+* '''''[[Vice (2018 film)|Vice]]'''''
+** ''[[Black Panther (film)|Black Panther]]''
+** ''[[Bohemian Rhapsody (film)|Bohemian Rhapsody]]''
+** ''[[The Favourite (2018 film)|The Favourite]]''
+** ''[[Mary Queen of Scots (2018 film)|Mary Queen of Scots]]''
+** ''[[Suspiria (2018 film)|Suspiria]]''
+| valign="top" width"50%"|
+{{Award category|#EEDD82|Best Visual Effects}}
+* '''''[[Black Panther (film)|Black Panther]]'''''
+** ''[[Avengers: Infinity War]]''
+** ''[[First Man (film)|First Man]]''
+** ''[[Mary Poppins Returns]]''
+** ''[[Mission: Impossible – Fallout]]''
+** ''[[Ready Player One (film)|Ready Player One]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Animated Feature}}
+* '''''[[Spider-Man: Into the Spider-Verse]]'''''
+** ''[[The Grinch (film)|The Grinch]]''
+** ''[[Incredibles 2]]''
+** ''[[Isle of Dogs (film)|Isle of Dogs]]''
+** ''[[Mirai (2018 film)|Mirai]]''
+** ''[[Ralph Breaks the Internet]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Action Movie}}
+* '''''[[Mission: Impossible – Fallout]]'''''
+** ''[[Avengers: Infinity War]]''
+** ''[[Black Panther (film)|Black Panther]]''
+** ''[[Deadpool 2]]''
+** ''[[Ready Player One (film)|Ready Player One]]''
+** ''[[Widows (2018 film)|Widows]]''
+|-
+| valign="top" colspan="2" width="50%"|
+{{Award category|#EEDD82|Best Sci-Fi/Horror Movie}}
+* '''''[[A Quiet Place]]'''''
+** ''[[Annihilation (film)|Annihilation]]''
+** ''[[Halloween (2018 film)|Halloween]]''
+** ''[[Hereditary (film)|Hereditary]]''
+** ''[[Suspiria (2018 film)|Suspiria]]''
+|-
+| valign="top" colspan="2" width="50%"|
+{{Award category|#EEDD82|Best Comedy}}
+* '''''[[Crazy Rich Asians (film)|Crazy Rich Asians]]'''''
+** ''[[Deadpool 2]]''
+** ''[[The Death of Stalin]]''
+** ''[[The Favourite (2018 film)|The Favourite]]''
+** ''[[Game Night (film)|Game Night]]''
+** ''[[Sorry to Bother You]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Actor in a Comedy}}
+* '''[[Christian Bale]] – ''[[Vice (2018 film)|Vice]]'' as [[Dick Cheney]]'''
+** [[Jason Bateman]] – ''[[Game Night (film)|Game Night]]'' as Max Davis
+** [[Viggo Mortensen]] – ''[[Green Book (film)|Green Book]]'' as [[Tony Lip|Frank "Tony Lip" Vallelonga]]
+** [[John C. Reilly]] – ''[[Stan & Ollie]]'' as [[Oliver Hardy|Oliver "Ollie" Hardy]]
+** [[Ryan Reynolds]] – ''[[Deadpool 2]]'' as [[Deadpool|Wade Wilson / Deadpool]]
+** [[Lakeith Stanfield]] – ''[[Sorry to Bother You]]'' as Cassius "Cash" Green
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Actress in a Comedy}}
+* '''[[Olivia Colman]] – ''[[The Favourite (2018 film)|The Favourite]]'' as [[Anne, Queen of Great Britain|Queen Anne]]'''
+** [[Emily Blunt]] – ''[[Mary Poppins Returns]]'' as [[Mary Poppins (character)|Mary Poppins]]
+** [[Elsie Fisher]] – ''[[Eighth Grade (film)|Eighth Grade]]'' as Kayla Day
+** [[Rachel McAdams]] – ''[[Game Night (film)|Game Night]]'' as Annie Davis
+** [[Charlize Theron]] – ''[[Tully (2018 film)|Tully]]'' as Marlo Moreau
+** [[Constance Wu]] – ''[[Crazy Rich Asians (film)|Crazy Rich Asians]]'' as Rachel Chu
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Score}}
+* '''[[Justin Hurwitz]] – ''[[First Man (film)|First Man]]'''''
+** [[Kris Bowers]] – ''[[Green Book (film)|Green Book]]''
+** [[Nicholas Britell]] – ''[[If Beale Street Could Talk (film)|If Beale Street Could Talk]]''
+** [[Alexandre Desplat]] – ''[[Isle of Dogs (film)|Isle of Dogs]]''
+** [[Ludwig Göransson]] – ''[[Black Panther (film)|Black Panther]]''
+** [[Marc Shaiman]] – ''[[Mary Poppins Returns]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Song}}
+* '''"[[Shallow (Lady Gaga and Bradley Cooper song)|Shallow]]" – ''[[A Star Is Born (2018 film)|A Star Is Born]]'''''
+** "[[All the Stars]]" – ''[[Black Panther (film)|Black Panther]]''
+** "Girl in the Movies" – ''[[Dumplin' (film)|Dumplin']]''
+** "I'll Fight" – ''[[RBG (film)|RBG]]''
+** "The Place Where Lost Things Go" – ''[[Mary Poppins Returns]]''
+** "Trip a Little Light Fantastic" – ''[[Mary Poppins Returns]]''
+|-
+| valign="top" colspan="2" width="50%"|
+{{Award category|#EEDD82|Best Foreign Language Film}}
+* '''''[[Roma (2018 film)|Roma]]''''' • '''Mexico'''
+** ''[[Burning (2018 film)|Burning]]'' • South Korea
+** ''[[Capernaum (film)|Capernaum]]'' • Lebanon
+** ''[[Cold War (2018 film)|Cold War]]'' • Poland
+** ''[[Shoplifters (film)|Shoplifters]]'' • Japan
+|}
+
+====#SeeHer Award====
+'''[[Claire Foy]]'''<ref name="Special Honors">{{cite web |url=https://www.thewrap.com/claire-foy-chuck-lorre-to-receive-special-honors-at-24th-annual-critics-choice-awards/ |title=Claire Foy, Chuck Lorre to Receive Special Honors at 24th Annual Critics' Choice Awards |last=Verhoeven |first=Beatrice |date=December 14, 2018 |work=[[TheWrap]] |access-date=December 14, 2018}}</ref>
+
+===Television===
+[[File:Bill Hader, 2013 San Diego Comic Con-cropped-2.jpg|thumb|right|150px|[[Bill Hader]], Best Actor in a Comedy Series winner]]
+[[File:Rachel Brosnahan July 9, 2014 (cropped).jpg|thumb|right|150px|[[Rachel Brosnahan]], Best Actress in a Comedy Series winner]]
+[[File:Henry Winkler (8530353007) (cropped).jpg|thumb|right|150px|[[Henry Winkler]], Best Supporting Actor in a Comedy Series winner]]
+[[File:Alex Borstein by Gage Skidmore 4 (retouched).jpg|thumb|right|150px|[[Alex Borstein]], Best Supporting Actress in a Comedy Series winner]]
+[[File:Matthew Rhys.jpg|thumb|right|150px|[[Matthew Rhys]], Best Actor in a Drama Series winner]]
+[[File:Sandra Oh 2016.jpg|thumb|right|150px|[[Sandra Oh]], Best Actress in a Drama Series winner]]
+[[File:Noah Emmerich (25850681395) (cropped).jpg|thumb|right|150px|[[Noah Emmerich]], Best Supporting Actor in a Drama Series winner]]
+[[File:Thandie Newton by Gage Skidmore.jpg|thumb|right|150px|[[Thandiwe Newton]], Best Supporting Actress in a Drama Series winner]]
+[[File:Darren Criss 2011 Shankbone.JPG|thumb|right|150px|[[Darren Criss]], Best Actor in a Movie/Limited Series winner]]
+[[File:Amy Adams (29708985502) (cropped).jpg|thumb|right|150px|[[Amy Adams]], Best Actress in a Movie/Limited Series co-winner]]
+[[File:Patricia Arquette 2015.jpg|thumb|right|150px|[[Patricia Arquette]], Best Actress in a Movie/Limited Series co-winner]]
+[[File:ben whishaw 2018 1 (edited 1).jpg|thumb|right|150px|[[Ben Whishaw]], Best Supporting Actor in a Movie/Limited Series winner]]
+[[File:Patricia Clarkson 2009 Whatever Works portrait.jpg|thumb|right|150px|[[Patricia Clarkson]], Best Supporting Actress in a Movie/Limited Series winner]]
+
+{| class=wikitable style="width=72%"
+|-
+! colspan="2"| Best Series
+|-
+!style="width=50%"| [[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+!style="width=50%"| [[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+|-
+| valign="top" |
+* '''''[[The Marvelous Mrs. Maisel]]'' (Amazon)'''
+** ''[[Atlanta (TV series)|Atlanta]]'' (FX)
+** ''[[Barry (TV series)|Barry]]'' (HBO)
+** ''[[The Good Place]]'' (NBC)
+** ''[[The Kominsky Method]]'' (Netflix)
+** ''[[The Middle (TV series)|The Middle]]'' (ABC)
+** ''[[One Day at a Time (2017 TV series)|One Day at a Time]]'' (Netflix)
+** ''[[Schitt's Creek]]'' (Pop)
+| valign="top" |
+* '''''[[The Americans]]'' (FX)'''
+** ''[[Better Call Saul]]'' (AMC)
+** ''[[The Good Fight]]'' (CBS All Access)
+** ''[[Homecoming (TV series)|Homecoming]]'' (Amazon)
+** ''[[Killing Eve]]'' (BBC America)
+** ''[[My Brilliant Friend (TV series)|My Brilliant Friend]]'' (HBO)
+** ''[[Pose (TV series)|Pose]]'' (FX)
+** ''[[Succession (TV series)|Succession]]'' (HBO)
+|-
+![[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]
+![[Critics' Choice Television Award for Best Movie/Miniseries|Best TV Movie]]
+|-
+| valign="top" |
+* '''''[[The Assassination of Gianni Versace: American Crime Story]]'' (FX)'''
+** ''[[American Vandal]]'' (Netflix)
+** ''[[Escape at Dannemora]]'' (Showtime)
+** ''[[Genius (American TV series)|Genius: Picasso]]'' (Nat Geo)
+** ''[[Sharp Objects (miniseries)|Sharp Objects]]'' (HBO)
+** ''[[A Very English Scandal (TV series)|A Very English Scandal]]'' (Amazon)
+| valign="top" |
+* '''''[[Jesus Christ Superstar Live in Concert]]'' (NBC)'''
+** ''Icebox'' (HBO)
+** ''[[King Lear (2018 film)|King Lear]]'' (Amazon)
+** ''[[My Dinner with Hervé]]'' (HBO)
+** ''[[Notes from the Field]]'' (HBO)
+** ''[[The Tale]]'' (HBO)
+|-
+!colspan="2"| [[Critics' Choice Television Award for Best Animated Series|Best Animated Series]]
+|-
+| valign="top" colspan="2" |
+* '''''[[BoJack Horseman]]'' (Netflix)'''
+** ''[[Adventure Time]]'' (Cartoon Network)
+** ''[[Archer (2009 TV series)|Archer]]'' (FXX)
+** ''[[Bob's Burgers]]'' (Fox)
+** ''[[The Simpsons]]'' (Fox)
+** ''[[South Park]]'' (Comedy Central)
+|-
+! colspan="2"| Best Acting in a Comedy Series
+|-
+![[Critics' Choice Television Award for Best Actor in a Comedy Series|Best Actor]]
+![[Critics' Choice Television Award for Best Actress in a Comedy Series|Best Actress]]
+|-
+| valign="top" |
+* '''[[Bill Hader]] – ''[[Barry (TV series)|Barry]]'' as Barry Berkman / Barry Block'''
+** [[Hank Azaria]] – ''[[Brockmire]]'' as Jim Brockmire
+** [[Ted Danson]] – ''[[The Good Place]]'' as Michael
+** [[Michael Douglas]] – ''[[The Kominsky Method]]'' as Sandy Kominsky
+** [[Donald Glover]] – ''[[Atlanta (TV series)|Atlanta]]'' as Earnest "Earn" Marks
+** [[Jim Parsons]] – ''[[The Big Bang Theory]]'' as [[Sheldon Cooper|Dr. Sheldon Cooper]]
+** [[Andy Samberg]] – ''[[Brooklyn Nine-Nine]]'' as Detective Jake Peralta
+| valign="top" |
+* '''[[Rachel Brosnahan]] – ''[[The Marvelous Mrs. Maisel]]'' as Miriam "Midge" Maisel'''
+** [[Rachel Bloom]] – ''[[Crazy Ex-Girlfriend]]'' as Rebecca Bunch
+** [[Allison Janney]] – ''[[Mom (TV series)|Mom]]'' as Bonnie Plunkett
+** [[Justina Machado]] – ''[[One Day at a Time (2017 TV series)|One Day at a Time]]'' as Penelope Alvarez
+** [[Debra Messing]] – ''[[Will & Grace]]'' as [[Grace Adler]]
+** [[Issa Rae]] – ''[[Insecure (TV series)|Insecure]]'' as Issa Dee
+|-
+![[Critics' Choice Television Award for Best Supporting Actor in a Comedy Series|Best Supporting Actor]]
+![[Critics' Choice Television Award for Best Supporting Actress in a Comedy Series|Best Supporting Actress]]
+|-
+| valign="top" |
+* '''[[Henry Winkler]] – ''[[Barry (TV series)|Barry]]'' as Gene Cousineau'''
+** [[William Jackson Harper]] – ''[[The Good Place]]'' as Chidi Anagonye
+** [[Sean Hayes]] – ''[[Will & Grace]]'' as [[Jack McFarland]]
+** [[Brian Tyree Henry]] – ''[[Atlanta (TV series)|Atlanta]]'' as Alfred "Paper Boi" Miles
+** [[Nico Santos (actor)|Nico Santos]] – ''[[Superstore (TV series)|Superstore]]'' as Mateo Fernando Aquino Liwanag
+** [[Tony Shalhoub]] – ''[[The Marvelous Mrs. Maisel]]'' as Abraham "Abe" Weissman
+| valign="top" |
+* '''[[Alex Borstein]] – ''[[The Marvelous Mrs. Maisel]]'' as Susie Myerson'''
+** [[Betty Gilpin]] – ''[[GLOW (TV series)|GLOW]]'' as Debbie "Liberty Belle" Eagan
+** [[Laurie Metcalf]] – ''[[The Conners]]'' as Jackie Harris
+** [[Rita Moreno]] – ''[[One Day at a Time (2017 TV series)|One Day at a Time]]'' as Lydia Riera
+** [[Zoe Perry]] – ''[[Young Sheldon]]'' as Mary Cooper
+** [[Annie Potts]] – ''Young Sheldon'' as Constance "Connie" Tucker
+** [[Miriam Shor]] – ''[[Younger (TV series)|Younger]]'' as Diana Trout
+|-
+! colspan="2"| Best Acting in a Drama Series
+|-
+![[Critics' Choice Television Award for Best Actor in a Drama Series|Best Actor]]
+![[Critics' Choice Television Award for Best Actress in a Drama Series|Best Actress]]
+|-
+| valign="top" |
+* '''[[Matthew Rhys]] – ''[[The Americans]]'' as [[Philip Jennings (The Americans)|Philip Jennings]]'''
+** [[Freddie Highmore]] – ''[[The Good Doctor (American TV series)|The Good Doctor]]'' as Dr. Shaun Murphy
+** [[Diego Luna]] – ''[[Narcos: Mexico]]'' as [[Miguel Ángel Félix Gallardo]]
+** [[Richard Madden]] – ''[[Bodyguard (British TV series)|Bodyguard]]'' as Sergeant David Budd
+** [[Bob Odenkirk]] – ''[[Better Call Saul]]'' as [[Saul Goodman|Jimmy McGill]]
+** [[Billy Porter (actor)|Billy Porter]] – ''[[Pose (TV series)|Pose]]'' as Pray Tell
+** [[Milo Ventimiglia]] – ''[[This Is Us]]'' as Jack Pearson
+| valign="top" |
+* '''[[Sandra Oh]] – ''[[Killing Eve]]'' as [[Eve Polastri]]'''
+** [[Jodie Comer]] – ''Killing Eve'' as [[Villanelle (character)|Villanelle]] / Oksana Astankova
+** [[Maggie Gyllenhaal]] – ''[[The Deuce (TV series)|The Deuce]]'' as Eileen "Candy" Merrell
+** [[Elisabeth Moss]] – ''[[The Handmaid's Tale (TV series)|The Handmaid's Tale]]'' as June Osborne / Offred
+** [[Elizabeth Olsen]] – ''[[Sorry for Your Loss]]'' as Leigh Shaw
+** [[Julia Roberts]] – ''[[Homecoming (TV series)|Homecoming]]'' as Heidi Bergman
+** [[Keri Russell]] – ''[[The Americans]]'' as [[Elizabeth Jennings (The Americans)|Elizabeth Jennings]]
+|-
+![[Critics' Choice Television Award for Best Supporting Actor in a Drama Series|Best Supporting Actor]]
+![[Critics' Choice Television Award for Best Supporting Actress in a Drama Series|Best Supporting Actress]]
+|-
+| valign="top" |
+* '''[[Noah Emmerich]] – ''[[The Americans]]'' as [[Stan Beeman]]'''
+** [[Richard Cabral]] – ''[[Mayans M.C.]]'' as Johnny "El Coco" Cruz
+** [[Asia Kate Dillon]] – ''[[Billions (TV series)|Billions]]'' as Taylor Amber Mason
+** [[Justin Hartley]] – ''[[This Is Us]]'' as Kevin Pearson
+** [[Matthew Macfadyen]] – ''[[Succession (TV series)|Succession]]'' as Tom Wamsgans
+** [[Richard Schiff]] – ''[[The Good Doctor (American TV series)|The Good Doctor]]'' as Dr. Aaron Glassman
+** [[Shea Whigham]] – ''[[Homecoming (TV series)|Homecoming]]'' as Thomas Carrasco
+| valign="top" |
+* '''[[Thandiwe Newton]] – ''[[Westworld (TV series)|Westworld]]'' as [[Maeve Millay]]'''
+** [[Julia Garner]] – ''[[Ozark (TV series)|Ozark]]'' as Ruth Langmore
+** [[Rhea Seehorn]] – ''[[Better Call Saul]]'' as [[Kim Wexler]]
+** [[Dina Shihabi]] – ''[[Jack Ryan (TV series)|Jack Ryan]]'' as Hanin Ali
+** [[Yvonne Strahovski]] – ''[[The Handmaid's Tale (TV series)|The Handmaid's Tale]]'' as Serena Joy Waterford
+** [[Holly Taylor]] – ''[[The Americans]]'' as Paige Jennings
+|-
+! colspan="2"| Best Acting in a Movie/Limited Series
+|-
+![[Critics' Choice Television Award for Best Actor in a Movie/Miniseries|Best Actor]]
+![[Critics' Choice Television Award for Best Actress in a Movie/Miniseries|Best Actress]]
+|-
+| valign="top" |
+* '''[[Darren Criss]] – ''[[The Assassination of Gianni Versace: American Crime Story]]'' as [[Andrew Cunanan]]'''
+** [[Antonio Banderas]] – ''[[Genius (American TV series)|Genius: Picasso]]'' as [[Pablo Picasso]]
+** [[Paul Dano]] – ''[[Escape at Dannemora]]'' as David Sweat
+** [[Benicio del Toro]] – ''Escape at Dannemora'' as [[Richard Matt]]
+** [[Hugh Grant]] – ''[[A Very English Scandal (TV series)|A Very English Scandal]]'' as [[Jeremy Thorpe]]
+** [[John Legend]] – ''[[Jesus Christ Superstar Live in Concert]]'' as [[Jesus|Jesus Christ]]
+| valign="top" |
+* '''[[Amy Adams]] – ''[[Sharp Objects (miniseries)|Sharp Objects]]'' as Camille Preaker (TIE)'''
+* '''[[Patricia Arquette]] – ''[[Escape at Dannemora]]'' as Tilly Mitchell (TIE)'''
+** [[Connie Britton]] – ''[[Dirty John (TV series)|Dirty John]]'' as Debra Newell
+** [[Carrie Coon]] – ''[[The Sinner (TV series)|The Sinner]]'' as Vera Walker
+** [[Laura Dern]] – ''[[The Tale]]'' as [[Jennifer Fox (documentary filmmaker)|Jennifer Fox]]
+** [[Anna Deavere Smith]] – ''[[Notes from the Field]]'' as Various Characters
+|-
+![[Critics' Choice Television Award for Best Supporting Actor in a Movie/Miniseries|Best Supporting Actor]]
+![[Critics' Choice Television Award for Best Supporting Actress in a Movie/Miniseries|Best Supporting Actress]]
+|-
+| valign="top" |
+* '''[[Ben Whishaw]] – ''[[A Very English Scandal (TV series)|A Very English Scandal]]'' as [[Norman Josiffe]]'''
+** [[Brandon Victor Dixon]] – ''[[Jesus Christ Superstar Live in Concert]]'' as [[Judas Iscariot]]
+** [[Eric Lange]] – ''[[Escape at Dannemora]]'' as Lyle Mitchell
+** Alex Rich – ''[[Genius (American TV series)|Genius: Picasso]]'' as Young [[Pablo Picasso]]
+** [[Peter Sarsgaard]] – ''[[The Looming Tower (miniseries)|The Looming Tower]]'' as Martin Schmidt
+** [[Finn Wittrock]] – ''[[The Assassination of Gianni Versace: American Crime Story]]'' as Jeff Trail
+| valign="top" |
+* '''[[Patricia Clarkson]] – ''[[Sharp Objects (miniseries)|Sharp Objects]]'' as Adora Crellin'''
+** [[Ellen Burstyn]] – ''[[The Tale]]'' as Nadine "Nettie" Fox
+** [[Penélope Cruz]] – ''[[The Assassination of Gianni Versace: American Crime Story]]'' as [[Donatella Versace]]
+** [[Julia Garner]] – ''[[Dirty John (TV series)|Dirty John]]'' as Terra Newell
+** [[Judith Light]] – ''The Assassination of Gianni Versace: American Crime Story'' as [[Marilyn Miglin]]
+** [[Elizabeth Perkins]] – ''Sharp Objects'' as Jackie O'Neill
+|}
+
+====The Critics' Choice Creative Achievement Award====
+'''[[Chuck Lorre]]'''<ref name="Special Honors" />
+
+==Films with multiple nominations and wins==
+{{col-begin}}
+
+{{col-1-of-2}}
+
+The following twenty-eight films received multiple nominations:
+
+{| class="wikitable" rowspan="2" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Film
+! scope="col" style="width:55px;"| Nominations
+|-
+| ''[[The Favourite (2018 film)|The Favourite]]''
+| {{center| 14}}
+|-
+| ''[[Black Panther (film)|Black Panther]]''
+| {{center| 12}}
+|-
+| ''[[First Man (film)|First Man]]''
+| {{center| 10}}
+|-
+| ''[[Mary Poppins Returns]]''
+| rowspan=3 style="text-align:center" | 9
+|-
+| ''[[A Star Is Born (2018 film)|A Star Is Born]]''
+|-
+| ''[[Vice (2018 film)|Vice]]''
+|-
+| ''[[Roma (2018 film)|Roma]]''
+| {{center| 8}}
+|-
+| ''[[Green Book (film)|Green Book]]''
+| {{center| 7}}
+|-
+| ''[[If Beale Street Could Talk (film)|If Beale Street Could Talk]]''
+| {{center| 5}}
+|-
+| ''[[BlacKkKlansman]]''
+| rowspan=2 style="text-align:center" | 4
+|-
+| ''[[Crazy Rich Asians (film)|Crazy Rich Asians]]''
+|-
+| ''[[Bohemian Rhapsody (film)|Bohemian Rhapsody]]''
+| rowspan=7 style="text-align:center" | 3
+|-
+| ''[[Can You Ever Forgive Me?]]''
+|-
+| ''[[Deadpool 2]]''
+|-
+| ''[[Eighth Grade (film)|Eighth Grade]]''
+|-
+| ''[[Game Night (film)|Game Night]]''
+|-
+| ''[[A Quiet Place]]''
+|-
+| ''[[Widows (2018 film)|Widows]]''
+|-
+| ''[[Avengers: Infinity War]]''
+| rowspan=9 style="text-align:center" | 2
+|-
+| ''[[First Reformed]]''
+|-
+| ''[[Hereditary (film)|Hereditary]]''
+|-
+| ''[[Isle of Dogs (film)|Isle of Dogs]]''
+|-
+| ''[[Mary Queen of Scots (2018 film)|Mary Queen of Scots]]''
+|-
+| ''[[Mission: Impossible – Fallout]]''
+|-
+| ''[[Ready Player One (film)|Ready Player One]]''
+|-
+| ''[[Sorry to Bother You]]''
+|-
+| ''[[Suspiria (2018 film)|Suspiria]]''
+|}
+
+{{col-2-of-2}}
+
+The following seven films received multiple awards:
+
+{| class="wikitable" rowspan="2" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Film
+! scope="col" style="width:55px;"| Wins
+|-
+| ''[[Roma (2018 film)|Roma]]''
+| {{center| 4}}
+|-
+| ''[[Black Panther (film)|Black Panther]]''
+| rowspan=2 style="text-align:center" | 3
+|-
+| ''[[Vice (2018 film)|Vice]]''
+|-
+| ''[[The Favourite (2018 film)|The Favourite]]''
+| rowspan=4 style="text-align:center" | 2
+|-
+| ''[[First Man (film)|First Man]]''
+|-
+| ''[[If Beale Street Could Talk (film)|If Beale Street Could Talk]]''
+|-
+| ''[[A Star Is Born (2018 film)|A Star Is Born]]''
+|}
+
+{{col-end}}
+
+==Television programs with multiple nominations and wins==
+{{col-begin}}
+
+{{col-1-of-2}}
+
+The following programs received multiple nominations:
+
+{| class="wikitable sortable" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Program
+! scope="col" style="text-align:center;"| Network
+! scope="col" style="text-align:center;"| Category
+! scope="col" style="width:55px;"| Nominations
+|-
+| ''[[The Americans]]''
+| rowspan="2"|[[FX (TV channel)|FX]]
+| Drama
+| rowspan="3" style="text-align:center" | 5
+|-
+| ''[[The Assassination of Gianni Versace: American Crime Story]]''
+| rowspan="2"|Limited
+|-
+| ''[[Escape at Dannemora]]''
+| [[Showtime (TV network)|Showtime]]
+|-
+| ''[[The Marvelous Mrs. Maisel]]''
+| [[Amazon Prime Video]]
+| Comedy
+| rowspan="2" style="text-align:center" | 4
+|-
+| ''[[Sharp Objects (miniseries)|Sharp Objects]]''
+| [[HBO]]
+| Limited
+|-
+| ''[[Atlanta (TV series)|Atlanta]]''
+| FX
+| rowspan="2"|Comedy
+| rowspan="11" style="text-align:center" | 3
+|-
+| ''[[Barry (TV series)|Barry]]''
+| HBO
+|-
+| ''[[Better Call Saul]]''
+| [[AMC (TV channel)|AMC]]
+| Drama
+|-
+| ''[[Genius (American TV series)|Genius: Picasso]]''
+| [[National Geographic (American TV channel)|National Geographic]]
+| Limited
+|-
+| ''[[The Good Place]]''
+| [[NBC]]
+| Comedy
+|-
+| ''[[Homecoming (TV series)|Homecoming]]''
+| Amazon Prime Video
+| Drama
+|-
+| ''[[Jesus Christ Superstar Live in Concert]]''
+| NBC
+| Movie
+|-
+| ''[[Killing Eve]]''
+| [[BBC America]]
+| Drama
+|-
+| ''[[One Day at a Time (2017 TV series)|One Day at a Time]]''
+| [[Netflix]]
+| Comedy
+|-
+| ''[[The Tale]]''
+| HBO
+| Movie
+|-
+| ''[[A Very English Scandal (TV series)|A Very English Scandal]]''
+| Amazon Prime Video
+| rowspan="2"|Limited
+|-
+| ''[[Dirty John (TV series)|Dirty John]]''
+| [[Bravo (American TV network)|Bravo]]
+| rowspan="10" style="text-align:center" | 2
+|-
+| ''[[The Good Doctor (American TV series)|The Good Doctor]]''
+| [[American Broadcasting Company|ABC]]
+| rowspan="2"|Drama
+|-
+| ''[[The Handmaid's Tale (TV series)|The Handmaid's Tale]]''
+| [[Hulu]]
+|-
+| ''[[The Kominsky Method]]''
+| Netflix
+| Comedy
+|-
+| ''[[Notes from the Field]]''
+| HBO
+| Movie
+|-
+| ''[[Pose (TV series)|Pose]]''
+| FX
+| rowspan="3"|Drama
+|-
+| ''[[Succession (TV series)|Succession]]''
+| HBO
+|-
+| ''[[This Is Us]]''
+| rowspan="2"|NBC
+|-
+| ''[[Will & Grace]]''
+| rowspan="2"|Comedy
+|-
+| ''[[Young Sheldon]]''
+| [[CBS]]
+|}
+
+{{col-2-of-2}}
+
+The following programs received multiple awards:
+
+{| class="wikitable sortable" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Programs
+! scope="col" style="text-align:center;"| Network
+! scope="col" style="text-align:center;"| Category
+! scope="col" style="width:55px;"| Wins
+|-
+| ''[[The Americans]]''
+| [[FX (TV channel)|FX]]
+| Drama
+| rowspan="2" style="text-align:center" | 3
+|-
+| ''[[The Marvelous Mrs. Maisel]]''
+| [[Amazon Prime Video]]
+| Comedy
+|-
+| ''[[The Assassination of Gianni Versace: American Crime Story]]''
+| FX
+| Limited
+| rowspan="3" style="text-align:center" | 2
+|-
+| ''[[Barry (TV series)|Barry]]''
+| rowspan="2"|[[HBO]]
+| Comedy
+|-
+| ''[[Sharp Objects (miniseries)|Sharp Objects]]''
+| Limited
+|}
+
+{{col-end}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[http://www.criticschoice.com/movie-awards/24th-annual-critics-choice-awards-winners/ 24th Annual Critics’ Choice Awards – Winners] {{Webarchive|url=https://web.archive.org/web/20190909052616/http://www.criticschoice.com/movie-awards/24th-annual-critics-choice-awards-winners/ |date=September 9, 2019 }}
+
+{{BFCA Awards Chron}}
+{{Critics' Choice Television Awards}}
+
+{{DEFAULTSORT:Critics' Choice Awards, 24}}
+[[Category:Broadcast Film Critics Association Awards]]
+[[Category:2018 film awards]]

@@ -1,0 +1,342 @@
+{{Short description|2013 film award ceremony}}
+{{Use dmy dates|date=May 2024}}
+{{Use British English|date=August 2013}}
+{{Infobox film awards
+| number            = 66
+| award             = British Academy Film Awards
+| date              = 10 February 2013
+| image             = 
+| site              = [[Royal Opera House]], [[London]]
+| host              = [[Stephen Fry]]
+| best_film         = '''''[[Argo (2012 film)|Argo]]'''''
+| best_british      = '''''[[Skyfall]]'''''
+| best_actor        = '''[[Daniel Day-Lewis]]'''
+| best_actor_film   = ''[[Lincoln (film)|Lincoln]]''
+| best_actress      = '''[[Emmanuelle Riva]]'''
+| best_actress_film = ''[[Amour (2012 film)|Amour]]''
+| most_wins         = '''''[[Les Misérables (2012 film)|Les Misérables]]''''' (4)
+| most_nominations  = '''''[[Lincoln (film)|Lincoln]]''''' (10)
+| last              = 65th
+| next              = 67th
+}}
+
+The '''66th British Academy Film Awards''', more commonly known as the [[BAFTAs]], were held on 10 February 2013 at the [[Royal Opera House]] in [[London]], honouring the best national and foreign films of [[2012 in film|2012]].<ref>{{cite web |url=http://www.bafta.org/media-centre/press-releases/date-announced-for-the-2013-orange-british-academy-film-awards |title=Date Announced for the 2013 Orange British Academy Film Awards |date=21 February 2012 |publisher=[[British Academy of Film and Television Arts]] |access-date=21 February 2012}}</ref><ref name="Winners">{{cite web |url=https://www.bbc.com/news/entertainment-arts-20955363 |title=Bafta Film Awards 2013: The winners |date=10 February 2013 |publisher=[[BBC]] |access-date=10 February 2013}}</ref><ref>{{cite web |url=https://www.theguardian.com/film/filmblog/2013/feb/10/baftas-2013-film-ceremony-live |title=Baftas 2013 – as it happened |last=Brooks |first=Xan |date=11 February 2013 |work=[[The Guardian]]|location=London |access-date=11 February 2013}}</ref><ref>{{cite web |url=https://www.telegraph.co.uk/culture/film/baftas/9861890/Baftas-2013-Argo-is-a-worthy-winner.html |title=Baftas 2013: Argo is a worthy winner |last=Collin |first=Robbie |date=11 February 2013 |work=[[The Daily Telegraph]]|location=London |access-date=11 February 2013}}</ref> The nominations were announced on 9 January 2013.<ref>{{cite web |url=https://www.theguardian.com/film/2013/jan/09/baftas-2013-nominations-list |title=Baftas 2013: full list of nominations |date=9 January 2013 |work=[[The Guardian]]|location=London |access-date=9 January 2013}}</ref> Presented by the [[British Academy of Film and Television Arts]], accolades were handed out for the best feature-length film and documentaries of any nationality that were screened at British cinemas in 2012.
+
+[[Stephen Fry]] hosted the ceremony, where ''[[Argo (2012 film)|Argo]]'' won Best Film and Best Director for [[Ben Affleck]].<ref name="Winners" /> [[Daniel Day-Lewis]] won Best Actor for ''[[Lincoln (film)|Lincoln]]'' and [[Emmanuelle Riva]] won Best Actress for ''[[Amour (2012 film)|Amour]]''.<ref name="Winners" /> [[Christoph Waltz]] won Best Supporting Actor for ''[[Django Unchained]]'' and [[Anne Hathaway]] won Best Supporting Actress for ''[[Les Misérables (2012 film)|Les Misérables]]''.<ref name="Winners" /> ''[[Skyfall]]'', directed by [[Sam Mendes]], was voted Outstanding British Film of 2012.<ref name="Winners" /> Sir [[Alan Parker]] received the [[BAFTA Fellowship]]<ref>{{cite web |url=http://www.bafta.org/media-centre/press-releases/sir-alan-parker-to-be-honoured-with-bafta-fellowship |title=Sir Alan Parker to be Honoured With BAFTA Fellowship |date=23 January 2013 |publisher=[[British Academy of Film and Television Arts]] |access-date=23 January 2013}}</ref> and [[Tessa Ross]] garnered the [[BAFTA Outstanding British Contribution to Cinema Award]].<ref>{{cite web |url=http://www.bafta.org/media-centre/press-releases/tessa-ross-to-receive-bafta-award-for-outstanding-british-contribution |title=Tessa Ross to Receive BAFTA Award For Outstanding British Contribution To Cinema |date=29 January 2013 |publisher=[[British Academy of Film and Television Arts]] |access-date=29 January 2013}}</ref>
+
+==Winners and nominees==
+[[File:Ben Affleck by Gage Skidmore 3.jpg|thumb|right|150px|[[Ben Affleck]], Best Director winner]]
+[[File:Daniel Day-Lewis, Jaguar, Mille Miglia 2013 cropped.jpg|thumb|right|150px|[[Daniel Day-Lewis]], Best Actor winner]]
+[[File:Emmanuelle Riva Cannes 2012.jpg|thumb|right|150px|[[Emmanuelle Riva]], Best Actress winner]]
+[[File:ChristophWaltz82AAMar10.jpg|thumb|right|150px|[[Christoph Waltz]], Best Supporting Actor winner]]
+[[File:Anne Hathaway at MIFF.jpg|thumb|right|150px|[[Anne Hathaway]], Best Supporting Actress winner]]
+[[File:Quentin Tarantino by Gage Skidmore.jpg|thumb|right|150px|[[Quentin Tarantino]], Best Original Screenplay winner]]
+[[File:David O. Russell avp 2014.jpg|thumb|right|150px|[[David O. Russell]], Best Adapted Screenplay winner]]
+[[File:Juno Temple at Sundance 2011 (cropped).jpg|thumb|right|150px|[[Juno Temple]], EE Rising Star Award winner]]
+
+===BAFTA Fellowship===
+{{Main|BAFTA Fellowship}}
+* '''Sir [[Alan Parker]]'''
+
+===Outstanding British Contribution to Cinema===
+{{Main|BAFTA Outstanding British Contribution to Cinema Award}}
+* '''[[Tessa Ross]]'''
+
+===BAFTA Special Award===
+* '''[[Elizabeth II|Her Majesty The Queen]]''' and '''[[Run Run Shaw]]'''
+
+===Awards===
+Winners are listed first and highlighted in '''boldface'''.
+
+{| class=wikitable
+|-
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Film|Best Film]]}}
+* '''''[[Argo (2012 film)|Argo]]'' – [[Grant Heslov]], [[Ben Affleck]] and [[George Clooney]]'''
+** ''[[Les Misérables (2012 film)|Les Misérables]]'' – [[Tim Bevan]], [[Eric Fellner]], [[Debra Hayward]] and [[Cameron Mackintosh]]
+** ''[[Life of Pi (film)|Life of Pi]]'' – Gil Netter, [[Ang Lee]] and [[David Womark]]
+** ''[[Lincoln (film)|Lincoln]]'' – [[Steven Spielberg]] and [[Kathleen Kennedy (producer)|Kathleen Kennedy]]
+** ''[[Zero Dark Thirty]]'' – [[Mark Boal]], [[Kathryn Bigelow]] and [[Megan Ellison]]
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Direction|Best Direction]]}}
+* '''[[Ben Affleck]] – ''[[Argo (2012 film)|Argo]]'''''
+** [[Kathryn Bigelow]] – ''[[Zero Dark Thirty]]''
+** [[Michael Haneke]] – ''[[Amour (2012 film)|Amour]]''
+** [[Ang Lee]] – ''[[Life of Pi (film)|Life of Pi]]''
+** [[Quentin Tarantino]] – ''[[Django Unchained]]''
+|-
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Actor in a Leading Role|Best Actor in a Leading Role]]}}
+* '''[[Daniel Day-Lewis]] – ''[[Lincoln (film)|Lincoln]]'' as [[Abraham Lincoln]]'''
+** [[Ben Affleck]] – ''[[Argo (2012 film)|Argo]]'' as [[Tony Mendez]]
+** [[Bradley Cooper]] – ''[[Silver Linings Playbook]]'' as Patrizio Solitano Jr.
+** [[Hugh Jackman]] – ''[[Les Misérables (2012 film)|Les Misérables]]'' as [[Jean Valjean]]
+** [[Joaquin Phoenix]] – ''[[The Master (2012 film)|The Master]]'' as Freddie Quell
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Actress in a Leading Role|Best Actress in a Leading Role]]}}
+* '''[[Emmanuelle Riva]] – ''[[Amour (2012 film)|Amour]]'' as Anne Laurent'''
+** [[Jessica Chastain]] – ''[[Zero Dark Thirty]]'' as Maya Harris
+** [[Marion Cotillard]] – ''[[Rust and Bone]]'' as Stephanie
+** [[Jennifer Lawrence]] – ''[[Silver Linings Playbook]]'' as Tiffany Maxwell
+** [[Helen Mirren]] – ''[[Hitchcock (film)|Hitchcock]]'' as [[Alma Reville]]
+|-
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Actor in a Supporting Role|Best Actor in a Supporting Role]]}}
+* '''[[Christoph Waltz]] – ''[[Django Unchained]]'' as King Schultz'''
+** [[Alan Arkin]] – ''[[Argo (2012 film)|Argo]]'' as Lester Siegel
+** [[Javier Bardem]] – ''[[Skyfall]]'' as [[Raoul Silva]]
+** [[Philip Seymour Hoffman]] – ''[[The Master (2012 film)|The Master]]'' as Lancaster Dodd
+** [[Tommy Lee Jones]] – ''[[Lincoln (film)|Lincoln]]'' as [[Thaddeus Stevens]]
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Actress in a Supporting Role|Best Actress in a Supporting Role]]}}
+* '''[[Anne Hathaway]] – ''[[Les Misérables (2012 film)|Les Misérables]]'' as [[Fantine]]'''
+** [[Amy Adams]] – ''[[The Master (2012 film)|The Master]]'' as Peggy Dodd
+** [[Judi Dench]] – ''[[Skyfall]]'' as [[M (James Bond)|M]]
+** [[Sally Field]] – ''[[Lincoln (film)|Lincoln]]'' as [[Mary Todd Lincoln]]
+** [[Helen Hunt]] – ''[[The Sessions (2012 film)|The Sessions]]'' as [[Cheryl Cohen-Greene]]
+|-
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Original Screenplay|Best Original Screenplay]]}}
+* '''''[[Django Unchained]]'' – [[Quentin Tarantino]]'''
+** ''[[Amour (2012 film)|Amour]]'' – [[Michael Haneke]]
+** ''[[The Master (2012 film)|The Master]]'' – [[Paul Thomas Anderson]]
+** ''[[Moonrise Kingdom]]'' – [[Wes Anderson]] and [[Roman Coppola]]
+** ''[[Zero Dark Thirty]]'' – [[Mark Boal]]
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Adapted Screenplay|Best Adapted Screenplay]]}}
+* '''''[[Silver Linings Playbook]]'' – [[David O. Russell]]'''
+** ''[[Argo (2012 film)|Argo]]'' – [[Chris Terrio]]
+** ''[[Beasts of the Southern Wild]]'' – [[Lucy Alibar]] and [[Benh Zeitlin]]
+** ''[[Life of Pi (film)|Life of Pi]]'' – [[David Magee]]
+** ''[[Lincoln (film)|Lincoln]]'' – [[Tony Kushner]]
+|-
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Cinematography|Best Cinematography]]}}
+* '''''[[Life of Pi (film)|Life of Pi]]'' – [[Claudio Miranda]]'''
+** ''[[Anna Karenina (2012 film)|Anna Karenina]]'' – [[Seamus McGarvey]]
+** ''[[Les Misérables (2012 film)|Les Misérables]]'' – [[Danny Cohen (cinematographer)|Danny Cohen]]
+** ''[[Lincoln (film)|Lincoln]]'' – [[Janusz Kamiński]]
+** ''[[Skyfall]]'' – [[Roger Deakins]]
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Costume Design|Best Costume Design]]}}
+* '''''[[Anna Karenina (2012 film)|Anna Karenina]]'' – [[Jacqueline Durran]]'''
+** ''[[Great Expectations (2012 film)|Great Expectations]]'' – Beatrix Aruna Pasztor
+** ''[[Les Misérables (2012 film)|Les Misérables]]'' – [[Paco Delgado]]
+** ''[[Lincoln (film)|Lincoln]]'' – [[Joanna Johnston]]
+** ''[[Snow White and the Huntsman]]'' – [[Colleen Atwood]]
+|-
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Editing|Best Editing]]}}
+* '''''[[Argo (2012 film)|Argo]]'' – [[William Goldenberg]]'''
+** ''[[Django Unchained]]'' – [[Fred Raskin]]
+** ''[[Life of Pi (film)|Life of Pi]]'' – [[Tim Squyres]]
+** ''[[Skyfall]]'' – [[Stuart Baird]]
+** ''[[Zero Dark Thirty]]'' – [[Dylan Tichenor]] and [[William Goldenberg]]
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Makeup and Hair|Best Makeup and Hair]]}}
+* '''''[[Les Misérables (2012 film)|Les Misérables]]'' – [[Lisa Westcott]]'''
+** ''[[Anna Karenina (2012 film)|Anna Karenina]]'' – [[Ivana Primorac]]
+** ''[[Hitchcock (film)|Hitchcock]]'' – [[Julie Hewett]], [[Martin Samuel (make-up artist)|Martin Samuel]] and [[Howard Berger]]
+** ''[[The Hobbit: An Unexpected Journey]]'' – [[Peter King (make-up artist)|Peter King]], [[Richard Taylor (filmmaker)|Richard Taylor]] and [[Rick Findlater]]
+** ''[[Lincoln (film)|Lincoln]]'' – [[Lois Burwell]] and Kay Georgiou
+|-
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Original Music|Best Original Music]]}}
+* '''''[[Skyfall]]'' – [[Thomas Newman]]'''
+** ''[[Anna Karenina (2012 film)|Anna Karenina]]'' – [[Dario Marianelli]]
+** ''[[Argo (2012 film)|Argo]]'' – [[Alexandre Desplat]]
+** ''[[Life of Pi (film)|Life of Pi]]'' – [[Mychael Danna]]
+** ''[[Lincoln (film)|Lincoln]]'' – [[John Williams]]
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Production Design|Best Production Design]]}}
+* '''''[[Les Misérables (2012 film)|Les Misérables]]'' – [[Eve Stewart]] and [[Anna Lynch-Robinson]]'''
+** ''[[Anna Karenina (2012 film)|Anna Karenina]]'' – [[Sarah Greenwood]] and [[Katie Spencer]]
+** ''[[Life of Pi (film)|Life of Pi]]'' – David Gropman and [[Anna Pinnock]]
+** ''[[Lincoln (film)|Lincoln]]'' – [[Rick Carter]] and [[Jim Erickson]]
+** ''[[Skyfall]]'' – [[Dennis Gassner]] and [[Anna Pinnock]]
+|-
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Sound|Best Sound]]}}
+* '''''[[Les Misérables (2012 film)|Les Misérables]]'' – [[Simon Hayes (sound engineer)|Simon Hayes]], [[Andy Nelson (sound engineer)|Andy Nelson]], [[Mark Paterson (sound engineer)|Mark Paterson]], Jonathan Allen, Lee Walpole and John Warhurst'''
+** ''[[Django Unchained]]'' – [[Mark Ulano]], [[Michael Minkler]], [[Tony Lamberti]] and [[Wylie Stateman]]
+** ''[[The Hobbit: An Unexpected Journey]]'' – [[Tony Johnson (sound engineer)|Tony Johnson]], [[Christopher Boyes]], [[Michael Hedges (sound engineer)|Michael Hedges]], [[Michael Semanick]], [[Brent Burge]] and [[Chris Ward (sound editor)|Chris Ward]]
+** ''[[Life of Pi (film)|Life of Pi]]'' – [[Drew Kunin]], [[Eugene Gearty]], [[Philip Stockton]], [[Ron Bartlett]] and [[Doug Hemphill]]
+** ''[[Skyfall]]'' – [[Stuart Wilson (sound engineer)|Stuart Wilson]], [[Scott Millan]], [[Greg P. Russell]], [[Per Hallberg]] and [[Karen Baker Landers]]
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Special Visual Effects|Best Special Visual Effects]]}}
+* '''''[[Life of Pi (film)|Life of Pi]]'' – [[Bill Westenhofer]], [[Guillaume Rocheron]], [[Erik-Jan de Boer]] and [[Donald R. Elliott]]'''
+** ''[[The Avengers (2012 film)|The Avengers]]'' – [[Janek Sirrs]], [[Jeff White (visual effects)|Jeff White]], [[Guy Williams (visual effects)|Guy Williams]] and [[Dan Sudick]]
+** ''[[The Dark Knight Rises]]'' – [[Paul Franklin (visual effects supervisor)|Paul Franklin]], [[Chris Corbould]], [[Peter Bebb]] and [[Andrew Lockley]]
+** ''[[The Hobbit: An Unexpected Journey]]'' – [[Joe Letteri]], [[Eric Saindon]], [[David Clayton (visual effects)|David Clayton]] and [[R. Christopher White]]
+** ''[[Prometheus (2012 film)|Prometheus]]'' – [[Richard Stammers]], [[Charley Henley]], Trevor Wood and Paul Butterworth
+|-
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Outstanding British Film|Outstanding British Film]]}}
+* '''''[[Skyfall]]'' – [[Sam Mendes]], [[Michael G. Wilson]], [[Barbara Broccoli]], [[Neal Purvis and Robert Wade|Neal Purvis]], [[Neal Purvis and Robert Wade|Robert Wade]] and [[John Logan (writer)|John Logan]]'''
+** ''[[Anna Karenina (2012 film)|Anna Karenina]]'' – [[Joe Wright]], [[Tim Bevan]], [[Eric Fellner]], [[Paul Webster (producer)|Paul Webster]] and [[Tom Stoppard]]
+** ''[[The Best Exotic Marigold Hotel]]'' – [[John Madden (director)|John Madden]], [[Graham Broadbent]], [[Peter Czernin]] and [[Ol Parker]]
+** ''[[Les Misérables (2012 film)|Les Misérables]]'' – [[Tom Hooper]], [[Tim Bevan]], [[Eric Fellner]], [[Debra Hayward]], [[Cameron Mackintosh]], [[William Nicholson (writer)|William Nicholson]], [[Alain Boublil]], [[Claude-Michel Schönberg]]
+** ''[[Seven Psychopaths]]'' – [[Martin McDonagh]], [[Graham Broadbent]] and [[Peter Czernin]]
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Outstanding Debut by a British Writer, Director or Producer|Outstanding Debut by a British Writer, Director or Producer]]}}
+* '''''[[The Imposter (2012 film)|The Imposter]]'' – [[Bart Layton]] (Director) and Dimitri Doganis (Producer)'''
+** ''[[I Am Nasrine]]'' – [[Tina Gharavi]] (Writer/Director)
+** ''[[McCullin (film)|McCullin]]'' – David Morris (Director) and Jacqui Morris (Director/Producer)
+** ''[[The Muppets (2011 film)|The Muppets]]'' – [[James Bobin]] (Director)
+** ''[[Wild Bill (2011 film)|Wild Bill]]'' – [[Dexter Fletcher]] (Writer/Director) and [[Danny King (author)|Danny King]] (Writer)
+|-
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Short Animation|Best Short Animation]]}}
+* '''''The Making of Longbird'' – [[Will Anderson (animator)|Will Anderson]] and [[Ainslie Henderson]]'''
+** ''[[Here to Fall]]'' – Kris Kelly and Evelyn McGrath
+** ''I'm Fine Thanks'' – Eamonn O'Neill
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Short Film|Best Short Film]]}}
+* '''''[[Swimmer (film)|Swimmer]]'' – [[Lynne Ramsay]], Peter Carlton and Diarmid Scrimshaw'''
+** ''The Curse'' – [[Fyzal Boulifa]] and Gavin Humphries
+** ''Good Night'' – Muriel D. Ansembourg and Eva Sigurdardottir
+** ''Tumult'' – Johnny Barrington and Rhianna Andrews
+** ''[[The Voorman Problem]]'' – [[Mark Gill]] and [[Baldwin Li]]
+|-
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Animated Film|Best Animated Film]]}}
+* '''''[[Brave (2012 film)|Brave]]'' – [[Mark Andrews (filmmaker)|Mark Andrews]] and [[Brenda Chapman]]'''
+** ''[[Frankenweenie (2012 film)|Frankenweenie]]'' – [[Tim Burton]]
+** ''[[ParaNorman]]'' – [[Sam Fell]] and [[Chris Butler (filmmaker)|Chris Butler]]
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Documentary|Best Documentary]]}}
+* '''''[[Searching for Sugar Man]]'' – [[Malik Bendjelloul]] and [[Simon Chinn]]'''
+** ''[[The Imposter (2012 film)|The Imposter]]'' – [[Bart Layton]] and Dimitri Doganis
+** ''[[Marley (film)|Marley]]'' – [[Kevin Macdonald (director)|Kevin Macdonald]], Steve Bing and Charles Steel
+** ''[[McCullin (film)|McCullin]]'' – David Morris and Jacqui Morris
+** ''[[West of Memphis]]'' – [[Amy J. Berg]]
+|-
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Award for Best Film Not in the English Language|Best Film Not in the English Language]]}}
+* '''''[[Amour (2012 film)|Amour]]'' – [[Michael Haneke]] and [[Margaret Ménégoz]]'''
+** ''[[Headhunters (film)|Headhunters]]'' – [[Morten Tyldum]], Marianne Gray and Asle Vatn
+** ''[[The Hunt (2012 film)|The Hunt]]'' – [[Thomas Vinterberg]], [[Sisse Graum Jørgensen]] and Marten Kaufmann
+** ''[[Rust and Bone]]'' – [[Jacques Audiard]] and Pascal Caucheteux
+** ''[[The Intouchables]]'' – [[Éric Toledano and Olivier Nakache|Éric Toledano]], [[Éric Toledano and Olivier Nakache|Olivier Nakache]], Nicolas Duval Adassovsky, Yann Zenou and Laurent Zeitoun
+| valign="top" width="50%" | {{Award category|{{BAFTA Film Awards/colour}}|[[BAFTA Rising Star Award|Rising Star Award]]}}
+* '''[[Juno Temple]]'''
+** [[Elizabeth Olsen]]
+** [[Andrea Riseborough]]
+** [[Suraj Sharma]]
+** [[Alicia Vikander]]
+|}
+
+==Statistics==
+{{col-float}}
+{| class="wikitable" style="text-align:center;"
+|+ Films that received multiple nominations
+! style="background:{{BAFTA Film Awards/colour}};| Nominations
+! style="background:{{BAFTA Film Awards/colour}};| Film
+|-
+| 10
+| ''[[Lincoln (film)|Lincoln]]''
+|-
+| rowspan="2" | 9
+| ''[[Les Misérables (2012 film)|Les Misérables]]''
+|-
+| ''[[Life of Pi (film)|Life of Pi]]''
+|-
+| 8
+| ''[[Skyfall]]''
+|-
+| 7
+| ''[[Argo (2012 film)|Argo]]''
+|-
+| 6
+| ''[[Anna Karenina (2012 film)|Anna Karenina]]''
+|-
+| rowspan="2" | 5
+| ''[[Django Unchained]]''
+|-
+| ''[[Zero Dark Thirty]]''
+|-
+| rowspan="2" | 4
+| ''[[Amour (2012 film)|Amour]]''
+|-
+| ''[[The Master (2012 film)|The Master]]''
+|-
+| rowspan="2" | 3
+| ''[[The Hobbit: An Unexpected Journey]]''
+|-
+| ''[[Silver Linings Playbook]]''
+|-
+| rowspan="4" | 2
+| ''[[Hitchcock (film)|Hitchcock]]''
+|-
+| ''[[The Imposter (2012 film)|The Imposter]]''
+|-
+| ''[[McCullin (film)|McCullin]]''
+|-
+| ''[[Rust and Bone]]''
+|}
+{{col-float-break}}
+{| class="wikitable" style="text-align:center;"
+|+ Films that received multiple awards
+! style="background:{{BAFTA Film Awards/colour}};| Awards
+! style="background:{{BAFTA Film Awards/colour}};| Film
+|-
+| 4
+| ''[[Les Misérables (2012 film)|Les Misérables]]''
+|-
+| 3
+| ''[[Argo (2012 film)|Argo]]''
+|-
+| rowspan="4" | 2
+| ''[[Amour (2012 film)|Amour]]''
+|-
+| ''[[Django Unchained]]''
+|-
+| ''[[Life of Pi (film)|Life of Pi]]''
+|-
+| ''[[Skyfall]]''
+|}
+{{col-float-end}}
+
+==In Memoriam==
+{{div col|colwidth=30em}}
+* [[Marvin Hamlisch]]
+* [[Jake Eberts]]
+* [[Ravi Shankar]]
+* [[Celeste Holm]]
+* [[Michael Winner]]
+* [[Ernest Borgnine]]
+* [[Frank Pierson]]
+* [[Sylvia Kristel]]
+* [[Herbert Lom]]
+* [[Cornel Lucas]]
+* [[Robert Fuest]]
+* [[Dinah Sheridan]]
+* [[Chris Challis]]
+* [[Charles Durning]]
+* [[Nora Ephron]]
+* [[Joyce Redman]]
+* [[Richard Zanuck]]
+* [[Patricia Medina]]
+* [[Chris Marker]]
+* [[Martin Poll]]
+* [[Stuart Freeborn]]
+* [[Richard Rodney Bennett]]
+* [[Bruce Surtees]]
+* [[Michael Clarke Duncan]]
+* [[Tony Scott]]
+{{div col end}}
+
+==See also==
+{{div col|colwidth=20em}}
+* [[2nd AACTA International Awards]]
+* [[85th Academy Awards]]
+* [[38th César Awards]]
+* [[18th Critics' Choice Awards]]
+* [[65th Directors Guild of America Awards]]
+* [[26th European Film Awards]]
+* [[70th Golden Globe Awards]]
+* [[33rd Golden Raspberry Awards]]
+* [[27th Goya Awards]]
+* [[28th Independent Spirit Awards]]
+* [[18th Lumière Awards]]
+* [[3rd Magritte Awards]]
+* [[24th Producers Guild of America Awards]]
+* [[17th Satellite Awards]]
+* [[39th Saturn Awards]]
+* [[19th Screen Actors Guild Awards]]
+* [[65th Writers Guild of America Awards]]
+{{div col end}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://awards.bafta.org/award/2013/film 66th BAFTA Awards page]
+
+{{BAFTA Film Awards Chron}}
+
+{{DEFAULTSORT:British Academy Film Award, 66}}
+[[Category:British Academy Film Awards by year|066]]
+[[Category:2013 in British cinema]]
+[[Category:2012 film awards]]
+[[Category:2013 in London]]
+[[Category:Royal Opera House]]
+[[Category:February 2013 in the United Kingdom]]
+[[Category:2012 awards in the United Kingdom]]

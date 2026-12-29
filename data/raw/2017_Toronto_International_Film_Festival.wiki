@@ -1,0 +1,514 @@
+{{Short description|Annual Canadian film festival}}
+{{Use mdy dates|date=November 2023}}
+{{Use Canadian English|date=November 2023}}
+{{Infobox Film festival
+| name           = 2017 Toronto International Film Festival
+| image          = 2017 Toronto International Film Festival poster.jpg
+| caption        = Festival poster
+| opening        = ''[[Borg McEnroe]]'' by [[Janus Metz Pedersen]]
+| closing        = ''[[C'est la vie! (2017 film)|C'est la vie!]]'' by [[Éric Toledano and Olivier Nakache]]
+| awards         = ''[[Three Billboards Outside Ebbing, Missouri]]'' ([[Toronto International Film Festival People's Choice Award|People's Choice Award]])
+| location       = [[Toronto]], Canada
+| founded        = 1976
+| host           = 
+| number         = 
+| date           = September 7 – 17, 2017
+| website        = {{URL|https://www.tiff.net/tiff/}}
+| chronology     = TIFF
+| previous       = [[2016 Toronto International Film Festival|2016]]
+| next           = [[2018 Toronto International Film Festival|2018]]
+}}
+
+The '''42nd annual [[Toronto International Film Festival]]''' was held from September 7 to 17, 2017. There were fourteen programs, with the Vanguard and City to City programs both being retired from previous years, with the total number of films down by 20% from the 2016 edition.<ref name="TIFF2017">{{cite web |date=February 23, 2017 |title=Toronto International Film Festival's 2017 Lineup Will Be 'More Tightly Curated,' Programmers Say |url=https://www.indiewire.com/2017/02/2017-toronto-international-film-festival-programs-programmers-1201786080/ |access-date=April 24, 2017 |work=IndieWire}}</ref><ref name="TIFF2017sections">{{cite press release |url=https://assets.contentful.com/22n7d68fswlw/1cDGIEz3bwW2UgaasQWkMU/43df2afdeac9cd3a6adce6ae8be201ff/Festival_Programmes_and_Programmers_.pdf |title=TIFF Unveils 2017 Programmes & Programmers |publisher=Toronto International Film Festival |date=February 23, 2017}}</ref> ''[[Borg/McEnroe]]'' directed by [[Janus Metz Pedersen]] opened the festival.<ref name="Borg">{{cite web |date=July 31, 2017 |title=Toronto: Shia LaBeouf's 'Borg/McEnroe' to Open 2017 Festival |url=https://www.hollywoodreporter.com/news/shia-labeoufs-borg-mcenroe-set-as-opening-night-film-at-tiff-2017-1025339 |access-date=July 31, 2017 |work=The Hollywood Reporter}}</ref>
+
+According to a "fact sheet" released by the Festival before it began, this edition included 255 feature-length films<ref name="BBC250">{{cite web |date=September 7, 2017 |title=Hollywood descends on Toronto for film festival |url=https://www.bbc.co.uk/news/entertainment-arts-41113196 |access-date=September 7, 2017 |work=BBC News}}</ref> and 84 short films. Of the feature films, 147 are claimed to be [[premiere|world premieres]]. 
+
+The number of Canadian films at the festival (including [[International co-production|co-productions]]) was listed as 28 features and 29 shorts.<ref>{{cite press release |publisher=Toronto International Film Festival Inc. |url=https://assets.contentful.com/22n7d68fswlw/5hwIAqtbTGYOaWCaW6Ecuq/3ee5d404ea5f62ba93e3af3738379170/2017_TORONTO_INTERNATIONAL_FILM_FESTIVAL_FACT_SHEET.pdf |access-date=August 28, 2017 |date=August 22, 2017 |title=2017 Toronto International Film Festival Fact Sheet}}</ref> [[Christopher Nolan]]'s ''[[Dunkirk (2017 film)|Dunkirk]]'' received a special [[IMAX]] [[70 mm film|70mm]] screening at the [[Cinesphere]] as part of the main film slate and the 50th anniversary of IMAX, making it the first Nolan film to appear at the festival since ''[[Following]]'', nineteen years earlier.<ref>{{cite web |date=August 29, 2017 |title='Dunkirk' Receives a Special IMAX Screening at TIFF |url=https://screencrush.com/dunkirk-tiff-screening-details/}}</ref>
+
+==Awards==
+The festival's final awards were announced on September 17.<ref>{{cite web |author=Jeremy Kay |date=September 17, 2017 |title='Three Billboards Outside Ebbing, Missouri' wins Toronto audience award |url=https://www.screendaily.com/news/three-billboards-outside-ebbing-missouri-wins-toronto-audience-award/5122434.article |work=Screen Daily |quote=In other key awards handed out on Sunday afternoon (17), Warwick Thornton's Sweet Country claimed the Toronto Platform Prize, while Joseph Kahn's Bodied won the Grolsch People's Choice Midnight Madness Award. Agnès Varda and JR's Faces Places took the Grolsch People's Choice Documentary Award.}}</ref>
+
+{| class="wikitable"
+|-
+! Award
+! Film
+! Director
+|-
+| [[Toronto International Film Festival People's Choice Award|People's Choice Award]]
+| ''[[Three Billboards Outside Ebbing, Missouri]]''
+| [[Martin McDonagh]]
+|-
+| People's Choice Award First Runner Up
+| ''[[I, Tonya]]''
+| [[Craig Gillespie]]
+|-
+| People's Choice Award Second Runner Up
+| ''[[Call Me by Your Name (film)|Call Me by Your Name]]''
+| [[Luca Guadagnino]]
+|-
+| [[Toronto International Film Festival People's Choice Award: Documentaries|People's Choice Award: Documentary]]
+| ''[[Faces Places (film)|Faces Places]]''
+| [[Agnès Varda]] and [[JR (artist)|JR]]
+|-
+| People's Choice Award, Documentary First Runner Up
+| ''[[Long Time Running]]''
+| [[Jennifer Baichwal]] and [[Nicholas de Pencier]]
+|-
+| People's Choice Award, Documentary Second Runner Up
+| ''[[Super Size Me 2: Holy Chicken!]]''
+| [[Morgan Spurlock]]
+|-
+| [[Toronto International Film Festival People's Choice Award: Midnight Madness|People's Choice Award: Midnight Madness]]
+| ''[[Bodied]]''
+| [[Joseph Kahn (director)|Joseph Kahn]]
+|-
+| People's Choice Award, Midnight Madness First Runner Up
+| ''[[The Disaster Artist (film)|The Disaster Artist]]''
+| [[James Franco]]
+|-
+| People's Choice Award, Midnight Madness Second Runner Up
+| ''[[Brawl in Cell Block 99]]''
+| [[S. Craig Zahler]]
+|-
+| [[Platform Prize]]
+| ''[[Sweet Country (2017 film)|Sweet Country]]''
+| [[Warwick Thornton]]
+|-
+| Platform Prize, Honourable Mention
+| ''[[Dark River (2017 film)|Dark River]]''
+| [[Clio Barnard]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian Film|Best Canadian Feature Film]]
+| ''[[Ravenous (2017 film)|Ravenous]] (Les Affamés)''
+| [[Robin Aubert]]
+|-
+| Best Canadian Feature Film, Honourable Mention
+| ''[[The Little Girl Who Was Too Fond of Matches (film)|The Little Girl Who Was Too Fond of Matches]] (La petite fille qui aimait trop les allumettes)''
+| [[Simon Lavoie]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian Short Film|Best Canadian Short Film]]
+| ''[[Pre-Drink]]''
+| [[Marc-Antoine Lemire]]
+|-
+| Best Canadian Short Film, Honourable Mention
+| ''[[The Tesla World Light]]''
+| [[Matthew Rankin]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian First Feature Film|Best Canadian First Feature Film]]
+| ''[[Luk'Luk'I]]''
+| [[Wayne Wapeemukwa]]
+|-
+| Best Canadian First Feature Film, Honourable Mention
+| ''[[Ava (2017 Iranian film)|Ava]]''
+| [[Sadaf Foroughi]]
+|-
+| [[Toronto International Film Festival International Critics' Prizes|FIPRESCI Discovery Prize]]
+| ''[[Ava (2017 Iranian film)|Ava]]''
+| [[Sadaf Foroughi]]
+|-
+| [[Toronto International Film Festival International Critics' Prizes|FIPRESCI Special Presentations]]
+| ''[[The Motive (film)|The Motive]]''
+| [[Manuel Martín Cuenca]]
+|-
+| [[Toronto International Film Festival Award for Best International Short Film|Best International Short Film]]
+| ''[[The Burden (film)|The Burden]]''
+| [[Niki Lindroth von Bahr]]
+|-
+| Best International Short Film, Honourable Mention
+| ''[[A Gentle Night]]''
+| [[Qiu Yang]]
+|-
+| Netpac Award for World or International Asian Film Premiere
+| ''[[The Great Buddha+]]''
+| [[Huang Hsin-Yao]]
+|}
+
+== Juries ==
+=== Platform Jury ===
+*[[Chen Kaige]]
+*[[Małgorzata Szumowska]]
+*[[Wim Wenders]]<ref name="TIFF-catalogue"/>
+
+===Canadian Feature Film Jury===
+*[[Ella Cooper]]
+*[[Mark Adams (film critic)|Mark Adams]]
+*[[Min Sook Lee]]<ref name="TIFF-catalogue">{{cite book |title=The 42nd Toronto International Film Festival [catalogue] |location=Toronto |date=2017 |page=29}}</ref>
+
+===Short Cuts Film Jury===
+*[[Chloé Zhao]]
+*[[Johnny Ma]]
+*[[Marit van den Elshout]]<ref name="TIFF-catalogue"/>
+
+==Programme==
+The following films were selected:<ref name="deadline">{{cite web |date=July 25, 2017 |title=Toronto Film Festival 2017 Unveils Strong Slate |url=https://deadline.com/2017/07/toronto-film-festival-2017-margot-robbie-gary-oldman-jake-gyllenhaal-emma-stone-christian-bale-1202135285/ |access-date=July 25, 2017 |work=Deadline}}</ref><ref>[https://www.thewrap.com/disaster-artist-super-size-2-added-toronto-film-festival-lineup/ ‘The Disaster Artist,’ ‘Super-Size Me 2’ Added to Toronto Film Festival Lineup]</ref><ref name="madness">{{cite web |date=August 1, 2017 |title=TIFF 2017's Midnight Madness, documentary slates are announced |url=https://nowtoronto.com/movies/features/TIFF-2017-s-Midnight-Madness-slate-is-announced/ |access-date=August 2, 2017 |work=[[Now (newspaper)|Now]]}}</ref><ref name="docs">{{cite web |date=August 2, 2017 |title=Documentary Lineup Set For Toronto International Film Festival |url=https://www.shootonline.com/news/documentary-lineup-set-toronto-international-film-festival-0 |access-date=August 2, 2017 |work=Shoot Online}}</ref><ref name="platform">{{cite web |date=August 3, 2017 |title='The Death Of Stalin' to open Toronto Film Festival Platform programme |url=http://www.screendaily.com/news/the-death-of-stalin-to-open-toronto-film-festival-platform-programme/5120534.article?blocktitle=LATEST-FILM-NEWS&contentID=40562 |access-date=August 3, 2017 |work=ScreenDaily}}</ref><ref name="adds9Aug">{{cite web |date=August 9, 2017 |title=Toronto Film Festival's Canadian Content to Include New Margaret Atwood Adaptation |url=https://www.thewrap.com/toronto-film-festivals-canadian-content-include-new-margaret-atwood-adaptation/ |access-date=August 9, 2017 |work=The Wrap}}</ref><ref name="adds15Aug">{{Cite news |last=Pond |first=Steve |date=August 15, 2017 |title=Aaron Sorkin, Brie Larson, Louis CK Movies Added to Toronto Film Festival Lineup |language=en-US |work=TheWrap |url=https://www.thewrap.com/aaron-sorkin-brie-larson-louis-ck-movies-added-toronto-film-festival-lineup/ |access-date=August 15, 2017}}</ref><ref name="adds16Aug">{{cite web |date=August 15, 2017 |title=Toronto Adds Films From Aaron Sorkin, Louis C.K., Brie Larson |url=https://variety.com/2017/film/festivals/toronto-adds-films-from-aaron-sorkin-louis-c-k-brie-larson-1202527991/ |access-date=August 16, 2017 |work=Variety}}</ref><ref name="adds22Aug">{{cite web |date=August 22, 2017 |title=Toronto Film Festival Adds International Films, Talks With Angelina Jolie and Javier Bardem |url=https://www.thewrap.com/toronto-film-festival-adds-international-films-angelina-jolie-javier-bardem/ |access-date=August 28, 2017 |work=The Wrap}}</ref>
+
+===Gala presentations===
+*''[[55 Steps]]'' by [[Bille August]]
+*''[[Borg McEnroe]]'' by [[Janus Metz Pedersen]]
+*''[[Breathe (2017 film)|Breathe]]'' by [[Andy Serkis]]
+*''[[C'est la vie! (2017 film)|C'est la vie!]]'' by [[Éric Toledano and Olivier Nakache]]
+*''[[Chappaquiddick (film)|Chappaquiddick]]'' by [[John Curran (director)|John Curran]]
+*''[[Darkest Hour (film)|Darkest Hour]]'' by [[Joe Wright]]
+*''[[Film Stars Don't Die in Liverpool]]'' by [[Paul McGuigan (filmmaker)|Paul McGuigan]]
+*''[[Hochelaga, Land of Souls]]'' by [[François Girard]]
+*''[[Kings (2017 film)|Kings]]'' by [[Deniz Gamze Ergüven]]
+*''[[The Leisure Seeker]]'' by [[Paolo Virzì]]
+*''[[Long Time Running]]'' by [[Jennifer Baichwal]] and [[Nicholas de Pencier]]
+*''[[Mary Shelley (film)|Mary Shelley]]'' by [[Haifaa al-Mansour]]
+*''[[The Mountain Between Us (film)|The Mountain Between Us]]'' by [[Hany Abu-Assad]]
+*''[[Mudbound (film)|Mudbound]]'' by [[Dee Rees]]
+*''[[My Days of Mercy]]'' by [[Tali Shalom Ezer]]
+*''[[Stronger (film)|Stronger]]'' by [[David Gordon Green]]
+*''[[Three Christs]]'' by [[Jon Avnet]]
+*''[[The Upside]]'' by [[Neil Burger]]
+*''[[The Wife (2017 film)|The Wife]]'' by [[Björn Runge]]
+*''[[Woman Walks Ahead]]'' by [[Susanna White]]
+
+===Special presentations===
+*''[[BPM (Beats per Minute)]]'' by [[Robin Campillo]]
+*''[[A Fantastic Woman]]'' by [[Sebastián Lelio]]
+*''[[A Season in France]]'' by [[Mahamat Saleh Haroun]]
+*''[[Battle of the Sexes (2017 film)|Battle of the Sexes]]'' by [[Jonathan Dayton and Valerie Faris]]
+*''[[The Brawler]]'' by [[Anurag Kashyap]]
+*''[[The Breadwinner (2017 film)|The Breadwinner]]'' by [[Nora Twomey]]
+*''[[Call Me by Your Name (film)|Call Me by Your Name]]'' by [[Luca Guadagnino]]
+*''[[The Captain (2017 film)|The Captain]]'' by [[Robert Schwentke]]
+*''[[Catch the Wind (2017 film)|Catch the Wind]]'' by [[Gaël Morel]]
+*''[[The Children Act (film)|The Children Act]]'' by [[Richard Eyre]]
+*''[[The Conformist (2017 film)|The Conformist]]'' by [[Cai Shangjun]]
+*''[[The Cured]]'' by [[David Freyne]]
+*''[[The Current War]]'' by [[Alfonso Gomez-Rejon]]
+*''[[Disobedience (2017 film)|Disobedience]]'' by [[Sebastián Lelio]]
+*''[[Downsizing (2017 film)|Downsizing]]'' by [[Alexander Payne]]
+*''[[Dunkirk (2017 film)|Dunkirk]]'' by [[Christopher Nolan]]
+*''[[The Escape (2017 film)|The Escape]]'' by [[Dominic Savage]]
+*''[[Eye on Juliet]]'' by [[Kim Nguyen]]
+*''[[First They Killed My Father (film)|First They Killed My Father]]'' by [[Angelina Jolie]]
+*''[[The Florida Project]]'' by [[Sean Baker (film director)|Sean Baker]]
+*''[[Foxtrot (2017 film)|Foxtrot]]'' by [[Samuel Maoz]]
+*''[[The Guardians (2017 film)|The Guardians]]'' by [[Xavier Beauvois]]
+*''[[Hostiles (film)|Hostiles]]'' by [[Scott Cooper (director)|Scott Cooper]]
+*''[[The Hungry]]'' by [[Bornila Chatterjee]]
+*''[[I Love You, Daddy]]'' by [[Louis C.K.]]
+*''[[In the Fade]]'' by [[Fatih Akin]]
+*''[[I, Tonya]]'' by [[Craig Gillespie]]
+*''[[Journey's End (2017 film)|Journey's End]]'' by [[Saul Dibb]]
+*''[[The Killing of a Sacred Deer]]'' by [[Yorgos Lanthimos]]
+*''[[Kodachrome (film)|Kodachrome]]'' by [[Mark Raso]]
+*''[[Lady Bird (film)|Lady Bird]]'' by [[Greta Gerwig]]
+*''[[Lean on Pete]]'' by [[Andrew Haigh]]
+*''[[Loving Pablo]]'' by [[Fernando León de Aranoa]]
+*''[[Manhunt (2017 film)|Manhunt]]'' by [[John Woo]]
+*''[[Mark Felt: The Man Who Brought Down the White House]]'' by [[Peter Landesman]]
+*''[[Marrowbone (film)|Marrowbone]]'' by [[Sergio G. Sánchez]]
+*''[[Making of Michael Jackson's Thriller]]'' by [[Jerry Kramer (director)|Jerry Kramer]]
+*''[[Mektoub, My Love: Canto Uno]]'' by [[Abdellatif Kechiche]]
+*''[[Michael Jackson's Thriller (music video)|Michael Jackson's Thriller 3D]]'' by [[John Landis]]
+*''[[Molly's Game]]'' by [[Aaron Sorkin]]
+*''[[Mother!]]'' by [[Darren Aronofsky]]
+*''[[The Motive (film)|The Motive]]'' by [[Manuel Martín Cuenca]]
+*''[[Novitiate (film)|Novitiate]]'' by [[Maggie Betts]]
+*''[[Number One (2017 film)|Number One]]'' by [[Tonie Marshall]]
+*''[[Omerta (2017 film)|Omerta]]'' by [[Hansal Mehta]]
+*''[[On Chesil Beach (film)|On Chesil Beach]]'' by [[Dominic Cooke]]
+*''[[Outside In (film)|Outside In]]'' by [[Lynn Shelton]]
+*''[[Papillon (2017 film)|Papillon]]'' by [[Michael Noer (director)|Michael Noer]]
+*''[[Plonger]]'' by [[Mélanie Laurent]]
+*''[[The Price of Success (2017 film)|The Price of Success]]'' by [[Teddy Lussi-Modeste]]
+*''[[Professor Marston and the Wonder Women]]'' by [[Angela Robinson (director)|Angela Robinson]]
+*''[[Racer and the Jailbird]]'' by [[Michaël R. Roskam]]
+*''[[Radiance (2017 film)|Radiance]]'' by [[Naomi Kawase]]
+*''[[Redoubtable (film)|Redoubtable]]'' by [[Michel Hazanavicius]]
+*''[[The Rider (film)|The Rider]]'' by [[Chloé Zhao]]
+*''[[Roman J. Israel, Esq.]]'' by [[Dan Gilroy]]<ref>{{cite press release |url=https://assets.contentful.com/22n7d68fswlw/f6z4LTKNfUgqCGsIOiogO/7a96dfb037308a3551fb4a1fe17f6488/ROMAN_J._ISRAEL__ESQ._COMPLETES_THE_TORONTO_INTERNATIONAL_FILM_FESTIVAL_SPECIAL_PRESENTATIONS_LINEUP.pdf |title=''Roman J. Israel, Esq.'' Completes the Toronto International Film Festival Special Presentations Lineup |date=August 31, 2017 |publisher=Toronto International Film Festival Inc.}}</ref>
+*''[[The Shape of Water (film)|The Shape of Water]]'' by [[Guillermo del Toro]]
+*''[[Sheikh Jackson]]'' by [[Amr Salama]]
+*''[[The Square (2017 film)|The Square]]'' by [[Ruben Östlund]]
+*''[[Submergence (film)|Submergence]]'' by [[Wim Wenders]]
+*''[[Suburbicon]]'' by [[George Clooney]]
+*''[[Thelma (2017 film)|Thelma]]'' by [[Joachim Trier]]
+*''[[Three Billboards Outside Ebbing, Missouri]]'' by [[Martin McDonagh]]
+*''[[Three Peaks (film)|Three Peaks]]'' by [[Jan Zabeil]]
+*''[[Unicorn Store]]'' by [[Brie Larson]]
+*''[[Victoria & Abdul]]'' by [[Stephen Frears]]
+*''[[Who We Are Now]]'' by [[Matthew Newton]]
+*''[[You Disappear]]'' by [[Peter Schønau Fog]]
+*''[[Youth (2017 film)|Youth]]'' by [[Feng Xiaogang]]
+
+===Midnight Madness===
+*''[[Bodied]]'' by [[Joseph Kahn (director)|Joseph Kahn]]
+*''[[Brawl in Cell Block 99]]'' by [[S. Craig Zahler]]
+*''[[The Crescent (film)|The Crescent]]'' by [[Seth A. Smith]]
+*''[[The Disaster Artist (film)|The Disaster Artist]]'' by [[James Franco]]
+*''[[Downrange (film)|Downrange]]'' by [[Ryuhei Kitamura]]
+*''[[Great Choice]]'' by [[Robin Comisar]]
+*''[[Let the Corpses Tan]]'' by [[Hélène Cattet]] and [[Bruno Forzani]]
+*''[[Mom and Dad (2017 film)|Mom and Dad]]'' by [[Brian Taylor (filmmaker)|Brian Taylor]]
+*''[[Revenge (2017 film)|Revenge]]'' by [[Coralie Fargeat]]
+*''[[The Ritual (2017 film)|The Ritual]]'' by [[David Bruckner]]
+*''[[Vampire Clay]]'' by [[Sôichi Umezawa]]
+
+===Masters===
+*''[[The Day After (2017 film)|The Day After]]'' by [[Hong Sang-soo]]
+*''[[Faces Places (film)|Faces Places]]'' by [[Agnès Varda]] and [[JR (artist)|JR]]
+*''[[First Reformed]]'' by [[Paul Schrader]]
+*''[[Happy End (2017 film)|Happy End]]'' by [[Michael Haneke]]
+*''[[The House by the Sea (2017 film)|The House by the Sea]]'' by [[Robert Guédiguian]]
+*''[[Loveless (film)|Loveless]]'' by [[Andrey Zvyagintsev]]
+*''[[The Other Side of Hope]]'' by [[Aki Kaurismäki]]
+*''[[Our People Will Be Healed]]'' by [[Alanis Obomsawin]]
+*''[[Rainbow: A Private Affair]]'' by [[Paolo and Vittorio Taviani]]
+*''[[The Third Murder]]'' by [[Hirokazu Kore-eda]]
+*''[[Zama (2017 film)|Zama]]'' by [[Lucrecia Martel]]
+
+===Documentaries===
+*''[[Azmaish: A Journey through the Subcontinent]]'' by [[Sabiha Sumar]]
+*''[[Boom for Real: The Late Teenage Years of Jean-Michel Basquiat]]'' by [[Sara Driver]]
+*''[[The Carter Effect]]'' by [[Sean Menard]]
+*''[[The China Hustle]]'' by [[Jed Rothstein]]
+*''[[Cocaine Prison]]'' by [[Violeta Ayala]]
+*''[[Eric Clapton: Life in 12 Bars]]'' by [[Lili Fini Zanuck]]
+*''[[Ex Libris: The New York Public Library]]'' by [[Frederick Wiseman]]
+*''[[The Final Year]]'' by [[Greg Barker]]
+*''[[The Gospel According to André]]'' by [[Kate Novack]]
+*''[[Grace Jones: Bloodlight and Bami]]'' by [[Sophie Fiennes]]
+*''[[Jim & Andy: The Great Beyond|Jim & Andy: the Great Beyond – the story of Jim Carrey & Andy Kaufman featuring a very special, contractually obligated mention of Tony Clifton]]'' by [[Chris Smith (filmmaker)|Chris Smith]]
+*''[[Jane (2017 film)|Jane]]'' by [[Brett Morgen]]
+*''[[The Judge (2017 film)|The Judge]]'' by [[Erika Cohn]]
+*''[[The Legend of the Ugly King]]'' by [[Hüseyin Tabak]]
+*''[[Living Proof (2017 film)|Living Proof]]'' by [[Matt Embry]]
+*''[[Lots of Kids, a Monkey and a Castle]]'' by [[Gustavo Salmerón]]
+*''[[Love Means Zero]]'' by [[Jason Kohn]]
+*''[[The Other Side of Everything]]'' by [[Mila Turajlić]]
+*''[[Sammy Davis, Jr.: I've Gotta Be Me]]'' by [[Sam Pollard (filmmaker)|Sam Pollard]]
+*''[[Scotty and the Secret History of Hollywood]]'' by [[Matt Tyrnauer]]
+*''[[Silas (film)|Silas]]'' by [[Hawa Essuman]] and [[Anjali Nayar]]
+*''[[Super Size Me 2: Holy Chicken!]]'' by [[Morgan Spurlock]]
+*''[[There Is a House Here]]'' by [[Alan Zweig]]
+
+===Contemporary World Cinema===
+*''[[Alanis (film)|Alanis]]'' by [[Anahí Berneri]]
+*''[[Ana, mon amour]]'' by [[Călin Peter Netzer]]
+*''[[Angels Wear White]]'' by [[Vivian Qu]]
+*''[[April's Daughter]]'' by [[Michel Franco]]
+*''[[Arrhythmia (film)|Arrhythmia]]'' by [[Boris Khlebnikov]]
+*''[[Beyond Words (2017 film)|Beyond Words]]'' by [[Urszula Antoniak]]
+*''[[The Big Bad Fox and Other Tales...]]'' by [[Benjamin Renner]], [[Patrick Imbert]]
+*''[[Birds Without Names]]'' by [[Kazuya Shiraishi]]
+*''[[Black Kite (film)|Black Kite]]'' by [[Tarique Qayumi]]
+*''[[Breath (2017 film)|Breath]]'' by [[Simon Baker]]
+*''[[A Ciambra]]'' by [[Jonas Carpignano]]
+*''[[Dark is the Night]]'' by [[Adolfo Alix Jr.]]
+*''[[Directions (film)|Directions]]'' by [[Stephan Komandarev]]
+*''[[Disappearance (2017 Dutch film)|Disappearance]]'' by [[Boudewijn Koole]]
+*''[[Don't Talk to Irene]]'' by [[Pat Mills (director)|Pat Mills]]
+*''[[Euthanizer]]'' by [[Teemu Nikki]]
+*''[[Félicité (2017 film)|Félicité]]'' by [[Alain Gomis]]
+*''[[Good Favour]]'' by [[Rebecca Daly]]
+*''[[Hannah (2017 film)|Hannah]]'' by [[Andrea Pallaoro]]
+*''[[The Insult (film)|The Insult]]'' by [[Ziad Doueiri]]
+*''[[Insyriated]]'' by [[Philippe Van Leeuw]]
+*''[[The Journey (2017 film)|The Journey]]'' by [[Mohamed Al-Daradji]]
+*''[[Life and Nothing More]]'' by [[Antonio Méndez Esparza]]
+*''[[The Little Girl Who Was Too Fond of Matches (film)|The Little Girl Who Was Too Fond of Matches]]'' by [[Simon Lavoie]]
+*''[[The Lodgers (2017 film)|The Lodgers]]'' by [[Brian O'Malley (director)|Brian O'Malley]]
+*''[[Longing (2017 film)|Longing]]'' by [[Savi Gabizon]]
+*''[[Looking for Oum Kulthum]]'' by [[Shirin Neshat]]
+*''[[Marlina the Murderer in Four Acts]]'' by [[Mouly Surya]]
+*''[[Meditation Park]]'' by [[Mina Shum]]
+*''[[Miami (2017 film)|Miami]]'' by [[Zaida Bergroth]]
+*''[[Motorrad (film)|Motorrad]]'' by {{interlanguage link|Vicente Amorim|de}}
+*''[[Nina (2017 film)|Nina]]'' by [[Juraj Lehotský]]
+*''[[The Number (film)|The Number]]'' by [[Khalo Matabane]]
+*''[[On Body and Soul]]'' by [[Ildikó Enyedi]]
+*''[[Porcupine Lake]]'' by [[Ingrid Veninger]]
+*''[[Adventures in Public School|Public Schooled]]'' by [[Kyle Rideout]]
+*''[[Pyewacket (film)|Pyewacket]]'' by [[Adam MacDonald]]
+*''[[Ravenous (2017 film)|Ravenous]] (Les Affamés)'' by [[Robin Aubert]]
+*''[[The Royal Hibiscus Hotel]]'' by [[Ishaya Bako]]
+*''[[Samui Song]]'' by [[Pen-Ek Ratanaruang]]
+*''[[Sergio & Sergei]]'' by [[Ernesto Daranas|Ernesto Daranas Serrano]]
+*''[[A Sort of Family]]'' by [[Diego Lerman]]
+*''[[The Summit (2017 film)|The Summit]]'' by [[Santiago Mitre]]
+*''[[Tulipani, Love, Honour and a Bicycle]]'' by [[Mike van Diem]]
+*''[[Under the Tree (2017 film)|Under the Tree]]'' by [[Hafsteinn Gunnar Sigurðsson]]
+*''[[Verónica (2017 Spanish film)|Verónica]]'' by [[Paco Plaza]]
+*''[[Wajib (film)|Wajib]]'' by [[Annemarie Jacir]]
+*''[[Western (2017 film)|Western]]'' by [[Valeska Grisebach]]
+
+===Contemporary World Speakers===
+
+===Discovery===
+*''[[1% (film)|1%]]'' by [[Stephen McCallum]]
+*''[[3/4 (film)|3/4]]'' by [[Ilian Metev]]
+*''[[Ava (2017 Iranian film)|Ava]]'' by [[Sadaf Foroughi]]
+*''[[All You Can Eat Buddha]]'' by [[Ian Lagarde]]
+*''[[Apostasy (2017 film)|Apostasy]]'' by [[Daniel Kokotajlo (director)|Daniel Kokotajlo]]
+*''[[Black Cop]]'' by [[Cory Bowles]]
+*''[[The Butterfly Tree]]'' by [[Priscilla Cameron]]
+*''[[Cardinals (film)|Cardinals]]'' by [[Grayson Moore]] and [[Aidan Shipley]]
+*''[[Disappearance (2017 Iranian film)|Disappearance]]'' by [[Ali Asgari (director)|Ali Asgari]]
+*''[[A Fish Out Of Water (2017 film)|A Fish Out of Water]]'' by [[Lai Kuo-An]]
+*''[[Five Fingers for Marseilles]]'' by [[Michael Matthews (director)|Michael Matthews]]
+*''[[The Future Ahead]]'' by [[Constanza Novick]]
+*''[[The Garden (2017 film)|The Garden]]'' by [[Sonja Kröner]]
+*''[[The Great Buddha+]]'' by [[Huang Hsin-Yao]]
+*''[[Gutland (film)|Gutland]]'' by [[Govinda Van Maele]]
+*''[[High Fantasy (film)|High Fantasy]]'' by [[Jenna Bass]]
+*''[[Human Traces (film)|Human Traces]]'' by [[Nick Gorman]]
+*''[[I Kill Giants (film)|I Kill Giants]]'' by [[Anders Walter]]
+*''[[I Am Not a Witch]]'' by [[Rungano Nyoni]]
+*''[[Indian Horse (film)|Indian Horse]]'' by [[Stephen Campanelli]]
+*''[[Killing Jesus (2017 film)|Killing Jesus]]'' by [[Laura Mora]]
+*''[[Kissing Candice]]'' by [[Aoife McArdle]]
+*''[[Luk'Luk'I]]'' by [[Wayne Wapeemukwa]]
+*''[[Mary Goes Round]]'' by [[Molly McGlynn]]
+*''[[Messi and Maud]]'' by [[Marleen Jonkman]]
+*''[[Miracle (2017 film)|Miracle]]'' by [[Egle Vertelyte]]
+*''[[Montana (2017 film)|Montana]]'' by [[Limor Shmila]]
+*''[[Never Steady, Never Still]]'' by [[Kathleen Hepburn]]
+*''[[Oblivion Verses]]'' by [[Alireza Khatami]]
+*''[[Oh Lucy! (2017 film)|Oh Lucy!]]'' by [[Atsuko Hirayanagi]]
+*''[[The Poet and the Boy]]'' by [[Kim Yang-hee]]
+*''[[Princesita]]'' by [[Marialy Rivas]]
+*''[[Ravens (2017 film)|Ravens]]'' by [[Jens Assur]]
+*''[[Scaffolding (film)|Scaffolding]]'' by [[Matan Yair]]
+*''[[Shuttle Life]]'' by [[Tan Seng Kiat]]
+*''[[Simulation (film)|Simulation]]'' by [[Abed Abest]]
+*''[[Soldiers. Story from Ferentari (film)|Soldiers. Story from Ferentari]]'' by [[Ivana Mladenovic]]
+*''[[Suleiman Mountain (film)|Suleiman Mountain]]'' by [[Elizaveta Stishova]]
+*''[[The Swan (2017 film)|The Swan]]'' by [[Ása Helga Hjörleifsdóttir]]
+*''[[Tigre (film)|Tigre]]'' by [[Silvina Schnicer]] and [[Ulises Porra Guardiola]]
+*''[[Valley of Shadows (2017 film)|Valley of Shadows]]'' by [[Jonas Matzow Gulbrandsen]]
+*''[[Village Rockstars]]'' by [[Rima Das]]
+*''[[Waru (2017 film)|Waru]]'' by [[Briar Grace-Smith]], [[Ainsley Gardiner]], [[Renae Maihi]], [[Casey Kaa]], [[Awanui Simich-Pene]], [[Chelsea Cohen]], [[Katie Wolfe]] and [[Paula Jones (director)|Paula Jones]]
+*''[[Winter Brothers]]'' by [[Hlynur Pálmason]]
+*''[[Allure (2017 film)|A Worthy Companion]]'' by [[Carlos Sanchez (director)|Carlos Sanchez]] and [[Jason Sanchez]]
+
+===Platform===
+*''[[Beast (2017 film)|Beast]]'' by [[Michael Pearce (director)|Michael Pearce]]
+*''[[Brad's Status]]'' by [[Mike White (filmmaker)|Mike White]]
+*''[[Custody (2017 film)|Custody]]'' by [[Xavier Legrand]]
+*''[[Dark River (2017 film)|Dark River]]'' by [[Clio Barnard]]
+*''[[The Death of Stalin]]'' by [[Armando Iannucci]]
+*''[[Euphoria (2017 film)|Euphoria]]'' by [[Lisa Langseth]]
+*''[[If You Saw His Heart]] (Si tu voyais son cœur)'' by [[Joan Chemla]]
+*''[[Mademoiselle Paradis]] (Licht)'' by [[Barbara Albert]]
+*''[[Razzia (2017 film)|Razzia]]'' by [[Nabil Ayouch]]
+*''[[The Seen and Unseen]]'' by [[Kamila Andini]]
+*''[[Sweet Country (2017 film)|Sweet Country]]'' by [[Warwick Thornton]]
+*''[[What Will People Say]] (Hva Vil Volk Si)'' by [[Iram Haq]]
+
+===Short Cuts===
+*''[[The Argument (with annotations)]]'' by [[Daniel Cockburn]]
+*''[[Bickford Park]]'' by [[Dane Clark (director)|Dane Clark]] and [[Linsey Stewart]]
+*''Bird'' by [[Molly Parker]]
+*''[[Charles (film)|Charles]]'' by [[Dominic Étienne Simard]]
+*''[[Creatura Dada]]'' by [[Caroline Monnet]]
+*''[[Crème de menthe (film)|Crème de menthe]]'' by [[Philippe David Gagné]] and [[Jean-Marc E. Roy]]
+*''[[The Crying Conch]]'' by [[Vincent Toi]]
+*''[[The Drop In]]'' by [[Naledi Jackson]]
+*''[[For Nonna Anna]]'' by [[Luis De Filippis]]
+*''[[Grandmother (2017 film)|Grandmother]]'' by [[Trevor Mack]]
+*''homer_b'' by [[Milos Mitrovic]] and [[Connor Sweeney]]<ref>{{cite web |author=Jade Markus |date=August 9, 2017 |title=The Simpsons meets Lake of the Woods: Winnipeg filmmakers headed to TIFF |url=http://www.metronews.ca/news/winnipeg/2017/08/09/the-simpsons-meets-lake-of-the-woods-winnipeg-filmmakers-headed-to-tiff.html |url-status=dead |archive-url=https://web.archive.org/web/20180313233205/http://www.metronews.ca/news/winnipeg/2017/08/09/the-simpsons-meets-lake-of-the-woods-winnipeg-filmmakers-headed-to-tiff.html |archive-date=March 13, 2018 |access-date=August 30, 2017 |work=Metro}}</ref>
+*''[[An Imagined Conversation: Kanye West & Stephen Hawking]]'' by [[Sol Friedman]]
+*''[[Latched]]'' by [[Justin Harding (director)|Justin Harding]] and [[Rob Brunner]]
+*''[[Lira's Forest]]'' by [[Connor Jessup]]
+*''[[Midnight Confession]]'' by [[Maxwell McCabe-Lokos]]
+*''[[Milk (2017 film)|Milk]]'' by [[Heather Young (filmmaker)|Heather Young]]
+*''[[Möbius (2017 film)|Möbius]]'' by [[Sam Kuhn]]
+*''Nuuca'' by [[Michelle Latimer]]
+*''[[Pre-Drink]]'' by [[Marc-Antoine Lemire]]
+*''[[Rupture (2017 film)|Rupture]]'' by [[Yassmina Karajah]]
+*''[[Shadow Nettes]]'' by [[Phillip Barker (film director)|Phillip Barker]]
+*''[[Signature]]'' by [[Kei Chikaura]]
+*''[[Stay, I Don't Want to Be Alone]]'' by [[Gabriel Savignac]]
+*''[[The Tesla World Light]]'' by [[Matthew Rankin]]
+*''[[Threads (2017 film)|Threads]]'' by [[Torill Kove]]
+*''[[We Forgot to Break Up (2017 film)|We Forgot to Break Up]]'' by [[Chandler Levack]]
+
+===Festival Street===
+
+===Primetime===
+*''[[Alias Grace (miniseries)|Alias Grace]]'' by [[Mary Harron]]
+*''[[Dark (TV series)|Dark]]'' by [[Baran bo Odar]]
+*''[[The Deuce (TV series)|The Deuce]]'' by [[Michelle MacLaren]] and [[Ernest Dickerson]]
+*''[[The Girlfriend Experience (TV series)|The Girlfriend Experience]]'' by [[Amy Seimetz]] and [[Lodge Kerrigan]]
+*''[[Under Pressure (TV series)|Under Pressure]]'' by [[Andrucha Waddington]] and [[Mini Kerti]]
+
+===Public Programme===
+
+===Cinematheque===
+*''[[I've Heard the Mermaids Singing]]'' by [[Patricia Rozema]]
+*''[[North of Superior]]'' by [[Graeme Ferguson (filmmaker)|Graeme Ferguson]]
+*''[[Picture of Light]]'' by [[Peter Mettler]]
+*''[[Rude (film)|Rude]]'' by [[Clement Virgo]]
+
+===Wavelengths===
+*''[[Beyond the One]]'' by [[Anna Marziano]]
+*''[[Caniba (film)|Caniba]]'' by [[Veréna Paravel]] and [[Lucien Castaing-Taylor]]
+*''[[Cocote]]'' by Nelson Carlo de Los Santos Arias
+*''[[Dragonfly Eyes]]'' by [[Xu Bing]]
+*''[[Le fort des fous]]'' by [[Narimane Nari]]
+*''[[Good Luck (2017 film)|Good Luck]]'' by [[Ben Russell (filmmaker)|Ben Russell]]
+*''[[Heart of a Mountain]]'' by [[Parastoo Anoushahpour]], [[Ryan Ferko]] and [[Faraz Anoushahpour]]
+*''[[Jeannette: The Childhood of Joan of Arc]]'' by [[Bruno Dumont]]
+*''[[Mrs. Fang]]'' by [[Wang Bing (director)|Wang Bing]]
+*''[[The Nothing Factory]]'' by [[Pedro Pinho]]
+*''[[Occidental (2017 film)|Occidental]]'' by [[Neil Beloufa]]
+*''[[Palmerston Blvd.]]'' by [[Dan Browne (filmmaker)|Dan Browne]]
+*''[[Prototype (2017 film)|Prototype]]'' by [[Blake Willams (director)|Blake Williams]]
+*''[[Scaffold (film)|Scaffold]]'' by [[Kazik Radwanski]]
+*''[[A Skin So Soft]] (Ta peau si lisse)'' by [[Denis Côté]]
+*''[[Some Cities (film)|Some Cities]]'' by [[Francesco Gagliardi]]
+*''[[Turtles Are Always Home]]'' by [[Rawane Nassif]]
+*''[[(100ft)]]'' by [[Minjung Kim]]
+
+==Canada's Top Ten==
+In December, TIFF programmers released their annual [[Canada's Top Ten]] list of the films selected as the ten best Canadian films of 2017.<ref name="topten">[https://web.archive.org/web/20171206201420/https://www.ctv.ca/YourMorning/Articles/December-2017/Top-10-best-Canadian-movies-of-2017 "Top 10 best Canadian movies of 2017"]. ''[[Your Morning]]'', December 6, 2017.</ref> The selected films received a follow-up screening at the [[TIFF Bell Lightbox]] as a "Canada's Top Ten" minifestival in January 2018, where ''[[Unarmed Verses]]'' won the People's Choice Award.<ref>[http://playbackonline.ca/2018/01/22/unarmed-verses-wins-canadas-top-ten-peoples-choice-award/ "Unarmed Verses wins Canada’s Top Ten People’s Choice Award"]. ''[[Playback (magazine)|Playback]]'', January 22, 2018.</ref>
+
+===Features===
+{{columns-list|colwidth=30em|
+*''[[Adventures in Public School]]'' by [[Kyle Rideout]]
+*''[[Allure (2017 film)|Allure]]'' by [[Carlos Sanchez (filmmaker)|Carlos Sanchez]] and [[Jason Sanchez]]
+*''[[Ava (2017 Iranian film)|Ava]]'' by [[Sadaf Foroughi]]
+*''[[The Little Girl Who Was Too Fond of Matches (film)|The Little Girl Who Was Too Fond of Matches]] (La petite fille qui aimait trop les allumettes)'' by [[Simon Lavoie]] 
+*''[[Luk'Luk'I]]'' by [[Wayne Wapeemukwa]]
+*''[[Never Steady, Never Still]]'' by [[Kathleen Hepburn]]
+*''[[Our People Will Be Healed]]'' by [[Alanis Obomsawin]]
+*''[[Ravenous (2017 film)|Ravenous]] (Les Affamés)'' by [[Robin Aubert]]
+*''[[Rumble: The Indians Who Rocked the World]]'' by [[Alfonso Maiorana]] and [[Catherine Bainbridge]]
+*''[[Unarmed Verses]]'' by [[Charles Officer]]
+}}
+
+===Short films===
+{{columns-list|colwidth=30em|
+*''[[The Argument (with annotations)]]'' by [[Daniel Cockburn]]
+*''[[The Botanist (film)|The Botanist]]'' by [[Maude Plante-Husaruk]] and [[Maxime Lacoste-Lebuis]]
+*''[[The Crying Conch]]'' by [[Vincent Toi]]
+*''[[The Drop In]]'' by [[Naledi Jackson]]
+*''[[Flood (2017 film)|Flood]]'' by [[Amanda Strong]]
+*''[[Milk (2017 film)|Milk]]'' by [[Heather Young (filmmaker)|Heather Young]]
+*''[[Pre-Drink]]'' by [[Marc-Antoine Lemire]]
+*''[[Rupture (2017 film)|Rupture]]'' by [[Yassmina Karajah]]
+*''[[The Tesla World Light]]'' by [[Matthew Rankin]]
+*''[[Threads (2017 film)|Threads]]'' by [[Torill Kove]]
+}}
+
+==References==
+{{reflist}}
+
+==External links==
+{{Commons category}}
+* [http://www.tiff.net Official site]
+* [https://www.imdb.com/event/ev0000659/2017 2017 Toronto International Film Festival] at [[IMDb]]
+
+{{TIFF |state=collapsed}}
+
+{{DEFAULTSORT:Toronto International Film Festival 2017}}
+[[Category:Toronto International Film Festival by year|2017]]
+[[Category:2017 film festivals]]
+[[Category:2017 in Toronto]]
+[[Category:2017 in Canadian cinema]]
+[[Category:2017 festivals in North America]]
+[[Category:September 2017 in Canada]]

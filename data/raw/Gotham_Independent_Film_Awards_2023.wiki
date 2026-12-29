@@ -1,0 +1,238 @@
+{{Use mdy dates|date=November 2023}}
+{{Short description|Annual US film awards ceremony}}
+{{Infobox award
+| name             = 33rd Annual Gotham Awards
+| date             = {{start date|2023|11|27}}
+| location         = Cipriani Wall Street, New York
+| country          = United States
+| presenter        = [[The Gotham Film & Media Institute]]
+| award1_type      = Best Feature
+| award1_winner    = ''[[Past Lives (film)|Past Lives]]''
+| award2_type      = Breakthrough Director
+| award2_winner    = [[A. V. Rockwell]] – ''[[A Thousand and One]]''
+| most_wins        = ''[[Anatomy of a Fall]]'' (2)
+| most_nominations = ''[[All of Us Strangers]]'' (4)
+| previous         = [[Gotham Independent Film Awards 2022|32nd]]
+| main             = [[Gotham Awards]]
+| next             = [[Gotham Independent Film Awards 2024|34th]]
+}}
+
+The '''33rd Annual Gotham Awards''', presented by [[the Gotham Film & Media Institute]], were held on November 27, 2023.<ref>{{cite web |url=https://deadline.com/2023/04/the-gotham-awards-set-date-for-2023-1235338679/ |title=The Gotham Sets Date for 33rd Annual Gotham Awards |last=Grobar |first=Matt |work=[[Deadline Hollywood]] |date=April 27, 2023 |access-date=September 26, 2023 |archive-date=October 18, 2023 |archive-url=https://web.archive.org/web/20231018143524/https://deadline.com/2023/04/the-gotham-awards-set-date-for-2023-1235338679/ |url-status=live }}</ref><ref>{{cite press release |url=https://thegotham.org/press/33rd-annual-gotham-awards-winners-announced/ |title=33rd Annual Gotham Awards Winners Announced |publisher=[[The Gotham Film & Media Institute]] |location=[[New York (state)|New York]] |date=November 27, 2023 |access-date=November 28, 2023 |archive-date=January 4, 2024 |archive-url=https://web.archive.org/web/20240104150740/https://thegotham.org/press/33rd-annual-gotham-awards-winners-announced/ |url-status=live }}</ref><ref>{{cite web |url=https://deadline.com/2023/11/gotham-awards-2023-winners-list-1235638894/ |title=Gotham Awards: ''Past Lives'' Wins Best Feature – Full Winners List |last1=Goldsmith |first1=Jill |last2=Pedersen |first2=Erik |work=[[Deadline Hollywood]] |date=November 27, 2023 |access-date=November 28, 2023 |archive-date=November 28, 2023 |archive-url=https://web.archive.org/web/20231128001620/https://deadline.com/2023/11/gotham-awards-2023-winners-list-1235638894/ |url-status=live }}</ref> The nominees were announced on October 24, 2023.<ref name="Changes">{{cite web |url=https://variety.com/2023/film/awards/gotham-awards-remove-budget-cap-1235693409/ |title=Gotham Awards Announce Eligibility Changes: Removing Budget Caps Makes for 'More Inclusive Submission Pool,' Org Says (Exclusive) |last=Davis |first=Clayton |work=[[Variety (magazine)|Variety]] |date=August 10, 2023 |access-date=September 26, 2023 |archive-date=November 28, 2023 |archive-url=https://web.archive.org/web/20231128160530/https://variety.com/2023/film/awards/gotham-awards-remove-budget-cap-1235693409/ |url-status=live }}</ref><ref>{{cite press release |url=https://thegotham.org/press/nominees-announced-for-33rd-annual-gotham-awards/ |title=Nominees Announced for 33rd Annual Gotham Awards |publisher=[[The Gotham Film & Media Institute]] |location=[[New York (state)|New York]] |date=October 24, 2023 |access-date=October 31, 2023 |archive-date=October 25, 2023 |archive-url=https://web.archive.org/web/20231025145328/https://thegotham.org/press/nominees-announced-for-33rd-annual-gotham-awards/ |url-status=live }}</ref><ref>{{cite web |url=https://deadline.com/2023/10/2023-gotham-awards-nominations-list-1235581456/ |title=Gotham Awards Nominations: ''All of Us Strangers'' Tops Movie List; Ryan Gosling Gets ''Barbie'' Nom with Budget Caps Removed |last=Goldsmith |first=Jill |work=[[Deadline Hollywood]] |date=October 24, 2023 |access-date=October 25, 2023 |archive-date=November 28, 2023 |archive-url=https://web.archive.org/web/20231128030530/https://deadline.com/2023/10/2023-gotham-awards-nominations-list-1235581456/ |url-status=live }}</ref><ref>{{cite web |url=https://variety.com/2023/film/awards/2023-gotham-awards-nominations-full-list-1235766201/ |title=Gotham Awards Nominations: ''All of Us Strangers'' Leads with Four Nominations |last1=Davis |first1=Clayton |last2=Lang |first2=Brent |work=[[Variety (magazine)|Variety]] |date=October 24, 2023 |access-date=October 25, 2023 |archive-date=October 24, 2023 |archive-url=https://web.archive.org/web/20231024163625/https://variety.com/2023/film/awards/2023-gotham-awards-nominations-full-list-1235766201/ |url-status=live }}</ref>
+
+The films ''[[Air (2023 American film)|Air]]'', ''[[Barbie (film)|Barbie]]'', ''[[Ferrari (2023 film)|Ferrari]]'', ''[[Killers of the Flower Moon]]'', ''[[Maestro (2023 film)|Maestro]]'', and ''[[Rustin (film)|Rustin]]'' all received tribute awards.<ref name="AirTribute">{{cite web |url=https://variety.com/2023/film/awards/ben-affleck-gotham-awards-tribute-air-1235757282/ |title=Ben Affleck's ''Air'' to Receive the Inaugural Visionary Icon and Creator Tribute at the Gotham Awards (Exclusive) |last=Davis |first=Clayton |work=[[Variety (magazine)|Variety]] |date=October 16, 2023 |access-date=October 18, 2023 |archive-date=October 17, 2023 |archive-url=https://web.archive.org/web/20231017212340/https://variety.com/2023/film/awards/ben-affleck-gotham-awards-tribute-air-1235757282/ |url-status=live }}</ref><ref name="BarbieTribute">{{cite web |url=https://deadline.com/2023/11/barbie-gotham-awards-tribute-1235601541/ |title=''Barbie'' Set for Gotham Awards' Inaugural Global Icon & Creator Tribute |last=Pedersen |first=Erik |work=[[Deadline Hollywood]] |date=November 14, 2023 |access-date=November 15, 2023 |archive-date=November 15, 2023 |archive-url=https://web.archive.org/web/20231115003404/https://deadline.com/2023/11/barbie-gotham-awards-tribute-1235601541/ |url-status=live }}</ref><ref name="FerrariTribute">{{cite web |url=https://www.hollywoodreporter.com/movies/movie-news/gotham-awards-michael-mann-ferrari-tribute-2023-1235630017/ |title=Gotham Awards: Michael Mann's ''Ferrari'' Tapped for Icon and Creator Tribute for Innovation (Exclusive) |last=Feinberg |first=Scott |work=[[The Hollywood Reporter]] |date=October 30, 2023 |access-date=October 31, 2023 |archive-date=November 5, 2023 |archive-url=https://web.archive.org/web/20231105052128/https://www.hollywoodreporter.com/movies/movie-news/gotham-awards-michael-mann-ferrari-tribute-2023-1235630017/ |url-status=live }}</ref><ref name="KillersTribute">{{cite web |url=https://variety.com/2023/film/awards/killers-of-the-flower-moon-tribute-gotham-awards-1235805924/ |title=''Killers of the Flower Moon'' to Receive Historical Icon and Creator Tribute at Gotham Awards (Exclusive) |last=Brew |first=Caroline |work=[[Variety (magazine)|Variety]] |date=November 22, 2023 |access-date=November 27, 2023 |archive-date=November 24, 2023 |archive-url=https://web.archive.org/web/20231124172821/https://variety.com/2023/film/awards/killers-of-the-flower-moon-tribute-gotham-awards-1235805924/ |url-status=live }}</ref><ref name="MaestroTribute">{{cite web |url=https://www.hollywoodreporter.com/movies/movie-news/gotham-awards-maestro-bradley-cooper-cultural-icon-creator-tribute-1235622381/ |title=Gotham Awards: Bradley Cooper's ''Maestro'' Tapped for Cultural Icon & Creator Tribute |last=Feinberg |first=Scott |work=[[The Hollywood Reporter]] |date=October 19, 2023 |access-date=October 19, 2023 |archive-date=October 19, 2023 |archive-url=https://web.archive.org/web/20231019153831/https://www.hollywoodreporter.com/movies/movie-news/gotham-awards-maestro-bradley-cooper-cultural-icon-creator-tribute-1235622381/ |url-status=live }}</ref><ref name="RustinTribute">{{cite web |url=https://deadline.com/2023/09/gotham-awards-rustin-movie-1235546431/ |title=Gothams Get Awards Season Rolling: ''Rustin'' Set as Its First Honoree |last=Pedersen |first=Erik |work=[[Deadline Hollywood]] |date=September 14, 2023 |access-date=September 26, 2023 |archive-date=November 3, 2023 |archive-url=https://web.archive.org/web/20231103012427/https://deadline.com/2023/09/gotham-awards-rustin-movie-1235546431/ |url-status=live }}</ref>
+
+==Ceremony information==
+This year, the organization has removed the budget cap requirements which they claim will create "a more inclusive submission pool" of potential nominees. In previous years, to be eligible for the Gothams, a film's budget couldn't exceed $35 million.<ref name="Changes"/> "We're excited to include more voices from around the globe by expanding eligibility for the many brilliant international films and filmmakers who deserve to be in consideration this year," said Jeffrey Sharp, executive director of the Gotham Film & Media Institute. "Additionally, with shifting budgets, we've decided to eliminate arbitrary budget caps for submission eligibility – first instituted over a decade ago – to broaden our reach in terms of recognition and accessibility to the wider community," he concluded.<ref name="Changes"/>
+
+==Winners and nominees==
+
+===Film===
+[[File:Justine Triet 2017.jpg|right|thumb|150px|[[Justine Triet]], Best Screenplay co-winner]]
+[[File:Arthur Harari 2017.jpg|right|thumb|150px|[[Arthur Harari]], Best Screenplay co-winner]]
+[[File:Lily_Gladstone_at_the_2024_Cannes_Film_Festival_(cropped).jpg|right|thumb|150px|[[Lily Gladstone]], Outstanding Lead Performance winner]]
+
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Feature|Best Feature]]}}
+* '''''[[Past Lives (film)|Past Lives]]'''''
+** ''[[Passages (2023 film)|Passages]]''
+** ''[[Reality (2023 film)|Reality]]''
+** ''[[Showing Up]]''
+** ''[[A Thousand and One]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Screenplay|Best Screenplay]]}}
+* '''''[[Anatomy of a Fall]]'' – [[Justine Triet]] and [[Arthur Harari]]'''
+** ''[[All of Us Strangers]]'' – [[Andrew Haigh]]
+** ''[[May December]]'' – [[Samy Burch]]; story by Samy Burch and Alex Mechanik
+** ''[[R.M.N.]]'' – [[Cristian Mungiu]]
+** ''[[The Zone of Interest (film)|The Zone of Interest]]'' – [[Jonathan Glazer]]
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Documentary|Best Documentary Feature]]}}
+* '''''[[Four Daughters (2023 film)|Four Daughters]]'''''
+** ''[[20 Days in Mariupol]]''
+** ''Against the Tide''
+** ''[[Apolonia, Apolonia]]''
+** ''[[Our Body (2023 film)|Our Body]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best International Feature|Best International Feature]]}}
+* '''''[[Anatomy of a Fall]]'''''
+** ''[[All of Us Strangers]]''
+** ''[[Poor Things (film)|Poor Things]]''
+** ''[[Tótem (film)|Tótem]]''
+** ''[[The Zone of Interest (film)|The Zone of Interest]]''
+|-
+| colspan="2" style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Director|Breakthrough Director]]}}
+* '''[[A. V. Rockwell]] – ''[[A Thousand and One]]'''''
+** [[Michelle Garza Cervera]] – ''[[Huesera: The Bone Woman]]''
+** [[Raven Jackson]] – ''[[All Dirt Roads Taste of Salt]]''
+** [[Georgia Oakley]] – ''[[Blue Jean (film)|Blue Jean]]''
+** [[Celine Song]] – ''Past Lives''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Outstanding Lead Performance|Outstanding Lead Performance]]}}
+* '''[[Lily Gladstone]] – ''[[The Unknown Country]]'' as Tana'''
+** [[Aunjanue Ellis-Taylor]] – ''[[Origin (film)|Origin]]'' as [[Isabel Wilkerson]]
+** [[Greta Lee]] – ''[[Past Lives (film)|Past Lives]]'' as Nora
+** [[Franz Rogowski]] – ''[[Passages (2023 film)|Passages]]'' as Tomas
+** [[Babetida Sadjo]] – ''[[Our Father, the Devil]]'' as Marie Cissé
+** [[Andrew Scott (actor)|Andrew Scott]] – ''[[All of Us Strangers]]'' as Adam
+** [[Cailee Spaeny]] – ''[[Priscilla (film)|Priscilla]]'' as [[Priscilla Presley]]
+** [[Teyana Taylor]] – ''[[A Thousand and One]]'' as Inez de la Paz
+** [[Michelle Williams (actress)|Michelle Williams]] – ''[[Showing Up]]'' as Lizzy
+** [[Jeffrey Wright]] – ''[[American Fiction (film)|American Fiction]]'' as Thelonious "Monk" Ellison
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Outstanding Supporting Performance|Outstanding Supporting Performance]]}}
+* '''[[Charles Melton]] – ''[[May December]]'' as Joe Yoo'''
+** [[Juliette Binoche]] – ''[[The Taste of Things]]'' as Eugénie
+** [[Penélope Cruz]] – ''[[Ferrari (2023 film)|Ferrari]]'' as Laura Ferrari
+** [[Jamie Foxx]] – ''[[They Cloned Tyrone]]'' as Slick Charles
+** [[Claire Foy]] – ''[[All of Us Strangers]]'' as Mum
+** [[Ryan Gosling]] – ''[[Barbie (film)|Barbie]]'' as [[Ken (doll)|Ken]]
+** [[Glenn Howerton]] – ''[[BlackBerry (film)|BlackBerry]]'' as [[Jim Balsillie]]
+** [[Sandra Hüller]] – ''[[The Zone of Interest (film)|The Zone of Interest]]'' as Hedwig Höss
+** [[Rachel McAdams]] – ''[[Are You There God? It's Me, Margaret. (film)|Are You There God? It's Me, Margaret.]]'' as Barbara Simon
+** [[Da'Vine Joy Randolph]] – ''[[The Holdovers]]'' as Mary Lamb
+|}
+
+====Films with multiple wins and nominations====
+{{col-float}}
+
+{| class="wikitable" rowspan=2 border=2 style="text-align:center;"
+|+ Film that received multiple wins
+|-
+! scope="col" width="50" | Wins
+! scope="col" width="170"| Film
+|-
+| 2
+| ''[[Anatomy of a Fall]]''
+|}
+
+{{col-float-break}}
+
+{| class="wikitable" rowspan=2 border=2 style="text-align:center;"
+|+ Films that received multiple nominations
+|-
+! scope="col" width="50" | Nominations
+! scope="col" width="170"| Film
+|-
+| 4
+| ''[[All of Us Strangers]]''
+|-
+| rowspan="3"| 3
+| ''[[Past Lives (film)|Past Lives]]''
+|-
+| ''[[A Thousand and One]]''
+|-
+| ''[[The Zone of Interest (film)|The Zone of Interest]]''
+|-
+| rowspan="4"| 2
+| ''[[Anatomy of a Fall]]''
+|-
+| ''[[May December]]''
+|-
+| ''[[Passages (2023 film)|Passages]]''
+|-
+| ''[[Showing Up]]''
+|}
+
+{{col-float-end}}
+
+===Television===
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Series – Long Form|Breakthrough Series – Over 40 minutes]]}}
+* '''''[[A Small Light]]'''''
+** ''[[Interview with the Vampire (TV series)|Anne Rice's Interview with the Vampire]]''
+** ''[[Dead Ringers (miniseries)|Dead Ringers]]''
+** ''[[The English (TV series)|The English]]''
+** ''[[The Last of Us (TV series)|The Last of Us]]''
+** ''[[Telemarketers (TV series)|Telemarketers]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Series – Short Form|Breakthrough Series – Under 40 minutes]]}}
+* '''''[[Beef (TV series)|Beef]]'''''
+** ''[[High School (American TV series)|High School]]''
+** ''[[I'm a Virgo]]''
+** ''[[Rain Dogs (TV series)|Rain Dogs]]''
+** ''[[Swarm (TV series)|Swarm]]''
+|-
+| colspan="2" style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Outstanding Performance in a New Series|Outstanding Performance in a New Series]]}}
+* '''[[Ali Wong]] – ''[[Beef (TV series)|Beef]]'' as Amy Lau'''
+** [[Jacob Anderson]] – ''[[Interview with the Vampire (TV series)|Anne Rice's Interview with the Vampire]]'' as [[Louis de Pointe du Lac]]
+** [[Dominique Fishback]] – ''[[Swarm (TV series)|Swarm]]'' as Andrea "Dre" Greene
+** [[Jharrel Jerome]] – ''[[I'm a Virgo]]'' as Cootie
+** [[Natasha Lyonne]] – ''[[Poker Face (TV series)|Poker Face]]'' as Charlie Cale
+** [[Bel Powley]] – ''[[A Small Light]]'' as [[Miep Gies]]
+** [[Bella Ramsey]] – ''[[The Last of Us (TV series)|The Last of Us]]'' as [[Ellie (The Last of Us)|Ellie]]
+** [[Chaske Spencer]] – ''[[The English (TV series)|The English]]'' as Sgt. Eli Whipp / Wounded Wolf
+** [[Rachel Weisz]] – ''[[Dead Ringers (miniseries)|Dead Ringers]]'' as Beverly and Elliot Mantle
+** [[Steven Yeun]] – ''Beef'' as Danny Cho
+|}
+
+====Series with multiple wins and nominations====
+{{col-float}}
+
+{| class="wikitable" rowspan=2 border=2 style="text-align:center;"
+|+ Series that received multiple wins
+|-
+! scope="col" width="50" | Wins
+! scope="col" width="170"| Series
+|-
+| 2
+| ''[[Beef (TV series)|Beef]]''
+|}
+
+{{col-float-break}}
+
+{| class="wikitable" rowspan=2 border=2 style="text-align:center;"
+|+ Series that received multiple nominations
+|-
+! scope="col" | Nominations
+! scope="col" | Series
+|-
+| 3
+| ''[[Beef (TV series)|Beef]]''
+|-
+| rowspan="7"| 2
+| ''[[Interview with the Vampire (TV series)|Anne Rice's Interview with the Vampire]]''
+|-
+| ''[[Dead Ringers (miniseries)|Dead Ringers]]''
+|-
+| ''[[The English (TV series)|The English]]''
+|-
+| ''[[I'm a Virgo]]''
+|-
+| ''[[The Last of Us (TV series)|The Last of Us]]''
+|-
+| ''[[A Small Light]]''
+|-
+| ''[[Swarm (TV series)|Swarm]]''
+|}
+
+{{col-float-end}}
+
+==Special awards==
+
+===Cultural Icon & Creator Tribute===
+* '''''[[Maestro (2023 film)|Maestro]]'''''<ref name="MaestroTribute"/>
+
+===Global Icon & Creator Tribute===
+* '''''[[Barbie (film)|Barbie]]'''''<ref name="BarbieTribute"/>
+
+===Historical Icon & Creator Tribute===
+* '''''[[Killers of the Flower Moon]]'''''<ref name="KillersTribute"/>
+
+===Icon & Creator Tribute for Innovation===
+* '''''[[Ferrari (2023 film)|Ferrari]]'''''<ref name="FerrariTribute"/>
+
+===Icon & Creator Tribute for Social Justice===
+* '''''[[Rustin (film)|Rustin]]'''''<ref name="RustinTribute"/>
+
+===Visionary Icon & Creator Tribute===
+* '''''[[Air (2023 American film)|Air]]'''''<ref name="AirTribute"/>
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{Official website|https://awards.thegotham.org}}
+
+{{Gotham Awards}}
+
+[[Category:2023 film awards]]
+[[Category:Gotham Awards|2023]]
+[[Category:2023 television awards]]
+[[Category:2023 in American cinema]]
+[[Category:2023 awards in the United States]]

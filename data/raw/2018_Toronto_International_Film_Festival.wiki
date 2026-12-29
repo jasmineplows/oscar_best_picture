@@ -1,0 +1,925 @@
+{{Short description|Annual Canadian film festival}}
+{{Use mdy dates|date=July 2018}}
+{{Infobox Film festival
+| name           = 2018 Toronto International Film Festival
+| image          = 2018 Toronto International Film Festival poster.jpg
+| caption        = Festival poster
+| opening        = ''[[Outlaw King]]'' by [[David Mackenzie (director)|David Mackenzie]]
+| closing        = ''[[Jeremiah Terminator LeRoy]]'' by [[Justin Kelly (director)|Justin Kelly]]
+| awards         = ''[[Green Book (film)|Green Book]]'' ([[Toronto International Film Festival People's Choice Award|People's Choice Award]])
+| location       = [[Toronto]], [[Ontario]], Canada
+| founded        = 1976
+| host           = 
+| number         = 
+| date           = September 6–16, 2018
+| website        = {{URL|http://www.tiff.net/tiff/}}
+| chronology     = TIFF
+| previous       = [[2017 Toronto International Film Festival|2017]]
+| next           = [[2019 Toronto International Film Festival|2019]]
+}}
+
+The 43rd annual [[Toronto International Film Festival]] was held from September 6 to 16, 2018. In June 2018, the TIFF organizers announced a program to ensure that at least 20 percent of all film critics and journalists given press accreditation to the festival were members of underrepresented groups, such as women and people of color.<ref>[https://www.theglobeandmail.com/arts/film/article-tiff-to-spotlight-underrepresented-film-critics-journalists/ "TIFF to spotlight underrepresented film critics, journalists"]. ''[[The Globe and Mail]]'', June 14, 2018.</ref> The [[Toronto International Film Festival People's Choice Award|People's Choice Award]] was won by ''[[Green Book (film)|Green Book]]'', directed by [[Peter Farrelly]].<ref>{{cite web|url=https://www.bbc.co.uk/news/entertainment-arts-45540863 |title=Green Book wins influential Toronto festival award |work=BBC News |date=September 16, 2018|access-date=May 1, 2019}}</ref>
+
+==Awards==
+
+{| class="wikitable"
+|-
+! Award
+! Film
+! Director
+|-
+| [[Toronto International Film Festival People's Choice Award|People's Choice Award]]
+| ''[[Green Book (film)|Green Book]]''
+| [[Peter Farrelly]]
+|-
+| People's Choice Award, First Runner Up
+| ''[[If Beale Street Could Talk (film)|If Beale Street Could Talk]]''
+| [[Barry Jenkins]]
+|-
+| People's Choice Award, Second Runner Up
+| ''[[Roma (2018 film)|Roma]]''
+| [[Alfonso Cuarón]]
+|-
+| [[Toronto International Film Festival People's Choice Award: Documentaries|People's Choice Award: Documentary]]
+| ''[[Free Solo]]''
+| [[E. Chai Vasarhelyi]] and [[Jimmy Chin]]
+|-
+| People's Choice Award: Documentary, First Runner Up
+| ''[[This Changes Everything (2018 film)|This Changes Everything]]''
+| [[Tom Donahue (filmmaker)|Tom Donahue]]
+|-
+| People's Choice Award: Documentary, Second Runner Up
+| ''[[The Biggest Little Farm]]''
+| [[John Chester]]
+|-
+| [[Toronto International Film Festival People's Choice Award: Midnight Madness|People's Choice Award: Midnight Madness]]
+| ''[[Mard Ko Dard Nahi Hota|The Man Who Feels No Pain]] (Mard Ko Dard Nahi Hota)''
+| [[Vasan Bala]]
+|-
+| People's Choice Award: Midnight Madness, First Runner Up
+| ''[[Halloween (2018 film)|Halloween]]''
+| [[David Gordon Green]]
+|-
+| People's Choice Award: Midnight Madness, Second Runner Up
+| ''[[Assassination Nation]]''
+| [[Sam Levinson]]
+|-
+| [[Platform Prize]]
+| ''[[Cities of Last Things]]''
+| [[Ho Wi Ding]]
+|-
+| Platform Prize, Honourable Mention
+| ''[[The River (2018 film)|The River]]''
+| [[Emir Baigazin]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian Film|Best Canadian Feature Film]]
+| ''[[The Fireflies Are Gone]] (La disparition des lucioles)''
+| [[Sébastien Pilote]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian Short Film|Best Canadian Short Film]]
+| ''[[Brotherhood (2018 film)|Brotherhood]] (Ikhwène)''
+| [[Meryam Joobeur]]
+|-
+| Best Canadian Short Film, Honourable Mention
+| ''[[Fauve (film)|Fauve]]''
+| [[Jérémy Comte]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian First Feature Film|Best Canadian First Feature Film]]
+| ''[[Roads in February]] (Les routes en février)''
+| [[Katherine Jerkovic]]
+|-
+| [[Toronto International Film Festival International Critics' Prizes|FIPRESCI Discovery Prize]]
+| ''[[Float Like a Butterfly]]''
+| [[Carmel Winters]]
+|-
+| FIPRESCI Discovery Prize, Honourable Mention
+| ''[[Twin Flower (film)|Twin Flower]]''
+| [[Laura Luchetti]]
+|-
+| [[Toronto International Film Festival International Critics' Prizes|FIPRESCI Special Presentations]]
+| ''[[Skin (2018 film)|Skin]]''
+| [[Guy Nattiv]]
+|-
+| FIPRESCI Special Presentations, Honourable Mention
+| ''[[A Faithful Man]]''
+| [[Louis Garrel]]
+|-
+| [[Toronto International Film Festival Award for Best International Short Film|Best International Short Film]]
+| ''[[The Field (2018 film)|The Field]]''
+| [[Sandhya Suri]]
+|-
+| Best International Short Film, Honourable Mention
+| ''[[Fuck You (film)|Fuck You]]''
+| [[Anette Sidor]]
+|-
+| Best International Short Film, Honourable Mention
+| ''[[This Magnificent Cake!]] (Ce magnifique gâteau !)''
+| [[Emma de Swaef]], [[Marc James Roels]]
+|-
+| Netpac Award for World or International Asian Film Premiere
+| ''[[The Third Wife]]''
+| [[Ash Mayfair]]
+|-
+| Netpac Award, Honourable Mention
+| ''[[The Crossing (2018 film)|The Crossing]]''
+| [[Bai Xue (director)|Bai Xue]]
+|-
+| [[Eurimages Audentia Award]]
+| ''[[Fig Tree (film)|Fig Tree]]''
+| [[Alamork Davidian]]
+|-
+| Eurimages Audentia Award, Honourable Mention
+| ''[[Phoenix (2018 film)|Phoenix]]''
+| [[Camilla Strøm Henriksen]]
+|}
+
+== Juries ==
+=== Platform Jury ===
+*[[Lee Chang-dong]]<ref name=platform>[https://www.theglobeandmail.com/arts/film/article-tiff-reveals-cannes-centric-jury-for-2018-platform-competition/ "TIFF reveals Cannes-centric jury for 2018 Platform competition"]. ''[[The Globe and Mail]]'', May 10, 2018.</ref>
+*[[Béla Tarr]]<ref name=platform/>
+*[[Mira Nair]]<ref>{{Cite news|url=https://www.hollywoodreporter.com/news/toronto-natalie-portmans-vox-lux-chloe-grace-moretzs-greta-join-festival-lineup-1136302|title=Toronto: Natalie Portman's 'Vox Lux,' Chloe Grace Moretz's 'Greta' Join Festival Lineup|work=The Hollywood Reporter|date=August 21, 2018|access-date=May 1, 2019|language=en}}</ref>
+
+===Canadian Feature Film Jury===
+*[[Mathieu Denis]] 
+*[[Ali Özgentürk]]
+*[[Michelle Shephard]]
+
+===Short Cuts Film Jury===
+*Claire Diao
+*[[Molly McGlynn]]
+*Michael Pearce
+
+==Programme==
+The first slate of galas and special presentations was announced on July 24, 2018.<ref>{{Cite news|url=https://www.hollywoodreporter.com/news/tiff-2018-lineup-beautiful-boy-life-more-1129445|title=Toronto: Timothee Chalamet Starrer 'Beautiful Boy,' Dan Fogelman's 'Life Itself' Among Festival Lineup|work=The Hollywood Reporter|date=July 24, 2018|access-date=May 1, 2019|language=en}}</ref> The festival's lineup of Canadian films was announced on August 1,<ref>{{cite web|url=https://www.indiewire.com/2018/08/tiff-2018-canadian-lineup-films-1201989770/ |title=TIFF Reveals Full Canadian Lineup, Including 19 New Films and Special Premiere Event of Rob Stewart's Final 'Sharkwater' Doc |work=IndieWire |date=August 1, 2018|access-date=May 1, 2019}}</ref> and the lineup for the Platform program was announced on August 8.<ref>[https://nowtoronto.com/movies/features/tiff-2018-platform-nicole-kidman/ "TIFF 2018: Nicole Kidman, Elisabeth Moss films to compete for Platform Prize"]. ''[[Now (newspaper)|Now]]'', August 8, 2018.</ref> Two days later, the Documentaries lineup was announced, with additional films added to the Midnight Madness programme.<ref>{{cite web|url=https://www.indiewire.com/2018/08/tiff-2018-midnight-madness-documentaries-slate-halloween-the-predator-fahrenheit-11-9-1201991616/ |title=TIFF Announces Midnight Madness and Documentary Slates, Including 'Halloween' and 'Fahrenheit 11/9' World Premieres |work=IndieWire |access-date=August 11, 2018}}</ref> Additional films were added to respective lineups on August 14.<ref>[https://www.indiewire.com/2018/08/tiff-2018-additional-titles-mid90s-boy-erased-hold-the-dark-1201993789/ TIFF Adds More High-Profile Titles, Including Jonah Hill's 'Mid90s,' 'Boy Erased,' 'Hold the Dark,' and Many More], ''[[Indiewire]]'', August 14, 2018.</ref>
+
+===Gala presentations===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Beautiful Boy (2018 film)|Beautiful Boy]]'' || [[Felix Van Groeningen]] || United States
+|-
+| ''[[Everybody Knows (film)|Everybody Knows]]'' || ''Todos lo saben'' || [[Asghar Farhadi]] || Spain, France, Italy
+|-
+| colspan=2| ''[[First Man (film)|First Man]]'' || [[Damien Chazelle]] || United States
+|-
+|-style="background:#FAEB86;"
+| colspan=2| '''''[[Green Book (film)|Green Book]]''''' || '''[[Peter Farrelly]]''' || '''United States'''
+|-
+| colspan=2| ''[[The Hate U Give (film)|The Hate U Give]]'' || [[George Tillman Jr.]] || United States
+|-
+| ''[[Hidden Man]]'' || 邪不压正 || [[Jiang Wen]] || China
+|-
+| colspan=2| ''[[High Life (2018 film)|High Life]]'' || [[Claire Denis]] || France, Germany, Poland, United Kingdom, United States
+|-
+| ''[[Manmarziyaan|Husband Material]]'' || ''Manmarziyaan'' || [[Anurag Kashyap]] || India
+|-
+| colspan=2| ''[[JT LeRoy (film)|JT LeRoy]]'' || [[Justin Kelly (director)|Justin Kelly]] || Canada, United Kingdom, United States
+|-
+| colspan=2| ''[[The Kindergarten Teacher (2018 film)|The Kindergarten Teacher]]'' || [[Sara Colangelo]] || United States
+|-
+| colspan=2| ''[[The Land of Steady Habits]]'' || [[Nicole Holofcener]] || United States
+|-
+| colspan=2| ''[[The Lie (2018 film)|The Lie]]'' || [[Veena Sud]] || Canada, United States
+|-
+| colspan=2| ''[[Life Itself (2018 film)|Life Itself]]'' || [[Dan Fogelman]] || United States
+|-
+| colspan=2| ''[[Outlaw King]]'' || [[David Mackenzie (director)|David Mackenzie]] || United Kingdom, United States
+|-
+| colspan=2| ''[[A Private War]]'' || [[Matthew Heineman]] || United States
+|-
+| colspan=2| ''[[The Public (film)|The Public]]'' || [[Emilio Estevez]] || United States
+|-
+| ''[[Shadow (2018 film)|Shadow]]'' || 影 || [[Zhang Yimou]] || China
+|-
+| colspan=2| ''[[A Star Is Born (2018 film)|A Star Is Born]]'' || [[Bradley Cooper]] || United States
+|-
+| colspan=2| ''[[What They Had]]'' || [[Elizabeth Chomko]] || United States
+|-
+| colspan=2| ''[[Widows (2018 film)|Widows]]'' || [[Steve McQueen (director)|Steve McQueen]] || United States
+|}
+
+===Special presentations===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[22 July (film)|22 July]]'' || [[Paul Greengrass]] || United States
+|-
+| colspan=2| ''[[American Woman (2018 film)|American Woman]]'' || [[Jake Scott (director)|Jake Scott]] || United Kingdom, United States
+|-
+| colspan=2| ''[[Anthropocene: The Human Epoch]]'' || [[Jennifer Baichwal]], [[Nicholas de Pencier]], [[Edward Burtynsky]] || Canada
+|-
+| ''Baby'' || ''Bao bai er'' || Liu Jie || China
+|-
+| colspan=2| ''[[Ben Is Back]]'' || [[Peter Hedges]] || United States
+|-
+| colspan=2| ''[[Boy Erased]]'' || [[Joel Edgerton]] || United States
+|-
+| ''[[Burning (2018 film)|Burning]]'' || ''Beoning'' || [[Lee Chang-dong]] || South Korea, Japan
+|-
+| colspan=2| ''[[Can You Ever Forgive Me?]]'' || [[Marielle Heller]] || United States
+|-
+| ''[[Capernaum (film)|Capernaum]]'' || ''Cafarnaüm'' || [[Nadine Labaki]] || Lebanon
+|-
+| ''[[Cold War (2018 film)|Cold War]]'' || ''Zimna wojna'' || [[Paweł Pawlikowski]] || Poland
+|-
+| colspan=2| ''[[Colette (2018 film)|Colette]]'' || [[Wash Westmoreland]] || United Kingdom, United States, Hungary
+|-
+| colspan=2| ''[[The Death and Life of John F. Donovan]]'' || [[Xavier Dolan]] || Canada
+|-
+| colspan=2| ''[[Dogman (2018 film)|Dogman]]'' || [[Matteo Garrone]] || Italy
+|-
+| colspan=2| ''[[Driven (2018 film)|Driven]]'' || [[Nick Hamm]] || United Kingdom, United States
+|-
+| ''[[A Faithful Man]]'' || ''L'Homme fidèle'' || [[Louis Garrel]] || France
+|-
+| ''[[The Fall of the American Empire]]'' || ''La Chute de l'empire américain'' || [[Denys Arcand]] || Canada
+|-
+| colspan=2| ''[[The Front Runner (film)|The Front Runner]]'' || [[Jason Reitman]] || United States
+|-
+| colspan=2| ''[[Giant Little Ones]]'' || [[Keith Behrman]] || Canada
+|-
+| ''[[Girls of the Sun]]'' || ''Les Filles du soleil'' || [[Eva Husson]] || France
+|-
+| colspan=2| ''[[Gloria Bell]]'' || [[Sebastián Lelio]] || Chile, United States
+|-
+| colspan=2| ''[[Greta (2018 film)|Greta]]'' || [[Neil Jordan]] || Ireland, United States
+|-
+| colspan=2| ''[[The Grizzlies]]'' || [[Miranda de Pencier]] || Canada
+|-
+| colspan=2| ''[[Hold the Dark]]'' || [[Jeremy Saulnier]] || United States
+|-
+| colspan=2| ''[[Hotel Mumbai]]'' || [[Anthony Maras]] || India, Australia, United States
+|-
+| colspan=2| ''[[The Hummingbird Project]]'' || [[Kim Nguyen]] || Canada
+|-
+| colspan=2| ''[[If Beale Street Could Talk (film)|If Beale Street Could Talk]]'' || [[Barry Jenkins]] || United States
+|-
+| colspan=2| ''[[Kursk (film)|Kursk]]'' || [[Thomas Vinterberg]] || Belgium, France, Luxembourg
+|-
+| ''[[Legend of the Demon Cat]]'' || Yāo Māo Zhuàn || [[Chen Kaige]] || China
+|-
+| colspan=2| ''[[Manto (2018 film)|Manto]]'' || [[Nandita Das]] || India
+|-
+| colspan=2| ''[[Maya (2018 film)|Maya]]'' || [[Mia Hansen-Løve]] || France, Germany
+|-
+| colspan=2| ''[[Mid90s]]'' || [[Jonah Hill]] || United States
+|-
+| colspan=2| ''[[A Million Little Pieces (film)|A Million Little Pieces]]'' || [[Sam Taylor-Johnson]] || Canada, United States
+|-
+| colspan=2| ''[[Monsters and Men]]'' || [[Reinaldo Marcus Green]] || United States
+|-
+| ''[[Mothers' Instinct (2018 film)|Mothers' Instinct]]'' || ''Duelles'' || [[Olivier Masset-Depasse]] || Belgium
+|-
+| colspan=2| ''[[Mouthpiece (film)|Mouthpiece]]'' || [[Patricia Rozema]] || Canada
+|-
+| ''[[Never Look Away (2018 film)|Never Look Away]]'' || ''Werke ohne Autor'' || [[Florian Henckel von Donnersmarck]] || Germany
+|-
+| ''[[Non-Fiction (film)|Non-Fiction]]'' || ''Doubles vies'' || [[Olivier Assayas]] || France
+|-
+| colspan=2| ''[[The Old Man & the Gun]]'' || [[David Lowery (director)|David Lowery]] || United States
+|-
+| colspan=2| ''[[Papi Chulo (film)|Papi Chulo]]'' || [[John Butler (director)|John Butler]] || United States, Ireland
+|-
+| ''[[The Quietude]]'' || ''La Quietud'' || [[Pablo Trapero]] || Argentina
+|-
+| colspan=2| ''[[Red Joan]]'' || [[Trevor Nunn]] || United Kingdom
+|-
+| colspan=2| ''[[Roma (2018 film)|Roma]]'' || [[Alfonso Cuarón]] || Mexico, United States
+|-
+| ''[[Shoplifters (film)|Shoplifters]]'' || ''Manbiki Kazoku'' || [[Hirokazu Kore-eda]] || Japan
+|-
+| colspan=2| ''[[The Sisters Brothers (film)|The Sisters Brothers]]'' || [[Jacques Audiard]] || France, Spain, United States
+|-
+| colspan=2| ''[[Skin (2018 feature film)|Skin]]'' || [[Guy Nattiv]] || United States
+|-
+| ''[[Sunset (2018 film)|Sunset]]'' || ''Napszállta'' || [[László Nemes]] || Hungary
+|-
+| colspan=2| ''[[Teen Spirit (2018 film)|Teen Spirit]]'' || [[Max Minghella]] || United States, United Kingdom
+|-
+| colspan=2| ''[[Tell It to the Bees]]'' || [[Annabel Jankel]] || United Kingdom
+|-
+| colspan=2| ''[[Through Black Spruce (film)|Through Black Spruce]]'' || [[Don McKellar]] || Canada
+|-
+| colspan=2| ''[[Viper Club]]'' || [[Maryam Keshavarz]] || United States
+|-
+| colspan=2| ''[[Vision (2018 film)|Vision]]'' || [[Naomi Kawase]] || Japan, France
+|-
+| colspan=2| ''[[Vita & Virginia]]'' || [[Chanya Button]] || United Kingdom, Ireland
+|-
+| colspan=2| ''[[Vox Lux]]'' || [[Brady Corbet]] || United States
+|-
+| colspan=2| ''[[The Wedding Guest (2018 film)|The Wedding Guest]]'' || [[Michael Winterbottom]] || United Kingdom, United States
+|-
+| colspan=2| ''[[The Weekend (2018 film)|The Weekend]]'' || [[Stella Meghie]] || United States
+|-
+| colspan=2| ''[[Where Hands Touch]]'' || [[Amma Asante]] || United Kingdom, Belgium, Canada, Ireland
+|-
+| colspan=2| ''[[White Boy Rick]]'' || [[Yann Demange]] || United States
+|-
+| colspan=2| ''[[Wildlife (film)|Wildlife]]'' || [[Paul Dano]] || United States
+|-
+| colspan=2| ''[[Wild Rose (2018 film)|Wild Rose]]'' || [[Tom Harper (director)|Tom Harper]] || United Kingdom
+|}
+
+===Special events===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[The Joy Luck Club (film)|The Joy Luck Club]]'' || [[Wayne Wang]] || United States
+|-
+| colspan=2| ''[[Sharkwater Extinction]]'' || [[Rob Stewart (filmmaker)|Rob Stewart]] || Canada
+|}
+
+===Documentaries===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[American Dharma]]'' || [[Errol Morris]] || United Kingdom, United States
+|-
+| colspan=2| ''[[Angels Are Made of Light]]'' || [[James Longley (filmmaker)|James Longley]] || United States
+|-
+| colspan=2| ''[[The Biggest Little Farm]]'' || [[John Chester]] || United States
+|-
+| colspan=2| ''[[Carmine Street Guitars]]'' || [[Ron Mann]] || Canada
+|-
+| colspan=2| ''[[Divide and Conquer: The Story of Roger Ailes]]'' || [[Alexis Bloom]] || United States
+|-
+| colspan=2| ''[[The Elephant Queen]]'' || [[Victoria Stone]], [[Mark Deeble]] || Kenya, United States
+|-
+| colspan=2| ''[[Fahrenheit 11/9]]'' || [[Michael Moore]] || United States
+|-
+| colspan=2| ''[[Free Solo]]'' || [[E. Chai Vasarhelyi]], [[Jimmy Chin]] || United States
+|-
+| colspan=2| ''[[Freedom Fields (film)|Freedom Fields]]'' || [[Naziha Arebi]] || Libya, United Kingdom
+|-
+| colspan=2| ''[[Ghost Fleet (film)|Ghost Fleet]]'' || [[Shannon Service]], [[Jeffrey Waldron]] || United States
+|-
+| ''[[Graves Without a Name]]'' || ''Les tombeaux sans noms'' || [[Rithy Panh]] || France, Cambodia
+|-
+| colspan=2| ''[[Heartbound (film)|Heartbound]]'' || [[Janus Metz Pedersen]], [[Sine Plambech]] || Denmark, Netherlands, Sweden, Thailand
+|-
+| colspan=2| ''[[Maiden (film)|Maiden]]'' || [[Alex Holmes (director)|Alex Holmes]] || United Kingdom
+|-
+| ''[[Maria by Callas]]'' || ''Maria par Callas'' || [[Tom Volf]] || France
+|-
+| colspan=2| ''[[Meeting Gorbachev]]'' || [[Werner Herzog]], [[André Singer (producer)|André Singer]] || Germany, United Kingdom, United States
+|-
+| colspan=2| ''[[Monrovia, Indiana (film)|Monrovia, Indiana]]'' || [[Frederick Wiseman]] || United States
+|-
+| colspan=2| ''[[Prosecuting Evil: The Extraordinary World of Ben Ferencz]]'' || [[Barry Avrich]] || Canada
+|-
+| ''[[Putin's Witnesses]]'' || ''Svideteli Putina'' ||  [[Vitaly Mansky]] || Latvia, Switzerland, Czech Republic, Russia, Germany, France
+|-
+| colspan=2| ''[[Quincy (film)|Quincy]]'' || [[Rashida Jones]], [[Alan Hicks]] || United States
+|-
+| ''[[Reason (2018 film)|Reason]]'' || ''Vivek'' || [[Anand Patwardhan]] || India
+|-
+| colspan=2| ''[[Screwball (film)|Screwball]]'' || [[Billy Corben]] || United States
+|-
+| ''[[Searching for Ingmar Bergman]]'' || ''Auf der Suche nach Ingmar Bergman'' || [[Margarethe von Trotta]] || Germany, France
+|-
+| colspan=2| ''[[The Truth About Killer Robots]]'' || [[Maxim Pozdorovkin]] || United States
+|-
+| colspan=2| ''[[This Changes Everything (2018 film)|This Changes Everything]]'' || [[Tom Donahue (filmmaker)|Tom Donahue]] || United States
+|-
+| colspan=2| ''[[Walking on Water (2018 film)|Walking on Water]]'' || [[Andrey Paounov]] || Italy, Germany, United States, United Arab Emirates
+|-
+| colspan=2| ''[[What Is Democracy?]]'' || [[Astra Taylor]] || Canada
+|-
+| colspan=2| ''[[When Arabs Danced]]'' || [[Jawad Rhalib]] || Belgium, Egypt
+|-
+| colspan=2| ''[[Women Make Film]]'' || [[Mark Cousins (film critic)|Mark Cousins]] || United Kingdom, Ireland
+|}
+
+===Contemporary World Cinema===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| ''[[The Accused (2018 film)|The Accused]]'' || ''Acusada'' || [[Gonzalo Tobal]] || Argentina
+|-
+| ''[[Un Ange|Angel]]'' || ''Un Ange'' || [[Koen Mortier]] || Belgium
+|-
+| colspan=2| ''[[El Angel (film)|El Angel]]'' || [[Luis Ortega (film director)|Luis Ortega]] || Argentina, Spain
+|-
+| ''[[Asako I & II]]'' || ''Netemo Sametemo'' || [[Ryūsuke Hamaguchi]] || Japan
+|-
+| ''[[Before the Frost (film)|Before the Frost]]'' || ''Før frosten'' || [[Michael Noer (director)|Michael Noer]] || Denmark
+|-
+| colspan=2| ''[[Belmonte (film)|Belmonte]]'' || [[Federico Veiroj]] || Uruguay
+|-
+| ''[[Birds of Passage (film)|Birds of Passage]]'' || ''Pájaros de verano'' || [[Cristina Gallego]], [[Ciro Guerra]] || Colombia, Denmark, Mexico, Germany, France
+|-
+| colspan=2| ''[[Black '47 (film)|Black '47]]'' || [[Lance Daly]] || Ireland
+|-
+| ''[[The Black Book (2018 film)|The Black Book]]'' || ''O caderno negro'' || [[Valeria Sarmiento]] || Portugal
+|-
+| ''[[Border (2018 Swedish film)|Border]]'' || ''Gräns'' || [[Ali Abbasi (director)|Ali Abbasi]] || Sweden
+|-
+| colspan=2| ''[[Bulbul Can Sing]]'' || [[Rima Das]] || India
+|-
+| ''[[The Dive (2018 film)|The Dive]]'' || ''Hatzlila'' || [[Yona Rozenkier]] || Israel
+|-
+| colspan=2| ''[[Donbass (film)|Donbass]]'' || [[Sergei Loznitsa]] || Germany, Ukraine, France, Netherlands, Romania
+|-
+| ''[[The Factory (2018 film)|The Factory]]'' || ''Zavod'' || [[Yuri Bykov]] || Russia
+|-
+| colspan=2| ''[[Falls Around Her]]'' || [[Darlene Naponse]] || Canada
+|-
+| ''[[The Fireflies Are Gone]]'' || ''La disparition des lucioles'' || [[Sébastien Pilote]] || Canada
+|-
+| ''[[Florianópolis Dream]]'' || ''Sueño Florianópolis'' || [[Ana Katz]] || Argentina
+|-
+| ''[[The Great Darkened Days]]'' || ''La Grande noirceur'' || [[Maxime Giroux]] || Canada
+|-
+| ''[[Heart of the World (2018 film)|Heart of the World]]'' || ''Сердце мира'' || [[Natalia Meshchaninova]] || Russia
+|-
+| ''[[I Do Not Care If We Go Down in History as Barbarians]]'' || ''Îmi este indiferent dacă în istorie vom intra ca barbari'' || [[Radu Jude]] || Romania
+|-
+| colspan=2| ''[[Jinpa]]'' || [[Pema Tseden]] || China
+|-
+| colspan=2| ''[[Kingsway (film)|Kingsway]]'' || [[Bruce Sweeney]] || Canada
+|-
+| ''[[Let Me Fall]]'' || ''Lof mér að falla'' || [[Baldvin Zophoníasson]] || Iceland
+|-
+| ''[[Look at Me (2018 film)|Look at Me]]'' || ''Regarde-moi'' || [[Nejib Belkadhi]] || Tunisia, France, Qatar
+|-
+| ''[[Minuscule 2: Mandibles from Far Away]]'' || ''Minuscule 2: Les mandibules du bout du monde'' || [[Thomas Szabo]], [[Hélène Giraud]] || France
+|-
+| ''[[The Most Beautiful Couple]]'' || ''Das schönste Paar'' || [[Sven Taddicken]] || Germany
+|-
+| ''[[Museum (2018 film)|Museum]]'' || ''Museo'' || [[Alonso Ruizpalacios]] || Mexico
+|-
+| colspan=2| ''[[Night/Ext]]'' || [[Ahmad Abdalla]] || Egypt
+|-
+| ''[[One Last Deal]]'' || ''Tuntematon mestari'' || [[Klaus Härö]] || Finland
+|-
+| colspan=2| ''[[The Other Story (film)|The Other Story]]'' || [[Avi Nesher]] || Israel
+|-
+| colspan=2| ''[[Quién te cantará]]'' || [[Carlos Vermut]] || Spain, France
+|-
+| ''[[The Realm (film)|The Realm]]'' || ''El reino'' || [[Rodrigo Sorogoyen]] || Spain, France
+|-
+| ''[[Redemption (2018 film)|Redemption]]'' || ''Geula'' || [[Boaz Yehonatan Yacov]], [[Joseph Madmony]] || Israel
+|-
+| colspan=2| ''[[Retrospekt]]'' || [[Esther Rots]] || Netherlands
+|-
+| ''[[Roads in February]]'' || ''Les routes en février'' || [[Katherine Jerkovic]] || Canada
+|-
+| colspan=2| ''[[Rosie (2018 film)|Rosie]]'' || [[Paddy Breathnach]] || Ireland
+|-
+| ''[[Les Salopes, or the Naturally Wanton Pleasure of Skin]]'' || ''Les salopes ou le sucre naturel de la peau'' || [[Renée Beaulieu]] || Canada
+|-
+| colspan=2| ''[[Sew the Winter to My Skin]]'' || [[Jahmil X.T. Qubeka]] || South Africa
+|-
+| colspan=2| ''[[Sibel (film)|Sibel]]'' || [[Çagla Zencirci]], [[Guillaume Giovanetti]] || Turkey
+|-
+| colspan=2| ''[[Splinters (2018 film)|Splinters]]'' || [[Thom Fitzgerald]] || Canada
+|-
+| ''[[Stupid Young Heart]]'' || ''Hölmö nuori sydän'' || [[Selma Vilhunen]] || Finland
+|-
+| colspan=2| ''[[Styx (film)|Styx]]'' || [[Wolfgang Fischer (director)|Wolfgang Fischer]] || Germany, Austria
+|-
+| ''[[The Sweet Requiem]]'' || ''Kyoyang Ngarmo'' || [[Ritu Sarin]], [[Tenzing Sonam]] || India, United States
+|-
+| ''[[That Time of Year]]'' || ''Den tid på året'' || [[Paprika Steen]] || Denmark
+|-
+| ''[[Ulysses & Mona]]'' || ''Ulysse & Mona'' || [[Sébastien Betbeder]] || France
+|-
+| ''[[The Vice of Hope]]'' || ''Il vizio della speranza'' || [[Edoardo De Angelis]] || Italy
+|-
+| ''[[Winter Flies]]'' || ''Všechno bude'' || [[Olmo Omerzu]] || Czech Republic, Slovakia, Poland, Slovenia
+|-
+| colspan=2| ''[[Working Woman (film)|Working Woman]]'' || [[Michal Aviad]] || Israel
+|}
+
+===Discovery===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Akasha (2018 film)|Akasha]]'' || [[Hajooj Kuka]] || Sudan
+|-
+| colspan=2| ''[[Aniara (film)|Aniara]]'' || [[Pella Kågerman]], [[Hugo Lilja]] || Sweden, Denmark
+|-
+| ''[[Blind Spot (2018 film)|Blind Spot]]'' || ''Blindsone'' || [[Tuva Novotny]] || Norway
+|-
+| ''[[The Chambermaid (film)|The Chambermaid]]'' || ''La Camarista'' || [[Lila Avilés]] || Mexico
+|-
+| colspan=2| ''[[Clara (2018 film)|Clara]]'' || [[Akash Sherman]] || Canada, United Kingdom
+|-
+| colspan=2| ''[[Complicity (2018 film)|Complicity]]'' || [[Kei Chikaura]] || Japan, China, France
+|-
+| ''[[Consequences (2018 film)|Consequences]]'' || ''Posledice'' || [[Darko Štante]] || Slovenia, Austria
+|-
+| ''[[The Crossing (2018 film)|The Crossing]]'' || ''Guo chun tian'' || [[Bai Xue (director)|Bai Xue]] || China
+|-
+| ''[[The Day I Lost My Shadow]]'' || ''Yom Adaatou Zouli'' || [[Soudade Kaadan]] || Syria, France, Lebanon, Qatar
+|-
+| colspan=2| ''[[The Dig (2018 film)|The Dig]]'' || [[Andy Tohill]], [[Ryan Tohill]] || Ireland, United Kingdom
+|-
+| ''[[Edge of the Knife]]'' || ''SG̲aawaay Ḵ'uuna'' || [[Gwaai Edenshaw]], [[Helen Haig-Brown]] || Canada
+|-
+| ''[[An Elephant Sitting Still]]'' || ''Dà Xiàng Xídì Érzuò'' || [[Hu Bo]] || China
+|-
+| colspan=2| ''[[Emu Runner]]'' || [[Imogen Thomas]] || Australia
+|-
+| ''[[Ever After (2018 film)|Ever After]]'' || ''Endzeit'' || [[Carolina Hellsgård]] || Germany
+|-
+| ''[[The Extraordinary Journey of Celeste Garcia]]'' || ''El viaje extraordinario de Celeste García'' || [[Arturo Infante]] || Cuba, Germany
+|-
+| colspan=2| ''[[Farming (film)|Farming]]'' || [[Adewale Akinnuoye-Agbaje]] || United Kingdom
+|-
+| colspan=2| ''[[Fig Tree (film)|Fig Tree]]'' || [[Alamork Davidian]] || Ethiopia, France, Germany, Israel
+|-
+| colspan=2| ''[[Firecrackers (film)|Firecrackers]]'' || [[Jasmin Mozaffari]] || Canada
+|-
+| colspan=2| ''[[Float Like a Butterfly]]'' || [[Carmel Winters]] || Ireland
+|-
+| colspan=2| ''[[Freaks (2018 film)|Freaks]]'' || [[Zach Lipovsky]], [[Adam Stein]] || Canada
+|-
+| colspan=2| ''[[Girl (2018 film)|Girl]]'' || [[Lukas Dhont]] || Belgium
+|-
+| colspan=2| ''[[Gwen (film)|Gwen]]'' || [[William McGregor (director)|William McGregor]] || United Kingdom
+|-
+| ''[[Helmet Heads]]'' || ''Cascos indomables'' || [[Neto Villalobos]] || Costa Rica, Chile
+|-
+| ''[[Her Job]]'' || ''I douleia tis'' || [[Nikos Labôt]] || Greece, France, Serbia
+|-
+| colspan=2| ''[[Icebox (film)|Icebox]]'' || [[Daniel Sawka]] || United States
+|-
+| ''[[Jirga (film)|Jirga]]'' || جرګه || [[Benjamin Gilmour]] || Australia
+|-
+| colspan=2| ''[[Light as Feathers]]'' || [[Rosanne Pel]] || Netherlands
+|-
+| colspan=2| ''[[Lionheart (2018 film)|Lionheart]]'' || [[Genevieve Nnaji]] || Nigeria
+|-
+| ''[[The Load]]'' || ''Teret'' || [[Ognjen Glavonić]] || Serbia, France, Croatia, Iran, Qatar
+|-
+| ''[[Manta Ray (film)|Manta Ray]]'' || ''Kraben Rahu'' || [[Phuttiphong Aroonpheng]] || Thailand
+|-
+| ''[[The Mercy of the Jungle]]'' || ''La Miséricorde de la Jungle'' || [[Joël Karekezi]] || Belgium, France, Rwanda, Germany
+|-
+| ''[[Orange Days (film)|Orange Days]]'' || ''Rooz-haye Narenji'' || [[Arash Lahooti]] || Iran
+|-
+| ''[[Our Body (2018 film)|Our Body]]'' || 아워 바디 || [[Han Ka-ram]] || South Korea
+|-
+| colspan=2| ''[[Parade (2018 film)|Parade]]'' || [[Nino Zhvania]] || Georgia
+|-
+| ''[[Phoenix (2018 film)|Phoenix]]'' || ''Føniks'' || [[Camilla Strøm Henriksen]] ||  Norway
+|-
+| colspan=2| ''[[Rafiki (film)|Rafiki]]'' || [[Wanuri Kahiu]] || Kenya
+|-
+| colspan=2| ''[[Saf (film)|Saf]]'' || [[Ali Vatansever]] || Turkey, Germany, Romania
+|-
+| ''[[Screwdriver (film)|Screwdriver]]'' || ''Mafak'' || [[Bassam Jarbawi]] || Palestine, United States, Qatar
+|-
+| ''[[Summer Survivors]]'' || ''Išgyventi vasarą'' || [[Marija Kavtaradzė]] || Lithuania
+|-
+| ''[[Tel Aviv on Fire]]'' || ''Tel Aviv Al Ha'Esh'' || [[Sameh Zoabi]] || Israel, Luxembourg, Belgium, France
+|-
+| ''[[The Third Wife]]'' || ''Vợ ba'' || [[Ash Mayfair]] || Vietnam
+|-
+| ''[[Tito and the Birds]]'' || ''Tito e os Pássaros'' || [[Gabriel Bitar]], [[André Catoto]], [[Gustavo Steinberg]] || Brazil
+|-
+| ''[[Too Late to Die Young (film)|Too Late to Die Young]]'' || ''Tarde para morir joven'' || [[Dominga Sotomayor Castillo]] || Chile
+|-
+| ''[[Touch Me Not]]'' || ''Nu mă atinge'' || [[Adina Pintilie]] || Romania, Germany, Czech Republic, France, Bulgaria
+|-
+| ''[[Twin Flower (film)|Twin Flower]]'' || ''Fiore gemello'' || [[Laura Luchetti]] || Italy
+|-
+| ''[[Woman at War]]'' || ''Kona fer í stríð'' || [[Benedikt Erlingsson]] || Iceland, France, Ukraine
+|}
+
+===Masters===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| ''[[3 Faces]]'' || ''Se rokh'' || [[Jafar Panahi]] || Iran
+|-
+| ''[[Ash Is Purest White]]'' || 江湖儿女 || [[Jia Zhang-ke]] || China
+|-
+| ''[[Divine Wind (film)|Divine Wind]]'' || ''Rih rabani'' || [[Merzak Allouache]] || Algeria, France, Qatar, Lebanon
+|-
+| ''[[Hotel by the River]]'' || ''Gangbyeon hotel'' || [[Hong Sang-soo]] || South Korea
+|-
+| ''[[The Image Book]]'' || ''Le Livre d'image'' || [[Jean-Luc Godard]] || Switzerland, France
+|-
+| ''[[Killing (film)|Killing]]'' || ''Zan'' || [[Shinya Tsukamoto]] || Japan
+|-
+| colspan=2| ''[[Loro (film)|Loro]]'' || [[Paolo Sorrentino]] || Italy, France, United States
+|-
+| ''[[Our Time (2018 film)|Our Time]]'' || ''Nuestro tiempo'' || [[Carlos Reygadas]] || Mexico
+|-
+| colspan=2| ''[[Peterloo (film)|Peterloo]]'' || [[Mike Leigh]] || United Kingdom
+|-
+| colspan=2| ''[[Transit (2018 film)|Transit]]'' || [[Christian Petzold (director)|Christian Petzold]] || Germany
+|-
+| ''[[The Wild Pear Tree]]'' || ''Ahlat Ağacı'' || [[Nuri Bilge Ceylan]] || Turkey
+|}
+
+===Midnight Madness===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Assassination Nation]]'' || [[Sam Levinson]] || United States
+|-
+| colspan=2| ''[[Climax (2018 film)|Climax]]'' || [[Gaspar Noé]] || Belgium, France
+|-
+| colspan=2| ''[[Diamantino (film)|Diamantino]]'' || [[Gabriel Abrantes]], [[Daniel Schmidt (director)|Daniel Schmidt]] || Portugal, France, Brazil
+|-
+| colspan=2| ''[[Halloween (2018 film)|Halloween]]'' || [[David Gordon Green]] || United States
+|-
+| colspan=2| ''[[In Fabric]]'' || [[Peter Strickland (director)|Peter Strickland]] || United Kingdom
+|-
+| ''[[Mard Ko Dard Nahi Hota|The Man Who Feels No Pain]]'' || ''Mard Ko Dard Nahi Hota'' || [[Vasan Bala]] || India
+|-
+| colspan=2| ''[[Nekrotronic]]'' || [[Kiah Roache-Turner]] || Australia
+|-
+| colspan=2| ''[[The Predator (film)|The Predator]]'' || [[Shane Black]] || United States
+|-
+| colspan=2| ''[[The Standoff at Sparrow Creek]]'' || [[Henry Dunham]] || United States
+|-
+| colspan=2| ''[[The Wind (2018 film)|The Wind]]'' || [[Emma Tammi]] || United States
+|}
+
+===Platform===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Angelo (film)|Angelo]]'' || [[Markus Schleinzer]] || Austria, Luxembourg
+|-
+| ''[[Cities of Last Things]]'' || 幸福城市 || [[Ho Wi Ding]] || Taiwan, China, France, United States
+|-
+| colspan=2| ''[[Destroyer (2018 film)|Destroyer]]'' || [[Karyn Kusama]] || United States
+|-
+| colspan=2| ''[[Donnybrook (film)|Donnybrook]]'' || [[Tim Sutton]] || United States, France
+|-
+| ''[[The Good Girls (film)|The Good Girls]]'' || ''Las niñas bien'' || [[Alejandra Márquez Abella]] || Mexico
+|-
+| colspan=2| ''[[Her Smell]]'' || [[Alex Ross Perry]] || United States
+|-
+| ''[[The Innocent (2018 film)|The Innocent]]'' || ''Der Unschuldige'' || [[Simon Jaquemet]] || Switzerland, Germany
+|-
+| colspan=2| ''[[Jessica Forever]]'' || [[Caroline Poggi]], [[Jonathan Vinel]] || France
+|-
+| ''[[Lady J]]'' || ''Mademoiselle de Joncquières'' || [[Emmanuel Mouret]] || France
+|-
+| colspan=2| ''[[Out of Blue]]'' || [[Carol Morley]] || United Kingdom, United States
+|-
+| ''[[The River (2018 film)|The River]]'' || ''Ózen'' || [[Emir Baigazin]] || Kazakhstan
+|-
+| colspan=2| ''[[Rojo (film)|Rojo]]'' || [[Benjamín Naishtat]] || Argentina
+|}
+
+===Short Cuts===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''7A'' || [[Zack Russell]] || Canada
+|-
+| colspan=2| ''[[Accidence (film)|Accidence]]'' || [[Guy Maddin]], [[Evan Johnson (filmmaker)|Evan Johnson]], [[Galen Johnson (filmmaker)|Galen Johnson]] || Canada
+|-
+| colspan=2| ''All Inclusive'' || Corina Schwingruber Ilic || Switzerland
+|-
+| colspan=2| ''All These Creatures'' || Charles Williams || Australia
+|-
+| colspan=2| ''The Ambassador's Wife'' || Theresa Traore Dahlberg || Burkina Faso, Sweden
+|-
+| colspan=2| ''[[Animal Behaviour (film)|Animal Behaviour]]'' || [[Alison Snowden]], [[David Fine (filmmaker)|David Fine]] || Canada
+|-
+| colspan=2| ''Ballad of Blood and Two White Buckets'' || Yosep Anggi Noen || Indonesia
+|-
+| colspan=2| ''Bavure'' || Donato Sansone || France
+|-
+| colspan=2| ''[[Biidaaban (The Dawn Comes)]]'' || [[Amanda Strong]] || Canada
+|-
+| colspan=2| ''Birdie'' || Shelly Lauman || Australia
+|-
+| ''[[Brotherhood (2018 film)|Brotherhood]]'' || ''Ikhwène'' || [[Meryam Joobeur]] || Canada
+|-
+| ''The Call'' || ''Telefonul'' || Anca Damian || Romania
+|-
+| colspan=2| ''Caroni'' || [[Ian Harnarine]] || Canada
+|-
+| colspan=2| ''Circle'' || Jayisha Patel || United Kingdom, Canada, India
+|-
+| colspan=2| ''Dodgy Dave'' || Charlotte Regan || United Kingdom
+|-
+| colspan=2| ''Dulce'' || Guille Isa, Angello Faccini || Colombia, United States
+|-
+| colspan=2| ''Dziadzio'' || [[Aaron Ries]] || Canada
+|-
+| colspan=2| ''Emptying the Tank'' || [[Caroline Monnet]] || Canada
+|-
+| ''Everything Calms Down'' || ''Todo se calma'' || Virginia Scaro || Argentina
+|-
+| colspan=2| ''EXIT'' || [[Claire Edmondson]] || Canada
+|-
+| ''Facing North'' || ''Bukiikakkono'' || Tukei Muhumuza || United States, Uganda
+|-
+| ''The Fall'' || ''La Chute'' || Boris Labbé || France
+|-
+| colspan=2| ''[[Fauve (film)|Fauve]]'' || [[Jérémy Comte]] || Canada
+|-
+| colspan=2| ''Feathers'' || A.V. Rockwell || United States
+|-
+| colspan=2| ''[[The Field (2018 film)|The Field]]'' || [[Sandhya Suri]] || France, India, United Kingdom
+|-
+| ''The Foreign Body'' || ''El Destetado'' || Héctor Silva Núñez || Venezuela, France
+|-
+| colspan=2| ''[[Fuck You (film)|Fuck You]]'' || [[Anette Sidor]] || Sweden
+|-
+| ''Girlfriends'' || ''Amies'' || [[Marie Davignon]] || Canada
+|-
+| colspan=2| ''Glitter's Wild Women'' || Roney || Canada
+|-
+| colspan=2| ''Good Boy'' || [[Fantavious Fritz]] || Canada
+|-
+| colspan=2| ''Guaxuma'' || Nara Normande || France, Brazil
+|-
+| ''Hector Malot: The Last Day of the Year'' || ''Ektoras Malo: I Teleftea Mera Tis Chronias'' || [[Jacqueline Lentzou]] || Greece
+|-
+| ''If This Isn't Love'' || ''Si ce n'est pas de l'amour'' || [[Luiza Cocora]] || Canada
+|-
+| ''The Imminent Immanent'' || ''Baga't Diri Tuhay Ta't Pamahungpahung'' || Carlo Francisco Manatad || Philippines, Singapore
+|-
+| colspan=2| ''Interior'' || [[Reed Van Dyk]] || Norway, United States
+|-
+| colspan=2| ''Judgement'' || Raymund Ribay Gutierrez || Philippines
+|-
+| ''[[Little Waves]]'' || ''Les petites vagues'' || [[Ariane Louis-Seize]] || Canada
+|-
+| colspan=2| ''Lou'' || Clara Balzary || United States
+|-
+| ''[[My Boy (2018 film)|My Boy]]'' || ''Mon Boy'' || [[Sarah Pellerin]] || Canada
+|-
+| ''A New Year'' || ''Akhali Tseli'' || George Sikharulidze || Georgia
+|-
+| colspan=2| ''Norman Norman'' || [[Sophy Romvari]] || Canada
+|-
+| ''Old Thing'' || ''Ha'Alte-Zachen'' || Roni Bahat || Israel
+|-
+| ''The Orphan'' || ''O Órfão'' || [[Carolina Markowicz]] || Brazil
+|-
+| colspan=2| ''[[Paseo (film)|Paseo]]'' || [[Matthew Hannam]] || Canada
+|-
+| colspan=2| ''Reneepoptosis'' || Renee Zhan || Japan, United States
+|-
+| colspan=2| ''Shadow Cut'' || Lucy Suess || New Zealand
+|-
+| colspan=2| ''Shinaab: Part II'' || Lyle Corbine Jr. || United States
+|-
+| ''[[The Subject (2018 film)|The Subject]]'' || ''Le sujet'' || [[Patrick Bouchard]] || Canada
+|-
+| ''The Summer and All the Rest'' || ''L'été et tout le reste'' || Sven Bresser || Netherlands
+|-
+| ''[[This Magnificent Cake!]]'' || ''Ce magnifique gâteau !'' || [[Emma de Swaef]], [[Marc James Roels]] || Belgium, France, Netherlands
+|-
+| colspan=2| ''To Plant a Flag'' || Bobbie Peers || Norway, Iceland
+|-
+| ''Umbra'' || ''Tariki'' || Saeed Jafarian || Iran
+|-
+| colspan=2| ''[[Veslemøy's Song]]'' || [[Sofia Bohdanowicz]] || Canada
+|-
+| colspan=2| ''Viktoría'' || Brúsi Ólason || Iceland
+|-
+| ''A Wedding Day'' || ''Un jour de mariage'' || Élias Belkeddar || Algeria, France
+|-
+| colspan=2| ''Winners Bitch'' || Sam Gurry || United States
+|}
+
+===Wavelengths===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Altiplano (2018 film)|Altiplano]]'' || [[Malena Szlam]] || Canada, Chile
+|-
+| colspan=2| ''[[ante mis ojos]]'' || [[Lina Rodriguez]] || Canada
+|-
+| ''[[Dead Souls (2018 film)|Dead Souls]]'' || 死灵魂 || [[Wang Bing (director)|Wang Bing]] || China
+|-
+| ''[[Erased, Ascent of the Invisible]]'' || ''Tirss, rihlat alsoo'oud ila almar'i'' || [[Ghassan Halwani]] || Lebanon
+|-
+| colspan=2| ''[[Fausto (2018 film)|Fausto]]'' || [[Andrea Bussmann]] || Canada
+|-
+| colspan=2| ''[[In My Room (film)|In My Room]]'' || [[Ulrich Köhler (filmmaker)|Ulrich Köhler]] || Germany
+|-
+| colspan=2| ''[[La Flor]]'' || [[Mariano Llinás]] || Argentina
+|-
+| ''[[Long Day's Journey into Night (2018 film)|Long Day's Journey into Night]]'' || ''Dìqiú Zuìhòu de Yèwǎn'' || [[Bi Gan (film director)|Bi Gan]] || China, France
+|-
+| colspan=2| ''[[The Grand Bizarre]]'' || [[Jodie Mack]] || United States
+|-
+| colspan=2| ''[[Ray & Liz]]'' || [[Richard Billingham]] || United Kingdom
+|-
+| colspan=2| ''Sira'' || [[Rolla Tahir]] || Canada, Egypt
+|-
+| colspan=2| ''[[Slip (film)|Slip]]'' || [[Celia Perrin Sidarous]] || Canada
+|-
+| colspan=2| ''[[The Stone Speakers]]'' || [[Igor Drljaca]] || Canada
+|-
+| ''[[The Trial (2018 film)|The Trial]]'' || ''Процесс'' || [[Sergei Loznitsa]] || Netherlands, Russia
+|-
+| colspan=2| ''[[What You Gonna Do When the World's on Fire?]]'' || [[Roberto Minervini]] || Italy
+|}
+
+===Primetime===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Ad Vitam (TV series)|Ad Vitam]]'' || Sébastien Mounier || France
+|-
+| colspan=2| ''[[Folklore (TV series)|Folklore]]'' || [[Eric Khoo]] || Indonesia, Japan, Thailand, Malaysia, Singapore, South Korea
+|-
+| colspan=2| ''[[Homecoming (TV series)|Homecoming]]'' || Eli Horowitz, Micah Bloomberg || United States
+|-
+| colspan=2| ''[[Sorry for Your Loss]]'' || [[Kit Steinkellner]] || United States
+|-
+| colspan=2| ''[[Stockholm (TV series)|Stockholm]]'' || Noa Yedlin || Israel
+|}
+
+==Canada's Top Ten==
+TIFF's annual [[Canada's Top Ten]] list, of the films selected by festival programmers as the year's ten best Canadian feature and short films, was released on December 5.<ref>[https://nowtoronto.com/movies/features/tiff-canadas-top-ten-2018/ "TIFF's Canada's Top Ten list skews a lot younger this year"]. ''[[Now (newspaper)|Now]]'', December 5, 2018.</ref>
+
+Unlike in prior years, the films selected for the Top Ten list were not screened at a dedicated festival in January 2019, but instead each received its own standalone theatrical run at the [[TIFF Bell Lightbox]] throughout the year.<ref>[https://nowtoronto.com/movies/features/tiff-scraps-canadas-top-ten-film-festival/ "TIFF scraps popular Canada's Top Ten Film Festival"]. ''[[Now (newspaper)|Now]]'', November 7, 2018.</ref>
+
+===Feature films===
+{{columns-list|colwidth=30em|
+*''[[Anthropocene: The Human Epoch]]'' — [[Jennifer Baichwal]], [[Nicholas de Pencier]], [[Edward Burtynsky]]
+*''[[Edge of the Knife]]'' — [[Gwaai Edenshaw]], [[Helen Haig-Brown]]
+*''[[Firecrackers (film)|Firecrackers]]'' — [[Jasmin Mozaffari]]
+*''[[The Fireflies Are Gone]] (La disparition des lucioles)'' — [[Sébastien Pilote]]
+*''[[Freaks (2018 film)|Freaks]]'' — [[Zach Lipovsky]], [[Adam Stein]]
+*''[[Genesis (2018 Canadian film)|Genesis]] (Genèse)'' — [[Philippe Lesage]]
+*''[[Giant Little Ones]]'' — [[Keith Behrman]]
+*''[[Mouthpiece (film)|Mouthpiece]]'' — [[Patricia Rozema]]
+*''[[Roads in February]]'' — [[Katherine Jerkovic]]
+*''[[What Walaa Wants]]'' — [[Christy Garland]]
+}}
+
+===Short films===
+{{columns-list|colwidth=30em|
+*''[[Accidence (film)|Accidence]]'' — [[Guy Maddin]], [[Evan Johnson (filmmaker)|Evan Johnson]], [[Galen Johnson (filmmaker)|Galen Johnson]]
+*''[[Altiplano (2018 film)|Altiplano]]'' — [[Malena Szlam]] 
+*''[[Biidaaban (The Dawn Comes)]]'' — [[Amanda Strong]]
+*''[[Brotherhood (2018 film)|Brotherhood]] (Ikhwène)'' — [[Meryam Joobeur]]
+*''[[Fauve (film)|Fauve]]'' — [[Jérémy Comte]]
+*''[[Little Waves]] (Les petites vagues)'' — [[Ariane Louis-Seize]]
+*''[[My Dead Dad's Porno Tapes]]'' — [[Charlie Tyrell]]
+*''[[Paseo (film)|Paseo]]'' — [[Matthew Hannam]]
+*''[[The Subject (2018 film)|The Subject]]'' — [[Patrick Bouchard]]
+*''[[Veslemøy's Song]]'' — [[Sofia Bohdanowicz]]
+}}
+
+==References==
+{{reflist}}
+
+==External links==
+{{Commons category}}
+* [http://www.tiff.net Official site]
+* [https://www.imdb.com/event/ev0000659/2018 2018 Toronto International Film Festival] at [[IMDb]]
+
+{{TIFF |state=collapsed}}
+
+{{DEFAULTSORT:Toronto International Film Festival 2018}}
+[[Category:Toronto International Film Festival by year|2018]]
+[[Category:2018 film festivals]]
+[[Category:2018 in Toronto]]
+[[Category:2018 in Canadian cinema]]
+[[Category:September 2018 in Canada]]
+[[Category:2018 festivals in North America]]

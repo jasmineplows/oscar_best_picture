@@ -1,0 +1,84 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox film award
+| name          = 36th LAFCA Awards
+| date          = December 12, 2010
+| award1_type   = Best Picture
+| award1_winner = ''[[The Social Network]]''
+| previous      = [[2009 Los Angeles Film Critics Association Awards|35th]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2011 Los Angeles Film Critics Association Awards|37th]]
+}}
+
+The '''36th Los Angeles Film Critics Association Awards''', given by the [[Los Angeles Film Critics Association]] (LAFCA), honored the best in film for [[2010 in film|2010]].<ref name='Social Network'>{{cite web|url=https://deadline.com/2010/12/la-film-critics-2010-award-winners-part-1-90244/|last=Finke|first=Nikki|title='Social Network' Wins LA Film Critics Award|website=[[Deadline Hollywood]]|date=12 December 2010|access-date=28 December 2017}}</ref>
+
+==Winners==
+[[File:Viennale 2010.10.30 Olivier Assayas.jpg|thumb|right|150px|[[Olivier Assayas]], Best Director co-winner]]
+[[File:David Fincher (2012) 3.jpg|thumb|right|150px|[[David Fincher]], Best Director co-winner]]
+[[File:Colin Firth by Gage Skidmore 2.jpg|thumb|right|150px|[[Colin Firth]], Best Actor winner]]
+[[File:Kim Hye-ja in Feb 2019.png|thumb|right|150px|[[Kim Hye-ja]], Best Actress winner]]
+[[File:Niels Arestrup Césars 2014.jpg|thumb|right|150px|[[Niels Arestrup]], Best Supporting Actor winner]]
+[[File:Jacki Weaver - Flickr - Eva Rinaldi Celebrity and Live Music Photographer (1).jpg|thumb|right|150px|[[Jacki Weaver]], Best Supporting Actress winner]]
+[[File:Aaron Sorkin at PaleyFest 2013.jpg|thumb|right|150px|[[Aaron Sorkin]], Best Screenplay winner]]
+
+*'''Best Picture:'''
+**'''''[[The Social Network]]'''''
+**Runner-up: ''[[Carlos (miniseries)|Carlos]]''
+*'''Best Director (TIE):'''
+**[[Olivier Assayas]] – ''[[Carlos (miniseries)|Carlos]]''
+**[[David Fincher]] – ''[[The Social Network]]''
+*'''Best Actor:'''
+**[[Colin Firth]] – ''[[The King's Speech]]''
+**Runner-up: [[Édgar Ramírez]] – ''[[Carlos (miniseries)|Carlos]]''
+*'''Best Actress:'''
+**[[Kim Hye-ja]] – ''[[Mother (2009 film)|Mother]]'' (''Madeo'')
+**Runner-up: [[Jennifer Lawrence]] – ''[[Winter's Bone]]''
+*'''Best Supporting Actor:'''
+**[[Niels Arestrup]] – ''[[A Prophet]]'' (''Un prophète'')
+**Runner-up: [[Geoffrey Rush]] – ''[[The King's Speech]]''
+*'''Best Supporting Actress:'''
+**[[Jacki Weaver]] – ''[[Animal Kingdom (film)|Animal Kingdom]]''
+**Runner-up: [[Olivia Williams]] – ''[[The Ghost Writer (film)|The Ghost Writer]]''
+*'''Best Screenplay:'''
+**[[Aaron Sorkin]] – ''[[The Social Network]]''
+**Runner-up: [[David Seidler]] – ''[[The King's Speech]]''
+*'''Best Cinematography:'''
+**[[Matthew Libatique]]'' – [[Black Swan (film)|Black Swan]]''
+**Runner-up: [[Roger Deakins]] – ''[[True Grit (2010 film)|True Grit]]''
+*'''Best Production Design:'''
+**[[Guy Hendrix Dyas]] – ''[[Inception]]''
+**Runner-up: [[Eve Stewart]] – ''[[The King's Speech]]''
+*'''Best Music Score (TIE):'''
+**[[Alexandre Desplat]] – ''[[The Ghost Writer (film)|The Ghost Writer]]''
+**[[Trent Reznor]] and [[Atticus Ross]] – ''[[The Social Network (soundtrack)|The Social Network]]''
+*'''Best Foreign Language Film:'''
+**''[[Carlos (miniseries)|Carlos]]'' • [[France]]/[[Germany]]
+**Runner-up: ''[[Mother (2009 film)|Mother]]'' (''Madeo'') • [[South Korea]]
+*'''Best Documentary/Non-Fiction Film:'''
+**''[[Last Train Home (film)|Last Train Home]]''
+**Runner-up: ''[[Exit Through the Gift Shop]]''
+*'''Best Animation:'''
+**''[[Toy Story 3]]''
+**Runner-up: ''[[The Illusionist (2010 film)|The Illusionist]]'' (''L'illusionniste'')
+*'''New Generation Award:'''
+**[[Lena Dunham]] – ''[[Tiny Furniture]]''
+*'''Career Achievement Award:'''
+**[[Paul Mazursky]]
+*'''The Douglas Edwards Experimental/Independent Film/Video Award:'''
+**[[Jean-Luc Godard]] – ''[[Film Socialisme]]''
+*'''Legacy of Cinema Awards:'''
+**Serge Bromberg for ''[[Henri-Georges Clouzot's Inferno]]'' (''L'enfer d'Henri-Georges Clouzot'')
+**The [[F. W. Murnau]] Foundation and Fernando Pena for the restoration of ''[[Metropolis (1927 film)|Metropolis]]''
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://web.archive.org/web/20140223133516/http://www.lafca.net/years/2010.html 36th Annual Los Angeles Film Critics Association Awards]
+
+{{LAFCA Awards Chron}}
+
+[[Category:Los Angeles Film Critics Association Awards|2010]]
+[[Category:2010 film awards|Los Angeles Film Critics Association Awards]]
+[[Category:2010 in American cinema|Los Angeles Film Critics Association Awards]]
+[[Category:2010 in Los Angeles|Los Angeles Film Critics Association Awards]]
+[[Category:December 2010 in the United States|Los Angeles Film Critics Association Awards]]

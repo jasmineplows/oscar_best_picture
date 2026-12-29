@@ -1,0 +1,915 @@
+{{Short description|Annual Canadian film festival}}
+{{Infobox Film Festival
+| name           = 2010 Toronto International Film Festival
+| image          = 2010 Toronto International Film Festival poster.jpg
+| caption        = Festival poster
+| host           = Toronto International Film Festival Group
+| number         = 258 features, 81 shorts
+| opening        = ''[[Score: A Hockey Musical]]''<ref>{{cite news|url=https://www.cbc.ca/news2/interactives/tiff-openers/|title=TIFF: A history of opening nights|access-date=October 19, 2013 | work=CBC News}}</ref>
+| closing        = ''[[Last Night (2010 film)|Last Night]]''
+| awards         = ''[[The King's Speech]]'' ([[Toronto International Film Festival People's Choice Award|People's Choice Award]])
+| location       = [[Toronto]], Canada
+| language       = English
+| date           = {{Start date|2010|09|09}}–{{End date|2010|09|19}}
+| website        = https://www.tiff.net/
+| previous       = [[2009 Toronto International Film Festival|2009]]
+| next           = [[2011 Toronto International Film Festival|2011]]
+
+}}
+
+The 35th annual '''[[Toronto International Film Festival]]''', (TIFF) was held in [[Toronto|Toronto, Ontario]], Canada between September 9 and September 19, 2010.<ref>{{cite web|url=http://tiff.net/pdfs/2010%20Annual%20Report.pdf |title=2010 Toronto International Film Festival Annual report |access-date=October 11, 2013 |url-status=dead|archive-url=https://web.archive.org/web/20121021154446/http://tiff.net/pdfs/2010%20Annual%20Report.pdf |archive-date=October 21, 2012 }}</ref> The opening night gala presented ''[[Score: A Hockey Musical]]'', a Canadian comedy-drama musical film. ''[[Last Night (2010 film)|Last Night]]'' closed the festival on September 19.
+
+[[File:Lightbox 2010-09-11 IV.JPG|thumb|upright|right|The [[TIFF Bell Lightbox]] had its formal opening on September 12, 2010, during the festival. This shot was taken the day before the opening.]]
+
+2010 TIFF included 258 feature films, down from 264 in 2009. However, the number of short films at the 2010 festival increased to 81 (compared to 70 in 2009), making the total number of films 339, five more than in 2009.<ref name=factsheetpressrelease>{{cite press release |url=http://tiff.net/press/pressreleases/2010/2010factsheet |title=Fact Sheet |date=2010-09-01 |access-date=2010-09-07 |archive-url=https://web.archive.org/web/20100904144035/http://tiff.net/press/pressreleases/2010/2010factsheet |archive-date=4 September 2010 |url-status=dead|df=dmy-all }}</ref><ref>{{cite web|url=https://www.indiewire.com/article/tiff_list_2010_tracking_torontos_announced_lineup/|title=TIFF List 2010: The Complete Toronto Film Festival Lineup|access-date=2013-10-10}}</ref>
+
+Of the feature films, TIFF claims that 112 are world premieres, 24 are international premieres (i.e. the first screening outside the film's home country), and 98 are North American premieres.<ref name=factsheetpressrelease/> (In fact, some of the so-called premieres screened at the [[Telluride Film Festival]] before TIFF.<ref>{{cite web |url=http://www.slashfilm.com/2010/09/03/tff-blog-welcome-to-the-telluride-film-festival/ |quote=And even then, most of the bigger films are hidden in TBA "Sneak Preview Screening" slots. This allows Telluride to secretly premiere films that are already set to "officially premiere" at other festivals like Venice, Toronto, New York and Fantastic Fest. |author=Peter Sciretta |title=TFF Blog: Welcome to the 37th Telluride Film Festival |date=2010-09-03 |access-date=2010-09-08 |work=/Film |archive-url=https://web.archive.org/web/20100907134944/http://www.slashfilm.com/2010/09/03/tff-blog-welcome-to-the-telluride-film-festival/ |archive-date=7 September 2010 |url-status=dead}}</ref>)
+
+==Awards==
+{| class="wikitable"
+|-
+! Award<ref>{{cite web|url=http://tiff.net/thefestival/about/awards/awards2010|title=2010 Toronto International Film Festival Winners|access-date=2013-10-10|archive-url=https://web.archive.org/web/20140202123032/http://tiff.net/thefestival/about/awards/awards2010|archive-date=2014-02-02|url-status=dead}}</ref><ref>{{cite web|url=http://www.cinemablend.com/new/TIFF-Wrap-Up-The-Winners-Losers-And-Weirdos-Of-Toronto-2010-20723.html|title=TIFF Wrap-Up: The Winners, Losers, And Weirdos Of Toronto 2010|access-date=2013-10-10}}</ref>
+! Film
+! Director
+|-
+| People's Choice Award
+| ''[[The King's Speech]]''
+| [[Tom Hooper]]
+|-
+| People's Choice Award Runner Up
+| ''[[The First Grader]]''
+| [[Justin Chadwick]]
+|-
+| People's Choice Midnight Madness
+| ''[[Stake Land]]''
+| [[Jim Mickle]]
+|-
+| People's Choice Midnight Madness Runner Up
+| ''[[Fubar 2]]''
+| [[Michael Dowse]]
+|-
+| People's Choice Documentary
+| ''[[Force of Nature: The David Suzuki Movie]]''
+| [[Sturla Gunnarsson]]
+|-
+| People's Choice Documentary Runner Up
+| ''[[Nostalgia for the Light]]''
+| [[Patricio Guzmán]]
+|-
+| Best Canadian Short Film
+| ''[[Little Flowers]] (Les Fleurs de l'âge)''
+| [[Vincent Biron]]
+|-
+| Best Canadian First Feature Film
+| ''[[High Cost of Living (film)|High Cost of Living]]''
+| [[Deborah Chow]]
+|-
+| City of Toronto Award for Best Canadian Feature Film
+| ''[[Incendies (film)|Incendies]]''
+| [[Denis Villeneuve]]
+|-
+| [[International Federation of Film Critics|FIPRESCI]] Prize for the Discovery
+| ''[[Beautiful Boy (2010 film)|Beautiful Boy]]''
+| [[Shawn Ku]]
+|-
+| [[International Federation of Film Critics|FIPRESCI]] for Special Presentations
+| ''[[L'Amour fou (2010 film)|L'Amour fou]]''
+| [[Pierre Thoretton]]
+|}
+
+==Programme==
+
+===Gala Presentations===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| colspan=2| ''[[The Bang Bang Club]]'' || [[Steven Silver (film director)|Steven Silver]] || Canada, South Africa
+|-
+| colspan=2| ''[[Barney's Version (film)|Barney's Version]]'' || [[Richard J. Lewis]] || Canada, Italy
+|-
+| colspan=2| ''[[A Beginner's Guide to Endings]]'' || [[Jonathan Sobol]] || Canada
+|-
+| colspan=2| ''[[Black Swan (film)|Black Swan]]'' || [[Darren Aronofsky]] || United States
+|-
+| colspan=2| ''[[Casino Jack]]'' || [[George Hickenlooper]] || Canada
+|-
+| colspan=2| ''[[The Conspirator]]'' || [[Robert Redford]] || United States
+|-
+| colspan=2| ''[[The Debt (2011 film)|The Debt]]'' || [[John Madden (director)|John Madden]] || United States
+|-
+| colspan=2| ''[[The Housemaid (2010 film)|The Housemaid]]'' || [[Im Sang-soo]] || South Korea
+|-
+| colspan=2| ''[[Janie Jones (film)|Janie Jones]]'' || [[David M. Rosenthal (director)|David M. Rosenthal]] || United States
+|-
+| colspan=2| ''[[The King's Speech]]'' || [[Tom Hooper]] || United Kingdom, Australia
+|-
+| colspan=2| ''[[Last Night (2010 film)|Last Night]]'' || [[Massy Tadjedin]] || United States, France
+|-
+| ''[[Little White Lies (2010 film)|Little White Lies]]'' || ''Les Petits Mouchoirs'' || [[Guillaume Canet]] || France
+|-
+| colspan=2| ''[[Peep World]]'' || [[Barry Blaustein]] || United States
+|-
+| colspan=2| ''[[Potiche]]'' || [[François Ozon]] || France
+|-
+| colspan=2| ''[[The Promise: The Making of Darkness on the Edge of Town]]'' || [[Thom Zimny]] || United States
+|-
+| ''[[Sarah's Key]]'' || ''Elle s'appelait Sarah'' || [[Gilles Paquet Brenner]] || France
+|-
+| colspan=2| ''[[Score: A Hockey Musical]]'' || [[Michael McGowan (director)|Michael McGowan]] || Canada
+|-
+| colspan=2| ''[[The Town (2010 film)|The Town]]'' || [[Ben Affleck]] || United States
+|-
+| colspan=2| ''[[The Way (2010 film)|The Way]]'' || [[Emilio Estevez]] || United States
+|-
+| colspan=2| ''[[West Is West (2010 film)|West is West]]'' || [[Andy De Emmony]] || United Kingdom
+|}
+
+===Special Presentations===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| colspan=2| ''[[127 Hours]]'' || [[Danny Boyle]] || United States
+|-
+| colspan=2| ''[[Amigo (film)|AMIGO]]'' || [[John Sayles]] || United States
+|-
+| colspan=2| ''[[L'Amour fou (2010 film)|L'Amour fou]]'' || Pierre Thoretton || France
+|-
+| colspan=2| ''[[Another Year (2010 film)|Another Year]]'' || [[Mike Leigh]] || United Kingdom
+|-
+| colspan=2| ''[[Beginners]]'' || [[Mike Mills (director)|Mike Mills]] || United States
+|-
+| ''[[The Big Picture (2010 film)|The Big Picture]]'' || ''L'Homme qui voulait vivre sa vie'' || [[Éric Lartigau]] || France
+|-
+| colspan=2| ''[[Biutiful]]'' || [[Alejandro González Iñárritu]] || Mexico, Spain
+|-
+| colspan=2| ''[[Blue Valentine (film)|Blue Valentine]]'' || [[Derek Cianfrance]] || United States
+|-
+| ''[[Dhobi Ghat (film)|Bombay Diaries]]'' || ''Dhobi Ghat'' || [[Kiran Rao]] || India
+|-
+| colspan=2| ''[[Brighton Rock (2010 film)|Brighton Rock]]'' || [[Rowan Joffé]] || United Kingdom
+|-
+| colspan=2| ''[[Buried (film)|Buried]]'' || [[Rodrigo Cortés]] || Spain
+|-
+| colspan=2| ''[[Conviction (2010 film)|Conviction]]'' || [[Tony Goldwyn]] || United States
+|-
+| colspan=2| ''[[Cirkus Columbia]]'' || [[Danis Tanović]] || Bosnia and Herzegovina
+|-
+| ''[[Deep in the Woods]]'' || ''Promenons-nous dans les bois'' || [[Benoît Jacquot]] || France
+|-
+| colspan=2| ''[[Easy A]]'' || [[Will Gluck]] || United States
+|-
+| colspan=2| ''[[Everything Must Go (film)|Everything Must Go]]'' || [[Dan Rush]] || United States
+|-
+| colspan=2| ''[[Force of Nature: The David Suzuki Movie]]'' || [[Sturla Gunnarsson]] || Canada
+|-
+| colspan=2| ''[[Good Neighbours (film)|Good Neighbours]]'' || [[Jacob Tierney]] || Canada
+|-
+| colspan=2| ''[[Gorbaciof]]'' || [[Stefano Incerti]] || Italy
+|-
+| ''[[Heartbeats (2010 film)|Heartbeats]]'' || ''Les Amours imaginaires'' || [[Xavier Dolan]] || Canada
+|-
+| colspan=2| ''[[Henry's Crime]]'' || [[Malcolm Venville]] || United States
+|-
+| colspan=2| ''[[Hereafter (film)|Hereafter]]'' || [[Clint Eastwood]] || United States
+|-
+| ''[[The House by the Medlar Tree]]'' || ''Malavoglia'' || [[Pasquale Scimeca]] || Italy
+|-
+| colspan=2| ''[[I'm Still Here (2010 film)|I'm Still Here]]'' || [[Casey Affleck]] || United States
+|-
+| ''[[I Saw the Devil]]'' || 악마를 보았다 || [[Kim Jee-woon]] || South Korea
+|-
+| ''[[The Illusionist (2010 film)|The Illusionist]]'' || ''L'Illusioniste'' || [[Sylvain Chomet]] || France, United Kingdom
+|-
+| ''[[In a Better World]]'' || ''Hævnen'' || [[Anders Thomas Jensen]] || Denmark
+|-
+| colspan=2| ''[[Incendies]]'' || [[Denis Villeneuve]] || Canada
+|-
+| colspan=2| ''[[It's Kind of a Funny Story (film)|It's Kind of a Funny Story]]'' || [[Anna Boden and Ryan Fleck|Anna Boden]], [[Anna Boden and Ryan Fleck|Ryan Fleck]] || United States
+|-
+| colspan=2| ''[[Jack Goes Boating]]'' || [[Philip Seymour Hoffman]] || United States
+|-
+| ''[[Julia's Eyes]]'' || ''Los ojos de Julia'' || [[Guillem Morales]] || Spain
+|-
+| ''[[The Last Circus]]'' || ''Balada triste de trompeta'' || [[Álex de la Iglesia]] || Spain, France
+|-
+| colspan=2| ''[[Legend of the Fist: The Return of Chen Zhen]]'' || [[Andrew Lau]] || Hong Kong
+|-
+| colspan=2| ''[[Let Me In (film)|Let Me In]]'' || [[Matt Reeves]] || United Kingdom, United States
+|-
+| colspan=2| ''[[Lope (film)|Lope]]'' || [[Andrucha Waddington]] || Spain, Brazil
+|-
+| ''[[Love Crime]]'' || ''Crime d'amour'' || [[Alain Corneau]] || France
+|-
+| colspan=2| ''[[Made in Dagenham]]'' || [[Nigel Cole]] || United Kingdom
+|-
+| colspan=2| ''[[Miral]]'' || [[Julian Schnabel]] || France, India, Israel, Italy, Palestine, United States
+|-
+| ''[[Mothers (2010 film)|Mothers]]'' || ''Majki'' || [[Milcho Manchevski]] || Macedonia, France, Bulgaria
+|-
+| colspan=2| ''[[Never Let Me Go (2010 film)|Never Let Me Go]]'' || [[Mark Romanek]] || United Kingdom
+|-
+| ''[[Norwegian Wood (film)|Norwegian Wood]]'' || ''Noruwei no Mori'' || [[Tran Anh Hung]] || Japan
+|-
+| ''[[Outside the Law (2010 film)|Outside the Law]]'' || ''Hors-la-loi'' || [[Rachid Bouchareb]] || France, Algeria, Tunisia, Belgium
+|-
+| colspan=2| ''[[Passione (2010 film)|Passione]]'' || [[John Turturro]] || Italy
+|-
+| colspan=2| ''[[Passion Play (film)|Passion Play]]'' || [[Mitch Glazer]] || United States
+|-
+| ''[[The Poll Diaries]]'' || ''Poll'' || [[Chris Kraus (filmmaker)|Chris Kraus]] || Germany
+|-
+| colspan=2| ''[[Rabbit Hole (2010 film)|Rabbit Hole]]'' || [[John Cameron Mitchell]] || United States
+|-
+| colspan=2| ''[[Repeaters]]'' || [[Carl Bessai]] || Canada
+|-
+| colspan=2| ''[[Rio Sex Comedy]]'' || [[Jonathan Nossiter]] || France, Brazil
+|-
+| ''[[A Screaming Man]]'' || ''Un homme qui crie'' || [[Mahamat-Saleh Haroun]] || France, Belgium, Chad
+|-
+| ''[[Special Treatment (2010 film)|Special Treatment]]'' || ''Sans queue ni tête'' || [[Jeanne Labrune]] || France, Luxembourg, Belgium
+|-
+| colspan=2| ''[[Stone (2010 film)|Stone]]'' || [[John Curran (director)|John Curran]] || United States
+|-
+| colspan=2| ''[[Submarine (2010 film)|Submarine]]'' || [[Richard Ayoade]] || United Kingdom
+|-
+| colspan=2| ''[[Tamara Drewe (film)|Tamara Drewe]]'' || [[Stephen Frears]] || United Kingdom
+|-
+| colspan=2| ''[[That Girl in Yellow Boots]]'' || [[Anurag Kashyap]] || India
+|-
+| colspan=2| ''[[Trigger (2010 film)|Trigger]]'' || [[Bruce McDonald (director)|Bruce McDonald]] || Canada
+|-
+| colspan=2| ''[[The Trip (2010 film)|The Trip]]'' || [[Michael Winterbottom]] || United Kingdom
+|-
+| colspan=2| ''[[Trust (2010 film)|Trust]]'' || [[David Schwimmer]] || United States
+|-
+| colspan=2| ''[[What's Wrong With Virginia]]'' || [[Dustin Lance Black]] || United States
+|-
+| colspan=2| ''[[The Whistleblower]]'' || [[Larysa Kondracki]] || Canada, Germany
+|-
+| colspan=2| ''[[You Will Meet a Tall Dark Stranger]]'' || [[Woody Allen]] || United Kingdom, United States, Spain
+|}
+
+===Masters===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| ''[[13 Assassins (2010 film)|13 Assassins]]'' || ''Jūsannin no Shikaku'' || [[Takashi Miike]] || Japan
+|-
+| colspan=2| ''Erotic Man'' || [[Jørgen Leth]] || Denmark
+|-
+| colspan=2| ''[[Essential Killing]]'' || [[Jerzy Skolimowski]] || Poland
+|-
+| colspan=2| ''[[Film Socialisme]]'' || [[Jean-Luc Godard]] || France
+|-
+| ''[[I Wish I Knew]]'' || 海上传奇 || [[Jia Zhang-ke]] || China
+|-
+| ''[[Mysteries of Lisbon]]'' || ''Mistérios de Lisboa'' || [[Raúl Ruiz (director)|Raúl Ruiz]] || Portugal, France
+|-
+| ''[[Nostalgia for the Light]]'' || ''Nostalgia de la luz'' || [[Patricio Guzmán]] || France, Germany, Chile
+|-
+| ''[[Poetry (film)|Poetry]]'' || ''Si'' || [[Lee Chang-dong]] || South Korea, France
+|-
+| colspan=2| ''[[Roses à crédit]]'' || [[Amos Gitai]] || France
+|-
+| colspan=2| ''[[Route Irish (film)|Route Irish]]'' || [[Ken Loach]] || United Kingdom, France, Belgium
+|-
+| ''[[Sleeping Beauty (2010 film)|The Sleeping Beauty]]'' || ''La belle endormie'' || [[Catherine Breillat]] || France
+|-
+| ''[[The Strange Case of Angelica]]'' || ''O Estranho Caso de Angélica'' || [[Manoel de Oliveira]] || Portugal
+|-
+| ''[[Uncle Boonmee Who Can Recall His Past Lives]]'' || ''Lung Bunmi Raluek Chat'' || [[Apichatpong Weerasethakul]] || Thailand
+|}
+
+===Midnight Madness===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| colspan=2| ''[[Bunraku]]'' || [[Guy Moshe]] || United States
+|-
+| ''[[The Butcher, the Chef and the Swordsman]]'' || ''Dāo Jiàn Xiào'' || [[Wuershan]] || China, Hong Kong, United States
+|-
+| ''[[Fire of Conscience]]'' || 火龍 || [[Dante Lam]] || Hong Kong, China
+|-
+| colspan=2| ''[[FUBAR 2|Fubar II]]'' || [[Michael Dowse]] || Canada
+|-
+| colspan=2| ''[[Insidious (film)|Insidious]]'' || [[James Wan]] || Canada, United States, United Kingdom
+|-
+| ''[[Red Nights]]'' || ''Les Nuits rouges du Bourreau de Jade'' || [[Julien Carbon]], [[Laurent Courtiaud]] || France, Hong Kong
+|-
+| colspan=2| ''[[Stake Land]]'' || [[Jim Mickle]] || United States
+|-
+| colspan=2| ''[[Super (2010 American film)|Super]]'' || [[James Gunn (filmmaker)|James Gunn]] || United States
+|-
+| colspan=2| ''[[Vanishing on 7th Street]]'' || [[Brad Anderson (director)|Brad Anderson]] || United States
+|-
+| colspan=2| ''[[The Ward (film)|The Ward]]'' || [[John Carpenter]] || United States
+|}
+
+===Canada First!===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| colspan=2| ''[[Amazon Falls]]'' || Katrin Bowen || rowspan=6| Canada
+|-
+| colspan=2| ''[[Daydream Nation (film)|Daydream Nation]]'' || Mike Goldbach
+|-
+| colspan=2| ''[[High Cost of Living (film)|High Cost of Living]]'' || [[Deborah Chow]]
+|-
+| colspan=2| ''[[Oliver Sherman]]'' || [[Ryan Redford]]
+|-
+| ''[[Suspicions (film)|Suspicions]]'' || ''Jaloux'' || [[Patrick Demers]]
+|-
+| colspan=2| ''[[You Are Here (2010 film)|You Are Here]]'' || [[Daniel Cockburn]]
+|}
+
+===Canadian Open Vault===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| colspan=2| ''[[A Married Couple (1969 film)|A Married Couple]]'' || [[Allan King]] || Canada
+|}
+
+===City to City===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| ''[[10 to 11]]'' || ''11'e 10 kala'' || [[Pelin Esmer]] || Turkey, France, Germany
+|-
+| colspan=2| ''40'' || [[Emre Sahin]] || Turkey
+|-
+| colspan=2| ''Block-C'' || [[Zeki Demirkubuz]] || Turkey
+|-
+| colspan=2| ''Dark Cloud'' || [[Theron Patterson]] || Turkey
+|-
+| ''[[Distant (film)|Distant]]'' || ''Uzak'' || [[Nuri Bilge Ceylan]] || Turkey
+|-
+| colspan=2| ''Hair'' || [[Tayfun Pirselimoğlu]] || Turkey
+|-
+| colspan=2| ''The Majority'' || [[Seren Yüce]] || Turkey
+|-
+| colspan=2| ''My Only Sunshine'' || [[Reha Erdem]] || Turkey, Greece, Bulgaria
+|-
+| colspan=2| ''September 12'' || [[Özlem Sulak]] || Turkey, Germany
+|-
+| ''[[Somersault in a Coffin]]'' || ''Tabutta Rövaşata'' || [[Dervis Zaim]] || Turkey
+|}
+
+===Contemporary World Cinema===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| ''[[22nd of May (film)|22nd of May]]'' || ''Tweeëntwintig mei'' || Koen Mortier || Belgium
+|-
+| colspan=2| ''[[Africa United (2010 film)|Africa United]]'' || Debs Gardner-Paterson || United Kingdom
+|-
+| colspan=2| ''[[Aftershock (2010 film)|Aftershock]]'' || [[Feng Xiaogang]] || China
+|-
+| ''[[All About Love (2010 film)|All About Love]]'' || ''De xian chao fan'' || [[Ann Hui]] || Hong Kong
+|-
+| ''[[Anything You Want (film)|Anything You Want]]'' || ''Todo lo que tú quieras'' || [[Achero Mañas]] || Spain
+|-
+| ''Bad Faith'' || ''Ond tro'' || Kristian Petri || Sweden
+|-
+| ''[[Behind Blue Skies]]'' || ''Himlen är oskyldigt blå'' || [[Hannes Holm]] || Sweden
+|-
+| ''Black Ocean'' || ''Noir océan'' || [[Marion Hänsel]] || Belgium, France, Germany
+|-
+| ''{{Ill|Blessed Events|fr|Au petit bonheur la chance}}'' || ''Glückliche Fügung'' || [[Isabelle Stever]] || Germany
+|-
+| ''[[Break Up Club]]'' || 分手說愛你 || [[Wong Chun-chun|Barbara Wong]] || Hong Kong
+|-
+| colspan=2| ''[[Carancho]]'' || [[Pablo Trapero]] || Argentina, Chile, Spain, France, South Korea
+|-
+| ''[[Chico & Rita]]'' || ''Chico y Rita'' || [[Fernando Trueba]], [[Javier Mariscal]], Tono Errando || Spain, United Kingdom, Canada, France, Hungary, Philippines
+|-
+| ''[[Crying Out (film)|Crying Out]]'' || ''À l'origine d'un cri'' || [[Robin Aubert]] || Canada
+|-
+| ''[[Detective Dee and the Mystery of the Phantom Flame]]'' || 狄仁傑之通天帝國 || [[Tsui Hark]] || China, Hong Kong
+|-
+| ''[[The Edge (2010 film)|The Edge]]'' || ''Kray'' || [[Alexei Uchitel]] || Russia
+|-
+| ''[[Even the Rain]]'' || ''También la lluvia'' || [[Icíar Bollaín]] || Spain, Mexico, France
+|-
+| colspan=2| ''[[The First Grader]]'' || [[Justin Chadwick]] || United Kingdom, United States, Kenya
+|-
+| ''[[The Fourth Portrait]]'' || 第四張畫 || [[Chung Mong-Hong]] || Taiwan
+|-
+| ''[[Home for Christmas (2010 film)|Home for Christmas]]'' || ''Hjem til jul'' || [[Bent Hamer]] || Norway
+|-
+| ''[[How I Ended This Summer]]'' || ''Kak ya provyol etim letom'' || Alexei Popogrebsky || Russia
+|-
+| ''[[The Human Resources Manager]]'' || ''hliḥuto shel Ha'Memuneh al Mash'abey Enosh'' || [[Eran Riklis]] || Israel
+|-
+| ''[[The Hunter (2010 film)|The Hunter]]'' || ''Shekarchi'' || [[Rafi Pitts]] || Iran
+|-
+| colspan=2| ''[[I Am Slave]]'' || [[Gabriel Range]] || United Kingdom
+|-
+| colspan=2| ''[[Jucy (film)|Jucy]]'' || [[Louise Alston]] || Australia
+|-
+| ''[[Lapland Odyssey]]'' || ''Napapiirin sankarit'' || [[Dome Karukoski]] || Finland
+|-
+| ''[[Late Autumn (2010 film)|Late Autumn]]'' || ''Manchu'' || [[Kim Tae-yong]] || South Korea
+|-
+| ''[[Año bisiesto|Leap Year]]'' || ''Año bisiesto'' || [[Michael Rowe (director)|Michael Rowe]] || Mexico
+|-
+| colspan=2| ''[[Life, Above All]]'' || [[Oliver Schmitz]] || South Africa
+|-
+| ''[[The Light Thief]]'' || ''Svet-Ake'' || [[Aktan Arym Kubat]] || Kyrgyzstan
+|-
+| colspan=2| ''[[Mamma Gógó]]'' || [[Fridrik Thor Fridriksson]] || Iceland
+|-
+| colspan=2| ''[[Matariki (film)|Matariki]]'' || [[Michael Bennett (film director)|Michael Bennett]] || New Zealand
+|-
+| ''[[The Matchmaker (2010 film)|The Matchmaker]]'' || פעם הייתי || [[Avi Nesher]] || Israel
+|-
+| colspan=2| ''[[Meek's Cutoff (film)|Meek's Cutoff]]'' || [[Kelly Reichardt]] || United States
+|-
+| colspan=2| ''[[Modra (film)|Modra]]'' || [[Ingrid Veninger]] || Canada
+|-
+| ''[[My Joy]]'' || ''Счастье моё'' || [[Sergei Loznitsa]] || Germany, Netherlands, Ukraine
+|-
+| colspan=2| ''[[Neds (film)|Neds]]'' || [[Peter Mullan]] || United Kingdom, France, Italy
+|-
+| colspan=2| ''A Night for Dying Tigers'' || Terry Miles || Canada
+|-
+| ''[[Of Gods and Men (film)|Of Gods and Men]]'' || ''Des hommes et des dieux'' || [[Xavier Beauvois]] || France
+|-
+| ''[[Oki's Movie]]'' || ''Ok-hi-eui Yeonghwa'' || [[Hong Sangsoo]] || South Korea
+|-
+| ''[[Outbound (film)|Outbound]]'' || ''Periferic'' || Bogdan George Apetri || Romania
+|-
+| colspan=2| ''[[Route 132 (film)|Route 132]]'' || [[Louis Bélanger]] || Canada
+|-
+| colspan=2| ''Sensation'' || Tom Hall || Ireland
+|-
+| ''[[Silent Souls]]'' || ''Овся́нки'' || [[Aleksei Fedorchenko]] || Russia
+|-
+| colspan=2| ''[[Small Town Murder Songs]]'' || [[Ed Gass-Donnelly]] || Canada
+|-
+| ''[[The Solitude of Prime Numbers]]'' || ''La solitudine dei numeri primi'' || [[Saverio Constanzo]] || Italy
+|-
+| colspan=2| ''[[State of Violence]]'' || [[Khalo Matabane]] || South Africa, France
+|-
+| ''[[Tender Son: The Frankenstein Project]]'' || ''Szelíd teremtés: A Frankenstein-terv'' || [[Kornél Mundruczó]] || Hungary
+|-
+| colspan=2| ''[[Tracker (2011 film)|Tracker]]'' || [[Ian Sharp]] || United Kingdom, New Zealand
+|-
+| ''[[Three (2010 film)|Three]]'' || ''Drei'' || [[Tom Tykwer]] || Germany
+|-
+| colspan=2| ''[[White Irish Drinkers]]'' || [[John Gray (director)|John Gray]] || United States
+|-
+| colspan=2| ''[[Womb (2010 film)|Womb]]'' || [[Benedek Fliegauf]] || Germany, Hungary, France
+|}
+
+===Vanguard===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| ''{{ill|At Ellen's Age|de|Im Alter von Ellen}}'' || ''In Alter von Ellen'' || [[Pia Marais]] || Germany
+|-
+| ''[[The Christening]]'' || ''Chrzest'' || [[Marcin Wrona]] || Poland
+|-
+| ''[[Cold Fish]]'' || ''Tsumetai Nettaigyo'' || [[Sion Sono]] || Japan
+|-
+| ''[[Confessions (2010 film)|Confessions]]'' || ''Kokuhaku'' || [[Tetsuya Nakashima]] || Japan
+|-
+| ''[[Easy Money (2010 film)|Easy Money]]'' || ''Snabba cash'' || [[Daniel Espinosa]] || Sweden
+|-
+| colspan=2| ''[[A Horrible Way to Die]]'' || [[Adam Wingard]] || United States
+|-
+| colspan=2| ''[[Kaboom (film)|Kaboom]]'' || [[Gregg Araki]] || United States, France
+|-
+| colspan=2| ''[[L.A. Zombie]]'' || [[Bruce LaBruce]] || Germany, United States
+|-
+| ''[[Microphone (film)|Microphone]]'' || ميكروفون || [[Ahmad Abdalla]] || Egypt
+|-
+| colspan=2| ''[[Monsters (2010 film)|Monsters]]'' || [[Gareth Edwards (filmmaker)|Gareth Edwards]]|| United Kingdom
+|-
+| ''[[Our Day Will Come (film)|Our Day Will Come]]'' || ''Notre jour viendra'' || [[Romain Gavras]] || France
+|}
+
+===Discovery===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| ''[[As If I Am Not There]]'' || ''Kao da me nema'' || [[Juanita Wilson]] || Ireland, Macedonia, Sweden
+|-
+| colspan=2| ''[[Attenberg]]'' || [[Athina Rachel Tsangari]] || Greece
+|-
+| ''[[Harud|Autumn]]'' || ''Harud'' || [[Aamir Bashir]] || India
+|-
+| colspan=2| ''[[Beautiful Boy (2010 film)|Beautiful Boy]]'' || [[Shawn Ku]] || United States
+|-
+| colspan=2| ''[[Blame (2010 film)|Blame]]'' || Michael Henry || Australia
+|-
+| ''The Call'' || ''Il richiamo'' || Stefano Pasetto || Italy, Argentina
+|-
+| colspan=2| ''[[Ceremony (2010 film)|Ceremony]]'' || [[Max Winkler]] || United States
+|-
+| colspan=2| ''[[Dirty Girl (2010 film)|Dirty Girl]]'' || Abe Sylvia || United States
+|-
+| colspan=2| ''[[Girlfriend (2010 film)|Girlfriend]]'' || Justin Lerner || United States
+|-
+| colspan=2| ''[[Griff the Invisible]]'' || [[Leon Ford]] || Australia
+|-
+| ''[[Half of Oscar]]'' || ''La mitad de Oscar'' || [[Manuel Martin Cuenca]] || Spain, Cuba
+|-
+| colspan=2| ''[[Inside America]]'' || Barbara Eder || Austria
+|-
+| colspan=2| ''Look, Stranger'' || Arielle Javitch || United States
+|-
+| colspan=2| ''Mandoo'' || Ebrahim Saeedi || Iraq
+|-
+| ''Marimbas from Hell'' || ''Marimbas del Infierno'' || [[Julio Hernández Cordón]] || Guatemala, France, Mexico
+|-
+| ''[[Norberto's Deadline]]'' || ''Norberto apenas tarde'' || [[Daniel Hendler]] || Uruguay, Argentina
+|-
+| ''[[October (2010 film)|October]]'' || ''Octubre'' || [[Vega brothers|Diego Vega, Daniel Vega]]|| Peru
+|-
+| ''[[The Piano in a Factory]]'' || ''Gang de qin'' || [[Zhang Meng (director)|Zhang Meng]] || China
+|-
+| ''[[Pinoy Sunday]]'' || ''Táiběi Xīngqítiān'' || Wei-Ting Ho || Taiwan
+|-
+| ''[[The Place in Between]]'' || ''Notre Étrangère'' || [[Sarah Bouyain]] || ''Burkina Faso''
+|-
+| colspan=2| ''[[Rare Exports: A Christmas Tale]]'' || [[Jalmari Helander]] || Finland
+|-
+| colspan=2| ''[[Sandcastle (film)|Sandcastle]]'' || [[Boo Junfeng]] || Singapore
+|-
+| ''[[Soul of Sand]]'' || ''Pairon Talle'' || Sidharth Srinivasan || India
+|-
+| colspan=2| ''[[Viva Riva!]]'' || [[Djo Tunda Wa Munga]] || Democratic Republic of the Congo
+|-
+| colspan=2| ''[[Wasted on the Young]]'' || Ben C. Lucas || Australia
+|-
+| ''What I Most Want'' || ''Lo que más quiero'' || Delfina Castagnino || Argentina
+|-
+| ''[[Zephyr (film)|Zephyr]]'' || ''Zefir'' || Belma Bas || Turkey
+|}
+
+===Future Projections===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| colspan=2| ''24 Hour Psycho Back and Forth and To and Fro'' || [[Douglas Gordon]] || United Kingdom
+|-
+| colspan=2| ''Angst Essen/Eat Fear'' || [[Ming Wong]] || Germany
+|-
+| colspan=2| ''HEAVENHELL'' || [[Chris Chong Chan Fui]], [[Yasuhiro Morinaga]] || Malaysia
+|-
+| colspan=2| ''In Love for the Mood'' || [[Ming Wong]] || Singapore
+|-
+| colspan=2| ''Jeanne'' || [[Martin Arnold (filmmaker)|Martin Arnold]] || Austria
+|-
+| colspan=2| ''Journey to the Moon'' || [[William Kentridge]] || South Africa
+|-
+| colspan=2| ''Klatsassin'' || [[Stan Douglas]] || Canada
+|-
+| colspan=2| ''Man With a Movie Camera: The Global Remake'' || [[Perry Bard]] || United States
+|-
+| colspan=2| ''Nyman with a Movie Camera'' || [[Michael Nyman]] || United Kingdom
+|-
+| colspan=2| ''Otolith III'' || The Otolith Group || United Kingdom
+|-
+| colspan=2| ''Slidelength'' || [[Michael Snow]] || Canada
+|-
+| colspan=2| ''Soft Rains#6: Suburban Horror (part 1)'' || [[Jennifer McCoy]], [[Jennifer & Kevin McCoy|Kevin McCoy]] || United States
+|-
+| colspan=2| ''Workers Leaving the Factory in Eleven Decades'' || [[Harun Farocki]] || Germany
+|}
+
+===Real to Reel===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| colspan=2| ''[[ANPO: Art X War]]'' || Linda Hoaglund || United States
+|-
+| colspan=2| ''[[Armadillo (2010 film)|Armadillo]]'' || [[Janus Metz Pedersen|Janus Metz]] || Denmark
+|-
+| colspan=2| ''Boxing Gym'' || [[Frederick Wiseman]] || United States
+|-
+| colspan=2| ''[[Cave of Forgotten Dreams]]'' || [[Werner Herzog]] || United States
+|-
+| colspan=2| ''[[Client 9: The Rise and Fall of Eliot Spitzer]]'' || [[Alex Gibney]] || United States
+|-
+| colspan=2| ''[[Cool It (film)|Cool It]]'' || [[Ondi Timoner]] || United States
+|-
+| ''[[Le Jeu de la Mort|The Game of Death]]'' || ''Le Jeu de la mort'' || Christophe Nick, Thomas Bornot || France, Switzerland
+|-
+| colspan=2| ''Genpin'' || [[Naomi Kawase]] || Japan
+|-
+| colspan=2| ''Guest'' || [[Jose Luis Guerin]] || Spain
+|-
+| colspan=2| ''[[How to Start Your Own Country (film)|How to Start Your Own Country]]'' || Jody Shapiro || Canada
+|-
+| colspan=2| ''[[Inside Job (2010 film)|Inside Job]]'' || [[Charles H. Ferguson|Charles Ferguson]] || United States
+|-
+| colspan=2| ''[[Machete Maidens Unleashed!]]'' || [[Mark Hartley]] || Australia
+|-
+| colspan=2| ''The Man of a Thousand Songs'' || [[William D. MacGillivray]] || Canada
+|-
+| colspan=2| ''Mother of Rock: Lillian Roxon'' || Paul Clarke || Australia
+|-
+| colspan=2| ''Pink Saris'' || [[Kim Longinotto]] || United Kingdom
+|-
+| ''[[The Pipe]]'' || ''An Piopa'' || Risteard Ó Domhnaill || Ireland
+|-
+| colspan=2| ''Precious Life'' || [[Shlomi Eldar]] || Israel
+|-
+| colspan=2| ''The Sound of Mumbai: A Musical'' || Sarah McCarthy || United Kingdom
+|-
+| colspan=2| ''[[Tabloid (film)|Tabloid]]'' || [[Errol Morris]] || United States
+|-
+| colspan=2| ''[[Tears of Gaza]]'' || [[Vibeke Løkkeberg]] || Norway
+|-
+| colspan=2| ''When My Child is Born'' || [[Guo Jing]], Ke Dingding || China
+|-
+| colspan=2| ''[[Windfall (2010 film)|Windfall]]'' || Laura Israel || United States
+|-
+| colspan=2| ''[[!Women Art Revolution|!Women Art Revolution: A Secret History]]'' || [[Lynn Hershman Leeson]] || United States
+|}
+
+===Sprockets Family Zone===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| colspan=2| ''Karla and Jonas'' || Charlotte Sachs Bostrup || Denmark
+|-
+| colspan=2| ''[[Little Sister (2010 film)|Little Sister]]'' || Richard Bowen || China, United States
+|-
+| colspan=2| ''Make Believe'' || J. Clay Tweel || United States
+|-
+| colspan=2| ''[[A Turtle's Tale: Sammy's Adventures]]'' || [[Ben Stassen]] || Belgium
+|}
+
+===Visions===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| ''[[The Autobiography of Nicolae Ceaușescu]]'' || ''Autobiografia lui Nicolae Ceaușescu'' || [[Andrei Ujică]] || Romania
+|-
+| colspan=2| ''Brownian Movement'' || [[Nanouk Leopold]] || Netherlands, Germany, Belgium
+|-
+| colspan=2| ''[[Curling (film)|Curling]]'' || [[Denis Côté]] || Canada
+|-
+| colspan=2| ''[[The Ditch]]'' || [[Wang Bing (director)|Wang Bing]] || France, Belgium
+|-
+| ''[[Le quattro volte|The Four Times]]'' || ''Le quattro volte'' || [[Michelangelo Frammartino]] || Italy, Germany, Switzerland
+|-
+| colspan=2| ''K.364 A Journey by Train'' || [[Douglas Gordon]] || United Kingdom, Germany, France
+|-
+| colspan=2| ''Moscow 11:19:31'' || [[Michael Nyman]] || United Kingdom
+|-
+| ''[[Mourning for Anna]]'' || ''Trois temps après la mort d'Anna'' || [[Catherine Martin (director)|Catherine Martin]] || Canada
+|-
+| colspan=2| ''[[Over Your Cities Grass Will Grow]]'' || [[Sophie Fiennes]] || France
+|-
+| colspan=2| ''[[Promises Written in Water]]'' || [[Vincent Gallo]] || United States
+|-
+| ''[[Summer of Goliath]]'' || ''Verano de Goliat'' || [[Nicolás Pereda]] || Canada, Mexico, Netherlands
+|-
+| ''[[A Useful Life]]'' || ''La vida útil'' || [[Federico Veiroj]] || Uruguay
+|}
+
+===Wavelengths===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| colspan=2| ''753 Macpherson Avenue'' || Kevin Jerome Everson || United States
+|-
+| colspan=2| ''Anne Truitt Working'' || Jem Cohen || United States
+|-
+| colspan=2| ''[[Atlantiques]]'' || [[Mati Diop]] || Senegal, France
+|-
+| colspan=2| ''Aubade'' || [[Nathaniel Dorsky]] || United States
+|-
+| colspan=2| ''Bits and Pieces'' || EYE Film Institute Netherlands || Netherlands
+|-
+| colspan=2| ''Blow-Ups: Portrait, Tea Time, Red Curtain'' || Helga Fanderl || Germany
+|-
+| colspan=2| ''Blue Mantle'' || Rebecca Meyers || United States
+|-
+| colspan=2| ''Burning Bush'' || [[Vincent Grenier]] || Canada, United States
+|-
+| colspan=2| ''Cinematographie'' || Philipp Fleischmann || Austria
+|-
+| colspan=2| ''Color Films 1 & 2'' || Madison Brookshire || United States
+|-
+| colspan=2| ''Coming Attractions'' || Peter Tscherkassky || Austria
+|-
+| colspan=2| ''Compline'' || [[Nathaniel Dorsky]] || United States
+|-
+| colspan=2| ''The Day Was a Scorcher'' || Ken Jacobs || United States
+|-
+| colspan=2| ''Delphine de Oliveira'' || Friedl vom Gröller || Austria
+|-
+| colspan=2| ''Get Out of the Car'' || Thom Andersen || United States
+|-
+| colspan=2| ''Hell Roaring Creek'' || [[Lucien Castaing-Taylor]] || United States
+|-
+| colspan=2| ''Home Movie'' || John Price || Canada
+|-
+| colspan=2| ''Kodachrome Days'' || Jonas Mekas || United States
+|-
+| colspan=2| ''Landscape, Semi-Surround'' || Eriko Sonoda || Japan
+|-
+| colspan=2| ''Leona Alone'' || Oliver Husain || Canada
+|-
+| colspan=2| ''One'' || Eve Heller || Austria
+|-
+| colspan=2| ''Ouverture'' || Christopher Becks || Canada, France
+|-
+| colspan=2| ''Pastourelle'' || [[Nathaniel Dorsky]] || United States
+|-
+| ''Photo Finish Figures'' || ''Il finish delle figure'' || Paolo Gioli || Italy
+|-
+| colspan=2| ''Ruhr'' || James Benning || Germany, United States
+|-
+| colspan=2| ''Slaveship'' || T. Marie || United States
+|-
+| colspan=2| ''The Soul of Things'' || Dominic Angerame || United States
+|-
+| colspan=2| ''Tokyo-Ebisu'' || Tomonari Nishikawa || Japan
+|-
+| colspan=2| ''Victoria, George, Edward & Thatcher'' || Callum Cooper || United Kingdom
+|-
+| colspan=2| ''Water Lilies'' || T. Marie || United States
+|}
+
+===Short Cuts===
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| colspan=2| ''[[Above the Knee]]'' || Greg Atkins || rowspan=40| Canada
+|-
+| colspan=2| ''The Adder's Bite'' || Firas Momani
+|-
+| colspan=2| ''Animal Control'' || [[Kire Paputts]]
+|-
+| colspan=2| ''The Camera and Christopher Merk'' || [[Brandon Cronenberg]]
+|-
+| colspan=2| ''Champagne'' || Hans Olson
+|-
+| colspan=2| ''The Closer You Get to Canada'' || John Bolton
+|-
+| colspan=2| ''Eggcellent'' || Martin Sokol
+|-
+| colspan=2| ''[[File Under Miscellaneous]]'' || [[Jeff Barnaby]]
+|-
+| colspan=2| ''A Fine Young Man'' || [[Kevan Funk]]
+|-
+| colspan=2| ''Green Crayons'' || [[Kazik Radwanski]]
+|-
+| colspan=2| ''[[The High Level Bridge (film)|The High Level Bridge]]'' || [[Trevor Anderson (filmmaker)|Trevor Anderson]]
+|-
+| colspan=2| ''Home: Life Advice'' || Aaron Phelan
+|-
+| colspan=2| ''How to Rid Your Lover of a Negative Emotion Caused by You'' || [[Nadia Litz]]
+|-
+| colspan=2| ''Interregnum'' || Nick Fox-Gieg
+|-
+| colspan=2| ''[[The Legend of Beaver Dam]]'' || Jerome Sable
+|-
+| colspan=2| ''[[Lipsett Diaries]]'' || [[Theodore Ushev]]
+|-
+| ''[[Little Flowers]]'' || ''Les Fleurs de l'âge'' || [[Vincent Biron]]
+|-
+| colspan=2| ''Living History'' || Isaac Cravit
+|-
+| colspan=2| ''Love. Marriage. Miscarriage.'' || Darragh McDonald
+|-
+| colspan=2| ''[[Marius Borodine]]'' || [[Emanuel Hoss-Desmarais]]
+|-
+| colspan=2| ''Manèges'' || [[Sophie Goyette]]
+|-
+| colspan=2| ''La Métropolitaine'' || Dan Popa
+|-
+| colspan=2| ''[[Mokhtar (film)|Mokhtar]]'' || [[Halima Ouardiri]]
+|-
+| colspan=2| ''Negativipeg'' || [[Matthew Rankin]]
+|-
+| colspan=2| ''The Old Ways'' || Michael Vass
+|-
+| colspan=2| ''[[On the Way to the Sea]]'' || Tao Gu
+|-
+| colspan=2| ''The Open Window'' || Cam Woykin
+|-
+| colspan=2| ''Poudre'' || [[Ky Nam Le Duc]]
+|-
+| colspan=2| ''Le Projet Sapporo'' || [[Marie-Josée Saint-Pierre]]
+|-
+| colspan=2| ''Sad Bear'' || [[Liz Cairns]], Joe LoBianco
+|-
+| colspan=2| ''Les Softies'' || Emmanuel Shirinian, Russell Bennett
+|-
+| colspan=2| ''Sophie Lavoie'' || [[Anne Émond]]
+|-
+| ''[[The Trenches]]'' || ''La Tranchée'' || [[Claude Cloutier]]
+|-
+| colspan=2| ''Tsunami, Horses and Civilization'' || Carla Susanto
+|-
+| colspan=2| ''Turkey'' || Sara St. Onge
+|-
+| colspan=2| ''[[Vapor (film)|Vapor]]'' || [[Kaveh Nabatian]]
+|-
+| colspan=2| ''Wapawekka'' || [[Danis Goulet]]
+|-
+| colspan=2| ''Warchild'' || [[Caroline Monnet]]
+|-
+| colspan=2| ''Woman Waiting'' || [[Antoine Bourges]]
+|-
+| colspan=2| ''yesno'' || [[Brian D. Johnson]]
+|}
+
+==Canada's Top Ten==
+TIFF's annual [[Canada's Top Ten]] list, its national critics and festival programmers poll of the ten best feature and short films of the year, was released on December 15, 2010.<ref>[https://nowtoronto.com/movies/canadas-top-ten-for-2010/ "Canada's Top Ten for 2010"]. ''[[Now (newspaper)|Now]]'', December 15, 2010.</ref>
+
+===Feature films===
+*''[[Barney's Version (film)|Barney's Version]]'' — [[Richard J. Lewis]]
+*''[[Curling (film)|Curling]]'' — [[Denis Côté]]
+*''[[Heartbeats (2010 film)|Heartbeats]] (Les Amours imaginaires)'' — [[Xavier Dolan]]
+*''[[The High Cost of Living]]'' — [[Deborah Chow]]
+*''[[Incendies]]'' — [[Denis Villeneuve]]
+*''[[Last Train Home (film)|Last Train Home]]'' — [[Lixin Fan]]
+*''[[Modra (film)|Modra]]'' — [[Ingrid Veninger]]
+*''[[Mourning for Anna]] (Trois temps après la mort d'Anna)'' — [[Catherine Martin (director)|Catherine Martin]]
+*''[[Splice (film)|Splice]]'' — [[Vincenzo Natali]]
+*''[[Trigger (2010 film)|Trigger]]'' — [[Bruce McDonald (director)|Bruce McDonald]]
+
+===Short films===
+*''[[Above the Knee]]'' — [[Greg Atkins]]
+*''[[I Was a Child of Holocaust Survivors]]'' — [[Ann Marie Fleming]]
+*''[[The Legend of Beaver Dam]]'' — [[Jerome Sable]]
+*''[[Lipsett Diaries]]'' — [[Theodore Ushev]]
+*''[[Little Flowers]] (Les Fleurs de l'âge)'' — [[Vincent Biron]]
+*''[[The Little White Cloud That Cried (film)|The Little White Cloud That Cried]]'' — [[Guy Maddin]]
+*''[[Marius Borodine]]'' — [[Emanuel Hoss-Desmarais]]
+*''[[Mokhtar (film)|Mokhtar]]'' — [[Halima Ouardiri]]
+*''[[On the Way to the Sea]]'' — [[Tao Gu]]
+*''[[Vapor (film)|Vapor]]'' — [[Kaveh Nabatian]]
+
+==References==
+{{Reflist}}
+
+==External links==
+* [https://web.archive.org/web/20110901233915/http://tiff.net/thefestival Official site]
+* [https://www.imdb.com/event/ev0000659/2010 2010 Toronto International Film Festival] at [[IMDb]]
+
+{{Commons category|2010 Toronto International Film Festival}}
+{{TIFF}}
+
+{{DEFAULTSORT:Toronto International Film Festival 2010}}
+[[Category:Toronto International Film Festival by year|2010]]
+[[Category:2010 film festivals]]
+[[Category:2010 in Toronto]]
+[[Category:2010 in Canadian cinema]]
+[[Category:2010 festivals in North America]]
+[[Category:September 2010 in Canada]]

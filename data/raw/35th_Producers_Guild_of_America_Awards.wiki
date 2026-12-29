@@ -1,0 +1,197 @@
+{{Use mdy dates|date=February 2025}}
+{{PGA awards short description|works-year=2023}}
+{{Infobox award
+| name          = 35th Annual Producers Guild Awards
+| date          = {{start date|2024|02|25}}
+| location      = The Ray Dolby Ballroom at [[Ovation Hollywood]], [[Los Angeles]], California
+| country       = United States
+| presenter     = [[Producers Guild of America]]
+| award1_type   = Best Producer(s) Motion Picture:
+| award1_winner = ''[[Oppenheimer (film)|Oppenheimer]]'' – [[Emma Thomas]], [[Charles Roven]], and [[Christopher Nolan]]
+| award2_type   = Best Producer(s) Animated&nbsp;Feature:
+| award2_winner = ''[[Spider-Man: Across the Spider-Verse]]'' – [[Phil Lord and Christopher Miller|Phil Lord, Christopher Miller]], [[Amy Pascal]], [[Avi Arad]], and Christina Steinberg
+| award3_type   = Best Producer(s) Documentary Motion Picture:
+| award3_winner = ''[[American Symphony (film)|American Symphony]]'' – Lauren Domino, Matthew Heineman,  and Joedan Okun
+| previous      = [[34th Producers Guild of America Awards|34th]]
+| main          = [[Producers Guild of America Awards|PGA Awards]]
+| next          = [[36th Producers Guild of America Awards|36th]]
+}}
+
+The '''35th Producers Guild of America Awards''' (also known as '''2024 Producers Guild Awards''' or '''2024 PGA Awards'''), honoring the best [[Film producer|film]] and [[television producer]]s of 2023, were held at the Ray Dolby Ballroom at [[Ovation Hollywood]] in [[Los Angeles]], California on February 25, 2024.<ref>{{cite news |last1=Chuba |first1=Kirsten |last2=Nordyke |first2=Kimberly |title=PGA Awards: ''Oppenheimer'' Takes Top Film Prize |url=https://www.hollywoodreporter.com/movies/movie-news/2024-producers-guild-awards-winners-list-1235833336/ |access-date=February 26, 2024 |work=The Hollywood Reporter |date=February 25, 2024}}</ref><ref>{{cite press release|title=The Producers Guild of America Awards ''Oppenheimer'', ''Succession'', ''BEEF'', ''The Bear'', ''American Symphony'' Top Honors at the 35th Annual Producers Guild Awards |url=https://producersguild.org/2024-pga-awards-winners/ |publisher=Producers Guild of America |access-date=February 26, 2024 |location=Los Angeles, CA |date=February 25, 2024}}</ref><ref>{{cite news |last1=Schneider |first1=Michael |title=Producers Guild Reveals Date, Submission Calendar for 2024 PGA Awards |url=https://variety.com/2023/film/awards/producers-guild-date-submission-calendar-2024-pga-awards-1235616512/ |access-date=December 8, 2023 |work=Variety |date=May 17, 2023}}</ref> The nominees in the documentary category were announced on December 12, 2023,<ref>{{cite web |last1=Pedersen |first1=Erik |title=Producers Guild Awards Reveals Documentary Film Nominations |url=https://deadline.com/2023/12/producer-guild-awards-documentary-nominations-2024-1235664723/ |website=Deadline |access-date=December 16, 2023 |date=December 12, 2023}}</ref><ref>{{cite press release |title=2024 Producers Guild Award Nominees Announced for Documentary Motion Pictures |url=https://producersguild.org/2024-pga-awards-documentary-motion-picture-nominees/ |publisher=[[Producers Guild of America]] |access-date=December 16, 2023 |date=December 12, 2023 |location=Los Angeles}}</ref> the nominations in the sports, children's and short-form categories were announced on December 15, 2023,<ref>{{cite news |last1=Schneider |first1=Michael |title=''I Think You Should Leave with Tim Robinson'', ''Goosebumps'', ''Sesame Street'' Among PGA Noms for Short Form, Children's, Sports |url=https://variety.com/2023/tv/awards/producers-guild-awards-2024-nominations-short-form-childrens-sports-1235841239/ |access-date=December 16, 2023 |work=Variety |date=December 15, 2023}}</ref><ref>{{cite press release |title=2024 Producers Guild Award Nominees Announced for Sports, Children's and Short-Form Television Programs |url=https://producersguild.org/2024-pga-awards-sports-childrens-and-short-form-nominees/ |publisher=[[Producers Guild of America]] |access-date=December 16, 2023 |date=December 15, 2023 |location=Los Angeles}}</ref> and the remaining nominations for film and television were announced on January 12, 2024.<ref>{{Cite web |last=Verhoeven |first=Beatrice |date=January 12, 2024 |title=''Oppenheimer'', ''The Crown'' Among 2024 Producers Guild Awards Nominees |url=https://www.hollywoodreporter.com/movies/movie-news/2024-producers-guild-awards-movie-tv-nominations-list-1235786564/ |access-date=January 12, 2024 |website=The Hollywood Reporter |language=en-US}}</ref><ref>{{cite press release |url=https://producersguild.org/2024-pga-awards-motion-pictures-and-television-categories-nominees/ |title=2024 Producers Guild Award Nominees Announced for Motion Picture and Television Program Categories |publisher=[[Producers Guild of America]] |date=January 12, 2024 |access-date=January 12, 2024 |location=Los Angeles}}</ref>  The nominations for the PGA Innovation Award were announced on February 9, 2024.<ref>{{cite press release |author=<!--Not stated--> |title= Nominees for the Producers Guild Innovation Award Announced|url=https://producersguild.org/2024-innovation-award/ |location=Los Angeles |publisher=[[Producers Guild of America]] |agency= |date=February 9, 2024 |access-date=February 12, 2024}}</ref><ref>{{cite news |last1=Coates |first1=Tyler |title=Producers Guild Reveals 2024 Innovation Award Nominees |url=https://www.hollywoodreporter.com/movies/movie-news/producers-guild-innovation-awards-nominees-list-2024-1235820921/ |access-date=February 12, 2024 |work=The Hollywood Reporter |date=February 9, 2024}}</ref>
+
+The winners of the sports and children's categories were revealed on February 20, 2024, in [[Manhattan]], while the winners of the PGA Innovation Award and short-film categories were announced on February 22, 2024, during the PGA nominees celebration in Los Angeles.<ref>{{Cite web |last=Pedersen |first=Erik |date=February 22, 2024 |title=Producers Guild Reveals Early Winners Ahead Of Sunday's PGA Awards – Update |url=https://deadline.com/2024/02/producers-guild-awards-2024-winners-1235832329/ |access-date=February 24, 2024 |website=Deadline |language=en-US}}</ref>
+
+== Winners and nominees==
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Theatrical Motion Picture|Darryl F. Zanuck Award for Outstanding Producer of Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Oppenheimer (film)|Oppenheimer]]'' – [[Emma Thomas]], [[Charles Roven]], and [[Christopher Nolan]]'''
+** ''[[American Fiction (film)|American Fiction]]''
+** ''[[Anatomy of a Fall]]''
+** ''[[Barbie (film)|Barbie]]''
+** ''[[The Holdovers]]''
+** ''[[Killers of the Flower Moon]]''
+** ''[[Maestro (2023 film)|Maestro]]''
+** ''[[Past Lives (film)|Past Lives]]''
+** ''[[Poor Things (film)|Poor Things]]''
+** ''[[The Zone of Interest (film)|The Zone of Interest]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Animated Motion Picture|Outstanding Producer of Animated Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Spider-Man: Across the Spider-Verse]]'' –  [[Avi Arad]], [[Amy Pascal]], [[Phil Lord and Christopher Miller|Phil Lord, Christopher Miller]], and Christina Steinberg'''
+** ''[[The Boy and the Heron]]''
+** ''[[Elemental (2023 film)|Elemental]]''
+** ''[[The Super Mario Bros. Movie]]''
+** ''[[Teenage Mutant Ninja Turtles: Mutant Mayhem]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Documentary Motion Picture|Outstanding Producer of Documentary Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[American Symphony (film)|American Symphony]]'' – Lauren Domino, [[Matthew Heineman]], and Joedan Okun'''
+** ''[[20 Days in Mariupol]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Beyond Utopia]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[The Disappearance of Shere Hite]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[The Mother of All Lies]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Smoke Sauna Sisterhood]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Squaring the Circle (The Story of Hipgnosis)]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Episodic Drama|Norman Felton Award for Outstanding Producer of Episodic Television, Drama]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Succession (TV series)|Succession]]'' (HBO) – [[Jesse Armstrong]], [[Adam McKay]], [[Will Ferrell]], [[Frank Rich]], [[Kevin Messick]], [[Mark Mylod]], [[Jane Tranter]], [[Tony Roche (writer)|Tony Roche]], [[Scott Ferguson (producer)|Scott Ferguson]], Jon Brown, [[Lucy Prebble]], Will Tracy, [[Georgia Pritchett]], Ted Cohen, Dara Schnapper, [[Susan Soon He Stanton]], Gabrielle Mahon, and Francesca Gardiner'''
+** ''[[The Crown (TV series)|The Crown]]'' (Netflix)
+** ''[[The Diplomat (American TV series)|The Diplomat]]'' (Netflix)
+** ''[[The Last of Us (TV series)|The Last of Us]]'' (HBO)
+** ''[[The Morning Show (American TV series)|The Morning Show]]'' (Apple TV+)
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Episodic Comedy|Danny Thomas Award for Outstanding Producer of Episodic Television, Comedy]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The Bear (TV series)|The Bear]]'' (Hulu) – Josh Senior, [[Joanna Calo]], [[Christopher Storer]], [[Matty Matheson]], Cooper Wehde, Rene Gube, and Tyson Bidner'''
+** ''[[Barry (TV series)|Barry]]'' (HBO)
+** ''[[Jury Duty (2023 TV series)|Jury Duty]]'' (Freevee)
+** ''[[Only Murders in the Building]]'' (Hulu)
+** ''[[Ted Lasso]]'' (Apple TV+)
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Limited Series Television|David L. Wolper Award for Outstanding Producer of Limited or Anthology Series Television]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Beef (TV series)|Beef]]'' (Netflix) – [[Lee Sung Jin]], [[Steven Yeun]], [[Ali Wong]], [[Jake Schreier]], Ravi Nandan, Alli Reich, [[Carrie Kemper]], Jes Anderson, Savey Cathey, Inman Young, Matthew Medlin, Alex Russell, and Alice Ju'''
+** ''[[All the Light We Cannot See (miniseries)|All the Light We Cannot See]]'' (Netflix)
+** ''[[Daisy Jones & the Six]]'' (Prime Video)
+** ''[[Fargo (TV series)|Fargo]]'' (FX)
+** ''[[Lessons in Chemistry (TV series)|Lessons in Chemistry]]'' (Apple TV+)
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Streamed or Televised Movie|Outstanding Producer of Streamed or Televised Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Beyond the Sea (Black Mirror)|Black Mirror: Beyond the Sea]]'' (Netflix) – [[Charlie Brooker]], Jessica Rhoades, and [[Annabel Jones]]'''
+** ''[[Mr. Monk's Last Case: A Monk Movie]]'' (Peacock)
+** ''[[Quiz Lady]]'' (Hulu)
+** ''[[Reality (2023 film)|Reality]]'' (HBO)
+** ''[[Red, White & Royal Blue (film)|Red, White & Royal Blue]]'' (Prime Video)
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Non-Fiction Television|Outstanding Producer of Non-Fiction Television]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Welcome to Wrexham]]'' (FX) – Josh Drisko, Bryan Rowland, Jeff Luini, Alan Bloom, Nicholas Frenkel, George Dewey, Rob McElhenney, Ryan Reynolds, Miloš Balać, Liz Spano, Aaron Lovell, Shannon Owen, Patrick McGarvey, Patrick Gooing, and Molly Milstein'''
+** ''[[60 Minutes]]'' (CBS)
+** ''[[The 1619 Project (TV series)|The 1619 Project]]'' (Hulu)
+** ''[[Albert Brooks: Defending My Life]]'' (HBO)
+** ''Being Mary Tyler Moore'' (HBO)
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Producer of Game & Competition Television
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[RuPaul's Drag Race]]'' (MTV) – [[RuPaul|RuPaul Charles]], Fenton Bailey, Randy Barbato, Tom Campbell, Mandy Salangsang, Steven Corfe, Michele Mills, Tim Palazzola, John Polly, Thairin Smothers, Lisa Steele, Sara Kordy, Jen Passovoy, Jeremy McGovern, Michelle Visage, Ashlei Dabney, Michael Seligman, Alicia Gargaro-Magaña, Carson Kressley, and Ross Mathews'''
+** ''[[The Amazing Race (American TV series)|The Amazing Race]]'' (CBS)
+** ''[[Squid Game: The Challenge]]'' (Netflix)
+** ''[[Top Chef]]'' (Bravo)
+** ''[[The Voice (American TV series)|The Voice]]'' (NBC)
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Producer of Live Entertainment, Variety, Sketch, Standup & Talk Television
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Last Week Tonight with John Oliver]]'' (HBO) – [[John Oliver]], [[Tim Carvell]], Liz Stanton, Jeremy Tchaban, Catherine Owens, Whit Conway, Kaye Foley, Laura L. Griffin, Christopher McDaniel, Kate Mullaney, Matt Passet, Megan Peck Shub, Wynn Van Dusen, Marian Wang, and Charles Wilson'''
+** ''[[Carol Burnett: 90 Years of Laughter + Love]]'' (NBC)
+** ''Chris Rock: Selective Outrage'' (Netflix)
+** ''[[Dave Chappelle: The Dreamer]]'' (Netflix)
+** ''[[Saturday Night Live]]'' (NBC)
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Outstanding Sports Program|Outstanding Sports Program]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Beckham (TV series)|Beckham]]'' (Netflix)'''
+** ''[[100 Foot Wave]]'' (HBO)
+** ''[[Formula 1: Drive to Survive]]'' (Netflix)
+** ''[[Hard Knocks (documentary series)|Hard Knocks]]: Training Camp with the New York Jets'' (HBO)
+** ''Shaun White: The Last Run'' (Max)
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Outstanding Children's Program|Outstanding Children's Program]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Sesame Street]]'' (Max)'''
+** ''[[Goosebumps (2023 TV series)|Goosebumps]]'' (Disney+/Hulu)
+** ''[[Gremlins (TV series)|Gremlins: Secrets of the Mogwai]]'' (Max)
+** ''[[Star Wars: The Bad Batch]]'' (Disney+)
+** ''[[The Velveteen Rabbit (TV special)|The Velveteen Rabbit]]'' (Apple TV+)
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Short-Form Program
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Succession (TV series)|Succession]]: Controlling the Narrative'' (HBO)'''
+** ''[[Carpool Karaoke: The Series]]'' (Apple TV+)
+** ''[[I Think You Should Leave with Tim Robinson]]'' (Netflix)
+** ''[[The Last of Us (TV series)|The Last of Us]]: Inside the Episode'' (HBO)
+** ''[[Only Murders in the Building]]: One Killer Question'' (Hulu)
+|}
+
+===PGA Innovation Award===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| PGA Innovation Award
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''Body of Mine'' (Kost)'''
+** ''The Eye and I'' (EDDA)
+** ''JFK Memento'' (TARGO)
+** ''Letters From Drancy'' (East City Films)
+** ''MLK: Now Is the Time'' (TIME Studios)
+** ''Ocean of Light: Dolphins VR'' ([[Meta Quest]])
+** ''Our Ocean Our Future'' (Hidden Worlds Entertainment)
+** ''Out of Scale'' ([[Kurzgesagt|A Kurzgesagt Adventure]])
+** ''Reimagined'' (Very Cavaliere Productions)
+** ''Space Explorers: Blue Marble Trilogy'' ([[Felix & Paul Studios]])
+** ''[[Wallace and Gromit|Wallace & Gromit]] in The Grand Getaway'' ([[Aardman Animations|Aardman]])
+** ''The World's Largest Tailgate'' ([[Kansas City Chiefs]])
+|}
+
+===David O. Selznick Achievement Award in Theatrical Motion Pictures===
+* [[Martin Scorsese]]<ref>{{cite web |last1=Jones |first1=Marcus |title=Martin Scorsese to Be Honored with David O. Selznick Achievement Award at 2024 PGA Awards |url=https://www.indiewire.com/awards/industry/martin-scorsese-david-o-selznick-award-2024-pga-awards-1234933396/ |website=IndieWire |access-date=December 8, 2023 |date=December 7, 2023}}</ref>
+
+===Milestone Award===
+* Charles D. King<ref>{{cite news |last1=Coates |first1=Tyler |title=Charles D. King to Receive Milestone Award at 2024 PGA Awards |url=https://www.hollywoodreporter.com/movies/movie-news/charles-d-king-milestone-award-2024-pga-awards-1235766117/ |access-date=December 23, 2023 |work=The Hollywood Reporter |date=December 19, 2023}}</ref>
+
+===Norman Lear Achievement Award in Television===
+* [[Gail Berman]]<ref>{{cite news |last1=Coates |first1=Tyler |title=PGA Awards: Gail Berman Tapped for Norman Lear Achievement Honor |url=https://www.hollywoodreporter.com/tv/tv-news/pga-awards-gail-berman-norman-lear-achievement-1235791007/ |access-date=January 19, 2024 |work=The Hollywood Reporter |date=January 17, 2024}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://producersguild.org/producers-guild-awards/ PGA Awards website]
+
+{{PGA Awards Chron}}
+
+[[Category:Producers Guild of America Awards|* 2023]]
+[[Category:2023 film awards]]
+[[Category:2023 television awards]]
+[[Category:2024 awards in the United States|Producers Guild of America Awards]]

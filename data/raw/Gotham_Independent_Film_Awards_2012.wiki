@@ -1,0 +1,130 @@
+{{Short description|Annual US film awards ceremony}}
+{{Use mdy dates|date=September 2020}}
+{{Infobox award
+| name          = 22nd Annual Gotham Independent Film Awards
+| date          = {{start date|2012|11|26}}
+| host          = [[Mike Birbiglia]]
+| location      = 
+| country       = United States
+| presenter     = [[Independent Filmmaker Project]]
+| most_nominations = ''[[Beasts of the Southern Wild]]'', ''[[Bernie (2011 film)|Bernie]]'', ''[[Middle of Nowhere (2012 film)|Middle of Nowhere]]'' and ''[[Moonrise Kingdom]]'' (2)
+| award1_type   = Best Feature
+| award1_winner = ''[[Moonrise Kingdom]]''
+| award2_type   = Breakthrough Director
+| award2_winner = [[Benh Zeitlin]] – ''[[Beasts of the Southern Wild]]''
+| previous      = [[Gotham Independent Film Awards 2011|21st]]
+| main          = [[Gotham Awards]]
+| next          = [[Gotham Independent Film Awards 2013|23rd]]
+}}
+
+The '''22nd Annual Gotham Independent Film Awards''', presented by the [[Independent Filmmaker Project]], were held on November 26, 2012.<ref>{{cite news|last1=Zakarin|first1=Jordan|title=Gotham Awards: ''Moonrise Kingdom'' Wins Best Feature|url=https://www.hollywoodreporter.com/news/gotham-awards-winners-394325|accessdate=October 19, 2017|work=The Hollywood Reporter|date=November 26, 2012|archive-date=August 15, 2018|archive-url=https://web.archive.org/web/20180815165758/https://www.hollywoodreporter.com/news/gotham-awards-winners-394325|url-status=live}}</ref><ref>{{cite news |title=Gotham Awards 2012: Winners Include ''Moonrise Kingdom'', ''Beasts Of The Southern Wild'' |url=https://www.huffpost.com/entry/gotham-awards-2012-winners_n_2197076 |access-date=October 5, 2018 |work=Huffington Post |date=November 27, 2012 |archive-date=September 21, 2016 |archive-url=https://web.archive.org/web/20160921142816/http://www.huffingtonpost.com/2012/11/27/gotham-awards-2012-winners_n_2197076.html |url-status=live }}</ref> The nominees were announced on October 18, 2012.<ref>{{cite web|first1=Susan|last1=King|url=https://www.latimes.com/entertainment/movies/la-xpm-2012-oct-18-la-et-mn-gotham-independent-film-nominations-20121018-story.html|title=''Beasts'' and ''Bernie'' earn Gotham Independent Film nominations|date=October 18, 2012|work=Los Angeles Times|access-date=October 18, 2012|archive-date=March 4, 2014|archive-url=https://web.archive.org/web/20140304034219/http://articles.latimes.com/2012/oct/18/entertainment/la-et-mn-gotham-independent-film-nominations-20121018|url-status=live}}</ref><ref>{{cite web|first1=Peter|last1=Knegt|url=https://www.indiewire.com/2012/10/gotham-awards-announce-2012-nominations-44089/|title=Gotham Awards Announce 2012 Nominations|date=October 18, 2012|work=Indiewire|accessdate=October 18, 2012|archive-date=April 8, 2021|archive-url=https://web.archive.org/web/20210408023723/https://www.indiewire.com/2012/10/gotham-awards-announce-2012-nominations-44089/|url-status=live}}</ref> The ceremony was hosted by [[Mike Birbiglia]].<ref>{{cite web|last1=Dawson|first1=Nick|title=Mike Birbiglia to Host 2012 Gotham Awards|url=https://filmmakermagazine.com/51834-mike-birbiglia-to-host-2012-gotham-awards/|publisher=Filmmaker Magazine|accessdate=October 19, 2017|date=September 12, 2012|archive-date=December 4, 2022|archive-url=https://web.archive.org/web/20221204080436/https://filmmakermagazine.com/51834-mike-birbiglia-to-host-2012-gotham-awards/|url-status=live}}</ref><ref name="Russell-Birbiglia">{{cite news |last1=Morfoot |first1=Addie |title=Oh, Russell Roasted! |url=https://variety.com/2012/film/news/oh-russell-roasted-1118062820/ |work=Variety |date=November 29, 2012 |language=en |accessdate=September 13, 2020 |archive-date=July 8, 2016 |archive-url=https://web.archive.org/web/20160708015303/http://variety.com/2012/film/news/oh-russell-roasted-1118062820/ |url-status=live }}</ref>
+
+During the award ceremony, Birbiglia [[Roast (comedy)|roasted]] special award recipient [[David O. Russell]] by reading a transcript of Russell's argument with [[Lily Tomlin]] that occurred on the set of ''[[I Heart Huckabees]]''.<ref>{{cite news
+ |last         = Vineyard
+ |first        = Jennifer
+ |date         = November 27, 2012
+ |title        = David O. Russell's Lily Tomlin Rant Came Back to Haunt Him at the Gotham Awards
+ |url          = https://www.vulture.com/2012/11/david-o-russell-got-roasted-at-the-gothams.html
+ |work         = Vulture: Devouring Culture
+ |access-date  = June 18, 2019
+ |quote        = Host Mike Birbiglia shocked and delighted the audience with his opening monologue at the IFP Gotham Awards Monday night when it slowly became apparent that he was reciting honoree-of-the-evening David O. Russell's notorious tirade against Lily Tomlin from the set of ''I Heart Huckabees''.
+ |archive-date = September 2, 2019
+ |archive-url  = https://web.archive.org/web/20190902082115/https://www.vulture.com/2012/11/david-o-russell-got-roasted-at-the-gothams.html
+ |url-status   = live
+}}</ref><ref>{{cite news
+ |last         = Zakarin
+ |first        = Jordan
+ |date         = November 27, 2012
+ |title        = David O. Russell Explains His Legacy and Reacts to a Very Risque Joke
+ |url          = https://www.hollywoodreporter.com/news/david-o-russell-mike-birbiglias-394443
+ |work         = The Hollywood Reporter
+ |access-date  = June 18, 2019
+ |quote        = During his opening monologue…Mike Birbiglia sarcastically likened the rant to a famous quote by Elia Kazan ('A film director has to get a shot, no matter what he does') and then recited [Russell's confrontation with Lily Tomlin], without omission of [expletives].
+ |archive-date = September 2, 2019
+ |archive-url  = https://web.archive.org/web/20190902121532/https://www.hollywoodreporter.com/news/david-o-russell-mike-birbiglias-394443
+ |url-status   = live
+}}</ref> The event, specifically the joke and what transpired around it, later formed a large part of Birbiglia's show, ''Thank God for Jokes''.<ref>{{cite news
+ |last         = Schulman
+ |first        = Michael
+ |date         = January 28, 2016
+ |title        = Mike Birbiglia's ''Thank God for Jokes''
+ |url          = https://www.newyorker.com/magazine/2016/02/08/punch-lines-can-mike-birbiglia-go-too-far
+ |work         = The New Yorker
+ |access-date  = June 18, 2019
+ |quote        = In ''Thank God for Jokes'', he recounts the kerfuffle that ensued when he hosted the 2012 Gotham Awards and roasted David O. Russell, who was one of the honorees.
+ |archive-date = August 6, 2020
+ |archive-url  = https://web.archive.org/web/20200806221136/https://www.newyorker.com/magazine/2016/02/08/punch-lines-can-mike-birbiglia-go-too-far
+ |url-status   = live
+}}</ref><ref>{{cite news |last1=Seligson |first1=Jason |title=Thank God for Mike Birbiglia's ''Thank God For Jokes'' |url=https://www.vulture.com/2017/03/thank-god-for-mike-birbiglias-thank-god-for-jokes.html |accessdate=September 13, 2020 |work=Vulture |date=March 6, 2017 |language=en-us |archive-date=April 13, 2021 |archive-url=https://web.archive.org/web/20210413113717/https://www.vulture.com/2017/03/thank-god-for-mike-birbiglias-thank-god-for-jokes.html |url-status=live }}</ref><ref>{{cite news |last1=McCarthy |first1=Sean |title=Mike Birbiglia's ''Thank God For Jokes'' on Netflix Is Too Endearing to Offend |url=https://decider.com/2017/02/28/mike-birbiglia-thank-god-for-jokes-netflix/ |accessdate=September 13, 2020 |work=Decider |date=February 28, 2017 |archive-date=November 28, 2020 |archive-url=https://web.archive.org/web/20201128230904/https://decider.com/2017/02/28/mike-birbiglia-thank-god-for-jokes-netflix/ |url-status=live }}</ref>
+
+==Winners and nominees==
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Feature|Best Feature]]}}
+* '''''[[Moonrise Kingdom]]'''''
+** ''[[Bernie (2011 film)|Bernie]]''
+** ''[[The Loneliest Planet]]''
+** ''[[The Master (2012 film)|The Master]]''
+** ''[[Middle of Nowhere (2012 film)|Middle of Nowhere]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Documentary|Best Documentary Feature]]}}
+* '''''[[How to Survive a Plague]]'''''
+** ''[[Detropia]]''
+** ''Marina Abramovic: The Artist is Present''
+** ''[[Room 237]]''
+** ''[[The Waiting Room (2012 film)|The Waiting Room]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Director|Breakthrough Director]]}}
+* '''[[Benh Zeitlin]] – ''[[Beasts of the Southern Wild]]'''''
+** Zal Batmanglij – ''[[Sound of My Voice]]''
+** Brian M. Cassidy and Melanie Shatzky – ''Francine''
+** [[Jason Cortlund]] and Julia Halperin – ''Now, Forager''
+** [[Antonio Méndez Esparza]] – ''[[Aquí y allá]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Performer|Breakthrough Actor]]}}
+* '''[[Emayatzy Corinealdi]] – ''[[Middle of Nowhere (2012 film)|Middle of Nowhere]]'' as Ruby'''
+** [[Mike Birbiglia]] – ''[[Sleepwalk with Me]]'' as Matt Pandamiglio
+** [[Thure Lindhardt]] – ''[[Keep the Lights On]]'' as Erik Rothman
+** [[Melanie Lynskey]] – ''[[Hello I Must Be Going (2012 film)|Hello I Must Be Going]]'' as Amy Minsky
+** [[Quvenzhané Wallis]] – ''[[Beasts of the Southern Wild]]'' as Hushpuppy
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Audience Award|Audience Award]]}}
+* '''''[[Artifact (film)|Artifact]]'''''
+** ''[[Beasts of the Southern Wild]]''
+** ''Burn''
+** ''[[The Invisible War]]''
+** ''Once in a Lullaby: PS 22 Chorus Story''
+| style="vertical-align:top; width:50%;"|{{Award category|#ccccff|Best Film Not Playing at a Theater Near You}}
+* '''''[[An Oversimplification of Her Beauty]]'''''
+** ''Kid-Thing''
+** ''Red Flag''
+** ''[[Sun Don't Shine (film)|Sun Don't Shine]]''
+** ''Tiger Tail in Blue''
+|-
+| colspan="2" style="vertical-align:top;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Ensemble Cast|Best Ensemble Performance]]}}
+* '''''[[Your Sister's Sister]]'' – [[Emily Blunt]], [[Rosemarie DeWitt]], and [[Mark Duplass]]'''
+** ''[[Bernie (2011 film)|Bernie]]'' – [[Jack Black]], [[Shirley MacLaine]], and [[Matthew McConaughey]]
+** ''[[Moonrise Kingdom]]'' – [[Bob Balaban]], [[Jared Gilman]], [[Kara Hayward]], [[Frances McDormand]], [[Bill Murray]], [[Edward Norton]], [[Jason Schwartzman]], [[Tilda Swinton]], and [[Bruce Willis]]
+** ''[[Safety Not Guaranteed]]'' – [[Kristen Bell]], Jenica Bergere, [[Mark Duplass]], [[Jeff Garlin]], [[Jake Johnson]], [[Aubrey Plaza]], [[Mary Lynn Rajskub]], and [[Karan Soni]]
+** ''[[Silver Linings Playbook]]'' – [[Bradley Cooper]], [[Robert De Niro]], [[Anupam Kher]], [[Jennifer Lawrence]], [[Chris Tucker]], and [[Jacki Weaver]]
+|}
+
+==Special awards==
+===Spotlight on Women Filmmakers "Live the Dream" Grant===
+* ''' [[Stacie Passon]] – ''[[Concussion (2013 film)|Concussion]]'''''
+** [[Leah Meyerhoff]] – ''[[I Believe in Unicorns]]''
+** Visra Vichit Vadakan – ''Karaoke Girl''
+
+===Gotham Tributes===
+* [[Marion Cotillard]]
+* [[Matt Damon]]
+* [[David O. Russell]]<ref name="Russell-Birbiglia" />
+* [[Jeff Skoll]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://gotham.ifp.org/}}
+
+{{Gotham Awards}}
+
+[[Category:2012 film awards]]
+[[Category:Gotham Awards|2012]]

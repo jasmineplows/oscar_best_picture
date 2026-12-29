@@ -1,0 +1,291 @@
+{{use mdy dates|date=December 2019}}
+{{WGA awards short description|works-year=2019}}
+{{Infobox film awards
+|number=72
+|award=WGA Awards
+|date=February 1, 2020
+|organizer=[[Writers Guild of America, East]] and the [[Writers Guild of America, West]]
+|last=[[71st Writers Guild of America Awards|71st]]
+|next=[[73rd Writers Guild of America Awards|73rd]]
+}}
+
+The '''72nd [[Writers Guild of America Awards]]''' honored the best writing in film, television and radio of 2019. Nominees for television and radio were announced on December 5, 2019, while nominees for film were announced on January 6, 2020.<ref>{{cite web |url=https://variety.com/2020/film/awards/writers-guild-awards-film-nominations-greta-gerwig-noah-baumbach-bong-joon-ho-1203458322/ |title=Greta Gerwig, Noah Baumbach, Bong Joon Ho Among Writers Guild Awards Film Nominees |last=Malkin |first=Marc |date=January 6, 2020 |website=Variety |access-date=February 3, 2020}}</ref> Winners were announced on February 1, 2020 in joint ceremonies at the [[Beverly Hilton Hotel]] in Beverly Hills, California and in the Edison Ballroom at the [[Hotel Edison]] in New York City, New York. The ceremonies were hosted by [[Ana Gasteyer]] (Beverly Hilton) and [[John Fugelsang]] (Edison Ballroom).<ref>{{cite web |url=https://www.hollywoodreporter.com/lists/writers-guild-awards-winners-2020-full-list-1274188 |title=WGA Awards: 'Parasite' and 'JoJo Rabbit' Among Film Winners |last=Beresford |first=Trilby |last2=Crist |first2=Allison |last3=Chuba |first3=Kirsten |last4=Lewis |first4=Hilary |date=February 1, 2020 |website=The Hollywood Reporter |access-date=February 3, 2020}}</ref>
+
+== Nominees ==
+=== Film ===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Best Original Screenplay|Best Original Screenplay]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''''[[Parasite (2019 film)|Parasite]]'' ([[Neon (distributor)|Neon]]) — [[Bong Joon-ho]] and [[Han Jin-won]]; story by Bong Joon-ho''' †
+* ''[[1917 (2019 film)|1917]]'' ([[Universal Pictures]]) – [[Sam Mendes]] & [[Krysty Wilson-Cairns]]
+* ''[[Booksmart]]'' ([[United Artists Releasing]]) – [[Emily Halpern]] & [[Sarah Haskins (comedian)|Sarah Haskins]] and [[Susanna Fogel]] and [[Katie Silberman]]
+* ''[[Knives Out (film)|Knives Out]]'' ([[Lionsgate Films|Lionsgate]]) – [[Rian Johnson]]
+* ''[[Marriage Story]]'' ([[Netflix]]) – [[Noah Baumbach]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Best Adapted Screenplay|Best Adapted Screenplay]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''''[[Jojo Rabbit]]'' ([[Fox Searchlight]]) – [[Taika Waititi]]; based on the book ''Caging Skies'' by [[Christine Leunens]]''' †
+* ''[[A Beautiful Day in the Neighborhood]]'' ([[TriStar Pictures]]) – Micah Fitzerman-Blue & [[Noah Harpster]]; inspired by the article "Can You Say...Hero?" by [[Tom Junod]]
+* ''[[The Irishman]]'' ([[Netflix]]) – [[Steven Zaillian]]; based on the book ''[[I Heard You Paint Houses]]'' by [[Charles Brandt]]
+* ''[[Joker (2019 film)|Joker]]'' ([[Warner Bros. Pictures]]) – [[Todd Phillips]] & [[Scott Silver]]; based on [[List of DC Comics characters|characters]] from [[DC Comics]]
+* ''[[Little Women (2019 film)|Little Women]]'' ([[Sony Pictures Releasing|Sony Pictures]]) — [[Greta Gerwig]]; based on the [[Little Women|novel]] by [[Louisa May Alcott]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Best Documentary Screenplay|Best Documentary Screenplay]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''''[[The Inventor: Out for Blood in Silicon Valley]]'' ([[HBO Films|HBO Documentary Films]]) – [[Alex Gibney]]'''
+* ''[[Citizen K]]'' ([[Greenwich Entertainment]]) – [[Alex Gibney]]
+* ''Foster'' ([[HBO Films|HBO Documentary Films]]) – [[Mark Jonathan Harris]]
+* ''Joseph Pulitzer: Voice of the People'' ([[First Run Features]]) – Robert Seidman & [[Oren Rudavsky]]
+* ''[[The Kingmaker (film)|The Kingmaker]]'' ([[Showtime (TV network)|Showtime Documentary Films]]) – [[Lauren Greenfield]]
+|}
+
+=== Television ===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Dramatic Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''''[[Succession (TV series)|Succession]]'' ([[HBO]])&nbsp;– [[Jesse Armstrong]], [[Alice Birch]], Jon Brown, [[Jonathan Glatzer]], [[Cord Jefferson]], Mary Laws, [[Lucy Prebble]], Georgia Pritchett, [[Tony Roche (writer)|Tony Roche]], [[Gary Shteyngart]], Susan Soon He Stanton, and Will Tracy'''
+* ''[[The Crown (TV series)|The Crown]]'' ([[Netflix]])&nbsp;– [[James Graham (playwright)|James Graham]], David Hancock, [[Peter Morgan]]
+* ''[[The Handmaid's Tale (TV series)|The Handmaid's Tale]]'' ([[Hulu]])&nbsp;– Marissa Jo Cerar, Yahlin Chang, [[Nina Fiore]], Dorothy Fortenberry, Jacy Heldrich, John Herrera, Lynn Renee Maxcy, [[Bruce Miller (producer)|Bruce Miller]], Kira Snyder, and [[Eric Tuchman]]
+* ''[[Mindhunter (TV series)|Mindhunter]]'' ([[Netflix]])&nbsp;– Pamela Cederquist, [[Joshua Donen]], [[Marcus Gardley]], Shaun Grant, [[Liz Hannah]], Phillip Howze, Jason Johnson, [[Doug Jung]], Colin Louro, Alex Metcalf, Courtenay Miles, Dominic Orlando, [[Joe Penhall]], and Ruby Rae Spiegel
+* ''[[Watchmen (TV series)|Watchmen]]'' ([[HBO]])&nbsp;– Lila Byock, Nick Cuse, Christal Henry, [[Branden Jacobs-Jenkins]], Cord Jefferson, [[Jeff Jensen]], Claire Kiechel, [[Damon Lindelof]], Stacy Osei-Kuffour, [[Tom Spezialy]], and [[Carly Wray]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''''[[Barry (TV series)|Barry]]'' ([[HBO]])&nbsp;– [[Alec Berg]], Duffy Boudreau, [[Bill Hader]], [[Emily Heller]], Jason Kim, Taofik Kolade, and [[Elizabeth Sarnoff]]'''
+* ''[[The Marvelous Mrs. Maisel]]'' ([[Amazon Prime Video]])&nbsp;– [[Kate Fodor]], Noah Gardenswartz, Daniel Goldfarb, [[Alison Leiby]], [[Daniel Palladino]], Sono Patel, [[Amy Sherman-Palladino]], and Jordan Temple
+* ''[[PEN15]]'' ([[Hulu]])&nbsp;– Jeff Chan, [[Maya Erskine]], [[Anna Konkle]], [[Gabe Liedman]], Stacy Osei-Kuffour, Andrew Rhymer, Jessica Watson, and Sam Zvibleman
+* ''[[Russian Doll (TV series)|Russian Doll]]'' ([[Netflix]])&nbsp;– [[Jocelyn Bioh]], Flora Birnbaum, Cirocco Dunlap, [[Leslye Headland]], [[Natasha Lyonne]], [[Amy Poehler]], [[Tami Sagher]], and [[Allison Silverman]]
+* ''[[Veep]]'' ([[HBO]])&nbsp;– Gabrielle Allan-Greenberg, [[Rachel Axler]], Emilia Barrosse, Ted Cohen, [[Jennifer Crittenden]], Alex Gregory, [[Steve Hely]], Peter Huyck, [[Dan O'Keefe (writer)|Dan O'Keefe]], Erik Kenward, [[Billy Kimball]], [[David Mandel]], [[Ian Maxtone-Graham]], [[Dan Mintz]], [[Lew Morton]], Georgia Pritchett, and Leila Strachan
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: New Series|New Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''''[[Watchmen (TV series)|Watchmen]]'' ([[HBO]])&nbsp;– Lila Byock, Nick Cuse, Christal Henry, [[Branden Jacobs-Jenkins]], Cord Jefferson, [[Jeff Jensen]], Claire Kiechel, [[Damon Lindelof]], Stacy Osei-Kuffour, [[Tom Spezialy]], and [[Carly Wray]]'''
+* ''[[Dead to Me (TV series)|Dead to Me]]'' ([[Netflix]])&nbsp;– [[Rebecca Addelman]], Njeri Brown, [[Liz Feldman]], Kelly Hutchinson, [[Anthony King (writer)|Anthony King]], Emma Rathbone, [[Kate Robin]], and Abe Sylvia
+* ''[[PEN15]]'' ([[Hulu]])&nbsp;– Jeff Chan, [[Maya Erskine]], [[Anna Konkle]], Gabe Liedman, Stacy Osei-Kuffour, Andrew Rhymer, Jessica Watson, and Sam Zvibleman
+* ''[[Russian Doll (TV series)|Russian Doll]]'' ([[Netflix]])&nbsp;– [[Jocelyn Bioh]], Flora Birnbaum, Cirocco Dunlap, [[Leslye Headland]], [[Natasha Lyonne]], [[Amy Poehler]], [[Tami Sagher]], and [[Allison Silverman]]
+* ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]'' ([[FX (TV channel)|FX]])&nbsp;– [[Jesse Armstrong]], [[Sam Bain]], [[Jemaine Clement]], [[Josh Lieb]], [[Iain Morris]], [[Stefani Robinson]], [[Duncan Sarkies]], Marika Sawyer, [[Tom Scharpling]], [[Paul Simms]], and [[Taika Waititi]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Long Form – Original|Long Form – Original]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''''[[Chernobyl (miniseries)|Chernobyl]]'' ([[HBO]])&nbsp;– [[Craig Mazin]]'''
+* ''[[The Terror (TV series)|The Terror]]'' ([[AMC (TV channel)|AMC]])&nbsp;– [[Max Borenstein]], Alessandra DiMona, Shannon Goss, Steven Hanna, [[Naomi Iizuka]], Benjamin Klein, Danielle Roderick, [[Tony Tost]], and [[Alexander Woo]]
+* ''[[Togo (film)|Togo]]'' ([[Disney+]])&nbsp;– Tom Flynn
+* ''[[True Detective]]'' ([[HBO]])&nbsp;– Alessandra DiMona, Graham Gordy, Gabriel Hobson, [[David Milch]], and [[Nic Pizzolatto]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Long Form – Adapted|Long Form – Adapted]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''''[[Fosse/Verdon]]'' ([[FX (TV channel)|FX]])&nbsp;– [[Debora Cahn]], Joel Fields, [[Ike Holter]], [[Thomas Kail]], [[Steven Levenson]], Charlotte Stoudt, [[Tracey Scott Wilson]]; Based on the book ''Fosse'' by Sam Wasson'''
+* ''[[El Camino: A Breaking Bad Movie]]'' ([[Netflix]])&nbsp;– [[Vince Gilligan]]
+* ''[[The Loudest Voice]]'' ([[Showtime (TV network)|Showtime]])&nbsp;– John Harrington Bland, [[Laura Eason]], [[Tom McCarthy (director)|Tom McCarthy]], Alex Metcalf, [[Gabriel Sherman]], Jennifer Stahl; [[The Loudest Voice in the Room|Source material]]: Gabriel Sherman
+* ''[[Unbelievable (miniseries)|Unbelievable]]'' ([[Netflix]])&nbsp;– [[Michael Chabon]], [[Susannah Grant]], [[Becky Mode]], [[Jennifer Schuur]], [[Ayelet Waldman]]; Source material: Various{{Efn|Based on the [[ProPublica]] and [[The Marshall Project]] article "[[An Unbelievable Story of Rape]]" and ''[[This American Life]]'' radio episode "Anatomy of Doubt".|name=|group=}}
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Short Form New Media – Original
+|-
+| colspan="2" style="vertical-align:top;"|
+'''''[[Special (TV series)|Special]]'' ([[Netflix]])&nbsp;– [[Ryan O'Connell]]'''
+*''After Forever'' ([[Amazon Prime Video]])&nbsp;– Michael Slade and [[Kevin Spirtas]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Animation|Animation]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''"[[Thanksgiving of Horror]]"&nbsp;– ''[[The Simpsons]]'' ([[Fox Broadcasting Company|Fox]])&nbsp;– [[Dan Vebber]]'''
+* "Bed, Bob & Beyond"&nbsp;– ''[[Bob's Burgers]]'' ([[Fox Broadcasting Company|Fox]])&nbsp;– [[Kelvin Yu]]
+* "The Gene Mile"&nbsp;– ''[[Bob's Burgers]]'' ([[Fox Broadcasting Company|Fox]])&nbsp;– Steven Davis
+* "[[Go Big or Go Homer]]"&nbsp;– ''[[The Simpsons]]'' ([[Fox Broadcasting Company|Fox]])&nbsp;– [[John Frink]]
+* "A Horse Walks Into a Rehab"&nbsp;– ''[[BoJack Horseman]]'' ([[Netflix]])&nbsp;– Elijah Aron
+* "[[Livin La Pura Vida]]"&nbsp;– ''[[The Simpsons]]'' ([[Fox Broadcasting Company|Fox]])&nbsp;– [[Brian Kelley (writer)|Brian Kelley]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Episodic Drama|Episodic Drama]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''"[[Tern Haven]]"&nbsp;– ''[[Succession (TV series)|Succession]]'' ([[HBO]])&nbsp;– Will Tracy'''
+* "[[407 Proxy Authentication Required (Mr. Robot)|407 Proxy Authentication Required]]"&nbsp;– ''[[Mr. Robot]]'' ([[USA Network]])&nbsp;– [[Sam Esmail]]
+* "A Good Man is Hard to Find"&nbsp;– ''[[Ray Donovan]]'' ([[Showtime (TV network)|Showtime]])&nbsp;– [[Joshua Marston]]
+* "Mirror Mirror"&nbsp;– ''[[The OA]]'' ([[Netflix]])&nbsp;– Dominic Orlando and Claire Kiechel
+* "Moondust"&nbsp;– ''[[The Crown (TV series)|The Crown]]'' ([[Netflix]])&nbsp;– [[Peter Morgan]]
+* "Our Little Island Girl"&nbsp;– ''[[This Is Us]]'' ([[NBC]])&nbsp;– Eboni Freeman
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Episodic Comedy|Episodic Comedy]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''"Pilot"&nbsp;– ''[[Dead to Me (TV series)|Dead to Me]]'' ([[Netflix]])&nbsp;– [[Liz Feldman]]'''
+* "Here's Where We Get Off"&nbsp;– ''[[Orange Is the New Black]]'' ([[Netflix]])&nbsp;– [[Jenji Kohan]]
+* "It's Comedy or Cabbage"&nbsp;– ''[[The Marvelous Mrs. Maisel]]'' ([[Amazon Prime Video]])&nbsp;– [[Amy Sherman-Palladino]]
+* "Nice Knowing You"&nbsp;– ''[[Living with Yourself]]'' ([[Netflix]])&nbsp;– [[Timothy Greenberg]]
+* "The Stinker Thinker"&nbsp;– ''[[On Becoming a God in Central Florida]]'' ([[Showtime (TV network)|Showtime]])&nbsp;– Robert F. Funke and Matt Lutsky
+* "Veep"&nbsp;– ''[[Veep]]'' ([[HBO]])&nbsp;– [[David Mandel]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Comedy-Variety Talk Series|Comedy/Variety – Talk Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''''[[Last Week Tonight with John Oliver]]'' ([[HBO]])&nbsp;– Senior writers: [[Dan Gurewitch]], Jeff Maurer, [[Jill Twiss]], [[Juli Weiner]]; Writers: [[Daniel O'Brien (comedian)|Daniel O'Brien]], [[Tim Carvell]], [[John Oliver]], Owen Parsons, Charlie Redd, Joanna Rothkopf, Ben Silva, and Seena Vali'''
+* ''[[Conan (talk show)|Conan]]'' ([[TBS (American TV channel)|TBS]])&nbsp;– Head writer: Matt O'Brien; Writers: Jose Arroyo, Glenn Boozan, Daniel Cronin, Andres du Bouchet, [[Conan O'Brien]], Jessie Gaskell, Brian Kiley, [[Laurie Kilmartin]], Todd Levin, Levi MacDougall, [[Andy Richter]], Frank Smiley, and Mike Sweeney
+* ''[[Full Frontal with Samantha Bee]]'' ([[TBS (American TV channel)|TBS]])&nbsp;– Head writer: Melinda Taub; Supervising writers: Joe Grossman, Nicole Silverberg; Writers: [[Samantha Bee]], Kristen Bartlett, Pat Cassels, Sean Crespo, [[Mike Drucker]], Mathan Erhardt, Miles Kahn, Sahar Rizvi; Special contributor: [[Allison Silverman]]
+* ''[[The Late Late Show with James Corden]]'' ([[CBS]])&nbsp;– Writers: [[Demi Adejuyigbe]], [[James Corden]], Rob Crabbe, Lawrence Dai, Nate Fernald, Caroline Goldfarb, Olivia Harewood, [[David Javerbaum]], [[Ian Karmel]], John Kennedy, Kayleigh Lamb, James Longman, Jared Moskowitz, CeCe Pleasants, Tim Siedell, Benjamin Stout, Tom Thriveni, [[Louis Waymouth]], and [[Ben Winston]]
+* ''[[Late Night with Seth Meyers]]'' ([[NBC]])&nbsp;– Supervising Writers: Sal Gentile, Seth Reiss; Writers: Jermaine Affonso, Alex Baze, [[Karen Chee]], Bryan Donaldson, Matt Goldich, [[Dina Gusovsky]], [[Jenny Hagel]], Allison Hord, Mike Karnell, [[John Lutz]], [[Seth Meyers]], Ian Morgan, [[Amber Ruffin]], Mike Scollins, Mike Shoemaker, and [[Ben Warheit]]
+* ''[[The Late Show with Stephen Colbert]]'' ([[CBS]])&nbsp;– Head Writers: Jay Katsir, Opus Moreschi; Writers: Michael Brumm, River Clegg, Aaron Cohen, [[Stephen Colbert]], [[Paul Dinello]], Ariel Dumas, [[Glenn Eichler]], Django Gold, Gabe Gronli, Greg Iwinski, Barry Julien, [[Daniel Kibblesmith]], Eliana Kwartler, Matt Lappin, [[Asher Perlman]], [[Tom Purcell]], Kate Sidley, Jen Spyra, [[Brian Stack (comedian)|Brian Stack]], and John Thibodeaux
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Comedy/Variety – Specials
+|-
+| colspan="2" style="vertical-align:top;"|
+'''''[[Full Frontal with Samantha Bee]] Presents: [[Not the White House Correspondents' Dinner]] Part 2'' ([[TBS (American TV channel)|TBS]])&nbsp;– Head writer: Melinda Taub; Supervising writers: Joe Grossman, Nicole Silverberg; Writers: [[Samantha Bee]], Kristen Bartlett, Pat Cassels, Sean Crespo, [[Mike Drucker]], Mathan Erhardt, Miles Kahn, Sahar Rizvi; Special contributor: [[Allison Silverman]]'''
+* ''Desi Lydic: Abroad'' ([[Comedy Central]])&nbsp;– Devin Delliquanti and Lauren Sarver
+* ''The Late Late Show Carpool Karaoke Primetime Special 2019'' ([[CBS]])&nbsp;– Head writers: Lauren Greenberg, [[Ian Karmel]]; Writers: [[Demi Adejuyigbe]], [[James Corden]], Rob Crabbe, Lawrence Dai, Nate Fernald, Caroline Goldfarb, John Kennedy, James Longman, Jared Moskowitz, CeCe Pleasants, Tim Siedell, Benjamin Stout, Tom Thriveni, [[Louis Waymouth]], and [[Ben Winston]]
+* ''Ramy Youssef: Feelings'' ([[HBO]])&nbsp;– [[Ramy Youssef]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Comedy/Variety – Sketch Series
+|-
+| colspan="2" style="vertical-align:top;"|
+'''''[[I Think You Should Leave with Tim Robinson]]'' ([[Netflix]])&nbsp;– Jeremy Beiler, [[Zach Kanin]], [[Tim Robinson]], and [[John Solomon (writer)|John Solomon]]'''
+* ''[[At Home with Amy Sedaris]]'' ([[truTV]])&nbsp;– [[Cole Escola]], [[Amy Sedaris]], and [[Allison Silverman]]
+* ''[[Saturday Night Live]]'' ([[NBC]])&nbsp;– Head writers: [[Michael Che]], [[Colin Jost]], Kent Sublette; Supervising writers: [[Anna Drezen]], Fran Gillespie, Sudi Green, [[Streeter Seidell]]; Senior writer: [[Bryan Tucker]]; ''[[Weekend Update]]'' Head writer: Pete Schultz; Writers: [[James Anderson (American writer)|James Anderson]], [[Neal Brennan]], [[Andrew Briedis]], Megan Callahan, Steve Castillo, Emma Clark, Andrew Dismukes, [[Alison Gates]], [[Tim Herlihy]], [[Steve Higgins]], [[Sam Jay]], Erik Kenward, [[Steve Koren]], Rob Klein, [[Michael Koman]], Dan Licata, Alan Linic, Eli Coyote Mandal, [[Dave McCary]], Dennis McNicholas, [[Lorne Michaels]], [[John Mulaney]], Jasmin Pierce, Josh Patten, [[Katie Rich]], [[Simon Rich]], Gary Richardson, Marika Sawyer, [[Robert Smigel]], Mark Steinbach, Will Stephen, [[Julio Torres]], and [[Bowen Yang]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Quiz and Audience Participation
+|-
+| colspan="2" style="vertical-align:top;"|
+'''''[[Are You Smarter than a 5th Grader? (American game show)|Are You Smarter Than a 5th Grader?]]'' ([[Nickelodeon]])&nbsp;– Head writer: Bret Calvert; Writers: Seth Harrington and Rosemarie DiSalvo'''
+* ''[[Hollywood Game Night]]'' ([[NBC]])&nbsp;– Head writers: Ann Slichter, Grant Taylor; Writers: Michael Agbabian, Marshall Davis, Allie Kokesh, and Dwight D. Smith
+* ''[[Jeopardy!]]'' ([[American Broadcasting Company|ABC]])&nbsp;– Matthew Caruso, John Duarte, [[Harry Friedman]], Mark Gaberman, Debbie Griffin, Michele Loud, Robert McClenaghan, Jim Rhine, Steve D. Tamerius, and Billy Wisse
+* ''[[Who Wants to Be a Millionaire (American game show)|Who Wants to Be a Millionaire]]'' ([[Disney–ABC Domestic Television|Disney/ABC Syndication]])&nbsp;– Head writer: Stephen A. Melcher Jr.; Writers: Kyle Beakley, Patricia A. Cotter, Ryan Hopak, Gary Lucy, James Rowley, and Ann Slichter
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Daytime Serials|Daytime Drama]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''''[[The Young and the Restless]]'' ([[CBS]])&nbsp;– Writers: Amanda L. Beall, [[Jeff Beldner]], Sara Bibel, Matt Clifford, Annie Compton, Christopher Dunn, Sara Endsley, [[Janice Ferri Esser]], Mellinda Hensley, [[Lynn Martin (writer)|Lynn Martin]], [[Anne Schoettle]], [[Natalie Minardi Slater]], and [[Teresa Zimmerman]]'''
+* ''[[Days of Our Lives]]'' ([[NBC]])&nbsp;– Writers: [[Lorraine Broderick]], [[Ron Carlivati]], [[Joanna Cohen]], [[Carolyn Culliton]], [[Richard Culliton]], Rick Draughon, [[David Kreizman]], Rebecca McCarty, Ryan Quan, Dave Ryan, Betsy Snyder, and Katie Schock
+* ''[[General Hospital]]'' ([[American Broadcasting Company|ABC]])&nbsp;– Head writers: [[Shelly Altman]], [[Chris Van Etten|Christopher Van Etten]]; Associate head writers: [[Anna Theresa Cascio|Anna T. Cascio]], Dan O'Connor; Writers: [[Barbara Bloom (television executive)|Barbara Bloom]], Suzanne Flynn, [[Charlotte Gibson]], Lucky Gold, [[Kate Hall (soap opera writer)|Kate Hall]], [[Elizabeth Korte]], Donny Sheldon, and Scott Sickles
+|}
+
+==== Children's ====
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Children's Script|Children's Script – Episodic, Long form and Specials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''"Remember Black Elvis?"&nbsp;– ''[[Family Reunion (TV series)|Family Reunion]]'' ([[Netflix]])&nbsp;– Howard Jordan Jr.'''
+* "It's Just... Weird"&nbsp;– ''[[Alexa & Katie]]'' ([[Netflix]])&nbsp;– Romi Barta
+* "Remember How This All Started?"&nbsp;– ''[[Family Reunion (TV series)|Family Reunion]]'' ([[Netflix]])&nbsp;– Meg DeLoatch
+* "Stupid Binder"&nbsp;– ''[[Alexa & Katie]]'' ([[Netflix]])&nbsp;– Nancy Cohen
+* "Time to Make... My Move"&nbsp;– ''[[The Dark Crystal: Age of Resistance|Jim Henson's The Dark Crystal: Age of Resistance]]'' ([[Netflix]])&nbsp;– [[Javier Grillo-Marxuach]]
+|}
+
+==== Documentary ====
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Documentary Script – Current Events
+|-
+| colspan="2" style="vertical-align:top;"|
+'''"Trump's Trade War"&nbsp;– ''[[Frontline (American TV program)|Frontline]]'' ([[PBS]])&nbsp;– Marcela Gaviria'''
+* "Coal's Deadly Dust"&nbsp;– ''[[Frontline (American TV program)|Frontline]]'' ([[PBS]])&nbsp;– [[Elaine McMillion Sheldon]]
+* "The Mueller Investigation"&nbsp;– ''[[Frontline (American TV program)|Frontline]]'' ([[PBS]])&nbsp;– [[Michael Kirk]] and Mike Wiser
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Documentary Script – Other than Current Events
+|-
+| colspan="2" style="vertical-align:top;"|
+'''"Chasing The Moon Part One: A Place Beyond The Sky"&nbsp;– ''[[American Experience]]'' ([[PBS]])&nbsp;– [[Robert Stone (director)|Robert Stone]]'''
+* "Right To Fail"&nbsp;– ''[[Frontline (American TV program)|Frontline]]'' ([[PBS]])&nbsp;– Tom Jennings
+* "Supreme Revenge"&nbsp;– ''[[Frontline (American TV program)|Frontline]]'' ([[PBS]])&nbsp;– [[Michael Kirk]] and Mike Wiser
+|}
+
+==== News ====
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| News Script – Regularly Scheduled, Bulletin, or Breaking Report
+|-
+| colspan="2" style="vertical-align:top;"|
+'''"Terror in America: The Massacres in El Paso and Dayton"&nbsp;– ''[[CBS Evening News|Special Edition of the CBS Evening News]]'' ([[CBS News]])&nbsp;– Jerry Cipriano, Joe Clines, and Bob Meyer'''
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| News Script – Analysis, Feature, or Commentary
+|-
+| colspan="2" style="vertical-align:top;"|
+'''"Fly like an Eagle"&nbsp;– ''[[60 Minutes]]'' ([[CBS News]])&nbsp;– [[Scott Pelley]], Katie Kerbstat, and Nicole Young'''
+* "Atlanta, EP. 3"&nbsp;– ''A King's Place'' ([[The Root (magazine)|TheRoot.com]])&nbsp;– Jessica Moulite
+* "Tis the Season: Here's How Jesus Became So Widely Accepted as White"&nbsp;– ([[The Root (magazine)|TheRoot.com]])&nbsp;– Joon Chung, Felice León, and Ashley Velez
+* "Toxic Water Crisis Still This Haunts New York Town"&nbsp;– ([[HuffPost]].com)&nbsp;– Lena Jackson
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Digital News
+|-
+| colspan="2" style="vertical-align:top;"|
+'''"Stories About My Brother" ([[Jezebel (website)|Jezebel.com]])&nbsp;– [[Prachi Gupta]]'''
+* "A Gridiron of Their Own" ([[Deadspin]].com)&nbsp;– Kelsey McKinney
+|}
+
+=== Radio ===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Radio News Script – Regularly Scheduled, Bulletin, or Breaking Report
+|-
+| colspan="2" style="vertical-align:top;"|
+'''"Hail and Farewell: Remembering Some Headline Makers" ([[CBS News Radio]])&nbsp;– Gail Lee'''
+* "CBS News on the Hour with Norah O'Donnell – El Paso, Texas and Dayton, Ohio – Communities in Mourning" ([[CBS News Radio]])&nbsp;– James Hutton
+* "World News This Week, August 9, 2019" ([[ABC News Radio]])&nbsp;– Stephanie Pawlowski and Jim Ryan
+* "World News This Week, September 13, 2019" ([[ABC News Radio]])&nbsp;– Joan B. Harris
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Radio News Script – Analysis, Feature, or Commentary
+|-
+| colspan="2" style="vertical-align:top;"|
+'''"The Enduring Legacy of Jackie Kennedy Onassis" ([[CBS News Radio]])&nbsp;– Dianne E. James and Gail Lee'''
+* "Woodstock: Back to the Garden" ([[CBS News Radio]])&nbsp;– Gail Lee
+|}
+
+=== Promotional writing ===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| On-Air Promotion – Television or Radio
+|-
+| colspan="2" style="vertical-align:top;"|
+'''"Star Trek: Picard" and "All Rise Promos" ([[CBS]])&nbsp;– Jessica Katzenstein'''
+* "CBS Promos" ([[CBS]])&nbsp;– Molly Neylan
+* "Star. Kill. Evil. FBI." ([[CBS]])&nbsp;– Ralph Buado
+|}
+
+=== Special awards ===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Paul Selvin Award]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Charles Randolph]]'''
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Laurel Award for Screenwriting Achievement]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Nancy Meyers]]'''
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Laurel Award for TV Writing Achievement]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Merrill Markoe]]'''
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}} 
+
+3. † indicates the winners of the Academy Awards for Best Original Screenplay and Best Adapted Screenplay.
+
+== External links ==
+* {{Official website|http://www.wga.org/wga-awards/nominees-winners.aspx}}
+
+{{WGA Awards Chron}}
+
+{{DEFAULTSORT:Writers Guild of America Awards, 72}}
+[[Category:Writers Guild of America Awards|2019]]
+[[Category:2019 film awards]]
+[[Category:2019 in American cinema]]
+[[Category:2019 in American television]]
+[[Category:2019 television awards]]
+[[Category:2019 awards in the United States]]
+[[Category:February 2020 in the United States]]

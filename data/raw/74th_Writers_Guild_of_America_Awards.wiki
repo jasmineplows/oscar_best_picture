@@ -1,0 +1,293 @@
+{{Use mdy dates|date=February 2025}}
+{{WGA awards short description|works-year=2021}}
+{{Infobox film awards
+|number=74
+|award=WGA Awards
+|date=March 20, 2022
+|organizer=[[Writers Guild of America, East]] and the [[Writers Guild of America West]]
+|last=[[73rd Writers Guild of America Awards|73rd]]
+|next=[[75th Writers Guild of America Awards|75th]]
+}}
+The '''74th [[Writers Guild of America Awards]]''' were held on March 20, 2022, to honor the best writing in film, television and radio of 2021. The nominees for television and radio were announced on January 13, 2022, while the nominees for the film categories were announced on January 27, 2022.<ref>{{cite web|url=https://deadline.com/2022/01/wga-awards-tv-nominations-2022-list-1234912197/|title=WGA Awards TV Nominations: 'Yellowjackets', 'Hacks', 'Loki', 'Only Murders In The Building' Join Usual Suspects On List|website=[[Deadline Hollywood|Deadline]]|first=Patrick|last=Hipes|date=January 13, 2022|accessdate=January 14, 2022}}</ref><ref>{{cite web|url=https://variety.com/2022/tv/news/writers-guild-2022-tv-award-nominations-1235153140/|title=Writers Guild Unveils 2022 WGA TV Award Nominees: 'Yellowjackets,' 'Hacks,' 'Reservation Dogs,' 'Only Murders in the Building' and More|website=[[Variety (magazine)|Variety]]|first=Michael|last=Schneider|date=January 13, 2022|accessdate=January 14, 2022}}</ref><ref>{{cite web|url=https://variety.com/2022/awards/awards/wga-awards-nominations-2022-dont-look-up-king-richard-coda-dune-1235165237/|title=2022 WGA Awards Nominations: 'CODA', 'Don't Look Up' and 'Dune' Contending in the Screenplay Categories|website=[[Variety (magazine)|Variety]]|first=Clayton|last=Davies|date=January 27, 2022|accessdate=January 27, 2022}}</ref>
+
+== Winners and nominees ==
+Winners are listed first and in '''bold'''.<ref>{{cite web|url=https://www.hollywoodreporter.com/movies/movie-news/writers-guild-awards-2022-winners-list-1235115399/|title=WGA Awards: ''CODA'', ''Don't Look Up'' Win Best Adapted, Original Screenplays|date=March 20, 2022|first=Hilary|last=Lewis|website=[[The Hollywood Reporter]]|access-date=March 21, 2022}}</ref>
+
+=== Film ===
+{| class=wikitable style="width=100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Best Original Screenplay|Best Original Screenplay]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Don't Look Up]]'' – [[Adam McKay]]; story by Adam McKay & [[David Sirota]]'''
+** ''[[Being the Ricardos]]'' – [[Aaron Sorkin]]
+** ''[[The French Dispatch]]'' – [[Wes Anderson]]; story by Wes Anderson, [[Roman Coppola]], [[Hugo Guinness]] & [[Jason Schwartzman]]
+** ''[[King Richard (film)|King Richard]]'' – Zach Baylin
+** ''[[Licorice Pizza]]'' – [[Paul Thomas Anderson]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Best Adapted Screenplay|Best Adapted Screenplay]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[CODA (2021 film)|CODA]]'' – [[Sian Heder]]; based on the film ''[[La Famille Bélier]]'' directed by [[Éric Lartigau|Eric Lartigau]] and written by [[Victoria Bedos]], Stanislas Carree de Malberg, Éric Lartigau & [[Thomas Bidegain]]''' †
+** ''[[Dune (2021 film)|Dune]]'' – [[Jon Spaihts]], [[Denis Villeneuve]] & [[Eric Roth]]; based on [[Dune (novel)|the novel]] by [[Frank Herbert]]
+** ''[[Nightmare Alley (2021 film)|Nightmare Alley]]'' – [[Guillermo del Toro]] & [[Kim Morgan (screenwriter)|Kim Morgan]]; based on [[Nightmare Alley (novel)|the novel]] by [[William Lindsay Gresham]]
+** ''[[Tick, Tick... Boom! (film)|tick, tick... BOOM!]]'' – [[Steven Levenson]]; based on [[Tick, Tick... Boom!|the musical]] by [[Jonathan Larson]]
+** ''[[West Side Story (2021 film)|West Side Story]]'' – [[Tony Kushner]]; based on [[West Side Story|the stage play]], book by [[Arthur Laurents]], music by [[Leonard Bernstein]], lyrics by [[Stephen Sondheim]], conceived, directed and choreographed by [[Jerome Robbins]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Best Documentary Screenplay|Best Documentary Screenplay]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''Exposing Muybridge'' – Marc Shaffer'''
+** ''[[Becoming Cousteau]]'' – Mark Monroe & Pax Wasserman
+** ''Like a Rolling Stone: The Life & Times of Ben Fong-Torres'' – Suzanne Joe Kai
+|-
+|}
+
+=== Television ===
+{| class=wikitable style="width=100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Dramatic Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Succession (TV series)|Succession]]'' ([[HBO]]) – Written by [[Jesse Armstrong]], Jon Brown, Jamie Carragher, Ted Cohen, Francesca Gardiner, Lucy Prebble, [[Georgia Pritchett]], [[Tony Roche (writer)|Tony Roche]], [[Susan Soon He Stanton]], Will Tracy'''
+** ''[[The Handmaid's Tale (TV series)|The Handmaid’s Tale]]'' ([[Hulu]]) – Written by Yahlin Chang, [[Nina Fiore]], Dorothy Fortenberry, Jacey Heldrich, John Herrera, [[Bruce Miller (producer)|Bruce Miller]], Aly Monroe, Kira Snyder, [[Eric Tuchman]]
+** ''[[Loki (TV series)|Loki]]'' ([[Disney+]]) – Written by [[Bisha K. Ali]], Jess Dweck, Elissa Karasik, Tom Kauffman, Eric Martin, [[Michael Waldron]]
+** ''[[The Morning Show (American TV series)|The Morning Show]]'' ([[Apple TV+]]) – Written by Jeff Augustin, Brian Chamberlayne, [[Kerry Ehrin]], Kristen Layden, Erica Lipez, Justin Matthews, Adam Milch, [[Stacy Osei-Kuffour]], Torrey Speer, Scott Troy, Ali Vingiano
+** ''[[Yellowjackets (TV series)|Yellowjackets]]'' ([[Showtime (TV network)|Showtime]]) – Written by Cameron Brent Johnson, Katherine Kearns, Jonathan Lisco, [[Ashley Lyle]], [[Ashley Lyle and Bart Nickerson|Bart Nickerson]], Liz Phang, Ameni Rozsa, Sarah L. Thompson, Chantelle M. Wells
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Hacks (TV series)|Hacks]]'' ([[HBO Max]]) – Written by [[Lucia Aniello]], [[Joanna Calo]], [[Jessica Chaffin]], [[Paul W. Downs]], [[Cole Escola]], [[Janis Hirsch|Janis E. Hirsch]], Ariel Karlin, Katherine Kearns, Andrew Law, [[Joe Mande]], Pat Regan, Samantha Riley, [[Michael Schur]], [[Jen Statsky]]'''
+** ''[[Curb Your Enthusiasm]]'' ([[HBO]]) – Written by [[Larry David]], Steve Leff, [[Carol Leifer]], [[Jeff Schaffer]], Nathaniel Stein
+** ''[[Only Murders in the Building]]'' ([[Hulu]]) – Written by Thembi Banks, Matteo Borghese, Rachel Burger, [[Kirker Butler]], Madeleine George, [[John Robert Hoffman|John Hoffman]], [[Stephen Markley]], [[Steve Martin]], Kristin Newman, [[Ben Philippe]], Kim Rosenstock, Ben Smith, Rob Turbovsky
+** ''[[Ted Lasso]]'' ([[Apple TV+]]) – Written by Jane Becker, [[Ashley Nicole Black]], Leann Bowen, Sasha Garron, [[Brett Goldstein]], [[Brendan Hunt]], Joe Kelly, [[Bill Lawrence (TV producer)|Bill Lawrence]], Jamie Lee, Michael Orton-Toliver, [[Jason Sudeikis]], Phoebe Walsh, Bill Wrubel
+** ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]'' ([[FX (TV channel)|FX]]) – Written by Jake Bender, [[Jemaine Clement]], Zach Dunn, Shana Gohd, [[Sam Johnson and Chris Marcil|Sam Johnson]], [[Sam Johnson and Chris Marcil|Chris Marcil]], William Meny, Sarah Naftalis, [[Stefani Robinson]], Marika Sawyer, [[Paul Simms]], Lauren Wells
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: New Series|New Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Hacks (TV series)|Hacks]]'' ([[HBO Max]]) – Written by [[Lucia Aniello]], [[Joanna Calo]], [[Jessica Chaffin]], [[Paul W. Downs]], [[Cole Escola]], [[Janis Hirsch|Janis E. Hirsch]], Ariel Karlin, Katherine Kearns, Andrew Law, [[Joe Mande]], Pat Regan, Samantha Riley, [[Michael Schur]], [[Jen Statsky]]'''
+** ''[[Loki (TV series)|Loki]]'' ([[Disney+]]) – Written by [[Bisha K. Ali]], Jess Dweck, Elissa Karasik, Tom Kauffman, Eric Martin, [[Michael Waldron]]
+** ''[[Only Murders in the Building]]'' ([[Hulu]]) – Written by Thembi Banks, Matteo Borghese, Rachel Burger, [[Kirker Butler]], Madeleine George, [[John Robert Hoffman|John Hoffman]], [[Stephen Markley]], [[Steve Martin]], Kristin Newman, [[Ben Philippe]], Kim Rosenstock, Ben Smith, Rob Turbovsky
+** ''[[Reservation Dogs]]'' ([[FX (TV channel)|FX]]) – Written by Tazbah Rose Chavez, Sydney Freeland, Sterlin Harjo, Migizi Pensoneau, [[Tommy Pico]], [[Taika Waititi]], Bobby Wilson
+** ''[[Yellowjackets (TV series)|Yellowjackets]]'' ([[Showtime (TV network)|Showtime]]) – Written by Cameron Brent Johnson, Katherine Kearns, Jonathan Lisco, [[Ashley Lyle]], [[Ashley Lyle and Bart Nickerson|Bart Nickerson]], Liz Phang, Ameni Rozsa, Sarah L. Thompson, Chantelle M. Wells
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Long Form – Original|Long Form – Original]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Mare of Easttown]]'' ([[HBO]]) – Written by [[Brad Ingelsby]]'''
+** ''[[American Horror Story: Double Feature]]'' ([[FX (TV channel)|FX]]) – Written by [[Brad Falchuk]], [[Manny Coto]], [[Ryan Murphy (writer)|Ryan Murphy]], Kristen Reidel, Reilly Smith
+** ''[[Midnight Mass (miniseries)|Midnight Mass]]'' ([[Netflix]]) – Written by James Flanagan, [[Mike Flanagan (filmmaker)|Mike Flanagan]], Elan Gale, Jeff Howard, Dani Parker
+** ''[[Them (TV series)|Them: Covenant]]'' ([[Amazon Prime Video|Prime Video]]) – Written by Christina Ham, Little Marvin, [[David Matthews (author)|David Matthews]], Dominic Orlando, [[Seth Zvi Rosenfeld]], Francine Volpe
+** ''[[The White Lotus]]'' ([[HBO]]) – Written by [[Mike White (filmmaker)|Mike White]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Long Form – Adapted|Long Form – Adapted]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Maid (miniseries)|Maid]]'' ([[Netflix]]) – Written by Bekah Brunstetter, Marcus Gardley, Michelle Denise Jackson, Colin McKenna, Molly Smith Metzler; Inspired by the book ''Maid: Hard Work, Low Pay, and a Mother's Will to Survive'' by [[Stephanie Land]]'''
+** ''[[Halston (miniseries)|Halston]]'' ([[Netflix]]) – Written by [[Ian Brennan (writer)|Ian Brennan]], Ted Malawer, [[Ryan Murphy (writer)|Ryan Murphy]], Tim Pinckney, [[Sharr White]], Kristina Woo; Based on the book ''Simply Halston'' by [[Steven Gaines]]
+** ''[[Impeachment: American Crime Story]]'' ([[FX (TV channel)|FX]]) – Written by Flora Birnbaum, [[Sarah Burgess (playwright)|Sarah Burgess]], [[Halley Feiffer]], Daniel Pearle; Based on the book ''A Vast Conspiracy'' by [[Jeffrey Toobin]]
+** ''[[The Underground Railroad (miniseries)|The Underground Railroad]]'' ([[Amazon Prime Video|Prime Video]]) – Written by Jihan Crowther, Allison Davis, Jacqueline Hoyt, Barry Jenkins, [[Nathan Parker (writer)|Nathan C. Parker]], Adrienne Rush; Based on the [[The Underground Railroad (novel)|novel]] by [[Colson Whitehead]]
+** ''[[WandaVision]]'' ([[Disney+]]) – Written by Peter Cameron, Mackenzie Dohr, Laura Donney, Bobak Esfarjani, Chuck Hayward, [[Megan McDonnell]], [[Jac Schaeffer]], Cameron Squires; Based on the [[Marvel Comics]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Short Form New Media – Adapted
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''Debunking Borat'' ([[Amazon Prime Video|Prime Video]]) – Written by Robyn Adams, Paul Hogan, Jack Youngelson'''
+** ''[[Calls (TV series)|Calls]]'' ([[Apple TV+]]) – Written by [[Fede Álvarez]], Nick Cuse, Aidan Fitzgerald, Noah Gardner, [[Rodo Sayagues]]
+** ''[[The Expanse (TV series)|The Expanse: One Ship]]'' ([[Amazon Prime Video|Prime Video]]) – Written by [[Wes Chatham]], Julianna Damewood, [[Mark Fergus and Hawk Ostby|Mark Fergus]], [[Mark Fergus and Hawk Ostby|Hawk Ostby]], Glenton Richards
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Animation|Animation]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''"Planteau" – ''[[Tuca & Bertie]]'' ([[Adult Swim]]) – Written by [[Lisa Hanawalt]]'''
+** "An Incon-Wheelie-ent Truth" – ''[[Bob's Burgers]]'' ([[Fox Broadcasting Company|Fox]]) – Written by Dan Fybel
+** "Loft in Bedslation" – ''[[Bob's Burgers]]'' ([[Fox Broadcasting Company|Fox]]) – Written by Jameel Saleem
+** "Must Love Dogs" – ''[[Family Guy]]'' ([[Fox Broadcasting Company|Fox]]) – Written by Daniel Peck
+** "[[Portrait of a Lackey on Fire]]" – ''[[The Simpsons]]'' ([[Fox Broadcasting Company|Fox]]) – Written by [[Rob LaZebnik]] & [[Johnny LaZebnik]]
+** "[[The Star of the Backstage]]" – ''[[The Simpsons]]'' ([[Fox Broadcasting Company|Fox]]) – Written by Elisabeth Kiernen Averick
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Episodic Drama|Episodic Drama]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''"[[Retired Janitors of Idaho]]" – ''[[Succession (TV series)|Succession]]'' ([[HBO]]) – Written by [[Tony Roche (writer)|Tony Roche]] & [[Susan Soon He Stanton]]'''
+** "1883" – ''[[1883 (TV series)|1883]]'' ([[Paramount+]]) – Written by [[Taylor Sheridan]]
+** "Birth Mother" – ''[[This Is Us]]'' ([[NBC]]) – Written by Eboni Freeman & Kay Oyegun
+** "La Amara Vita" – ''[[The Morning Show (American TV series)|The Morning Show]]'' ([[Apple TV+]]) – Written by [[Kerry Ehrin]] & Scott Troy
+** "The New Normal" – ''[[New Amsterdam (2018 TV series)|New Amsterdam]]'' ([[NBC]]) – Written by [[David Schulner]]
+** "Testimony" – ''[[The Handmaid's Tale (TV series)|The Handmaid’s Tale]]'' ([[Hulu]]) – Written by Kira Snyder
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Episodic Comedy|Episodic Comedy]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''"Alone At Last"''' – '''''[[The Great (TV series)|The Great]]'' ([[Hulu]]) – Written by [[Tony McNamara (writer)|Tony McNamara]]'''
+** "All Sales Final" – ''[[Superstore (TV series)|Superstore]]'' ([[NBC]]) – Teleplay by Jonathan Green & Gabe Miller; Story by [[Justin Spitzer]]
+** "Enlightened Dave" – ''[[Dave (TV series)|Dave]]'' ([[FX (TV channel)|FX]]) – Written by Luvh Rakhe & [[Lee Sung Jin]]
+** "Episode One: True Crime" – ''[[Only Murders in the Building]]'' ([[Hulu]]) – Written by [[Steve Martin]] & [[John Robert Hoffman|John Hoffman]]
+** "F*ckin’ Rez Dogs" – ''[[Reservation Dogs]]'' ([[FX (TV channel)|FX]]) – Written by [[Sterlin Harjo]] & [[Taika Waititi]]
+** "Pilot" – ''[[The Wonder Years (2021 TV series)|The Wonder Years]]'' ([[American Broadcasting Company|ABC]]) – Written by [[Saladin K. Patterson]]
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Comedy-Variety Talk Series|Comedy/Variety – Talk Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Conan (talk show)|Conan]]'' ([[TBS (American TV channel)|TBS]]) – Head Writer: Matt O'Brien; Writers: Jose Arroyo, Glenn Boozan, Daniel Cronin, Andres du Bouchet, Jessie Gaskell, Skyler Higley, Brian Kiley, [[Laurie Kilmartin]], Todd Levin, Levi MacDougall, [[Conan O'Brien]], [[Andy Richter]], Frank Smiley, Mike Sweeney'''
+** ''[[Desus & Mero (2019 TV series)|Desus & Mero]]'' ([[Showtime (TV network)|Showtime]]) – Writers: [[Desus Nice|Daniel "Desus Nice" Baker]], Josh Gondelman, Robert Kornhauser, [[The Kid Mero|Joel "The Kid Mero" Martinez]], Robert A. McRae, [[Heben Nigatu]], Mike Pielocik, Julia Young
+** ''[[Last Week Tonight with John Oliver]]'' ([[HBO]]) – Writers: Johnathan Appel, [[Ali Barthwell]], [[Tim Carvell]], Liz Hynes, Greg Iwinski, Mark Kramer, Daniel O'Brien, [[John Oliver]], Owen Parsons, Charlie Redd, Joanna Rothkopf, Chrissy Shackelford, Ben Silva, Seena Vali
+** ''[[The Problem with Jon Stewart]]'' ([[Apple TV+]]) – Head Writer: Chelsea Devantez; Writers: Kristen Acimovic, Henrik Blix, Rob Christensen, [[Jay Jurden]], Alexa Loftus, Tocarra Mallard, Robby Slowik, [[Jon Stewart]], Kasaun Wilson
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Best Comedy/Variety – Specials|Comedy/Variety – Specials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''Full Frontal Wants to Take Your Guns'' ([[TBS (American TV channel)|TBS]]) – Head Writers: Kristen Bartlett, [[Mike Drucker]]; Writers: [[Samantha Bee]], Pat Cassels, Sean Crespo, Mike Drucker, Miles Kahn, Chris Thompson, Holly Walker, Allison Silverman; Writing Supervised by Joe Grossman, Sahar Rizvi; Special Material by Michael Rhoa'''
+** ''[[Kennedy Center Honors|43rd Annual Kennedy Center Honors]]'' ([[CBS]]) – Written by Dave Boone
+** ''Drew Michael: Red Blue Green'' ([[HBO]]) – Written by Drew Michael
+** ''[[74th Tony Awards|The Tony Awards Presents: Broadway's Back!]]'' ([[CBS]]) – Written by Dave Boone; Special Material by [[Amber Ruffin]], [[Marc Shaiman]], Daniel J. Watts, Scott Wittman; Opening Number by Amber Ruffin, Marc Shaiman, Scott Wittman
+** ''[[Yearly Departed]]'' ([[Amazon Prime Video|Prime Video]]) – Head Writer: Bess Kalb; Writers: Karen Chee, Akilah Green, Franchesca Ramsey, Jocelyn Richard
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Best Comedy/Variety – Sketch Series|Comedy/Variety – Sketch Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+*  '''''[[I Think You Should Leave with Tim Robinson]]'' ([[Netflix]]) – Writers: [[Zach Kanin]], [[Tim Robinson]], [[John Solomon (writer)|John Solomon]]'''
+** ''[[How To with John Wilson]]'' ([[HBO]]) – Writers: Alice Gregory, [[Michael Koman]], [[Conner O'Malley]], [[Susan Orlean]], [[John Wilson (filmmaker)|John Wilson]]
+** ''[[PAUSE with Sam Jay]]'' ([[HBO]]) – Writers: Emmy Blotnick, Ryan Donahue, [[Zack Fox]], Megan Gailey, Robin M. Henry, [[Sam Jay]], Langston Kerman, [[Jak Knight]]
+** ''[[Saturday Night Live]]'' ([[NBC]]) – Head Writer: [[Michael Che]], [[Anna Drezen]], [[Colin Jost]], Kent Sublette; Senior Writer: [[Bryan Tucker]]; Weekend Update Head Writer: Pete Schultz; Weekend Update Writers: [[Megan Callahan-Shah]], Dennis McNicholas, Josh Patten, Mark Steinbach; Supervising Writers: Alison Gates, Fran Gillespie, Sudi Green, [[Streeter Seidell]]; Writers: James Anderson, Dan Bulla, Steven Castillo, Mike DiCenzo, Billy Domineau, Alex English, John Higgins, [[Steve Higgins]], Martin Herlihy, Vannessa Jackson, [[Sam Jay]], Erik Kenward, Tesha Kondrat, Dan Licata, [[Lorne Michaels]], Ben Marshall, Jake Nordwind, Jasmine Pierce, Gary Richardson, Ben Silva, Emily Spivey, Will Stephen, Celeste Yim
+** ''[[That Damn Michael Che]]'' ([[HBO Max]]) – Head Writer: [[Michael Che]]; Writing Supervised by: Gary Richardson; Writers: Rosebud Baker, Reggie Conquest, Godfrey Danchimah Jr., Calise Hawkins, Kevin Iso, [[Sam Jay]], Matt Richards, Wil Sylvince
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Quiz and Audience Participation
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Baking It]]'' ([[Peacock (streaming service)|Peacock]]) – Writers: [[Neil Casey]], [[Jessica McKenna]], Zach Reino, Niccole Thurman'''
+** ''[[College Bowl#2021 revival|Capital One College Bowl]]'' ([[NBC]]) – Head Writer: Scott Saltzburg; Writers: Rosemarie DiSalvo, Ryan Hopak, Jon Macks, Karissa Noel, Todd Sachs, Doug Shaffer, Grant Taylor, Bennett Webber
+** ''[[The Chase (American game show)|The Chase]]'' ([[American Broadcasting Company|ABC]]) – Head Writer: David Levinson Wilk; Writers: Erik Agard, Eliza Bayne, Kyle Beakley, Megan Broussard, Robert King, Amy Ozols, Bobby Patton, Ellen Teitel, Ari Yolkut
+** ''[[Jeopardy!]]'' ([[Broadcast syndication|Syndicated]]) – Writers: Michael Davies, John Duarte, Mark Gaberman, Debbie Griffin, Michele Loud, Robert McClenaghan, Jim Rhine, Mike Richards, Billy Wisse
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Daytime Serials|Daytime Drama]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Days of Our Lives]]'' ([[NBC]]) – Head Writer: Ron Carlivati; Writers: Lorraine Broderick, Joanna Cohen, Carolyn Culliton, Richard Culliton, Jamey Giddens, David Kreizman, Rebecca McCarty, Ryan Quan, Dave Ryan, Katherine D. Schock, Elizabeth Snyder'''
+** ''[[General Hospital]]'' ([[American Broadcasting Company|ABC]]) – Head Writers: Chris Van Etten, Dan O’Connor; Associate Head Writer: Anna T. Cascio; Writers: Barbara Bloom, Suzanne Flynn, Charlotte Gibson, Lucky Gold, Kate Hall, Elizabeth Korte, Shannon Peace, David Rupel, Lisa Seidman, Scott Sickles
+** ''[[The Young and the Restless]]'' ([[CBS]]) – Head Writer: Amanda L. Beall; Writers: Susan Banks, Jeff Beldner, Sara A. Bibel, Brent Boyd, Susan Dansby, Christopher Dunn, Sara Endsley, Janice Ferri Esser, Marin Gazzaniga, Lynn Martin, Natalie Minardi Slater, Teresa Zimmerman
+|-
+|}
+
+==== Children's ====
+{| class=wikitable style="width=100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Children's Script|Children's Script – Episodic, Long form and Specials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''"The Tale of the Midnight Magic" – ''[[Are You Afraid of the Dark?]]'' ([[Nickelodeon]]) – Written by JT Billings, Alex Ebel'''
+** "A Big Favor for Grampy/A Fair Way to Bounce" – ''[[Donkey Hodie (TV series)|Donkey Hodie]]'' ([[PBS Kids]]) – Written by Adam Rudman & [[David Rudman]], Joey Mazzarino
+** "Park Ranger Percy / Lizard Lizzy" – ''[[Helpsters]]'' ([[Apple TV+]]) – Written by Annabeth Bondor-Stone, Connor White, Liz Hara
+** "Rice" – ''[[Waffles + Mochi]]'' ([[Netflix]]) – Written by Lyric Lewis
+** "Which Witch?" – ''[[Just Beyond]]'' ([[Disney+]]) – Written by Mitali Jahagirdar
+|-
+|}
+
+==== Documentary ====
+{| class=wikitable style="width=100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Documentary Script – Current Events|Documentary Script – Current Events]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''"The Healthcare Divide" – ''[[Frontline (American TV program)|FRONTLINE]]'' ([[PBS]]) – Written by Rick Young'''
+** "The Jihadist" – ''[[Frontline (American TV program)|FRONTLINE]]'' ([[PBS]]) – Written by Martin Smith & Marcela Gaviria
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| [[Writers Guild of America Award for Television: Documentary Script – Other Than Current Events|Documentary Script – Other than Current Events]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''"Citizen Hearst, Part One" – ''[[American Experience]]'' ([[PBS]]) – Written by Gene Tempest'''
+** "A Writer" – ''[[Hemingway (film)|Hemingway]]'' ([[PBS]]) – Written by [[Geoffrey C. Ward]]
+** "Citizen" – ''[[Amend: The Fight for America]]'' ([[Netflix]]) – Written by Sasha Stewart & Robe Imbriano
+** "Round One" – ''[[Muhammad Ali (film)|Muhammad Ali]]'' ([[PBS]]) – Written by David McMahon & Sarah Burns
+|-
+|}
+
+==== News ====
+{| class=wikitable style="width=100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| News Script – Regularly Scheduled, Bulletin, or Breaking Report
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''"The Unequal Recession" – ''[[60 Minutes]]'' ([[CBS News]]) – Written by Katie Kerbstat Jacobson, Scott Pelley, Nicole Young'''
+** "Against All Enemies" – ''[[60 Minutes]]'' ([[CBS News]]) – Written by Katie Kerbstat Jacobson, Scott Pelley, Nicole Young
+** "Democracy Lost" – ''[[60 Minutes]]'' ([[CBS News]]) – Written by Oriana Zill de Granados, Sharyn Alfonsi
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| News Script – Analysis, Feature, or Commentary
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''"Handcuffed to the Truth" – ''[[60 Minutes]]'' ([[CBS News]]) – Written by Katie Kerbstat Jacobson, Scott Pelley, Nicole Young'''
+** "The Fall of Kandahar" – ''[[Vice News Tonight]]'' ([[Vice on TV]]) – Written by Amel Guettatfi, Ben C. Solomon
+** "Unpacking How Child Welfare and Foster Care Fails Black Children" – ''Unpack That'' ([[The Root (magazine)|The Root]]) – Written by Joel Kahn, Felice León
+** "The Unstudied Link Between the COVID Vaccine and Periods" – ''[[Vice News Tonight]]'' ([[Vice on TV]]) – Written by Caitlin Bladt
+** “Woman in Motion: ''Star Trek''<nowiki/>'s Nichelle Nichols and The Transformation of NASA” (''CBS Saturday Morning''), Written by Daniel Elias, Michelle Miller; CBS News
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Digital News
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''"Men's Rights Asians: Think This Is Their Moment" ([[Slate (magazine)|Slate]]) – Written by Aaron Mak'''
+** "An Oral History of the Longest-Ever Broadway Shutdown" ([[Slate (magazine)|Slate]]) – Written by Madeline Ducharme
+** "Knives Out: Why 'Hacks' Works" ([[The Ringer (website)|The Ringer]]) – Written by Katie Baker
+** "We Get to Hear Them Training to Kill Us" ([[Slate (magazine)|Slate]]) – Written by Christina Cauterucci
+** "What if the Unorthodox Arizona Audit Declares Trump Won?" ([[Slate (magazine)|Slate]]) – Written by Jeremy Stahl
+|-
+|}
+
+=== Radio ===
+{| class=wikitable style="width=100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Radio News Script – Regularly Scheduled, Bulletin, or Breaking Report
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''"Surfside Condo Collapse (CBS World News Roundup Late Edition)" ([[CBS News Radio]]) – Written by Kathleen M. Biggins'''
+** "Silence the Mics: Tributes to Some Famous Broadcasters" ([[CBS Radio]]) – Written by Gail Lee
+** "World News This Week – Week of August 16, 2021" ([[ABC Audio]]) – Written by Robert Hawley
+** "World News This Week – Week of January 8, 2021" ([[ABC Audio]]) – Written by Joy Piazza
+** "World News This Week – Week of September 3, 2021" ([[ABC Audio]]) – Written by Joan B. Harris
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Radio News Script – Analysis, Feature, or Commentary
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''"The Tasmanian Devil Tattoo (Decoder Ring)" ([[Slate (magazine)|Slate Podcast]]) – Written by Benjamin Frisch'''
+** "When the Culture War Comes for Your Job (What Next)" ([[Slate (magazine)|Slate Podcast]]) – Written by Mary Harris
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| Radio News Script – Documentary
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''"One Year: 1977 'The Miracle Cure'" ([[Slate (magazine)|Slate Podcast]]) – Written by Evan Chung'''
+** "Our Year (What Next)" ([[Slate (magazine)|Slate Podcast]]) – Written by Mary Harris
+** "That Seattle Muzak Sound (Decoder Ring)" ([[Slate (magazine)|Slate Podcast]]) – Written by Benjamin Frisch
+** "Who Killed the Segway? (Decoder Ring)" ([[Slate (magazine)|Slate Podcast]]) – Written by Dan Kois
+|-
+|}
+
+=== Promotional writing ===
+{| class=wikitable style="width=100%"
+|-
+! colspan="2" style="background:{{WGA Awards/color}};"| On-Air Promotion – Television or Radio
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''"Celebrating Powerful Female Leads: Trailers for The Equalizer & Why Women Kill" ([[CBS]]) – Written by Molly Neylan'''
+** "CSI: Vegas Trailers" ([[CBS]]) – Written by Erial Tompkins
+|-
+|}
+
+== References ==
+{{reflist}}
+
+5. † indicates the winners of the Academy Awards for Best Original Screenplay and Best Adapted Screenplay.
+
+== External links ==
+* {{Official website|http://awards.wga.org}}
+
+{{WGA Awards Chron}}
+
+{{DEFAULTSORT:Writers Guild of America Awards, 74}}
+[[Category:Writers Guild of America Awards|2021]]
+[[Category:2021 film awards]]
+[[Category:2021 in American cinema]]
+[[Category:2021 in American television]]
+[[Category:2021 television awards]]
+[[Category:2021 awards in the United States]]
+[[Category:March 2022 in the United States]]

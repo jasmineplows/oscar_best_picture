@@ -1,0 +1,934 @@
+{{Short description|44th edition of Canadian film festival}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox Film festival
+| name           = 2019 Toronto International Film Festival
+| image          = 2019 Toronto International Film Festival poster.jpg
+| caption        = Festival poster
+| opening        = ''[[Once Were Brothers: Robbie Robertson and The Band]]'' by [[Daniel Roher]]
+| closing        = ''[[Radioactive (film)|Radioactive]]'' by [[Marjane Satrapi]]
+| location       = [[Toronto]], [[Ontario]], Canada
+| founded        = 1976
+| awards         = ''[[Jojo Rabbit]]'' ([[Toronto International Film Festival People's Choice Award|People's Choice Award]])
+| host           = 
+| number         = 
+| date           = 5–15 September 2019
+| website        = {{URL|tiff.net/tiff}}
+| chronology     = TIFF
+| previous       = [[2018 Toronto International Film Festival|2018]]
+| next           = [[2020 Toronto International Film Festival|2020]]
+}}
+
+The '''44th annual [[Toronto International Film Festival]]''' was held from 5 to 15 September 2019.<ref>{{cite news|url=https://www.theglobeandmail.com/arts/film/tiff/article-tiff-2019-festival-shifts-to-a-paperless-schedule/|title=TIFF 2019: Festival shifts to a paperless schedule|last=Ahearn|first=Victoria|newspaper=[[The Globe and Mail]]|location=Toronto|via=[[The Canadian Press]]|date=20 August 2019|access-date=11 September 2019}}</ref> The opening gala was the documentary film ''[[Once Were Brothers: Robbie Robertson and The Band]]'', directed by [[Daniel Roher]],<ref>{{cite news |url=https://www.thestar.com/entertainment/movies/tiff-2019-to-open-with-documentary-about-canadian-rock-legend-robbie-robertson/article_89190d7c-0ed9-5a49-b7f1-41cf709a763f.html |title=TIFF 2019 to open with documentary about Canadian rock legend Robbie Robertson |newspaper=[[Toronto Star]] |date=18 July 2019 |access-date=23 July 2019 |author=The Canadian Press |archive-date=2019-07-18 |archive-url=https://web.archive.org/web/20190718192249/https://www.thestar.com/entertainment/movies/2019/07/18/tiff-2019-to-open-with-documentary-about-canadian-rock-legend-robbie-robertson.html |url-access=subscription |url-status=live |author-link=The Canadian Press }}</ref> and the festival closed with a screening of the biographical film ''[[Radioactive (film)|Radioactive]]'', directed by [[Marjane Satrapi]].<ref>{{cite web | url=https://assets.ctfassets.net/22n7d68fswlw/6B5ZiszsnCijYLNboKAGuy/40a2ac5f9fbf074a1179d3dadc85c4bd/2019_Closing_Night_Gala_PR_-_RADIOACTIVE__1_.pdf | title=World premiere of 'Radioactive' is the TIFF closing night gala film | publisher=[[Toronto International Film Festival]] press release | date=23 July 2019}}</ref>
+
+==Awards==
+In addition to its regular film awards, whose winners were announced at the conclusion of the festival, the festival also announced the inaugural [[TIFF Tribute Awards]], a special program to honour distinguished lifetime achievement in film.<ref>{{cite news |author=[[Associated Press]] |title=Meryl Streep to get new acting award at Toronto gala |date=26 July 2019 |work=[[Toronto Star]] |archive-date=2019-07-27 |archive-url=https://web.archive.org/web/20190727003236/https://www.thestar.com/entertainment/movies/2019/07/26/meryl-streep-get-new-acting-award-at-toronto-gala.html |url-access=subscription |url-status=live |url=https://www.thestar.com/entertainment/movies/meryl-streep-to-get-new-acting-award-at-toronto-gala/article_5cff5539-805c-5f51-be89-86f0c137ec36.html}}</ref> Tribute Awards were presented to [[Meryl Streep]] and [[Joaquin Phoenix]] for acting, [[Taika Waititi]] for directing, cinematographer [[Roger Deakins]] for artisan film craft, [[Mati Diop]] for emerging talent, [[Participant (company)|Participant Media]] for impact media, and [[David Foster]] for special contributions to film.<ref>[https://toronto.citynews.ca/2019/09/09/joaquin-phoenix-meryl-streep-among-recipients-of-inaugural-tiff-tribute-awards/ "Joaquin Phoenix, Meryl Streep among recipients of inaugural TIFF Tribute awards"]. [[CityNews]], 9 September 2019.</ref>
+
+The first award recipients were announced on 12 September,<ref>{{cite news |author=The Canadian Press |title=The film Martin Eden wins TIFF’s Platform Prize |date=13 September 2019 |work=[[Toronto Star]] |archive-date=2019-09-14 |archive-url=https://web.archive.org/web/20190914063732/https://www.thestar.com/entertainment/tiff/2019/09/13/the-film-martin-eden-wins-tiffs-platform-prize.html |url-access=subscription |url-status=live |url=https://www.thestar.com/entertainment/movies/the-film-martin-eden-wins-tiff-s-platform-prize/article_69019284-5fd4-5a90-82dd-692e51ca9c3f.html}}</ref> with the major awards announced at the close of the festival on 15 September.<ref>{{cite web|url=https://deadline.com/2019/09/toronto-film-festival-2019-winners-martin-eden-murmur-how-to-build-a-girl-1202733120/ |title=Toronto Film Festival Jury Winners: 'Martin Eden', 'Murmur', 'How To Build A Girl' |work=[[Deadline Hollywood]]|date=12 September 2019 |last=Hipes|first=Patrick|access-date=12 September 2019}}</ref> In light of the fact that international filmmakers are rarely still in Toronto to accept their awards in person by the end of the festival, the organizers opted to cancel the traditional awards ceremony, and instead announced the award winners through TIFF's social media.<ref>{{cite news | first=Etan | last=Vlessing | url=https://www.hollywoodreporter.com/news/general-news/tiff-2019-cancels-awards-ceremony-announce-winners-social-media-1239169/ | title=Toronto Film Festival Cancels Awards Ceremony | magazine=[[The Hollywood Reporter]] | date=12 September 2019 | accessdate=8 August 2022}}</ref>
+
+[[Nicolas Cage]] was awarded with the Creative Coalition's Spotlight Initiative Award for his role in ''[[Color Out of Space (film)|Color Out of Space]]''.<ref>{{cite web|url=https://www.hollywoodreporter.com/news/toronto-nicolas-cage-tells-spotlight-initiative-awards-art-is-healthiest-medicine-1237946|title=Toronto: Nicolas Cage Tells Spotlight Initiative Awards Art Is "Healthiest Medicine"|work=[[The Hollywood Reporter]]|first=Christos|last=Tsirbas|date=8 September 2019|access-date=22 November 2019}}</ref>
+
+{| class="wikitable"
+|-
+! Award
+! Film
+! Director
+|-
+| [[Toronto International Film Festival People's Choice Award|People's Choice Award]]
+| ''[[Jojo Rabbit]]''
+| [[Taika Waititi]]
+|-
+| People's Choice Award, First Runner Up
+| ''[[Marriage Story (2019 film)|Marriage Story]]''
+| [[Noah Baumbach]]
+|-
+| People's Choice Award, Second Runner Up
+| ''[[Parasite (2019 film)|Parasite]]''
+| [[Bong Joon-ho]]
+|-
+| [[Toronto International Film Festival People's Choice Award: Documentaries|People's Choice Award: Documentary]]
+| ''[[The Cave (2019 Syrian film)|The Cave]]''
+| [[Feras Fayyad]]
+|-
+| People's Choice Award: Documentary, First Runner Up
+| ''[[I Am Not Alone]]''
+| [[Garin Hovannisian]]
+|-
+| People's Choice Award: Documentary, Second Runner Up
+| ''[[Dads (film)|Dads]]''
+| [[Bryce Dallas Howard]]
+|-
+| [[Toronto International Film Festival People's Choice Award: Midnight Madness|People's Choice Award: Midnight Madness]]
+| ''[[The Platform (film)|The Platform]]''
+| [[Galder Gaztelu-Urrutia]]
+|-
+| People's Choice Award: Midnight Madness, First Runner Up
+| ''[[The Vast of Night]]''
+| Andrew Patterson
+|-
+| People's Choice Award: Midnight Madness, Second Runner Up
+| ''[[Blood Quantum (film)|Blood Quantum]]''
+| [[Jeff Barnaby]]
+|-
+| [[Platform Prize]]
+| ''[[Martin Eden (2019 film)|Martin Eden]]''
+| [[Pietro Marcello]]
+|-
+| Platform Prize, Honorable Mention
+| ''[[Anne at 13,000 Ft.]]''
+| [[Kazik Radwanski]]
+|-
+| Platform Prize, Honorable Mention
+| ''[[Proxima (film)|Proxima]]''
+| [[Alice Winocour]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian Film|Best Canadian Feature Film]]
+| ''[[Antigone (2019 film)|Antigone]]''
+| [[Sophie Deraspe]]
+|-
+| Best Canadian Feature Film, Honourable Mention
+| ''[[The Body Remembers When the World Broke Open]]''
+| [[Elle-Máijá Tailfeathers]], [[Kathleen Hepburn]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian Short Film|Best Canadian Short Film]]
+| ''[[Delphine (2019 film)|Delphine]]''
+| [[Chloé Robichaud]]
+|-
+| Best Canadian Short Film, Honourable Mention
+| ''[[The Physics of Sorrow]]''
+| [[Theodore Ushev]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian First Feature Film|Best Canadian First Feature Film]]
+| ''[[The Twentieth Century (film)|The Twentieth Century]]''
+| [[Matthew Rankin]]
+|-
+| [[Toronto International Film Festival International Critics' Prizes|FIPRESCI Discovery Prize]]
+| ''[[Murmur (2019 film)|Murmur]]''
+| [[Heather Young (filmmaker)|Heather Young]]
+|-
+| [[Toronto International Film Festival International Critics' Prizes|FIPRESCI Special Presentations]]
+| ''[[How to Build a Girl]]''
+| [[Coky Giedroyc]]
+|-
+| [[Toronto International Film Festival Award for Best International Short Film|Best International Short Film]]
+| ''[[All Cats Are Grey in the Dark]]''
+| Lasse Linder
+|-
+| Best International Short Film, Honourable Mention
+| ''The Nap''
+| [[Federico Luis|Federico Luis Tachella]]
+|-
+| [[Toronto International Film Festival NETPAC Prize|NETPAC Award]] for World or International Asian Film Premiere
+| ''[[1982 (2019 film)|1982]]''
+| Oualid Mouaness
+|}
+
+==Programme==
+The selection for the 2019 festival:<ref>{{cite news |url=https://deadline.com/2019/07/toronto-film-festival-2019-tom-hanks-christian-bale-matt-damon-joaquin-phoenix-the-joker-meryl-streep-eddie-murphy-dolemite-daniel-craig-knives-out-1202650850/ |title=Toronto Fest 2019 Starpower: Hanks' Mr Rogers, Bale-Damon's Ford V Ferrari, Phoenix' Joker, Streep's Laundromat, Eddie Murphy's Dolemite, Daniel Craig's Knives Out, Kidman's Goldfinch Among Premieres |first=Mike Jr. |last=Fleming |date=23 July 2019 |access-date=23 July 2019 |website=[[Deadline Hollywood]] }}</ref><ref>[https://deadline.com/2019/07/david-foster-toronto-film-festival-world-premiere-documentary-1202656962/ TIFF Adds World Premiere Of Docu ‘David Foster: Off The Record’]. ''[[Deadline Hollywood]]'', 30 July 2019.</ref><ref>{{cite web|url=https://deadline.com/2019/08/toronto-film-festival-the-aeronauts-mosul-seberg-kristen-stewart-ore-to-festival-slate-1202667020/ |title=Toronto Adds ''The Aeronauts,'' ''Mosul,'' ''Seberg,'' & More To Festival Slate |work=Deadline |access-date=16 August 2019}}</ref>
+
+===Gala presentations===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Abominable (2019 film)|Abominable]]'' || [[Jill Culton]] || United States, China
+|-
+| colspan=2| ''[[The Aeronauts (film)|The Aeronauts]]'' || [[Tom Harper (director)|Tom Harper]] || United Kingdom, United States
+|-
+| colspan=2| ''[[American Woman (2019 film)|American Woman]]'' || [[Semi Chellas]] || Canada, United States
+|-
+| colspan=2| ''[[A Beautiful Day in the Neighborhood]]'' || [[Marielle Heller]] || rowspan="2" | United States
+|-
+| colspan=2| ''[[Blackbird (2019 film)|Blackbird]]'' || [[Roger Michell]] 
+|-
+| colspan=2| ''[[The Burnt Orange Heresy]]'' || [[Giuseppe Capotondi]] || United States, Italy
+|-
+| colspan=2| ''[[Clemency (film)|Clemency]]'' || [[Chinonye Chukwu]] || rowspan="8" | United States
+|-
+| colspan=2| ''[[Ford v Ferrari]]'' || [[James Mangold]] 
+|-
+| colspan=2| ''[[The Goldfinch (film)|The Goldfinch]]'' || [[John Crowley (director)|John Crowley]] 
+|-
+| colspan=2| ''[[Harriet (film)|Harriet]]'' || [[Kasi Lemmons]] 
+|-
+| colspan=2| ''[[Honey Boy (film)|Honey Boy]]'' || [[Alma Har'el]] 
+|-
+| colspan=2| ''[[Hustlers (film)|Hustlers]]'' || [[Lorene Scafaria]] 
+|-
+| colspan=2| ''[[Joker (2019 film)|Joker]]'' || [[Todd Phillips]] 
+|-
+| colspan=2| ''[[Just Mercy]]'' || [[Destin Daniel Cretton]] 
+|-
+| colspan=2| ''[[Once Were Brothers: Robbie Robertson and The Band]]'' || [[Daniel Roher]] || Canada
+|-
+| colspan=2| ''[[Radioactive (film)|Radioactive]]'' || [[Marjane Satrapi]] || United Kingdom
+|-
+| colspan=2| ''[[The Sky Is Pink]]'' || [[Shonali Bose]] || India
+|-
+| colspan=2| ''[[The Song of Names]]'' || [[François Girard]] || Canada, Germany, Hungary, United Kingdom
+|-
+| colspan=2| ''[[True History of the Kelly Gang (film)|True History of the Kelly Gang]]'' || [[Justin Kurzel]] || United Kingdom, Australia
+|-
+| colspan=2| ''[[Western Stars (film)|Western Stars]]'' || [[Thom Zimny]] and [[Bruce Springsteen]] || United States
+|}
+
+===Special events===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[David Foster: Off the Record]]'' || [[Barry Avrich]] || rowspan="2" | Canada
+|-
+| colspan=2| ''[[One Day in the Life of Noah Piugattuk]]'' || [[Zacharias Kunuk]] 
+|}
+
+===Special presentations===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[American Son (2019 film)|American Son]]'' || [[Kenny Leon]] || rowspan="2" | United States
+|-
+| colspan=2| ''[[Bad Education (2019 film)|Bad Education]]'' || [[Cory Finley]] 
+|-
+| colspan=2| ''[[La Belle Époque (film)|La Belle Époque]]'' || [[Nicolas Bedos]] || France
+|-
+| colspan="2" | ''[[Coming Home Again]]'' || [[Wayne Wang]] || United States, South Korea
+|-
+| ''[[Deerskin (film)|Deerskin]]'' || ''Le Daim'' || [[Quentin Dupieux]] || France
+|-
+| colspan="2" | ''[[Dirt Music (film)|Dirt Music]]'' || [[Gregor Jordan]] || Australia, United Kingdom
+|-
+| colspan=2| ''[[Disappearance at Clifton Hill]]'' || [[Albert Shin]] || Canada
+|-
+| colspan=2| ''[[Dolemite Is My Name]]'' || [[Craig Brewer]] || United States
+|-
+| ''[[The Domain (film)|The Domain]]'' || ''A Herdade'' || [[Tiago Guedes]] || Portugal, France
+|-
+| ''[[Moothon|The Elder One]]'' || ''Moothon'' || [[Geetu Mohandas]] || India
+|-
+| colspan=2| ''[[Ema (film)|Ema]]'' || [[Pablo Larraín]] || Chile
+|-
+| colspan=2| ''[[Endings, Beginnings]]'' || [[Drake Doremus]] || South Korea, United States
+|-
+| colspan=2| ''[[Frankie (2019 film)|Frankie]]'' || [[Ira Sachs]] || United States, France
+|-
+| colspan=2| ''[[Our Friend|The Friend]]'' || [[Gabriela Cowperthwaite]] || United States
+|-
+| colspan=2| ''[[Greed (2019 film)|Greed]]'' || [[Michael Winterbottom]] || United Kingdom, United States
+|-
+| colspan=2| ''[[Guest of Honour (2019 film)|Guest of Honour]]'' || [[Atom Egoyan]] || Canada
+|-
+| colspan=2| ''[[Guns Akimbo]]'' || [[Jason Lei Howden]] || New Zealand, United Kingdom, Germany
+|-
+| ''[[Heroic Losers]]'' || ''La odisea de los giles'' || [[Sebastián Borensztein]] || Argentina
+|-
+| colspan=2| ''[[Hope Gap]]'' || [[William Nicholson (writer)|William Nicholson]] || United Kingdom
+|-
+| colspan=2| ''[[How to Build a Girl]]'' || [[Coky Giedroyc]] || United Kingdom, United States
+|-
+| colspan=2| ''[[Human Capital (2019 film)|Human Capital]]'' || [[Marc Meyers]] || United States, Italy
+|-
+| colspan=2| ''[[I Am Woman (film)|I Am Woman]]'' || [[Unjoo Moon]] || Australia
+|-
+|-style="background:#FAEB86;"
+| colspan=2| '''''[[Jojo Rabbit]]''''' || '''[[Taika Waititi]]''' || '''United States, New Zealand, Czech Republic'''
+|-
+| colspan=2| ''[[Judy (film)|Judy]]'' || [[Rupert Goold]] || United Kingdom, United States, France
+|-
+| colspan=2| ''[[Jungleland (film)|Jungleland]]'' || [[Max Winkler (director)|Max Winkler]] || rowspan="4" | United States
+|-
+| colspan=2| ''[[Knives Out]]'' || [[Rian Johnson]] 
+|-
+| colspan=2| ''[[The Last Vermeer]]'' || [[Dan Friedkin]] 
+|-
+| colspan=2| ''[[The Laundromat (2019 film)|The Laundromat]]'' || [[Steven Soderbergh]] 
+|-
+| colspan=2| ''[[The Lighthouse (2019 film)|The Lighthouse]]'' || [[Robert Eggers]] || Canada, United States
+|-
+| colspan=2| ''[[Lucy in the Sky]]'' || [[Noah Hawley]] || United States
+|-
+| colspan=2| ''[[Marriage Story]]'' || [[Noah Baumbach]] || United States, United Kingdom
+|-
+| colspan=2| ''[[Military Wives (film)|Military Wives]]'' || [[Peter Cattaneo]] || United Kingdom
+|-
+| colspan=2| ''[[Mosul (2019 action film)|Mosul]]'' || [[Matthew Michael Carnahan]] || United States
+|-
+| colspan=2| ''[[Motherless Brooklyn (film)|Motherless Brooklyn]]'' || [[Edward Norton]] || United States
+|-
+| ''[[No.7 Cherry Lane]]'' || 繼園臺七號 || [[Yonfan]] || Hong Kong, China
+|-
+| colspan=2| ''[[Ordinary Love (film)|Ordinary Love]]'' || [[Lisa Barros D'Sa]] and Glenn Leyburn || United Kingdom, Ireland
+|-
+| colspan=2| ''[[The Other Lamb]]'' || [[Małgorzata Szumowska]] || United States, Ireland, Belgium
+|-
+| ''[[Pain and Glory]]'' || ''Dolor y gloria'' || [[Pedro Almodóvar]] || Spain
+|-
+| ''[[The Painted Bird (film)|The Painted Bird]]'' || ''Nabarvené ptáče'' || [[Václav Marhoul]] || Czech Republic, Slovakia, Ukraine
+|-
+| ''[[Parasite (2019 film)|Parasite]]'' || 기생충 || [[Bong Joon-ho]] || South Korea
+|-
+| ''[[Pelican Blood (2019 film)|Pelican Blood]]'' || ''Pelikanblut'' || [[Katrin Gebbe]] || Germany, Bulgaria
+|-
+| colspan=2| ''[[The Personal History of David Copperfield]]'' || [[Armando Iannucci]] || United Kingdom, United States
+|-
+| ''[[Portrait of a Lady on Fire]]'' || ''Portrait de la jeune fille en feu'' || [[Céline Sciamma]] || France
+|-
+| colspan=2| ''[[The Report (2019 film)|The Report]]'' || [[Scott Z. Burns]] || United States
+|-
+| ''[[Saturday Fiction]]'' || 兰心大剧院 || [[Lou Ye]] || China
+|-
+| colspan=2| ''[[Seberg]]'' || [[Benedict Andrews]] || United States, United Kingdom
+|-
+| colspan=2| ''[[Sibyl (2019 film)|Sibyl]]'' || [[Justine Triet]] || France, Belgium
+|-
+| colspan=2| ''[[Synchronic (film)|Synchronic]]'' || [[Aaron Moorehead]] and [[Justin Benson (filmmaker)|Justin Benson]] || United States
+|-
+| ''[[The Truth (2019 film)|The Truth]]'' || ''La Vérité'' || [[Hirokazu Kore-eda]] || France, Japan
+|-
+| colspan=2| ''[[The Two Popes]]'' || [[Fernando Meirelles]] || United Kingdom, United States, Italy
+|-
+| colspan=2| ''[[Uncut Gems]]'' || [[Safdie brothers|Joshua and Benjamin Safdie]] || United States
+|-
+| colspan=2| ''[[Wasp Network (film)|Wasp Network]]'' || [[Olivier Assayas]] || France, Brazil, Spain, Belgium
+|-
+| colspan=2| ''[[Waves (2019 film)|Waves]]'' || [[Trey Edward Shults]] || United States
+|-
+| ''[[Weathering with You]]'' || 天気の子 || [[Makoto Shinkai]] || Japan
+|-
+| ''[[While at War]]'' || ''Mientras dure la guerra'' || [[Alejandro Amenábar]] || Spain, Argentina
+|}
+
+===Contemporary World Cinema===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[37 Seconds]]'' || [[Hikari (director)|Hikari]]|| Japan
+|-
+| colspan=2| ''[[Adam (2019 Moroccan film)|Adam]]'' || [[Maryam Touzani]] || Morocco
+|-
+| ''[[And the Birds Rained Down]]'' || ''Il pleuvait des oiseaux'' || [[Louise Archambault]] || Canada
+|-
+| colspan=2| ''[[Antigone (2019 film)|Antigone]]'' || [[Sophie Deraspe]] || Canada
+|-
+| ''[[Arab Blues]]'' || ''Un divan à Tunis'' || Manele Labidi Labbé || France, Tunisia
+|-
+| ''[[Atlantics]]'' || ''Atlantique'' || [[Mati Diop]] || Belgium, France, Senegal
+|-
+| ''[[Atlantis (2019 film)|Atlantis]]'' || Атлантида || [[Valentyn Vasyanovych]] || Ukraine
+|-
+| colspan=2| ''[[Bacurau]]'' || [[Kleber Mendonça Filho]] and Juliano Dornelles || Brazil, France
+|-
+| ''[[Balloon (2019 Chinese film)|Balloon]]'' || 气球 || [[Pema Tseden]] || China
+|-
+| colspan=2| ''[[The Barefoot Emperor]]'' || Jessica Woodworth and Peter Brosens || Belgium
+|-
+| ''[[Beanpole (film)|Beanpole]]'' || Дылда || [[Kantemir Balagov]] || Russia
+|-
+| colspan=2| ''[[Beneath the Blue Suburban Skies]]'' || [[Edward Burns]] || rowspan="2" | United States
+|-
+| colspan=2| ''[[Blow the Man Down (film)|Blow the Man Down]]'' || Danielle Krudy and Bridget Savage Cole 
+|-
+| ''[[The Body Remembers When the World Broke Open]]'' 
+|''Malkʼwalaʼmida uḵwineʼ leʼołeʼ yax̱idixa̱nʼs ʼnalax̱''|| [[Elle-Máijá Tailfeathers]] and [[Kathleen Hepburn]] || Canada
+|-
+| colspan=2| ''[[Bombay Rose]]'' || [[Gitanjali Rao]] || India
+|-
+| colspan=2| ''[[Castle in the Ground]]'' || [[Joey Klein]] || Canada
+|-
+| colspan=2| ''[[Chicuarotes]]'' || [[Gael García Bernal]] || Mexico
+|-
+| colspan=2| ''[[The Climb (2019 film)|The Climb]]'' || [[Michael Angelo Covino]]|| United States
+|-
+| ''[[Corpus Christi (2019 film)|Corpus Christi]]'' || ''Boże Ciało'' || [[Jan Komasa]] || Poland, France
+|-
+| ''[[The County]]'' || ''Héraðið'' || [[Grímur Hákonarson]] || Iceland
+|-
+| ''[[Dogs Don't Wear Pants]]'' || ''Koirat eivät käytä housuja'' || J-P Valkeapää || Finland
+|-
+| ''[[The Father (2019 film)|The Father]]'' || Бащата || [[Petar Valchanov]] and [[Kristina Grozeva]] || Bulgaria, Greece
+|-
+| colspan=2| ''[[Flatland (2019 film)|Flatland]]'' || [[Jenna Bass]] || South Africa, Luxembourg, Germany
+|-
+| ''[[A Girl Missing]]'' || よこがお || [[Koji Fukada]]|| Japan, France
+|-
+| colspan=2| ''[[Hala (film)|Hala]]'' || [[Minhal Baig]] || United States
+|-
+| colspan=2| ''Henry Glassie: Field Work'' || [[Pat Collins (director)|Pat Collins]]|| Ireland
+|-
+| ''[[Incitement (film)|Incitement]]'' || ימים נוראים || [[Yaron Zilberman]] || Israel
+|-
+| colspan=2| ''[[Instinct (2019 film)|Instinct]]'' || [[Halina Reijn]] || Netherlands
+|-
+| ''[[The Invisible Life of Eurídice Gusmão]]'' || ''A Vida Invisível de Eurídice Gusmão''|| [[Karim Aïnouz]] || Brazil, Germany
+|-
+| colspan=2| ''[[Jallikattu (2019 film)|Jallikattu]]'' || [[Lijo Jose Pellissery]] || India
+|-
+| colspan=2| ''[[Knuckle City]]'' || [[Jahmil X. T. Qubeka]]|| South Africa
+|-
+| colspan=2| ''[[La Llorona (2019 film)|La Llorona]]'' || [[Jayro Bustamante]] || Guatemala
+|-
+| colspan=2| ''[[The Last Porno Show]]'' || [[Kire Paputts]] || Canada
+|-
+| ''[[The Long Walk (2019 film)|The Long Walk]]'' || ບໍ່ມີວັນຈາກ || [[Mattie Do]] || Laos
+|-
+| ''[[Made in Bangladesh (2019 film)|Made in Bangladesh]]'' || শিমু || [[Rubaiyat Hossain]] || Bangladesh, France, Denmark, Portugal
+|-
+| colspan=2| ''Mariam'' || Sharipa Urazbayeva || Kazakhstan, Germany
+|-
+| ''[[Maria's Paradise]]'' || ''Marian paratiisi'' || [[Zaida Bergroth]] || Finland
+|-
+| colspan=2| ''[[Les Misérables (2019 film)|Les Misérables]]'' || [[Ladj Ly]] || France
+|-
+| colspan=2| ''[[Nobadi]]'' || [[Karl Markovics]] || Austria
+|-
+| ''[[Our Lady of the Nile (film)|Our Lady of the Nile]]'' || ''Notre-Dame du Nil'' || [[Atiq Rahimi]] || France, Belgium, Rwanda, Monaco
+|-
+| ''[[The Perfect Candidate]]'' || المرشحة المثالية || [[Haifaa al-Mansour]] || Saudi Arabia
+|-
+| colspan=2| ''[[Red Fields]]'' || [[Keren Yedaya]] || Israel
+|-
+| ''Resin'' || ''Harpiks'' || [[Daniel Borgman]] || Denmark
+|-
+| ''[[So Long, My Son]]'' || 地久天长 || [[Wang Xiaoshuai]] || China
+|-
+| ''[[South Terminal]]'' || ''Terminal Sud'' || Rabah Ameur-Zaïmeche || France
+|-
+| ''[[Spider (2019 film)|Spider]]'' || ''Araña'' || [[Andrés Wood]] || Chile
+|-
+| ''[[A Sun]]'' || 陽光普照 || [[Chung Mong-hong]] || Taiwan
+|-
+| ''[[Synonyms (film)|Synonyms]]'' || ''Synonymes'' || [[Nadav Lapid]] || France, Israel, Germany
+|-
+| colspan=2| ''[[Tammy's Always Dying]]'' || [[Amy Jo Johnson]] || Canada
+|-
+| ''[[Three Summers (2019 film)|Three Summers]]'' || ''Três Verões'' || [[Sandra Kogut]] || Brazil
+|-
+| colspan=2| ''[[Verdict (2019 film)|Verdict]]'' || Raymund Ribay Gutierrez || Philippines
+|-
+| colspan=2| ''[[White Lie (film)|White Lie]]'' || [[Yonah Lewis]] and [[Calvin Thomas (director)|Calvin Thomas]] || Canada
+|-
+| ''[[A White, White Day]]'' || ''Hvítur, Hvítur Dagur'' || [[Hlynur Pálmason]] || Iceland
+|-
+| ''[[The Wild Goose Lake]]'' || 南方车站的聚会 || [[Diao Yinan]] || China
+|-
+| ''[[You Will Die at Twenty]]'' || ستموت في العشرين || [[Amjad Abu Alala]]|| Sudan, France, Egypt, Germany, Norway, Qatar
+|}
+
+===Masters===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| ''[[About Endlessness]]'' || ''Om det oändliga'' || [[Roy Andersson]] || Sweden
+|-
+| ''[[Devil Between the Legs]]'' || ''El Diablo entre las Piernas'' || [[Arturo Ripstein]] || Mexico
+|-
+| colspan=2| ''[[A Hidden Life (2019 film)|A Hidden Life]]'' || [[Terrence Malick]] || United States, Germany
+|-
+| ''[[I Was at Home, But]]'' || ''Ich war zuhause, aber'' || [[Angela Schanelec]] || Germany
+|-
+| ''[[It Must Be Heaven]]'' 
+|إن شئت كما في السماء|| [[Elia Suleiman]] || France, Canada, Palestine, Turkey
+|-
+| colspan=2| ''[[Jordan River Anderson, the Messenger]]'' || [[Alanis Obomsawin]] || Canada
+|-
+| colspan=2| ''[[Sorry We Missed You]]'' || [[Ken Loach]] || United Kingdom, France, Belgium
+|-
+| ''[[The Traitor (2019 film)|The Traitor]]'' || ''Il traditore'' || [[Marco Bellocchio]] || Italy, France, Brazil, Germany
+|-
+| ''[[To the Ends of the Earth (2019 film)|To the Ends of the Earth]]'' || 旅のおわり世界のはじまり || [[Kiyoshi Kurosawa]] || Japan, Uzbekistan, Qatar
+|-
+| ''[[The Whistlers (film)|The Whistlers]]'' || ''La Gomera'' || [[Corneliu Porumboiu]] || Romania, France, Germany
+|-
+| colspan=2| ''[[Zombi Child]]'' || [[Bertrand Bonello]] || France
+|}
+
+===Documentaries===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''And We Go Green'' || [[Fisher Stevens]] and [[Malcolm Venville]] || United States
+|-
+| colspan=2| ''[[The Australian Dream (2019 film)|The Australian Dream]]'' || [[Daniel Gordon (film director)|Daniel Gordon]] || Australia, United Kingdom
+|-
+| colspan=2| ''[[Bikram: Yogi, Guru, Predator]]'' || [[Eva Orner]] || United States
+|-
+| colspan=2| ''The Capote Tapes'' || Ebs Burnough || United States, United Kingdom
+|-
+| colspan=2| ''[[The Cave (2019 Syrian film)|The Cave]]'' || [[Feras Fayyad]] || Syria, Denmark
+|-
+| colspan=2| ''[[Citizen K]]'' || [[Alex Gibney]] || United States
+|-
+| ''[[Collective (2019 film)|Collective]]'' 
+|''Colectiv''|| [[Alexander Nanau]] || Romania
+|-
+| colspan=2| ''[[Coppers (film)|Coppers]]'' || [[Alan Zweig]] || Canada
+|-
+| ''The Cordillera of Dreams'' || ''La cordillère des songes'' || [[Patricio Guzmán]] || Chile, France
+|-
+| colspan=2| ''Cunningham'' || Alla Kovgan || Germany, France, United Kingdom, United States
+|-
+| colspan=2| ''[[Dads (film)|Dads]]'' || [[Bryce Dallas Howard]] || rowspan="2" | United States
+|-
+| colspan=2| ''[[Desert One (film)|Desert One]]'' || [[Barbara Kopple]] 
+|-
+| colspan=2| ''[[I Am Not Alone]]'' || [[Garin Hovannisian]] || Armenia, United States
+|-
+| colspan=2| ''Ibrahim: A Fate to Define'' || Lina Al Abed || Lebanon, Palestine, Denmark, Qatar
+|-
+| colspan=2| ''[[The Kingmaker (film)|The Kingmaker]]'' || [[Lauren Greenfield]] || rowspan="2" | United States
+|-
+| colspan=2| ''Letter to the Editor'' || [[Alan Berliner]] 
+|-
+| colspan=2| ''Love Child'' || [[Eva Mulvad]] || Denmark
+|-
+| colspan=2| ''My English Cousin'' || Karim Sayad || Switzerland, Qatar, Algeria
+|-
+| colspan=2| ''Paris Stalingrad'' || [[Hind Meddeb]] || France
+|-
+| colspan=2| ''Ready for War'' || Andrew Renzi || United States
+|-
+| colspan=2| ''[[Red Penguins]]'' || [[Gabe Polsky]] || United States, Russia
+|-
+| colspan=2| ''Sing Me a Song'' || Thomas Balmès || France, Germany, Switzerland
+|-
+| colspan=2| ''[[There's Something in the Water]]'' || [[Elliot Page]] and Ian Daniel || rowspan="2" | Canada
+|-
+| colspan=2| ''[[This Is Not a Movie (2019 film)|This Is Not a Movie]]'' || [[Yung Chang]] 
+|-
+| colspan=2| ''[[Women Make Film|Women Make Film: A New Road Movie Through Cinema]]'' || [[Mark Cousins (film critic)|Mark Cousins]] || United Kingdom
+|}
+
+===Discovery===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[1982 (2019 film)|1982]]'' || Oualid Mouaness || United States, Lebanon, Norway, Qatar
+|-
+| colspan=2| ''[[Africa (2019 film)|Africa]]'' || Oren Gerner || Israel
+|-
+| ''The Antenna'' || ''Bina'' || Orçun Behram || Turkey
+|-
+| ''The Audition'' || ''Das Vorspiel'' || [[Ina Weisse]] || Germany, France
+|-
+| ''August'' || ''Agosto'' || Armando Capó || Cuba, Costa Rica, France
+|-
+| colspan=2| ''[[Black Conflux]]'' || [[Nicole Dorsey]] || Canada
+|-
+| ''[[Bring Me Home (film)|Bring Me Home]]'' || 나를 찾아줘 || [[Kim Seung-woo]] || South Korea
+|-
+| colspan=2| ''[[A Bump Along the Way]]'' || Shelly Love || United Kingdom
+|-
+| colspan=2| ''[[Calm with Horses]]'' || Nick Rowland || United Kingdom, Ireland
+|-
+| ''Certified Mail'' || ''Bi Elm El Wossul'' || Hisham Saqr || Egypt
+|-
+| colspan=2| ''Comets'' || Tamar Shavgulidze || Georgia
+|-
+| colspan=2| ''Disco'' || Jorunn Myklebust Syversen || Norway
+|-
+| colspan=2| ''[[Easy Land]]'' || [[Sanja Živković]] || Canada
+|-
+| colspan=2| ''Entwined'' || Minos Nikolakakis || Greece
+|-
+| colspan=2| ''[[The Giant (2019 film)|The Giant]]'' || David Raboy || United States
+|-
+| ''The Good Intentions'' || ''Las Buenas Intenciones'' || [[Ana García Blaya]] || Argentina
+|-
+| colspan=2| ''[[Hearts and Bones (film)|Hearts and Bones]]'' || [[Ben Lawrence (director)|Ben Lawrence]] || Australia
+|-
+| ''[[Hope (2019 film)|Hope]]'' || ''Håp'' || [[Maria Sødahl]] || Norway, Sweden
+|-
+| colspan=2| ''[[Kuessipan]]'' || [[Myriam Verreault]] || Canada
+|-
+| ''Lina from Lima'' || ''Lina de Lima'' || María Paz González || Chile, Argentina, Peru
+|-
+| colspan=2| ''The Lost Okoroshi'' || Abba Makama || Nigeria
+|-
+| colspan=2| ''Love Me Tender'' || [[Klaudia Reynicke]] || Switzerland
+|-
+| colspan=2| ''[[Murmur (2019 film)|Murmur]]'' || [[Heather Young (filmmaker)|Heather Young]] || Canada
+|-
+| ''My Life as a Comedian'' || ''En komikers uppväxt'' || [[Rojda Sekersöz]]|| Sweden, Belgium
+|-
+| colspan=2| ''[[Noura's Dream]]'' || [[Hinde Boujemaa]] || Tunisia, Belgium, France, Qatar
+|-
+| colspan=2| ''[[The Obituary of Tunde Johnson]]'' || [[Ali LeRoi]] || United States
+|-
+| colspan=2| ''[[Pompei (2019 film)|Pompei]]'' || Anna Falguères and John Shank || Belgium, Canada, France
+|-
+| colspan=2| ''[[Raf (film)|Raf]]'' || Harry Cepka || rowspan="2" | Canada
+|-
+| colspan=2| ''[[The Rest of Us (film)|The Rest of Us]]'' || [[Aisling Chin-Yee]] 
+|-
+| colspan=2| ''[[Sea Fever]]'' || [[Neasa Hardiman]] || Ireland, Sweden, Belgium, United Kingdom
+|-
+| colspan=2| ''Simple Women'' || Chiara Malta || Italy, Romania
+|-
+| colspan=2| ''[[Sole (film)|Sole]]'' || Carlo Sironi || Italy, Poland
+|-
+| ''Son-Mother'' || ''Pesar-Madar'' || [[Mahnaz Mohammadi]] || Iran, Czech Republic
+|-
+| ''[[Stories from the Chestnut Woods]]'' || ''Zgodbe iz kostanjevih gozdov'' || Gregor Božič || Slovenia, Italy
+|-
+| colspan=2| ''[[Sweetness in the Belly]]'' || [[Zeresenay Berhane Mehari]] || Canada, Ireland
+|-
+| ''[[Two of Us (2019 film)|Two of Us]]'' || ''Deux'' || Filippo Meneghetti || France, Luxembourg, Belgium
+|-
+| colspan=2| ''[[Zana (film)|Zana]]'' || Antoneta Kastrati || Kosovo, Albania
+|}
+
+===Short Cuts===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| ''[[All Cats Are Grey in the Dark]]'' || ''Nachts sind alle Katzen grau'' || Lasse Linder || Switzerland
+|-
+| colspan=2| ''All Inclusive'' || Teemu Nikki || Finland
+|-
+| ''And Then the Bear'' || ''L'Heure de l'ours'' || Agnès Patron || France
+|-
+| colspan=2| ''Ani'' || Josephine Stewart-Te Whiu || New Zealand
+|-
+| colspan=2| ''Anna'' || Dekel Berenson || Ukraine, Israel, United Kingdom
+|-
+| ''Are You Hungry?'' || ''Onko sulla nälkä?'' || Teemu Niukkanen || Finland
+|-
+| ''Austral Fever'' || ''Fiebre Austral'' || Thomas Woodroffe || Chile
+|-
+| colspan=2| ''BARAKAT'' || Manon Nammour || Lebanon
+|-
+| colspan=2| ''Bare Trees in the Mist'' || Rajan Kathet || Nepal
+|-
+| ''Butterflies'' || ''Parparim'' || [[Yona Rozenkier]] || Israel, France
+|-
+| colspan=2| ''Daddio'' || [[Casey Wilson]] || United States
+|-
+| colspan=2| ''Darling'' || [[Saim Sadiq]] || Pakistan
+|-
+| ''[[Daughter (2019 film)|Daughter]]'' || ''Dcera'' || [[Daria Kashcheeva]] || Czech Republic
+|-
+| colspan=2| ''[[Delphine (2019 film)|Delphine]]'' || [[Chloé Robichaud]] || Canada
+|-
+| ''[[The Depths (2019 film)|The Depths]]'' || ''Les Profondeurs'' || [[Ariane Louis-Seize]] || Canada
+|-
+| ''Exam'' || ''Emtehan'' || Sonia K. Hadad || Iran
+|-
+| ''Flesh'' || ''Carne'' || Camila Kater || Brazil, Spain
+|-
+| colspan=2| ''Flood'' || [[Joseph Amenta]] || Canada
+|-
+| colspan=2| ''A Fool God'' || Hiwot Admasu Getaneh || France
+|-
+| colspan=2| ''[[God's Nightmares]]'' || [[Daniel Cockburn]] || Canada
+|-
+| ''Hello Ahma'' || ''gui'' || [[Siyou Tan]] || Singapore
+|-
+| colspan=2| ''Highway to Heaven'' || Sandra Ignagni || rowspan="2" | Canada
+|-
+| colspan=2| ''[[Hot Flash (film)|Hot Flash]]'' || [[Thea Hollatz]] 
+|-
+| colspan=2| ''Human Nature'' || Sverre Fredriksen || Netherlands
+|-
+| colspan=2| ''[[I Am in the World as Free and Slender as a Deer on a Plain]]'' || [[Sofia Banzhaf]] || rowspan="2" | Canada
+|-
+| ''[[I'll End Up in Jail]]'' || ''Je finirai en prison'' || [[Alexandre Dostie]] 
+|-
+| colspan=2| ''It's Nothing'' || Anna Maguire || Canada, United Kingdom
+|-
+| colspan=2| ''[[Jarvik (film)|Jarvik]]'' || [[Émilie Mannering]] || rowspan="2" | Canada
+|-
+| colspan=2| ''Life Support'' || [[Renuka Jeyapalan]] 
+|-
+| colspan=2| ''Locals Only'' || Brent Harris || South Africa
+|-
+| colspan=2| ''Lucia en el limbo'' || [[Valentina Maurel]] || Belgium, France, Costa Rica
+|-
+| colspan=2| ''Measure'' || [[Karen Chapman (director)|Karen Chapman]] || Canada
+|-
+| ''The Nap'' || ''La Siesta'' || Federico Luis Tachella || Argentina
+|-
+| colspan=2| ''Nimic'' || [[Yorgos Lanthimos]] || Germany, United Kingdom, United States
+|-
+| colspan=2| ''[[No Crying at the Dinner Table]]'' || [[Carol Nguyen]] || rowspan="5" | Canada
+|-
+| colspan=2| ''[[Now Is the Time (film)|Now Is the Time]]'' || [[Christopher Auchter]] 
+|-
+| colspan=2| ''Oracle'' || [[Aaron Poole]] 
+|-
+| ''[[The Physics of Sorrow]]'' || ''Physique de la tristesse'' || [[Theodore Ushev]] 
+|-
+| colspan=2| ''[[Please Speak Continuously and Describe Your Experiences as They Come to You]]'' || [[Brandon Cronenberg]] 
+|-
+| colspan=2| ''The Raft'' || Sylvain Cruiziat || Germany
+|-
+| colspan=2| ''[[Rebel (2019 film)|Rebel]]'' || [[Pier-Philippe Chevigny]] || Canada
+|-
+| colspan=2| ''Reminiscences of the Green Revolution'' || Dean Colin Marcial || Philippines
+|-
+| colspan=2| ''Route-3'' || Thanasis Neofotistos || Greece, Bosnia and Herzegovina
+|-
+| colspan=2| ''Sadla'' || Zamo Mkhwanazi || South Africa
+|-
+| ''She Runs'' || ''Nan Fang Shao Nv'' || Qiu Yang || China, France
+|-
+| ''Something to Remember'' || ''Något att minnas'' || Niki Lindroth von Bahr || Sweden
+|-
+| colspan=2| ''Thirsty'' || Nicole Delaney || United States
+|-
+| colspan=2| ''This Ink Runs Deep'' || [[Asia Youngman]] || Canada
+|-
+| ''Toomas Beneath the Valley of the Wild Wolves'' || ''Toomas teispool metsikute huntide orgu'' || Chintis Lundgren || Croatia, Estonia, France
+|-
+| ''The Trap'' || ''Fakh'' || Nada Riyadh || Egypt, Germany
+|-
+| colspan=2| ''Volcano'' || Karen Moore || Canada
+|-
+| ''Watermelon Juice'' || ''Suc de síndria'' || [[Irene Moray]] || Spain
+|-
+| ''Who Talks'' || ''Ingen Lyssnar'' || Elin Övergaard || Sweden
+|-
+| colspan=2| ''Why Slugs Have No Legs'' || Aline Höchli || Switzerland
+|-
+| colspan=2| ''Yandere'' || William Laboury || France
+|}
+
+===Midnight Madness===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Blood Quantum (film)|Blood Quantum]]'' || [[Jeff Barnaby]] || Canada
+|-
+| colspan=2| ''[[Color Out of Space (film)|Color Out of Space]]'' || [[Richard Stanley (director)|Richard Stanley]] || United States
+|-
+| ''Crazy World'' || ''Ani Mulalu'' || [[Wakaliwood|Isaac Nabwana]] || Uganda
+|-
+| ''[[First Love (2019 film)|First Love]]'' || 初恋 || [[Takashi Miike]] || Japan
+|-
+| colspan=2| ''[[Gundala (film)|Gundala]]'' || [[Joko Anwar]] || Indonesia
+|-
+| ''[[The Platform (film)|The Platform]]'' || ''El Hoyo'' || [[Galder Gaztelu-Urrutia]] || Spain
+|-
+| colspan=2| ''[[Saint Maud]]'' || Rose Glass || United Kingdom
+|-
+| colspan=2| ''[[The Twentieth Century (film)|The Twentieth Century]]'' || [[Matthew Rankin]] || Canada
+|-
+| colspan=2| ''[[The Vast of Night]]'' || [[Andrew Patterson (film director)|Andrew Patterson]] || rowspan="2" | United States
+|-
+| colspan=2| ''[[The Vigil (2019 film)|The Vigil]]'' || Keith Thomas 
+|}
+
+===Platform===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Anne at 13,000 Ft.]]'' || [[Kazik Radwanski]] || Canada
+|-
+| colspan=2| ''[[Martin Eden (2019 film)|Martin Eden]]'' || [[Pietro Marcello]] || Italy, France
+|-
+| ''[[The Moneychanger]]'' || ''Así habló el cambista'' || [[Federico Veiroj]] || Uruguay
+|-
+| colspan=2| ''[[My Zoe]]'' || [[Julie Delpy]] || United Kingdom, France, Germany
+|-
+| colspan=2| ''[[Proxima (film)|Proxima]]'' || [[Alice Winocour]] || France
+|-
+| colspan=2| ''[[Rocks (film)|Rocks]]'' || [[Sarah Gavron]] || United Kingdom
+|-
+| ''[[The Sleepwalkers (2019 film)|The Sleepwalkers]]'' || ''Los sonámbulos'' || [[Paula Hernández]] || Argentina
+|-
+| colspan=2| ''[[Sound of Metal]]'' || [[Darius Marder]] || United States
+|-
+| ''[[Wet Season (film)|Wet Season]]'' || 热带雨 || [[Anthony Chen]] || Singapore
+|-
+| ''[[Workforce (film)|Workforce]]'' || ''Mano de obra'' || [[David Zonana]] || Mexico
+|}
+
+===Primetime===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Black Bitch (TV series)|Black Bitch]]'' || [[Rachel Perkins]] || Australia
+|-
+| colspan=2| ''[[Briarpatch (TV anthology series)|Briarpatch]]'' || [[Andy Greenwald]] || rowspan="3" | United States
+|-
+| colspan=2| ''[[Limetown (TV series)|Limetown]]'' || Zack Akers and Skip Bronkie 
+|-
+| colspan=2| ''[[Mrs. Fletcher]]'' || [[Tom Perrotta]] 
+|-
+| ''[[Savages (TV series)|Savages]]'' || ''Les Sauvages'' || [[Rebecca Zlotowski]] || France
+|-
+| ''[[The Sleepers (TV series)|The Sleepers]]'' || ''Bez vedomí'' || [[Ivan Zachariáš]] and Ondřej Gabriel || Czech Republic
+|}
+
+===Cinemathèque===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[A Dry White Season]]'' || [[Euzhan Palcy]] || United States, France
+|-
+| colspan=2| ''[[The Last of Sheila]]'' || [[Herbert Ross]] || rowspan="2" | United States
+|-
+| colspan=2| ''[[The Last Waltz]]'' || [[Martin Scorsese]] 
+|-
+| colspan=2| ''[[Pickpocket (film)|Pickpocket]]'' || [[Robert Bresson]] || France
+|-
+| colspan=2| ''[[No (2012 film)|No]]'' || [[Pablo Larraín]] || Chile, France, United States
+|}
+
+===Wavelengths===
+{| class="wikitable" width=100%
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[143 Sahara Street]]'' || Hassen Ferhani || Algeria
+|-
+| colspan=2| ''2minutes40seconds'' || Han Ok-hee || 
+|-
+| colspan=2| ''2008'' || Blake Williams || Canada
+|-
+| colspan=2| ''Amusement Ride'' || Tomonari Nishikawa || 
+|-
+| colspan=2| ''Austrian Pavilion'' || Philipp Fleischmann || 
+|-
+| colspan=2| ''Billy'' || Zachary Epcar || 
+|-
+| colspan=2| ''The Bite'' || Pedro Nemes Marques || 
+|-
+| colspan=2| ''Black Sun'' || Maureen Fazendeiro || 
+|-
+| colspan=2| ''Book of Hours'' || Annie MacDonell || Canada
+|-
+| colspan=2| ''Circumplector'' || Gaston Solnicki || 
+|-
+| colspan=2| ''Cézanne'' || Luke Fowler || 
+|-
+| ''Endless Night'' || ''Longa noite'' || Eloy Enciso || Spain
+|-
+| ''[[The Fever (2019 film)|The Fever]]'' || ''A Febre'' || [[Maya Da-Rin]]|| Brazil, France, Germany
+|-
+| colspan=2| ''Un Film Dramatique'' || [[Éric Baudelaire]] || France
+|-
+| colspan=2| ''[[Fire Will Come]]'' || [[Oliver Laxe]] || Spain, France, Luxembourg
+|-
+| colspan=2| ''Heavy Metal Detox'' || Josef Dabernig || 
+|-
+| ''Heimat is a Space in Time'' || ''Heimat ist ein Raum aus Zeit'' || [[Thomas Heise]] || Germany, Austria
+|-
+| colspan=2| ''Hrvoji, Look at You from the Tower'' || Ryan Ferko || Canada
+|-
+| colspan=2| ''Krabi, 2562'' || Anocha Suwichakornpong and [[Ben Rivers]] || Thailand, United Kingdom
+|-
+| colspan=2| ''[[Liberté (2019 film)|Liberté]]'' || [[Albert Serra]] || France, Germany, Portugal, Spain
+|-
+| colspan=2| ''My Skin, Luminous'' || Gabino Rodríguez and [[Nicolás Pereda]] || Canada, Mexico
+|-
+| colspan=2| ''Remembrance: A Portrait Study'' || Edward Owens || 
+|-
+| colspan=2| ''SaF05'' || Charlotte Prodger || 
+|-
+| colspan=2| ''Second Generation'' || Miryam Charles || Canada
+|-
+| colspan=2| ''Seven Years in May'' || Affonso Uchôa || Brazil
+|-
+| colspan=2| ''Slow Volumes'' || Mike Gibisser || 
+|-
+| ''[[State Funeral (2019 film)|State Funeral]]''
+|Государственные похороны|| [[Sergei Loznitsa]] || Netherlands, Lithuania
+|-
+| colspan=2| ''Sun Rave'' || Roy Samaha || 
+|-
+| colspan=2| ''This Action Lies'' || James N. Kienitz Wilkins || 
+|-
+| colspan=2| ''Those That, At a Distance, Resemble Another'' || Jessica Sarah Rinland
+|-
+| colspan=2| ''A Topography of Memory'' || Burak Çevik || Turkey, Canada
+|-
+| colspan=2| ''Transcript'' || Erica Sheu
+|-
+| colspan=2| ''(tourism studies)'' || Joshua Gen Solondz || 
+|-
+| colspan=2| ''Vever (for Barbara)'' || Deborah Stratman || 
+|-
+| colspan=2| ''[[Vitalina Varela]]'' || [[Pedro Costa]] || Portugal
+|-
+| colspan=2| ''We Still Have to Close Our Eyes'' || John Torres || 
+|-
+| colspan=2| ''Who's Afraid of Ideology? Part 2'' || Marwa Arsanios || 
+|}
+
+==Canada's Top Ten==
+TIFF's annual [[Canada's Top Ten]] list, its national critics and festival programmers poll of the ten best feature and short films of the year, was released on 11 December 2019.<ref>Norman Wilner, [https://nowtoronto.com/movies/features/tiff-top-10-canadian-films-2019/ "TIFF announces Canada's top 10 films of 2019"]. ''[[Now (newspaper)|Now]]'', 11 December 2019.</ref>
+
+===Feature films===
+*''[[And the Birds Rained Down]] (Il pleuvait des oiseaux)'' – [[Louise Archambault]]
+*''[[Anne at 13,000 Ft.]]'' – [[Kazik Radwanski]]
+*''[[Antigone (2019 film)|Antigone]]'' – [[Sophie Deraspe]]
+*''[[Black Conflux]]'' – [[Nicole Dorsey]]
+*''[[The Body Remembers When the World Broke Open]]'' – [[Elle-Máijá Tailfeathers]] and [[Kathleen Hepburn]]
+*''[[Matthias & Maxime]]'' – [[Xavier Dolan]]
+*''[[Murmur (2019 film)|Murmur]]'' – [[Heather Young (filmmaker)|Heather Young]]
+*''[[One Day in the Life of Noah Piugattuk]]'' – [[Zacharias Kunuk]]
+*''[[The Twentieth Century (film)|The Twentieth Century]]'' – [[Matthew Rankin]]
+*''[[White Lie (film)|White Lie]]'' – [[Calvin Thomas (director)|Calvin Thomas]] and [[Yonah Lewis]]
+
+===Short films===
+*''[[Acadiana (film)|Acadiana]]'' – [[Guillaume Fournier]], [[Samuel Matteau]] and [[Yannick Nolin]]
+*''[[Cityscape (2019 film)|Cityscape]]'' – [[Michael Snow]]
+*''[[Delphine (2019 film)|Delphine]]'' – [[Chloé Robichaud]]
+*''[[Docking (film)|Docking]]'' – [[Trevor Anderson (filmmaker)|Trevor Anderson]]
+*''[[I Am in the World as Free and Slender as a Deer on a Plain]]'' – [[Sofia Banzhaf]]
+*''[[Jarvik (film)|Jarvik]]'' – [[Émilie Mannering]]
+*''[[No Crying at the Dinner Table]]'' – [[Carol Nguyen]]
+*''[[The Physics of Sorrow]]'' – [[Theodore Ushev]]
+*''[[Please Speak Continuously and Describe Your Experiences as They Come to You]]'' – [[Brandon Cronenberg]]
+*''[[Throat Singing in Kangirsuk]] (Katatjatuuk Kangirsumi)'' – [[Eva Kaukai]] and [[Manon Chamberland]]
+
+==References==
+{{reflist}}
+
+==External links==
+{{Commons category}}
+* [http://www.tiff.net Official site]
+* [https://www.imdb.com/event/ev0000659/2019 2019 Toronto International Film Festival] at [[IMDb]]
+
+{{TIFF |state=collapsed}}
+
+[[Category:Toronto International Film Festival by year|2019]]
+[[Category:2019 film festivals|Toronto]]
+[[Category:2019 in Toronto]]
+[[Category:2019 in Canadian cinema]]
+[[Category:September 2019 in Canada]]

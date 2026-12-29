@@ -1,0 +1,101 @@
+{{PGA awards short description|works-year=2026}}
+{{Infobox award
+| name          = 38th Annual Producers Guild Awards
+| date          = {{start date|2027|02|27}}
+| location      = [[Fairmont Century Plaza]], [[Los Angeles]], [[California]]
+| country       = United States
+| presenter     = [[Producers Guild of America]]
+| award1_type   = Best Producer(s) Motion Picture:
+| award1_winner = <!-- ''[[film]]'' – producers -->
+| award2_type   = Best Producer(s) Animated&nbsp;Feature:
+| award2_winner = <!-- ''[[film]]'' – producers -->
+| award3_type   = Best Producer(s) Documentary Motion Picture:
+| award3_winner = <!-- ''[[film]]'' – producers -->
+| award4_type   = 
+| award4_winner = 
+| award5_type   = 
+| award5_winner = 
+| previous      = [[37th Producers Guild of America Awards|37th]]
+| main          = [[Producers Guild of America Awards|PGA Awards]]
+| next          = 39th
+}}
+
+The '''38th Producers Guild of America Awards''' (also known as '''2027 Producers Guild Awards''' or '''2027 PGA Awards'''), honoring the best [[Film producer|film]] and [[television producer]]s of 2026, will be held at the [[Fairmont Century Plaza]] in [[Los Angeles]], [[California]] on February 27, 2027. The nominees in the documentary category were announced on December 8, 2026,<ref name="DocumentaryNominationsPGA">{{cite press release |author=<!--Not stated--> |title=2027 Producers Guild Awards Documentary Motion Picture Nominees & PGA Innovation Award Finalists Announced |url=https://producersguild.org/2027-pga-awards-documentary-motion-pictures-nominees-pga-innovation-award-finalists/ |location=Los Angeles |publisher=[[Producers Guild of America]] |agency= |date=December 8, 2026 |access-date=December 10, 2026}}</ref><ref name="DocumentaryNominationsTHR">{{cite web |last1=Lewis |first1=Hilary |title=''Musk'', ''You Can See Everything'' Among PGA Documentary Award Nominees |url=https://www.hollywoodreporter.com/movies/movie-news/2027-producers-guild-documentary-nominees-1236772091/ |website=[[The Hollywood Reporter]] |access-date=December 10, 2026 |date=December 8, 2026}}</ref> the nominations in the sports, children's, and short-form categories were announced on December 11, 2026,<ref>{{cite press release |author=<!--Not stated--> |title=2027 Producers Guild Award Nominees Announced for Sports, Children’s, and Short-Form Programs |url=https://producersguild.org/2027-pga-awards-sports-childrens-and-short-form-nominees/ |location=Los Angeles |publisher=[[Producers Guild of America]] |agency= |date=December 11, 2026 |access-date=December 14, 2026}}</ref><ref>{{cite news |last1=Schneider |first1=Michael |title=''Percy Jackson and the Olympians'', ''Camp Snoopy'', ''Tyson'', ''Desi Lydic Foxsplains'' Among PGA Nominees in Sports, Children's and Short-Form |url=https://variety.com/2026/tv/news/producers-guild-nominees-sports-childrens-short-form-2027-1236972575/ |access-date=December 14, 2026 |work=[[Variety (magazine)|Variety]] |date=December 11, 2026}}</ref> and the remaining nominations for film and television will be announced on January 8, 2027.<ref>{{cite press release |author=<!--Not stated--> |title=Producers Guild Announces Dates for the 2027 and 2028 Producers Guild Awards |url=https://producersguild.org/2027-2028-producers-guild-awards-key-dates/ |location=Los Angeles |publisher=[[Producers Guild of America]] |agency= |date=April 7, 2026 |access-date=December 10, 2026}}</ref><ref>{{cite news |last1=Davis |first1=Clayton |title=PGA Awards Announces 2027 and 2028 Ceremony Dates, Reveals Key Timeline |url=https://variety.com/2026/film/awards/pga-awards-2027-2028-dates-voting-timeline-1236710963/ |access-date=December 10, 2026 |work=[[Variety (magazine)|Variety]] |date=April 7, 2026}}</ref> The finalists for the PGA Innovation Award were announced on December 8, 2026.<ref name="DocumentaryNominationsPGA" /><ref name="DocumentaryNominationsTHR" />
+
+The PGA Innovation Award will be presented on February 25, 2027, at a reception in Los Angeles.<ref name="DocumentaryNominationsPGA" /><ref name="DocumentaryNominationsTHR" />
+
+== Winners and nominees ==
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Documentary Motion Picture|Outstanding Producer of Documentary Theatrical Motion Picture]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* ''[[The AI Doc: Or How I Became an Apocaloptimist]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+* ''[[American Doctor]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+* ''[[Closure (2026 film)|Closure]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+* ''[[Everest: The Other Side]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+* ''[[Musk (film)|Musk]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+* ''[[Nuisance Bear (2026 film)|Nuisance Bear]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+* ''[[You Can See Everything]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Outstanding Sports Program|Outstanding Sports Program]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* ''[[Formula 1: Drive to Survive]]''
+* ''[[Hard Knocks (2001 TV series)|Hard Knocks]]: Training Camp with the Seattle Seahawks''
+* ''Jerry West: The Logo''
+* ''Rafa''
+* ''Tyson''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Outstanding Children's Program|Outstanding Children's Program]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* ''Camp Snoopy''
+* ''[[Fraggle Rock: Back to the Rock#Christmas Specials (2022; 2025–26)|Fraggle Rock: A Holiday Gift]]''
+* ''[[Lego Star Wars#Television specials|Lego Star Wars: The Mandalorian]]''
+* ''[[Percy Jackson and the Olympians (TV series)|Percy Jackson & the Olympians]]''
+* ''[[Sesame Street]]''
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Short-Form Program
+|-
+| colspan="2" style="vertical-align:top;"|
+* ''Cunk on Cinema''
+* ''[[The Daily Show]]: Desi Lydic Foxsplains''
+* ''[[Hacks (TV series)|Hacks]]: Bit By Bit''
+* ''Inside the Pitt''
+* ''Sesame Street x Shrinking''
+|}
+
+===PGA Innovation Award===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| PGA Innovation Award
+|-
+| colspan="2" style="vertical-align:top;"|
+* ''Dear Upstairs Neighbors'' ([[Google DeepMind]])
+* ''Friday Night Baseball'' in Apple Immersive ([[Apple Inc.|Apple]])
+* ''Less Than 5gr of Saffron'' (Ten2Ten Films / Atlas V / iNK Stories)
+* ''The Old Stories: Moses'' (Innovative Dreams / [[Amazon MGM Studios]] / [[Wonder Project]])
+* [[Theodore Roosevelt Presidential Library]]: Immersive Visitor Experience ([[Future of StoryTelling]] / Local Projects)
+|}
+
+===Milestone Award===
+* Casey Bloys<ref>{{cite web |last1=Jones |first1=Marcus |title=Casey Bloys to Receive the Milestone Award at 2027 PGAs |url=https://www.indiewire.com/awards/results/pga-awards-2027-casey-bloys-milestone-award-1235226429/ |website=[[IndieWire]] |access-date=December 10, 2026 |date=November 10, 2026}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://producersguild.org/producers-guild-awards/ PGA Awards website]
+
+{{PGA Awards Chron}}
+
+[[Category:Producers Guild of America Awards|* 2026]]
+[[Category:2026 film awards]]
+[[Category:2026 television awards]]
+[[Category:2027 awards in the United States|Producers Guild of America Awards]]

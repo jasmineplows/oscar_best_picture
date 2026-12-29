@@ -1,0 +1,745 @@
+{{Short description|none}}
+{{Use dmy dates|date=July 2020}}
+{{Infobox Film festival
+| name           = 62nd Cannes Film Festival
+| image          = 2009 Cannes Film Festival poster.jpg
+| caption        = The poster shows a still from the film ''[[L'Avventura]]'' by [[Michelangelo Antonioni]].<ref name="Poster">{{cite web|url=http://www.festival-cannes.fr/en/theDailyArticle/56782.html |title=The Official 62nd Cannes Film Festival Poster |date=23 May 2009 |work=[[Cannes Film Festival]] |publisher=festival-cannes.com |access-date=24 May 2009 |archive-url=https://archive.today/20090620211829/http://www.festival-cannes.com/en/theDailyArticle/56782.html |archive-date=20 June 2009 |url-status=dead  }}</ref>
+| opening        = ''[[Up (2009 film)|Up]]''
+| closing        = ''[[Coco Chanel & Igor Stravinsky]]''
+| location       = [[Cannes]], [[France]]
+| founded        = 1946
+| awards         = [[Palme d'Or]]:<br>''[[The White Ribbon]]''
+| host           = [[Édouard Baer]]
+| number         = 20 (In Competition)
+| date           = 13–24 May 2009 
+| website        = {{URL|http://festival-cannes.com}}
+| main           = [[Cannes Film Festival]]
+| previous       = [[2008 Cannes Film Festival|2008]]
+| next           = [[2010 Cannes Film Festival|2010]]
+}}
+
+The '''62nd Cannes Film Festival'''  took place from 13 May to 24 May 2009. French actress [[Isabelle Huppert]] served as jury president for the main competition. Austrian filmmaker [[Michael Haneke]] won the [[Palme d'Or]], the festival's top prize, for the mystery drama film ''[[The White Ribbon]]''.<ref name="cinemafr">{{cite web|url=http://www.cinema-francais.fr/cannes/cannes_2009.htm |title=62ème Festival de Cannes |work=cinema-francais.fr |access-date=21 July 2017}}</ref>
+
+The festival opened with ''[[Up (2009 film)|Up]]'' by [[Pete Docter]],<ref>{{cite web|url=http://www.festival-cannes.com/en/films/up |title=Out of Competition - Opening Film - Up |work=festival-cannes.com |access-date=21 July 2017}}</ref><ref name="Up">{{cite web|url=http://www.festival-cannes.fr/en/article/56280.html |title=Up To Open Festival |access-date=24 April 2009 |work=festival-cannes.com |archive-url=https://web.archive.org/web/20120118033715/http://www.festival-cannes.com/en/article/56280.html |archive-date=18 January 2012 |url-status=dead  }}</ref> marking the first time that an animated film opened the festival, and closed with ''[[Coco Chanel & Igor Stravinsky]]'' by [[Jan Kounen]].<ref>{{cite web|url=http://www.festival-cannes.com/en/films/coco-chanel-igor-stravinsky |title=Out of Competition - Closing Film - Coco Chanel & Igor Stravinsky |work=festival-cannes.com |access-date=21 July 2017}}</ref>
+
+American filmmaker [[Clint Eastwood]] became the second recipient of the Honorary Palme d'Or.<ref name=":0">{{cite web|title=A Honorary Palme at the opening ceremony of the Festival de Cannes |url=http://www.festival-cannes.fr/en/article/58029.html |access-date=3 September 2015 |url-status=dead |archive-url=https://web.archive.org/web/20160124000809/http://www.festival-cannes.fr/en/article/58029.html |archive-date=24 January 2016 }}</ref>
+
+== Juries ==
+[[File:Jury Cannes 2009.jpg|thumb|272x272px|The members of the main competition jury.]]
+
+===Main competition===
+* [[Isabelle Huppert]], French actress – Jury President<ref>{{cite web|url=http://www.festival-cannes.fr/en/archives/2009/allJury.html |title=All Juries 2009 |work=festival-cannes.fr |url-status=dead |archive-url=https://web.archive.org/web/20151005102818/http://www.festival-cannes.fr/en/archives/2009/allJury.html |archive-date=5 October 2015 }}</ref>
+* [[Asia Argento]], Italian actress
+* [[Nuri Bilge Ceylan]], Turkish filmmaker
+* [[James Gray (film director)|James Gray]], American filmmaker
+* [[Hanif Kureishi]], British screenwriter
+* [[Lee Chang-dong]], South Korean filmmaker
+* [[Shu Qi]], Taiwanese actress
+* [[Sharmila Tagore]], Indian actress
+* [[Robin Wright]], American actress
+
+===Un Certain Regard===
+* [[Paolo Sorrentino]], Italian filmmaker – Jury President
+* Uma Da Cunha, Indian casting director and production consultant<ref name="Ebert">{{cite web|url=http://www.rogerebert.com/festivals-and-awards/going-to-the-movies-in-india |title=Going to the movies in India |last=Ebert |first=Roger |date=15 November 1999 |work=RogerEbert.com |access-date=26 May 2017}}</ref>
+* [[Julie Gayet]], French actress and film producer
+* [[Piers Handling]], Canadian director and CEO of [[Toronto International Film Festival|TIFF]]
+* [[Marit Kapla]], Swedish culture journalist
+
+===Caméra d'Or===
+* [[Roschdy Zem]], French actor and filmmaker – Jury President
+* Diane Baratier, French cinematographer
+* Olivier Chiavassa, French member of the fédération des Industries Techniques
+* [[Sandrine Ray]], French filmmaker
+* Charles Tesson, French critic
+* Edouard Waintrop, director of the Festival Fribourg
+
+===Cinéfondation and short films===
+* [[John Boorman]], English filmmaker – Jury President
+* [[Bertrand Bonello]], French filmmaker
+* [[Férid Boughedir]], Tunisian filmmaker
+* [[Leonor Silveira]], Portuguese actress
+* [[Zhang Ziyi]], Chinese actress and model
+
+==Official Selection==
+
+===In Competition===
+The following films were selected to compete for the [[Palme d'Or]]:<ref name="selection">{{cite news|url=http://www.festival-cannes.fr/en/archives/2009/allSelections.html |title=Official Selection 2009: All the Selection |work=festival-cannes.fr |url-status=dead |archive-url=https://web.archive.org/web/20131031132833/http://www.festival-cannes.fr/en/archives/2009/allSelections.html |archive-date=31 October 2013 }}</ref>
+{| class="wikitable" style="width: 100%"
+|-
+! scope="col" | English Title
+! scope="col" | Original Title
+! scope="col" | Director(s)
+! scope="col" | Production Country
+|-
+| colspan="2" |''[[Antichrist (film)|Antichrist]]''|| data-sort-value="von Trier" | [[Lars von Trier]] ||  Denmark, France, Italy, Germany, Poland, Sweden
+|-
+| colspan="2" |''[[Bright Star (film)|Bright Star]]''|| data-sort-value="Campion" | [[Jane Campion]] || United Kingdom, Australia, France
+|-
+| ''[[Broken Embraces]]''|| data-sort-value="abrazos" |{{lang|es|Los abrazos rotos}}|| data-sort-value="Almodóvar" | [[Pedro Almodóvar]] || Spain
+|-
+| ''[[Kinatay|Butchered]]''||''Kinatay''|| data-sort-value="Mendoza" | [[Brillante Mendoza]] || Philippines, France, Japan, Netherlands
+|-
+| colspan="2" | ''[[Enter the Void]]''|| data-sort-value="Noe" | [[Gaspar Noé]] || France, Germany, Italy
+|-
+| ''[[Face (2009 film)|Face]]''||{{lang|zh-Hant|臉}} || data-sort-value="Ming-liang" | [[Tsai Ming-liang]] || Taiwan, France
+|-
+| colspan="2" |''[[Fish Tank (film)|Fish Tank]]''|| data-sort-value="Arnold" | [[Andrea Arnold]] || United Kingdom
+|-
+| colspan="2" |''[[Inglourious Basterds]]''|| data-sort-value="Tarantino" | [[Quentin Tarantino]] || United States, Germany
+|-
+| ''[[In the Beginning (2009 film)|In the Beginning]]''|| data-sort-value="A l'origine" |''À l'origine''|| data-sort-value="Giannoli" | [[Xavier Giannoli]] || France
+|-
+| colspan="2" |''[[Looking for Eric]]''|| data-sort-value="Loach" | [[Ken Loach]] || United Kingdom, France, Italy, Belgium, Spain
+|-
+| ''[[Map of the Sounds of Tokyo]]''||{{lang|es|Mapa de los sonidos de Tokyo}}|| data-sort-value="Coixet" | [[Isabel Coixet]] || Spain
+|-
+| data-sort-value="Prophet" |''[[A Prophet]]''|| data-sort-value="prophete" |''Un prophète''|| data-sort-value="Audiard" | [[Jacques Audiard]] || France, Italy
+|-
+| ''[[Spring Fever (2009 film)|Spring Fever]]''|| data-sort-value="Chun feng" |{{lang|zh-Hans|春风沉醉的晚上}}|| data-sort-value="Ye" | [[Lou Ye]] || Hong Kong, France
+|-
+| colspan="2" |''[[Taking Woodstock]]''|| data-sort-value="Lee" | [[Ang Lee]] || United States
+|-
+| ''[[Thirst (2009 film)|Thirst]]''|| data-sort-value="Bakjwi" |{{lang|ko|박쥐}}|| data-sort-value="Chan-wook" | [[Park Chan-wook]] || South Korea, United States
+|-
+| colspan="2" data-sort-value="Time That" |''[[The Time That Remains]]''|| data-sort-value="Suleiman" | [[Elia Suleiman]] || Palestine, United Kingdom, Italy, Belgium, France
+|-
+| ''[[Wild Grass]]''|| data-sort-value="herbes folles" |{{lang|fr|Les herbes folles}}|| data-sort-value="Resnais" | [[Alain Resnais]] || France
+|-
+| colspan="2" |''[[Vincere]]''|| data-sort-value="Bellocchio" | [[Marco Bellocchio]] || Italy, France
+|-
+| ''[[Vengeance (2009 film)|Vengeance]]''|| data-sort-value="Fuk sau" |{{lang|yue|復仇}}|| data-sort-value="To" | [[Johnnie To]] || Hong Kong, France
+|- style="background:#FFDEAD"
+| data-sort-value="White Ribbon" |'''''[[The White Ribbon]]'''''|| data-sort-value="weisse Band" |'''''Das weiße Band'''''|| data-sort-value="Haneke" | '''[[Michael Haneke]]''' || '''Germany'''
+|}
+
+==={{lang|fr|Un Certain Regard}}===
+The following films were selected for the competition of [[Un Certain Regard]]:<ref name="selection" />
+{| class="wikitable" style="width: 100%"
+|-
+! scope="col" | English Title
+! scope="col" | Original Title
+! scope="col" | Director(s)
+! scope="col" | Production Country
+|-
+| ''[[Adrift (2009 Brazilian film)|Adrift]]''|| data-sort-value="A Deriva" |''À Deriva''|| data-sort-value="Dhalia" | [[Heitor Dhalia]] ||  Brazil
+|-
+| ''[[Air Doll]]''||{{lang|ja|空気人形}}|| data-sort-value="Koreeda" | [[Hirokazu Koreeda]] || Japan
+|- style="background:#FFDEAD"
+| ''[[Dogtooth (film)|'''Dogtooth''']]''|| data-sort-value="Kynodontas" |'''Κυνόδοντας'''|| data-sort-value="Lanthimos" | '''[[Yorgos Lanthimos]]''' || '''Greece'''
+|-
+| ''[[Eyes Wide Open (film)|Eyes Wide Open]]''|| data-sort-value="Einayim" |{{lang|he|עיניים פקוחות}}|| data-sort-value="Tabakman" | Haim Tabakman || Israel
+|-
+| ''[[Father of My Children]]''|| data-sort-value="pere de" |{{lang|fr|Le père de mes enfants}}|| data-sort-value="Hansen-Løve" | [[Mia Hansen-Løve]] || France
+|-
+| ''[[Independencia (film)|Independence]]''||''Independencia''|| data-sort-value="Martin" | [[Raya Martin]] || Philippines
+|-
+| colspan="2" |''[[Irene (2009 film)|Irene]]''|| data-sort-value="Cavalier" | [[Alain Cavalier]] || France
+|-
+| ''[[Mother (2009 film)|Mother]]''|| data-sort-value="Madeo" |{{lang|ko|마더}}|| data-sort-value="Joon-ho" | [[Bong Joon-ho]] || South Korea
+|-
+| ''[[No One Knows About Persian Cats]]''|| data-sort-value="Kasi az" |{{lang|fa|کسی از گربه های ایرانی خبر نداره}}|| data-sort-value="Ghobadi" | [[Bahman Ghobadi]] || Iran
+|-
+| ''[[Nymph (2009 film)|Nymph]]''||''Nang Mai''|| data-sort-value="Ratanaruang" | [[Pen-Ek Ratanaruang]] || Thailand
+|-
+| ''[[Police, Adjective]]''||{{lang|ro|Poliţist, Adjectiv}}|| data-sort-value="Porumboiu" | [[Corneliu Porumboiu]] || Romania
+|-
+| ''[[Precious (film)|Precious]]''||''Precious: Based on the Novel "Push" by Sapphire''|| data-sort-value="Daniels" | [[Lee Daniels]] || United States
+|-
+| colspan="2" |''[[Samson and Delilah (2009 film)|Samson and Delilah]]''|| data-sort-value="Thornton" | [[Warwick Thornton]] || Australia
+|-
+| data-sort-value="Silent Army" |''[[The Silent Army]]''||''Wit Licht''|| data-sort-value="van de Velde" | [[Jean van de Velde (director)|Jean van de Velde]] || Netherlands
+|-
+| ''[[Tale in the Darkness]]''||Сказка про темноту|| data-sort-value="Khomeriki" | [[Nikolay Khomeriki]] || Russia
+|-
+| ''[[Tales from the Golden Age]]''||{{lang|ro|Amintiri din epoca de aur}}|| data-sort-value="Mungiu" | [[Cristian Mungiu]], [[Hanno Höfer]], [[Constantin Popescu (director)|Constantin Popescu]] and Ioana Uricaru || Romania
+|-
+| ''[[To Die like a Man]]''||{{lang|pt|Morrer Como Um Homem}}|| data-sort-value="Rodrigues" | [[João Pedro Rodrigues]] || Portugal
+|-
+| ''[[Tomorrow at Dawn]]''||{{lang|fr|Demain dès l'aube}} || data-sort-value="Dercourt" | [[Denis Dercourt]] || France
+|-
+| ''[[Tsar (film)|Tsar]]''|| data-sort-value="Tsar" |Царь|| data-sort-value="Lungin" | [[Pavel Lungin]] || Russia
+|-
+| data-sort-value="Wind Journeys" |''[[The Wind Journeys]]''|| data-sort-value="viajes del" |{{lang|es|Los viajes del viento}}|| data-sort-value="Guerra" | [[Ciro Guerra]] || Colombia, Germany, Netherlands, Argentina
+|}
+
+===Out of Competition===
+The following films were selected to be screened out of competition:<ref name="selection" />
+{| class="wikitable" style="width: 100%"
+|-
+! scope="col" | English Title
+! scope="col" | Original Title
+! scope="col" | Director(s)
+! scope="col" | Production Country
+|-
+|''[[Agora (film)|Agora]]''
+|''Ágora''|| [[Alejandro Amenábar]] || Spain
+|-
+| data-sort-value="Army" |''[[The Army of Crime]]''|| data-sort-value="armée" |{{lang|fr|L'armée du crime}}|| data-sort-value="Guédiguian" | [[Robert Guédiguian]] || rowspan="3" | France
+|-
+| colspan="2" |''[[Coco Chanel & Igor Stravinsky]]'' <small>(closing film)</small>|| data-sort-value="Kounen" | [[Jan Kounen]] 
+|-
+| ''[[Don't Look Back (2009 film)|Don't Look Back]]''||{{lang|fr|Ne te retourne pas}}|| data-sort-value="de Van" | [[Marina de Van]] 
+|-
+| colspan="2" |''[[Drag Me to Hell]]''|| data-sort-value="Raimi" | [[Sam Raimi]] || United States
+|-
+| colspan="2" data-sort-value="Imaginarium" |''[[The Imaginarium of Doctor Parnassus]]''|| data-sort-value="Gilliam" | [[Terry Gilliam]] || United Kingdom, Canada, France
+|-
+| data-sort-value="Town" |''[[A Town Called Panic (film)|A Town Called Panic]]''||{{lang|fr|Panique au village}}|| data-sort-value="Aubier" | [[Stéphane Aubier]] and [[Vincent Patar]] || Belgium, France, Luxembourg
+|-
+| colspan="2" |''[[Up (2009 film)|Up]]'' <small>(opening film)</small>|| data-sort-value="Docter" | [[Pete Docter]] || United States
+|}
+
+===Special Screenings===
+The following films were selected to be screened at the Special Screenings section:<ref>{{cite web|url=http://www.festival-cannes.com/en/69-editions/retrospective/2009/selection/special-screenings |title=Retrospective 2009, Special Screenings |work=festival-cannes.com |access-date=21 July 2017}}</ref>
+{| class="wikitable" style="width: 100%"
+|-
+! scope="col" | English Title
+! scope="col" | Original Title
+! scope="col" | Director(s)
+! scope="col" | Production Country
+|-
+| ''[[Ashes and Blood]]''||{{lang|fr|Cendres et sang}}|| data-sort-value="Ardant" | [[Fanny Ardant]] || France, Romania, Portugal
+|-
+| data-sort-value="Brand New" |''[[A Brand New Life (2009 film)|A Brand New Life]]''|| data-sort-value="Yeo-haeng" | {{lang|ko|여행자}}|| data-sort-value="Lecomte" | [[Ounie Lecomte]] || South Korea
+|-
+| data-sort-value="Eye of" |''[[The Eye of the Storm (2009 film)|The Eye of the Storm]]''||{{lang|gl|No Meu Lugar}}|| data-sort-value="Valente" | Eduardo Valente || Brazil
+|-
+| ''Group Portrait With Kids and Motorcycles''||{{lang|fr|Portrait de Groupe Avec Enfants et Motocyclettes}}|| data-sort-value="Glenn" | [[Pierre-William Glenn]] || France
+|-
+|''[[Jaffa (2009 film)|Jaffa]]''
+|כלת הים|| data-sort-value="Yedaya" | [[Keren Yedaya]] || Israel
+|-
+| colspan="2" |''[[Manila (2009 film)|Manila]]''|| data-sort-value="Alix" | [[Adolfo Alix Jr.]] and [[Raya Martin]] || Philippines
+|-
+| ''[[My Neighbor, My Killer]]''||{{lang|fr|Mon voisin, mon tueur}}|| data-sort-value="Aghion" | [[Anne Aghion]] || France, United States
+|-
+|''[[Petition (film)|Petition]]''
+|{{lang|zh-Hans|上访}}|| data-sort-value="Liang" | [[Zhao Liang (director)|Zhao Liang]] || China
+|-
+| ''[[Tell Me Who You Are (2009 film)|Tell Me Who You Are]]''||''Min Ye''|| data-sort-value="Cissé" | [[Souleymane Cissé (film director)|Souleymane Cissé]] || Mali, France
+|-
+| data-sort-value="Thorn" |''[[The Thorn in the Heart]]''|| data-sort-value="epine" |{{lang|fr|L'épine dans le coeur}}|| data-sort-value="Gondry" | [[Michel Gondry]] || France
+|}
+
+==={{lang|fr|Cinéfondation}}===
+The following short films were selected for the [[Cinéfondation]] competition:<ref name="selection" /><ref>{{cite web|url=http://www.festival-cannes.com/en/article/56310.html |archive-url=https://web.archive.org/web/20140903103349/http://www.festival-cannes.com/en/article/56310.html |url-status=dead |archive-date=3 September 2014 |title=The selection of Cinéfondation |work=festival-cannes.com |access-date=21 July 2017}}</ref>
+{| class="wikitable" style="width: 100%"
+|-
+! scope="col" | English title
+! scope="col" | Original title
+! scope="col" | Director(s)
+! scope="col" | School
+|-
+| colspan="2" | ''#1'' || data-sort-value="Castéra" | Noamir Castéra || ENSAV La Cambre, Belgium
+|- style="background:#FFDEAD"
+| colspan="2" | ''[[Bába (2008 film)|'''Bába''']]'' || data-sort-value="Kirchnerová" | '''[[Zuzana Kirchnerová]]'''|| '''[[Film and TV School of the Academy of Performing Arts in Prague|FAMU]], Czech Republic'''
+|-
+| data-sort-value="Boxer" | ''The Boxer'' || data-sort-value="boxeador" | ''El boxeador'' || data-sort-value="Pollio" | Juan Ignacio Pollio || [[Fundación Universidad del Cine|Universidad del Cine]], Argentina
+|-
+| colspan="2" | ''By the Grace of God'' || data-sort-value="Petrova" | Ralitza Petrova || [[National Film and Television School|NFTS]], United Kingdom
+|-
+| colspan="2" | ''Chapa'' || data-sort-value="Ricarte" | Thiago Ricarte || FAAP, Brazil
+|-
+| colspan="2" | ''Diploma'' || data-sort-value="Kayam" | Yaelle Kayam || The Sam Spiegel Film & TV School, Israel
+|-
+| ''Don't Step Out of the House'' || data-sort-value="Nammae" | {{lang|ko|남매의 집}} || data-sort-value="Sung-hee" | [[Jo Sung-hee]] || Korean Academy of Film Arts, South Korea
+|-
+| colspan="2" | ''Goodbye'' || data-sort-value="Song" | Fang Song || [[Beijing Film Academy]], China
+|-
+| colspan="2" | ''Gutter'' || data-sort-value="Day" | Dan Ransom Day || [[New York University]], United States
+|-
+| data-sort-value="Horn" | ''The Horn'' || data-sort-value="Bbul" | {{lang|ko|뿔}} || data-sort-value="Kyung-dong" | Yim Kyung-dong || Kaywon School of Art, South Korea
+|-
+| colspan="2" | ''Kasia'' || data-sort-value="Llado" | Elisabet Llado || IAD, Belgium
+|-
+| data-sort-value="Naturalist" | ''The Naturalist'' || data-sort-value="Naturalista" | {{lang|it|Il Naturalista}} || data-sort-value="Barbera" | Giulia Barbera || [[Centro Sperimentale di Cinematografia]], Italy
+|-
+| data-sort-value="Setback" | ''The Setback'' || data-sort-value="Contretemps" | {{lang|fr|Le Contretemps}} || data-sort-value="Baumard" | Dominique Baumard || [[La Fémis|La fémis]], France
+|-
+| ''Significant Others'' || ''Malzonkowie'' || data-sort-value="Van Dusen" | Dara Van Dusen || [[Łódź Film School|PWSFTViT]], Poland
+|-
+| colspan="2" | ''Segal'' || data-sort-value="Shani" | Yuval Shani || [[Tel Aviv University|Tel-Aviv University]], Israel
+|-
+| data-sort-value="Sylpphid" | {{lang|fi|The Sylpphid}} || ''Sylfidden'' || data-sort-value="Bengtson" | Dorte Bengtson || [[National Film School of Denmark|Den Danske Filmskole]], Denmark
+|-
+| colspan="2" | ''Traverser'' || data-sort-value="Frassetto" | Hugo Frassetto || La Poudrière, France
+|}
+
+===Short Film Competition===
+The following short films were selected to compete for the [[Short Film Palme d'Or]]:<ref name="selection" />
+{| class="wikitable" style="width: 100%"
+|-
+! scope="col" | English title
+! scope="col" | Original title
+! scope="col" | Director(s)
+! scope="col" | Production Country
+|-
+| colspan="2" | ''After Tomorrow'' || data-sort-value="Sullivan" | Emma Sullivan || United Kingdom
+|- style="background:#FFDEAD"
+| colspan="2" | ''[[Arena (2009 film)|'''Arena''']]'' || data-sort-value="Salaviza" | '''[[João Salaviza]]''' || '''Portugal'''
+|-
+| ''Ciao mama'' || ''Ciao mama'' || data-sort-value="Odvorcic" | Goran Odvorcic || Croatia
+|-
+| ''Lars and Peter'' || ''Lars og Peter'' || data-sort-value="Borgman" | [[Daniel Borgman]] || Denmark
+|-
+| data-sort-value="Man in" | ''The Man in the Blue Gordini'' || data-sort-value="Homme" | {{lang|fr|L'Homme À la Gordini}} || data-sort-value="Lie" | Jean-Christophe Lie || France
+|-
+| ''Missing'' || ''Missen'' || data-sort-value="Vries" | Jochem de Vries || Netherlands
+|-
+| ''Silence'' || ''Klusums'' || data-sort-value="Pakalniņa" | [[Laila Pakalniņa]] || Latvia
+|-
+| colspan="2" data-sort-value="Six Dollar" | ''[[The Six Dollar Fifty Man]]'' || data-sort-value="Albiston" | [[Mark Albiston]] and [[Louis Sutherland]] || New Zealand
+|-
+| ''Worstward Ho'' || {{lang|es|Rumbo a Peor}} || data-sort-value="Brendemühl" | [[Àlex Brendemühl]] || Spain
+|}
+
+===Cannes Classics===
+The following films were selected to be screened at the Cannes Classics sections:<ref>{{cite web|url=http://www.festival-cannes.com/en/69-editions/retrospective/2009/selection/cannes-classics/documentaries-about-cinema-20 |title=Cannes Classics - Documentaries about Cinema |access-date=21 July 2017}}</ref><ref>{{cite web|url=http://www.festival-cannes.com/en/69-editions/retrospective/2009/selection/cannes-classics/restored-prints-21 |title=Cannes Classics - Restored Prints |access-date=21 July 2017}}</ref>
+{| class="wikitable" style="width: 100%"
+|-
+! scope="col" | English title
+! scope="col" | Original title
+! scope="col" | Director(s)
+! scope="col" | Production Country
+|-
+! colspan="4" |Restored Prints
+|-
+| data-sort-value="400" | ''[[The 400 Blows]]'' (1959) || data-sort-value="quatre cents" | {{lang|fr|Les quatre cents coups}} || data-sort-value="Truffaut" | [[François Truffaut]] || France
+|-
+| colspan="2" | ''[[Accident (1967 film)|Accident]]'' (1967)|| data-sort-value="Losey" | [[Joseph Losey]] || United Kingdom
+|-
+| colspan="2" data-sort-value="Adventure" | ''[[L'Avventura]] (1960)''|| data-sort-value="Antonioni" | [[Michelangelo Antonioni]] || France, Italy
+|-
+| data-sort-value="Birds" | ''[[The Birds, the Bees and the Italians]]'' (1966) || {{lang|it|Signore & signori}} || data-sort-value="Germi" | [[Pietro Germi]] || Italy
+|-
+| data-sort-value="Brighter" | ''[[A Brighter Summer Day]]'' (1991) || {{lang|zh-Hant|牯嶺街少年殺人事件}} || data-sort-value="Yang" | [[Edward Yang]] || Taiwan
+|-
+| ''[[Duck, You Sucker!]]'' (1971)|| {{lang|it|Giù la testa}} || data-sort-value="Leone" | [[Sergio Leone]] || Italy, United States
+|-
+| ''[[Eyes Without a Face (film)|Eyes Without a Face]]'' (1960) || data-sort-value="yeux" | {{lang|fr|Les yeux sans visage}} || data-sort-value="Franju" | [[Georges Franju]] || France
+|-
+| ''[[Far from Vietnam]]'' (1967) || {{lang|fr|Loin du Vietnam}} || data-sort-value="Marker" | [[Chris Marker]], [[Joris Ivens]],<br>[[Claude Lelouch]], [[Jean-Luc Godard]],<br>[[William Klein (photographer)|William Klein]], [[Agnès Varda]]<br>and [[Alain Resnais]] || France
+|-
+| ''{{ill|God Does Not Believe in Us Anymore|fr|Welcome in Vienna : Dieu ne croit plus en nous}}'' (1982) || {{lang|de|An uns glaubt Gott nicht mehr}} || data-sort-value="Corti" | [[Axel Corti]] || Austria, West Germany
+|-
+| data-sort-value="Housemaid" | ''[[The Housemaid (1960 film)|The Housemaid]]'' (1960) || data-sort-value="Hanyeo" | {{lang|ko|하녀}} || data-sort-value="Ki-young" | [[Kim Ki-young]] || South Korea 
+|-
+| colspan="2" data-sort-value=" Molly" | ''[[The Molly Maguires (film)|The Molly Maguires]]'' (1970) || data-sort-value="Ritt" | [[Martin Ritt]] || United States
+|-
+| ''Monsieur Hulot's Holiday'' (1953) || data-sort-value="vacances" | ''[[Les Vacances de Monsieur Hulot]]'' || data-sort-value="Tati" | [[Jacques Tati]] || France
+|-
+| data-sort-value="Night of" | ''[[The Night of Counting the Years]]'' (1969) || المومياء || data-sort-value="Salam" | [[Shadi Abdel Salam]] || Egypt
+|-
+| colspan="2" | ''[[Pierrot le fou]]'' (1965)|| data-sort-value="Godard" | [[Jean-Luc Godard]] || France
+|-
+| colspan="2" data-sort-value="Red Shoes" | ''[[The Red Shoes (1948 film)|The Red Shoes]]'' (1948) || data-sort-value="Powell" | [[Michael Powell]] and [[Emeric Pressburger]] || rowspan="2" | United Kingdom
+|-
+| colspan="2" | ''[[Victim (1961 film)|Victim]]'' (1961) || data-sort-value="Dearden" | [[Basil Dearden]] 
+|-
+| colspan="2" | ''[[Wake in Fright]]'' (1971) || data-sort-value="Kotcheff" | [[Ted Kotcheff]] || Australia
+|-
+| data-sort-value="Wave" | ''The Wave'' (1936) || ''[[Redes (film)|Redes]]'' || data-sort-value="Gómez Muriel" | [[Emilio Gómez Muriel]] and [[Fred Zinnemann]] || Mexico
+|-
+! colspan="4" |Documentaries about Cinema
+|-
+|''[[Henri-Georges Clouzot's Inferno]]''
+|{{lang|fr|L'Enfer d'Henri-Georges Clouzot}}
+|Serge Bromberg and Ruxandra Medrea
+|France
+|-
+|''Images from the Playground''
+|{{lang|sv|Bilder från lekstugan}}
+|[[Stig Björkman]]
+|Sweden
+|-
+|''Pietro Germi – The Good, the Beautiful and the Brave''
+|{{lang|it|Pietro Germi - Il bravo, il bello, il cattivo}}
+|Claudio Bondi
+|Italy
+|-
+|''Two of the New Wave''
+|{{lang|fr|Deux de la Vague}}
+|Emmanuel Laurent
+|France
+|}
+
+==={{lang|fr|Cinéma de la Plage}}===
+The following films were screened outdoors at the beach cinema of Cannes:<ref>{{cite web|url=http://www.festival-cannes.com/en/69-editions/retrospective/2009/selection/cinema-de-la-plage |title=Cinema de la Plage |work=festival-cannes.com |access-date=27 July 2017}}</ref>
+{| class="wikitable" style="width: 100%"
+|-
+! scope="col" | English title
+! scope="col" | Original title
+! scope="col" | Director(s)
+! scope="col" | Production Country
+|-
+| colspan="2" | ''[[Lawrence of Arabia (film)|Lawrence of Arabia]]'' (1962) || data-sort-value="Lean" | [[David Lean]] || United States, United Kingdom
+|-
+| colspan="2" | ''[[Neil Young Trunk Show]]'' (2008) || data-sort-value="Demme" | [[Jonathan Demme]] || United States
+|-
+| colspan="2" | ''[[Pink Floyd – The Wall]]'' (1982) || data-sort-value="Parker" | [[Alan Parker]] || United Kingdom
+|-
+| colspan="2" | ''[[Soundtrack for a Revolution]]'' || data-sort-value="Sturman" | Dan Sturman and [[Bill Guttentag]] || United States, France, United Kingdom
+|-
+| ''Tengri: Blue Heavens'' (2008) || {{lang|fr|Tengri, le bleu du ciel}} || data-sort-value="Poncheville" | Marie-Jaoul de Poncheville || Germany, France, Kyrgyzstan
+|-
+| colspan="2" | ''[[Total Balalaika Show]]'' (1993) || data-sort-value="Kaurismaki" | [[Aki Kaurismäki]] || Finland, Sweden
+|-
+| colspan="2" | ''[[Wattstax]]'' (1972) || data-sort-value="Stuart" | [[Mel Stuart]] || United States
+|-
+| colspan="2" | ''[[Ziggy Stardust and the Spiders from Mars (film)|Ziggy Stardust and the Spiders from Mars]]'' (1973) || data-sort-value="Pennebaker" | [[D. A. Pennebaker]] || United Kingdom
+|}
+
+==Parallel Sections==
+
+===Critics' Week===
+The following films were selected to be screened at the 48th {{lang|fr|Semaine de la Critique}}:<ref>{{cite web|url=http://archives.semainedelacritique.com/films/2009/2009_selection.php |title=48e Selecion de la Semaine de la Critique - 2009 |work=archives.semainedelacritique.com |access-date=21 July 2017}}</ref>
+{| class="wikitable" style="width: 100%"
+|-
+! scope="col" | English Title
+! scope="col" | Original Title
+! scope="col" | Director(s)
+! scope="col" | Production Country
+|-
+! colspan="4" |In Competition
+|-
+| colspan="2" |''[[Altiplano (2009 film)|Altiplano]]'' 
+|Peter Brosens and Jessica Woodworth 
+|Belgium, Germany, Netherlands
+|-
+|''[[Bad Day to Go Fishing]]''
+|{{lang|es|Mal día para pescar}}
+|[[Álvaro Brechner]]
+|Uruguay, Spain
+|- style="background:#FFDEAD"
+| '''''Goodbye Gary Cooper'''''|| '''''[[Adieu Gary]]'''''|| '''Nassim Amaouche''' ||  '''France'''
+|-
+| colspan="2" |''[[Huacho (film)|Huacho]]'' 
+|[[Alejandro Fernández Almendras]]
+|Chile, France, Germany
+|-
+| colspan="2" |''Lost Persons Area''
+|Caroline Strubbe
+|Belgium
+|-
+|''[[Whisper with the Wind]]''
+|''Sirta la gal ba''
+|[[Shahram Alidi]]
+|Iraq, Iran
+|-
+! colspan="4" |Special Screenings
+|-
+| colspan="2" |''[[Hierro (film)|Hierro]]'' 
+|Gabe Ibáñez
+|Spain
+|-
+|''[[Lascars (film)|Lascars]]'' 
+|''Round da Way''
+|Albert Pereira-Lazaro and Emmanuel Klotz
+| rowspan="2" |France
+|-
+|''The Ordinary People''
+|{{lang|fr|Rien de personnel}}
+|Mathias Gokalp
+|-
+! colspan="4" |Short Films Competition
+|-
+|''It's Free for Girls''
+|{{lang|fr|C’est gratuit pour les filles}}
+|[[Marie Amachoukeli]] and [[Claire Burger]] 
+| rowspan="2" |France
+|-
+| colspan="2" |''[[Logorama]]'' 
+|François Alaux, Hervé de Crécy and Ludovic Houplain
+|-
+| colspan="2" |{{lang|es|Noche adentro}}
+|Pablo Lamar
+|Paraguay, Argentina
+|-
+| colspan="2" |''[[Runaway (2009 film)|Runaway]]'' 
+|[[Cordell Barker]]
+|Canada
+|- style="background:#FFDEAD"
+|'''''Seeds of the Fall'''''
+|'''''Slitage'''''
+|'''Patrik Eklund'''
+|'''Sweden'''
+|-
+| colspan="2" |''[[Together (2009 film)|Together]]'' 
+|Eicke Bettinga
+|Germany, United Kingdom
+|-
+|''Tulum'' 
+|''La Virée''
+|[[Dalibor Matanić]]
+|Croatia
+|-
+! colspan="4" |Short Films – Special Screenings
+|-
+| colspan="2" |''1989'' 
+|Camilo Matiz
+|Colombia
+|-
+| colspan="2" |''6 Hours''
+|Seong-hyeok Moon
+|South Korea
+|-
+| colspan="2" |{{lang|fr|La Baie du renard}}
+|[[Grégoire Colin]]
+| rowspan="2" |France
+|-
+|''Crumbs''
+|''Les Miettes''
+|Pierre Pinaud
+|-
+| colspan="2" |''Elo'' 
+|Vera Egito
+|Brazil
+|-
+| colspan="2" |''Faiblesses'' 
+|[[Nicolas Giraud]]
+|France
+|-
+|''Spread Through the Air''
+|{{lang|pt|Espalhadas pelo Ar}}
+|Vera Egito
+|Brazil
+|}
+
+=== Directors' Fortnight ({{lang|fr|Quinzaine des Réalizateurs}}) ===
+The following films were selected to be screened:<ref>{{cite web |url=https://www.quinzaine-cineastes.fr/fr/edition/2009 |title=Quinzaine 2009 |work=quinzaine-realisateurs.com |access-date=22 July 2017 |archive-date=24 August 2016 |archive-url=https://web.archive.org/web/20160824023605/http://www.quinzaine-realisateurs.com/qz_an/2009/ |url-status=live }}</ref>
+{| class="wikitable" style="width: 100%"
+|-
+! scope="col" | English Title
+! scope="col" | Original Title
+! scope="col" | Director(s)
+! scope="col" | Production Country
+|-
+|''[[Ajami (film)|Ajami]]'' 
+|{{lang|ar|عجمي}} / {{lang|he|עג'מי}}
+|[[Scandar Copti]] and [[Yaron Shani]] 
+|Israel, Palestine, Germany, United Kingdom
+|-
+| colspan="2" |''[[Amreeka]]''
+|[[Cherien Dabis]]
+|United States, Canada, Kuwait, Palestine
+|-
+| colspan="2" |''[[Carcasses (film)|Carcasses]]''
+|[[Denis Côté]]
+|Canada
+|-
+|''[[Change Nothing]]''
+|{{lang|fr|Ne change rien}}
+|[[Pedro Costa]]
+|Portugal, France
+|-
+|''[[Christmas (film)|Christmas]]''
+|''Navidad''
+|[[Sebastián Lelio]]
+|Chile, France
+|-
+|''[[Daddy Longlegs (2009 film)|Daddy Longlegs]]''
+|''Go Get Some Rosemary''
+|[[Safdie brothers|Benny Safdie and Josh Safdie]]
+|United States
+|-
+|''[[Daniel & Ana]]''
+|{{lang|es|Daniel y Ana}}
+|[[Michel Franco]]
+|Mexico
+|-
+|''Earth Madness''
+|{{lang|fr|La Terre de la folie}}
+|[[Luc Moullet]]
+|France
+|-
+|''[[Eastern Plays]]''
+|Източни пиеси
+|[[Kamen Kalev]]
+|Bulgaria
+|-
+|''[[The French Kissers]]''
+|{{lang|fr|Les Beaux Gosses}}
+|[[Riad Sattouf]]
+|France
+|-
+| colspan="2" |''[[Here (2009 film)|Here]]''
+|[[Ho Tzu Nyen]]
+|Singapore
+|-
+| colspan="2" |''[[Humpday]]''
+|[[Lynn Shelton]]
+|United States
+|-
+| colspan="2" |''[[I Love You Phillip Morris]]''
+|[[Glenn Ficarra]] and [[John Requa]]
+|France, United States
+|-
+|''[[I Killed My Mother]]''
+|{{lang|fr|J’ai tué ma mère}}
+|[[Xavier Dolan]]
+|Canada
+|-
+| colspan="2" |''[[Karaoke (2009 film)|Karaoke]]''
+|[[Chris Chong Chan Fui]]
+|Malaysia
+|-
+|''The King of Escape''
+|{{lang|fr|Le Roi de l’évasion}}
+|[[Alain Guiraudie]]
+|France
+|-
+|''[[Like You Know It All]]''
+|{{lang|ko|잘 알지도 못하면서}}
+|[[Hong Sang-soo]]
+|South Korea
+|-
+|''The Little One''
+|''[[La Pivellina]]''
+|[[Rainer Frimmel]] and [[Tizza Covi]]
+|Austria
+|-
+|''[[The Misfortunates]]''
+|{{lang|nl|De Helaasheid der Dingen}}
+|[[Felix van Groeningen]]
+|Belgium
+|-
+|''[[Oxhide II]]''
+|{{lang|zh|牛皮贰}}
+|[[Liu Jiayin]]
+|China
+|-
+| colspan="2" |''[[Polytechnique (film)|Polytechnique]]''
+|[[Denis Villeneuve]]
+|Canada
+|-
+| colspan="2" |''[[Tetro]]''
+|[[Francis Ford Coppola]]
+|United States, Argentina, Spain, Italy
+|-
+|''The Wolberg Family''
+|{{lang|fr|La Famille Wolberg}}
+|Axelle Ropert
+|France, Belgium
+|-
+|''Yuki & Nina''
+|{{lang|ja|ユキとニナ}}
+|[[Hippolyte Girardot]] and [[Nobuhiro Suwa]]
+|Japan, France
+|-
+! colspan="4" |Special Screenings
+|-
+|''[[Firefly (2000 film)|Firefly]]'' (2000)
+|{{lang|ja|組画}}
+|[[Naomi Kawase]]
+|Japan
+|-
+| colspan="2" |{{lang|fr|Montparnasse}}
+|[[Mikhaël Hers]]
+|France
+|}
+
+=== Short films ===
+{{Div col|colwidth=30em}}
+*''American Minor'' by Charlie White (8 min)
+*''Anna'' by [[Rúnar Rúnarsson]] (35 min)
+*{{lang|es|El ataque de los robots de Nebulosa-5}} by Chema García Ibarra (7 min)
+*{{lang|pt|Canção de amor e saúde}} by João Nicolau (35 min)
+*''Cicada'' by [[Amiel Courtin-Wilson]] (9 min)
+*{{lang|sv|Drömmar från skogen}} by Johannes Nyholm (9 min)
+*''Dust Kid'' by Jung Yumi (10 min)
+*''The Fugitives'' by Guillaume Leiter (25 min)
+*''The History of Aviation'' by [[Bálint Kenyeres]] (15 min)
+*''Jagdfieber'' (''The Hunting Fever'') by Alessandro Comodin (22 min)
+*''John Wayne Hated Horses'' by Andrew T. Betzer (10 min)
+*''Nice'' by Maud Alpi (25 min)
+*{{lang|la|SuperBarroco}} by Renata Pinheiro (17 min)
+*''Thermidor'' by Virgil Vernier (17 min)
+{{div col end}}
+
+== Official Awards ==
+[[File:Isabelle Huppert Cannes.jpg|thumb|200px|[[Isabelle Huppert]], President of the 2009 Competition Jury]][[File:Michael Haneke 2009.jpg|thumb|200px|[[Michael Haneke]], winner of the 2009 Palme d'Or]]
+[[File:Jacques Audiard Cannes 2015 3.jpg|thumb|180px|[[Jacques Audiard]], winner of the 2009 Grand Prix]]The following films and people received the 2009 Official selection awards:<ref name="awards">{{cite web|url=http://www.festival-cannes.fr/en/archives/2009/allAward.html |title=Awards 2009: All Awards |work=festival-cannes.fr |url-status=dead |archive-url=https://web.archive.org/web/20120120000633/http://www.festival-cannes.fr/en/archives/2009/allAward.html |archive-date=20 January 2012 }}</ref><ref name="cinemafr" />
+
+=== In Competition ===
+* [[Palme d'Or]]: ''[[The White Ribbon]]'' by [[Michael Haneke]]
+* [[Grand Prix (Cannes Film Festival)|Grand Prix]]: ''[[A Prophet]]'' by [[Jacques Audiard]]
+* [[Cannes Film Festival Award for Best Director|Best Director]]: [[Brillante Mendoza]] for ''[[Kinatay]]''
+* [[Best Screenplay Award (Cannes Film Festival)|Best Screenplay]]: [[Mei Feng]] for ''[[Spring Fever (2009 film)|Spring Fever]]''
+* [[Best Actress Award (Cannes Film Festival)|Best Actress]]: [[Charlotte Gainsbourg]] for ''[[Antichrist (film)|Antichrist]]''
+* [[Best Actor Award (Cannes Film Festival)|Best Actor]]: [[Christoph Waltz]] for ''[[Inglourious Basterds]]'' 
+* [[Jury Prize (Cannes Festival)|Prix du Jury]]:
+** ''[[Thirst (2009 film)|Thirst]]'' by [[Park Chan-wook]]
+** ''[[Fish Tank (film)|Fish Tank]]'' by [[Andrea Arnold]]
+* '''Lifetime Achievement Award''': [[Alain Resnais]]
+
+=== Honorary Palm d'Or ===
+
+* [[Clint Eastwood]]<ref name=":0" />
+
+=== {{lang|fr|Un Certain Regard}} ===
+* [[Un Certain Regard|Prix Un Certain Regard]]: ''[[Dogtooth (film)|Dogtooth]]'' by [[Yorgos Lanthimos]]
+* '''Un Certain Regard Jury Prize''': ''[[Police, Adjective]]'' by [[Corneliu Porumboiu]]
+* '''Un Certain Regard Special Jury Prize''':
+** ''[[No One Knows About Persian Cats]]'' by [[Bahman Ghobadi]]
+** ''[[Father of My Children]]'' by [[Mia Hansen-Løve]]
+
+=== {{lang|fr|Cinéfondation}} ===
+* [[Cinéfondation|First Prize]]: ''[[Bába (2008 film)|Bába]]'' by [[Zuzana Kirchnerová]]
+* '''Second Prize''': ''Goodbye'' by Fang Song
+* '''Third Prize''':
+** ''Diploma'' by Yaelle Kayam
+** ''Nammae Ui Jip'' by Jo Sung-hee
+
+=== ''Caméra d'Or'' ===
+* ''[[Samson and Delilah (2009 film)|Samson and Delilah]]'' by [[Warwick Thornton]]
+** '''Special Mention''': ''[[Ajami (film)|Ajami]]'' by [[Scandar Copti]] and Yaron Shani
+
+=== Short Films Competition ===
+* [[Short Film Palme d'Or]]: ''[[Arena (2009 film)|Arena]]'' by [[João Salaviza]]
+** '''Special Mention''': ''[[The Six Dollar Fifty Man]]'' by [[Mark Albiston]], [[Louis Sutherland]]
+
+== Independent awards ==
+
+=== FIPRESCI Prizes ===
+* ''[[The White Ribbon]]'' by [[Michael Haneke]] (In Competition)<ref>{{cite web|url=http://www.fipresci.org/awards/2009 |title=FIPRESCI Awards 2009 |work=fipresci.org |access-date=22 July 2017}}</ref>
+* ''[[Police, Adjective]]'' by [[Corneliu Porumboiu]] (Un Certain Regard)
+* ''[[Amreeka]]'' by [[Cherien Dabis]] (Directors' Fortnight)
+
+=== Vulcan Award of the Technical Artist ===
+* Aitor Berenguer (sound mixer) for ''[[Map of the Sounds of Tokyo]]''
+
+=== Prize of the Ecumenical Jury ===
+* ''[[Looking for Eric]]'' by [[Ken Loach]]<ref>{{cite web|url=http://cannes.juryoecumenique.org/palmares/article/looking-for-eric |title=Jury Œcuménique Palmarés 2009 |work=cannes.juryoecumenique.org |access-date=22 July 2017}}</ref>
+** '''Special Mention''': ''[[The White Ribbon]]'' by [[Michael Haneke]]<ref name="IMDb">{{cite web|url=https://www.imdb.com/event/ev0000147/2009 |title=Cannes Film Festival Awards for 2009 |work=imdb.com |access-date=22 July 2017}}</ref>
+
+=== Critics' Week ===
+* '''Critics' Week Grand Prize''': ''[[Adieu Gary]]'' by Nassim Amaouche<ref name="cinemafr" />
+* '''SACD Award''': ''Lost Persons Area'' by Caroline Strubbe
+* '''ACID/CCAS Award''': ''[[Whisper with the wind]]'' by [[Shahram Alidi]]
+* '''OFAJ/TV5MONDE Young Critics Award''': ''[[Whisper with the wind]]'' by [[Shahram Alidi]]
+* '''Canal+ Gran Prix for short film''': ''Seeds of the Fall'' by Patrik Eklund
+* '''Kodak Discovery Award for Best Short Film''': ''[[Logorama]]'' by François Alaux, Hervé de Crécy, Ludovic Houplain (H5)
+
+=== Regards Jeunes Prize ===
+
+* ''[[Whisper with the wind]]'' by [[Shahram Alidi]]
+
+=== Prix François Chalais ===
+* ''[[No One Knows About Persian Cats]]'' by [[Bahman Ghobadi]]<ref>{{cite web |url=http://www.francois-chalais.fr/laureats-cannes/cannes-2009 |title=Association Prix François Chalais Cannes 2009 |work=francois-chalais.fr |access-date=22 July 2017 |archive-date=2 June 2023 |archive-url=https://web.archive.org/web/20230602131304/http://www.francois-chalais.fr/laureats-cannes/cannes-2009 |url-status=dead }}</ref>
+
+==References==
+{{reflist|30em}}
+
+==External links==
+{{commons category}}
+* [https://web.archive.org/web/20160316141726/http://www.festival-cannes.com/en/archives/2009/inCompetition.html 2009 Cannes Film Festival] (web.archive)
+* [http://www.festival-cannes.com/en/69-editions/retrospective/2009/selection/in-competition-feature-films Official website Retrospective 2009]
+* [https://www.imdb.com/event/ev0000147/2009 Cannes Film Festival Awards for 2009] at [[Internet Movie Database]]
+
+{{Cannes Film Festival}}
+
+[[Category:Cannes Film Festival by year]]
+[[Category:2009 in French cinema|Cannes Film Festival]]
+[[Category:2009 film festivals|Cannes Film Festival]]
+[[Category:2009 festivals in Europe|Cannes Film Festival]]
+[[Category:May 2009 in France|Cannes Film Festival]]

@@ -1,0 +1,157 @@
+{{Use mdy dates|date=May 2026}}
+{{Infobox award
+| name          = 77th Directors Guild of America Awards
+| date          = {{start date|2025|02|08}}
+| location      = [[The Beverly Hilton]], [[Beverly Hills, California]]
+| country       = United States
+| presenter     = [[Directors Guild of America]]
+| host          = [[Judd Apatow]]
+| award1_type   = Best Director Feature Film:
+| award1_winner = ''[[Anora]]'' – [[Sean Baker (filmmaker)|Sean Baker]]
+| award2_type   = Best Director Documentary:
+| award2_winner = ''[[Porcelain War]]'' – [[Brendan Bellomo]] and [[Slava Leontyev]]
+| award3_type   = Best Director First-Time Feature Film:
+| award3_winner = ''[[Nickel Boys]]'' – [[RaMell Ross]] 
+| previous      = [[76th Directors Guild of America Awards|76th]]
+| main          = [[Directors Guild of America Awards|DGA Awards]]
+| next          = [[78th Directors Guild of America Awards|78th]]
+}}
+{{DGA awards short description|works-year=2024}}
+
+The '''77th Directors Guild of America Awards''', honoring the outstanding directorial achievement in feature [[Film director|films]], [[Documentary film|documentary]], [[Television director|television]] and [[Television advertisement|commercials]] of 2024, were presented on February 8, 2025, at [[the Beverly Hilton]] in [[Beverly Hills, California]].<ref>{{cite news |last1=Davis |first1=Clayton |title=DGA Awards: Sean Baker Wins for ''Anora'', Gaining Major Oscar Momentum (Full Winners List) |url=https://variety.com/2025/film/awards/directors-guild-of-america-awards-2025-winners-1236301530/ |access-date=March 1, 2025 |work=[[Variety (magazine)|Variety]] |date=February 8, 2025}}</ref><ref>{{cite news |last1=Chuba |first1=Kirsten |last2=Lewis |first2=Hilary |title=DGA Awards: Sean Baker Takes Top Honor for ''Anora'' |url=https://www.hollywoodreporter.com/movies/movie-news/2025-directors-guild-awards-winners-list-1236131036/ |access-date=March 1, 2025 |work=[[The Hollywood Reporter]] |date=February 8, 2025}}</ref><ref>{{cite press release |title=77th Annual DGA Awards Winners |url=https://www.dga.org/News/PressReleases/2025/250208_77thAnnualDGAAwardsWinners |location=Los Angeles |publisher=[[Directors Guild of America]] |access-date=March 1, 2025 |date=February 8, 2025}}</ref> The ceremony was hosted by [[Judd Apatow]], who previously hosted the [[70th Directors Guild of America Awards|ceremonies in 2018]], [[72nd Directors Guild of America Awards|2020]], [[74th Directors Guild of America Awards|2022]], [[75th Directors Guild of America Awards|2023]] and [[76th Directors Guild of America Awards|2024]].<ref>{{cite web |last1=Campione |first1=Katie |title=Judd Apatow Tapped To Host DGA Awards Again; Beth McCarthy-Miller To Serve As Chair For Fourth Consecutive Year |url=https://deadline.com/2025/01/dga-awards-host-2025-judd-apatow-beth-mccarthy-miller-chair-1236264129/ |website=[[Deadline Hollywood]] |access-date=March 1, 2025 |date=January 22, 2025}}</ref> The nominations for the television and documentary categories were announced on January 7, 2025,<ref>{{cite news |last1=Verhoeven |first1=Beatrice |last2=Lewis |first2=Hilary |title=DGA Awards: ''The Bear'', ''Shogun'' and ''The Penguin'' Lead TV Nominations with Three Nods Each |url=https://www.hollywoodreporter.com/tv/tv-news/2025-dga-awards-nominations-tv-documentaries-commercials-1236103201/ |access-date=January 7, 2025 |work=[[The Hollywood Reporter]] |date=January 7, 2025}}</ref><ref>{{cite web |last1=Pedersen |first1=Erik |title=Directors Guild Reveals TV, Doc & Commercials Noms For 2025 DGA Awards |url=https://deadline.com/2025/01/dga-awards-2025-nominations-tv-documentary-commercials-1236250194/ |website=[[Deadline Hollywood]] |access-date=January 7, 2025 |date=January 7, 2025}}</ref><ref>{{cite press release |title=DGA Announces Nominees for Outstanding Directorial Achievement in Television, Commercials and Documentary for 2024 |url=https://www.dga.org/News/PressReleases/2025/250107_77thAnnualDGAAwardsTelevisionNomineesAnnounced |location=Los Angeles |publisher=[[Directors Guild of America]] |access-date=January 7, 2025 |date=January 7, 2025}}</ref> while the nominations for the feature film categories were announced on January 8, 2025.<ref>{{cite news |last1=Lewis |first1=Hilary |last2=Zeitchik |first2=Steven |title=James Mangold in, Coralie Fargeat and Denis Villeneuve out as 2025 DGA Awards Nominations Are Revealed |url=https://www.hollywoodreporter.com/movies/movie-news/2025-dga-awards-film-first-time-director-nominees-1236104240/ |access-date=January 8, 2025 |work=[[The Hollywood Reporter]] |date=January 8, 2025}}</ref><ref>{{cite news |last1=Davis |first1=Clayton |title=DGA Awards Nominees: James Mangold and Edward Berger In, Denis Villeneuve and Jon M. Chu Snubbed |url=https://variety.com/2025/film/awards/dga-awards-nominees-2025-1236269904/ |access-date=January 8, 2025 |work=[[Variety (magazine)|Variety]] |date=January 8, 2025}}</ref><ref>{{cite press release |title=DGA Announces Nominees for Outstanding Directorial Achievement in Theatrical Feature Film for 2024 |url=https://www.dga.org/News/PressReleases/2025/250108_77thAnnualDGAAwardsFeatureFilmNomineesAnnounced |location=Los Angeles |publisher=[[Directors Guild of America]] |access-date=January 8, 2025 |date=January 8, 2025}}</ref><ref name="DGASpecialAwards" />
+
+==Winners and nominees==
+===Film===
+{| class=wikitable style="width="100%"
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Feature Film|Feature Film]]
+|-
+|
+'''[[Sean Baker (filmmaker)|Sean Baker]] – ''[[Anora]]'''''
+* [[Jacques Audiard]] – ''[[Emilia Pérez]]''
+* [[Edward Berger]] – ''[[Conclave (film)|Conclave]]''
+* [[Brady Corbet]] – ''[[The Brutalist]]''
+* [[James Mangold]] – ''[[A Complete Unknown]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Documentaries|Documentaries]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Brendan Bellomo]] and [[Slava Leontyev]] – ''[[Porcelain War]]'''''
+* [[Julian Brave NoiseCat]] and [[Emily Kassie]] – ''[[Sugarcane (film)|Sugarcane]]''
+* [[Johan Grimonprez]] – ''[[Soundtrack to a Coup d'Etat]]''
+* Ibrahim Nash'at – ''[[Hollywoodgate]]''
+* Natalie Rae and [[Angela Patton]] – ''[[Daughters (2024 film)|Daughters]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – First-Time Feature Film|Michael Apted First-Time Feature Film]]
+|-
+|
+'''[[RaMell Ross]] – ''[[Nickel Boys]]'''''
+* [[Payal Kapadia (filmmaker)|Payal Kapadia]] – ''[[All We Imagine as Light]]''
+* [[Megan Park]] – ''[[My Old Ass]]''
+* [[Halfdan Ullmann Tøndel]] – ''[[Armand (film)|Armand]]''
+* [[Sean Wang]] – ''[[Dìdi]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Drama Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Frederick E. O. Toye]] – ''[[Shōgun (2024 TV series)|Shōgun]]'' for "[[Crimson Sky]]" ([[FX Networks|FX]])'''
+* [[Alex Graves]] – ''[[The Diplomat (American TV series)|The Diplomat]]'' for "Dreadnought" ([[Netflix]])
+* Hiromi Kamata – ''Shōgun'' for "[[Ladies of the Willow World]]" (FX)
+* [[Issa López]] – ''[[True Detective]]'' for "[[Part 6 (True Detective)|Part 6]]" ([[HBO]])
+* Jonathan Van Tulleken – ''Shōgun'' for "[[Anjin (Shōgun)|Anjin]]" (FX)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Lucia Aniello]] – ''[[Hacks (TV series)|Hacks]]'' for "Bulletproof" ([[Max (streaming service)|Max]])'''
+* [[Ayo Edebiri]] – ''[[The Bear (TV series)|The Bear]]'' for "[[Napkins (The Bear)|Napkins]]" (FX)
+* Duccio Fabbri – ''The Bear'' for "[[Doors (The Bear)|Doors]]" (FX)
+* [[Jeff Schaffer]] – ''[[Curb Your Enthusiasm]]'' for "[[No Lessons Learned]]" (HBO)
+* [[Christopher Storer]] – ''The Bear'' for "[[Tomorrow (The Bear)|Tomorrow]]" (FX)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Miniseries or TV Film|Movies for Television and Limited Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Steven Zaillian]] – ''[[Ripley (TV series)|Ripley]]'' (Netflix)'''
+* [[Kevin Bray (director)|Kevin Bray]] – ''[[The Penguin (TV series)|The Penguin]]'' for "[[Top Hat (The Penguin)|Top Hat]]" (HBO)
+* [[Alfonso Cuarón]] – ''[[Disclaimer (TV series)|Disclaimer]]'' ([[Apple TV+]])
+* [[Jennifer Getzinger]] – ''The Penguin'' for "[[A Great or Little Thing]]" (HBO)
+* [[Helen Shaver]] – ''The Penguin'' for "[[Cent'Anni]]" (HBO)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Series|Variety/Talk/News/Sports – Regularly Scheduled Programming]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Liz Patrick – ''[[Saturday Night Live]]'' for "John Mulaney / Chappell Roan" ([[NBC]])'''
+* Paul G. Casey – ''[[Real Time with Bill Maher]]'' for "Jiminy Glick, Andrew Cuomo, Adam Kinzinger" (HBO)
+* [[Jim Hoskinson]] – ''[[The Late Show with Stephen Colbert]]'' for "Rep. Alexandria Ocasio‑Cortez & Mavis Staples w/ Jeff Tweedy" ([[CBS]])
+* David Paul Meyer – ''[[The Daily Show]]'' for "Indecision 2024: The Democratic National Convention – Plot Twist!" ([[Comedy Central]])
+* Paul Pennolino – ''[[Last Week Tonight with John Oliver]]'' for "India Elections" (HBO)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Specials|Variety/Talk/News/Sports – Specials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Beth McCarthy-Miller]] – ''[[The Roast of Tom Brady]]'' (Netflix)'''
+* [[Hamish Hamilton (director)|Hamish Hamilton]] – ''[[96th Academy Awards|The 96th Annual Academy Awards]]'' ([[American Broadcasting Company|ABC]])
+* David Paul Meyer – ''The Daily Show Presents A Live Election Night Special With Jon Stewart: Indecision 2024: Nothing We Can Do About It Now'' (Comedy Central)
+* [[Glenn Weiss]] – ''[[77th Tony Awards|The 77th Annual Tony Awards]]'' (CBS)
+* [[Ali Wong]] – ''Ali Wong: Single Lady'' (Netflix)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Reality Programs|Reality Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Neil DeGroot – ''[[Gordon Ramsay: Uncharted]]'' for "The Cliffs of Ireland" ([[National Geographic Channel|National Geographic]])'''
+* Joseph Guidry – ''[[Deal or No Deal Island]]'' for "Are You Decisive?" (NBC)
+* Ari Katcher – ''[[Jerrod Carmichael Reality Show]]'' for "Road Trip" (HBO)
+* Patrick McManus – ''[[American Ninja Warrior]]'' for "Las Vegas Finals 4" (NBC)
+* Mike Sweeney – ''[[Conan O'Brien Must Go]]'' for "Ireland" (Max)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Children's Programs|Children's Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Amber Sealey]] – ''[[Out of My Mind (film)|Out of My Mind]]'' (Disney+)'''
+* [[Kat Coiro]] – ''[[The Spiderwick Chronicles (TV series)|The Spiderwick Chronicles]]'' for "Welcome to Spiderwick" ([[The Roku Channel]])
+* [[Michael Goi]] – ''[[Avatar: The Last Airbender (2024 TV series)|Avatar: The Last Airbender]]'' for "Aang" (Netflix)
+* [[Jim Mickle]] – ''[[Sweet Tooth (TV series)|Sweet Tooth]]'' for "This Is a Story" (Netflix)
+* [[Jennifer Phang]] – ''[[Descendants: The Rise of Red]]'' ([[Disney+]])
+|}
+
+===Commercials===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Commercials|Commercials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Andreas Nilsson (film director)|Andreas Nilsson]] – [[Hennessy]]'s "Board Game", [[Andrex]]' "First Office Poo", Apple's "One More, Apple", and [[Virgin Media]]'s "Whizzer"'''
+* [[Lance Acord]] – [[Volkswagen]]'s "An American Love Story"
+* [[Kim Gehrig]] – [[SiriusXM]]'s "A Life in Sound", [[Nike, Inc.|Nike]]'s "Am I A Bad Person", and [[Apple Inc.|Apple]]'s "Find Your Friends" 
+* [[Tim Heidecker]] and [[Eric Wareheim]] – [[CeraVe]]'s "Michael CeraVe"
+* [[Ivan Zachariáš]] – Apple's "Flock" 
+|}
+
+===Lifetime Achievement in Feature Film===
+* [[Ang Lee]]<ref>{{cite news |last1=Saperstein |first1=Pat |title=Ang Lee Honored With DGA's Lifetime Achievement Award |url=https://variety.com/2024/film/news/ang-lee-dga-lifetime-achievement-award-1236243886/ |access-date=December 10, 2024 |work=[[Variety (magazine)|Variety]] |date=December 10, 2024}}</ref>
+
+===Frank Capra Achievement Award===
+* Thomas J. Whelan<ref name="DGASpecialAwards">{{cite press release |title=DGA Announces Special Award Winners for 77th Annual DGA Awards |url=https://www.dga.org/News/PressReleases/2024/241212_DGA_Announces_Special_Award_Winners_For_77th_DGA_Awards |location=Los Angeles |publisher=[[Directors Guild of America]] |access-date=January 7, 2025 |date=December 12, 2024}}</ref>
+
+===Robert B. Aldrich Award===
+* Mary Rae Thewlis<ref name="DGASpecialAwards" />
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://www.dga.org/Awards/Annual.aspx}}
+
+{{DGA Awards Chron}}
+
+{{DEFAULTSORT:Directors Guild Of America Awards, 77}}
+[[Category:Directors Guild of America Awards]]
+[[Category:2024 film awards]]
+[[Category:2024 television awards]]
+[[Category:2024 in American cinema]]
+[[Category:2024 in American television]]
+[[Category:2025 awards in the United States]]

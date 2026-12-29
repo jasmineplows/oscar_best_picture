@@ -1,0 +1,340 @@
+{{Use mdy dates|date=November 2026}}
+{{Infobox award
+| name = 17th Screen Actors Guild Awards
+| subheader = 
+| current_awards = 
+| image = 
+| image_size = 
+| alt = 
+| caption = 
+| awarded_for = Outstanding motion picture and primetime television performances
+| date = {{start date|2011|1|30}} <!-- {{start date|YYYY|MM|DD}} -->
+| location = [[Shrine Auditorium]]<br/>Los Angeles, [[California]]
+| country = United States
+| presenter = [[Screen Actors Guild]]
+| reward = 
+| holder = 
+| host = 
+| preshow_host = 
+| acts = 
+| network = [[TNT (American TV network)|TNT]] and [[TBS (American TV channel)|TBS]]<br/>''<small>simultaneous broadcast</small>''
+| runtime = 
+| viewership = 
+| producer = 
+| director = 
+| most_awards = 
+| most_nominations = 
+| website = {{URL|www.sagawards.org}} <!-- {{URL|example.com}} -->
+| image2 = 
+| image2size = 
+| alt2 = 
+| caption2 = 
+| previous = [[16th Screen Actors Guild Awards|16th]]
+| main = [[Screen Actors Guild Awards]]
+| next = [[18th Screen Actors Guild Awards|18th]]
+}}
+{{SAG awards short description|perform-year=2010}}
+
+The 17th Annual [[Screen Actors Guild Awards]], honoring the best achievements in film and television performances for the year 2010, was presented on January 30, 2011, at the [[Shrine Auditorium|Shrine Exposition Center]] in Los Angeles, California, for the fifteenth consecutive year.<ref>{{cite press release|author1=<!--Not stated--> |title=Screen Actors Guild Honors Outstanding Film and Television Performances at the 17th Annual Screen Actors Guild Awards |url=http://www.sagawards.org/media-pr/press-releases/17th-annual-sag-awards%C2%AE-recipients |publisher=[[Screen Actors Guild]] |access-date=January 8, 2025 |archive-url=https://web.archive.org/web/20111101205754/http://www.sagawards.org/media-pr/press-releases/17th-annual-sag-awards%C2%AE-recipients |archive-date=November 1, 2011 |location=Los Angeles |date=January 30, 2011 |url-status=dead}}</ref><ref>{{cite web |url=https://variety.com/2011/film/awards/sag-awards-winners-list-1118031152/ |title=SAG Awards: Winners List |work=Variety |date=January 30, 2011 |access-date=December 30, 2018}}</ref><ref>{{cite web |url=https://www.hollywoodreporter.com/news/general-news/sag-award-winner-announced-94453/ |title=SAG Awards Winners: ''King's Speech'' Tops |last=Kilday |first=Gregg |work=[[The Hollywood Reporter]] |date=January 30, 2011 |access-date=December 30, 2018}}</ref><ref>{{cite web |url=https://deadline.com/2011/01/tonights-17th-annual-sag-awards-winners-101935/ |title=17th Annual Screen Actors Guild Winners: ''The King's Speech'' Entire Cast, Colin Firth, Natalie Portman, Christian Bale, Melissa Leo |last=Finke |first=Nikki |work=[[Deadline Hollywood]] |date=January 30, 2011 |access-date=June 23, 2017}}</ref> It was broadcast live simultaneously by [[TNT (American TV network)|TNT]] and [[TBS (American TV channel)|TBS]].
+
+The nominees were announced on December 16, 2010, by [[Rosario Dawson]] and [[Angie Harmon]] at Los Angeles' [[Pacific Design Center]]'s Silver Screen Theater.<ref>{{cite press release |url=http://www.sagawards.org/media-pr/press-releases/17th-annual-screen-actors-guild-awards%C2%AE-nominations-announcement |title=17th Annual Screen Actors Guild Awards Nomination Announcement |publisher=[[Screen Actors Guild]] |date=December 16, 2010 |access-date=June 22, 2017 |archive-url=https://web.archive.org/web/20160910233635/http://www.sagawards.org/media-pr/press-releases/17th-annual-screen-actors-guild-awards®-nominations-announcement |archive-date=September 10, 2016 |url-status=dead}}</ref><ref>{{cite web |url=https://www.hollywoodreporter.com/movies/movie-news/rosario-dawson-angie-harmon-announce-59346/ |title=Rosario Dawson, Angie Harmon to Announce SAG Award Nominees |last=Nordyke |first=Kimberly |work=[[The Hollywood Reporter]] |date=December 13, 2010 |access-date=December 13, 2010}}</ref><ref>{{cite web |url=https://www.eonline.com/news/216602/complete-list-of-nominations-for-the-17th-annual-sag-awards |title=Complete List of Nominations for the 17th Annual SAG Awards |work=[[E! News]] |date=December 16, 2010 |access-date=December 30, 2018}}</ref>
+
+==Winners and nominees==
+Winners are listed first and highlighted in '''boldface'''.
+
+[[File:Colin Firth by Gage Skidmore 2.jpg|right|thumb|150px|[[Colin Firth]], Outstanding Performance by a Male Actor in a Leading Role winner]]
+[[File:Natalie Portman Cannes 2015 5 (cropped).jpg|right|thumb|150px|[[Natalie Portman]], Outstanding Performance by a Female Actor in a Leading Role winner]]
+[[File:Christian Bale 2009.jpg|right|thumb|150px|[[Christian Bale]], Outstanding Performance by a Male Actor in a Supporting Role winner]]
+[[File:Melissa Leo at the 2009 Tribeca Film Festival.jpg|right|thumb|150px|[[Melissa Leo]], Outstanding Performance by a Female Actor in a Supporting Role winner]]
+[[File:Al Pacino.jpg|right|thumb|150px|[[Al Pacino]], Outstanding Performance by a Male Actor in a Miniseries or Television Movie winner]]
+[[File:Claire Danes in 2015.jpg|right|thumb|150px|[[Claire Danes]], Outstanding Performance by a Female Actor in a Miniseries or Television Movie winner]]
+[[File:Steve Buscemi 2009 portrait.jpg|right|thumb|150px|[[Steve Buscemi]], Outstanding Performance by a Male Actor in a Drama Series winner]]
+[[File:Julianna Margulies at 2015 PaleyFest.jpg|right|thumb|150px|[[Julianna Margulies]], Outstanding Performance by a Female Actor in a Drama Series winner]]
+[[File:Betty White 2010.jpg|right|thumb|150px|[[Betty White]], Outstanding Performance by a Female Actor in a Comedy Series winner]]
+
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! style="background:#faeb86; width:50%;"| [[Screen Actors Guild Award for Outstanding Performance by a Male Actor in a Leading Role|Outstanding Performance by a Male Actor in a Leading Role]]
+! style="background:#faeb86; width:50%;"| [[Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Leading Role|Outstanding Performance by a Female Actor in a Leading Role]]
+|-
+| valign="top" |
+* '''[[Colin Firth]] – ''[[The King's Speech]]'' as King [[George VI]]'''
+** [[Jeff Bridges]] – ''[[True Grit (2010 film)|True Grit]]'' as [[Rooster Cogburn (character)|Reuben "Rooster" Cogburn]]
+** [[Robert Duvall]] – ''[[Get Low (film)|Get Low]]'' as Felix Bush
+** [[Jesse Eisenberg]] – ''[[The Social Network]]'' as [[Mark Zuckerberg]]
+** [[James Franco]] – ''[[127 Hours]]'' as [[Aron Ralston]]
+| valign="top" |
+* '''[[Natalie Portman]] – ''[[Black Swan (film)|Black Swan]]'' as Nina Sayers'''
+** [[Annette Bening]] – ''[[The Kids Are All Right (film)|The Kids Are All Right]]'' as Dr. Nicole "Nic" Allgood
+** [[Nicole Kidman]] – ''[[Rabbit Hole (2010 film)|Rabbit Hole]]'' as Becca Corbett
+** [[Jennifer Lawrence]] – ''[[Winter's Bone]]'' as Ree Dolly
+** [[Hilary Swank]] – ''[[Conviction (2010 film)|Conviction]]'' as Betty Anne Walters
+|-
+! style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Male Actor in a Supporting Role|Outstanding Performance by a Male Actor in a Supporting Role]]
+! style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Supporting Role|Outstanding Performance by a Female Actor in a Supporting Role]]
+|-
+| valign="top" |
+* '''[[Christian Bale]] – ''[[The Fighter]]'' as [[Dicky Eklund]]'''
+** [[John Hawkes (actor)|John Hawkes]] – ''[[Winter's Bone]]'' as Teardrop Dolly
+** [[Jeremy Renner]] – ''[[The Town (2010 film)|The Town]]'' as Jem Coughlin
+** [[Mark Ruffalo]] – ''[[The Kids Are All Right (film)|The Kids Are All Right]]'' as Paul Hatfield
+** [[Geoffrey Rush]] – ''[[The King's Speech]]'' as [[Lionel Logue]]
+| valign="top" |
+* '''[[Melissa Leo]] – ''[[The Fighter]]'' as Alice Ward'''
+** [[Amy Adams]] – ''[[The Fighter]]'' as Charlene Fleming
+** [[Helena Bonham Carter]] – ''[[The King's Speech]]'' as [[Queen Elizabeth The Queen Mother|Queen Elizabeth]]
+** [[Mila Kunis]] – ''[[Black Swan (film)|Black Swan]]'' as Lily
+** [[Hailee Steinfeld]] – ''[[True Grit (2010 film)|True Grit]]'' as Mattie Ross
+|-
+! colspan="2" style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Cast in a Motion Picture|Outstanding Performance by a Cast in a Motion Picture]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The King's Speech]]'' – [[Anthony Andrews]], [[Helena Bonham Carter]], [[Jennifer Ehle]], [[Colin Firth]], [[Michael Gambon]], [[Derek Jacobi]], [[Guy Pearce]], [[Geoffrey Rush]] and [[Timothy Spall]]'''
+** ''[[Black Swan (film)|Black Swan]]'' – [[Vincent Cassel]], [[Barbara Hershey]], [[Mila Kunis]], [[Natalie Portman]] and [[Winona Ryder]]
+** ''[[The Fighter]]'' – [[Amy Adams]], [[Christian Bale]], [[Melissa Leo]], [[Jack McGee (actor)|Jack McGee]] and [[Mark Wahlberg]]
+** ''[[The Kids Are All Right (film)|The Kids Are All Right]]'' – [[Annette Bening]], [[Josh Hutcherson]], [[Julianne Moore]], [[Mark Ruffalo]] and [[Mia Wasikowska]]
+** ''[[The Social Network]]'' – [[Jesse Eisenberg]], [[Andrew Garfield]], [[Armie Hammer]], [[Josh Pence]], [[Max Minghella]] and [[Justin Timberlake]]
+|-
+! colspan="2" style="background:#FAEB86"| [[Screen Actors Guild Award for Outstanding Performance by a Stunt Ensemble in a Motion Picture|Outstanding Performance by a Stunt Ensemble in a Motion Picture]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Inception]]'''''
+** ''[[Green Zone (film)|Green Zone]]''
+** ''[[Robin Hood (2010 film)|Robin Hood]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! style="background:#faeb86; width:50%;"| [[Screen Actors Guild Award for Outstanding Performance by a Male Actor in a Miniseries or Television Movie|Outstanding Performance by a Male Actor in a Television Movie or Miniseries]]
+! style="background:#faeb86; width:50%;"| [[Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Miniseries or Television Movie|Outstanding Performance by a Female Actor in a Television Movie or Miniseries]]
+|-
+| valign="top" |
+* '''[[Al Pacino]] – ''[[You Don't Know Jack (film)|You Don't Know Jack]]'' ([[HBO]]) as Dr. [[Jack Kevorkian]]'''
+** [[John Goodman]] – ''[[You Don't Know Jack (film)|You Don't Know Jack]]'' ([[HBO]]) as Neal Nicol
+** [[Dennis Quaid]] – ''[[The Special Relationship (film)|The Special Relationship]]'' ([[HBO]]) as [[Bill Clinton]]
+** [[Édgar Ramírez]] – ''[[Carlos (miniseries)|Carlos]]'' ([[Sundance TV]]) as [[Carlos the Jackal]]
+** [[Patrick Stewart]] – ''[[Macbeth (2010 film)|Macbeth]]'' ([[PBS]]) as [[Macbeth (character)|Macbeth]]
+| valign="top" |
+* '''[[Claire Danes]] – ''[[Temple Grandin (film)|Temple Grandin]]'' ([[HBO]]) as [[Temple Grandin]]'''
+** [[Catherine O'Hara]] – ''[[Temple Grandin (film)|Temple Grandin]]'' ([[HBO]]) as Aunt Ann
+** [[Julia Ormond]] – ''[[Temple Grandin (film)|Temple Grandin]]'' ([[HBO]]) as Eustacia Grandin
+** [[Winona Ryder]] – ''[[When Love Is Not Enough: The Lois Wilson Story]]'' ([[CBS]]) as [[Lois W.|Lois Wilson]]
+** [[Susan Sarandon]] – ''[[You Don't Know Jack (film)|You Don't Know Jack]]'' ([[HBO]]) as Janet Good
+|-
+! style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Male Actor in a Drama Series|Outstanding Performance by a Male Actor in a Drama Series]]
+! style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Drama Series|Outstanding Performance by a Female Actor in a Drama Series]]
+|-
+| valign="top" |
+* '''[[Steve Buscemi]] – ''[[Boardwalk Empire]]'' ([[HBO]]) as [[Nucky Thompson]]'''
+** [[Bryan Cranston]] – ''[[Breaking Bad]]'' ([[AMC (TV channel)|AMC]]) as [[Walter White (Breaking Bad)|Walter White]]
+** [[Michael C. Hall]] – ''[[Dexter (TV series)|Dexter]]'' ([[Showtime (TV network)|Showtime]]) as [[Dexter Morgan]]
+** [[Jon Hamm]] – ''[[Mad Men]]'' ([[AMC (TV channel)|AMC]]) as [[Don Draper]]
+** [[Hugh Laurie]] – ''[[House (TV series)|House]]'' ([[Fox Broadcasting Company|Fox]]) as Dr. [[Gregory House]]
+| valign="top" |
+* '''[[Julianna Margulies]] – ''[[The Good Wife]]'' ([[CBS]]) as [[Alicia Florrick]]'''
+** [[Glenn Close]] – ''[[Damages (TV series)|Damages]]'' ([[FX (TV channel)|FX]]) as [[Patty Hewes]]
+** [[Mariska Hargitay]] – ''[[Law & Order: Special Victims Unit]]'' ([[NBC]]) as Det. [[Olivia Benson]]
+** [[Elisabeth Moss]] – ''[[Mad Men]]'' ([[AMC (TV channel)|AMC]]) as [[Peggy Olson]]
+** [[Kyra Sedgwick]] – ''[[The Closer]]'' ([[TNT (American TV network)|TNT]]) as Det. [[Brenda Leigh Johnson]]
+|-
+! style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Male Actor in a Comedy Series|Outstanding Performance by a Male Actor in a Comedy Series]]
+! style="background:#FAEB86;"| [[Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Comedy Series|Outstanding Performance by a Female Actor in a Comedy Series]]
+|-
+| valign="top" |
+* '''[[Alec Baldwin]] – ''[[30 Rock]]'' ([[NBC]]) as [[Jack Donaghy]]'''
+** [[Ty Burrell]] – ''[[Modern Family]]'' ([[American Broadcasting Company|ABC]]) as Phil Dunphy
+** [[Steve Carell]] – ''[[The Office (American TV series)|The Office]]'' ([[NBC]]) as [[Michael Scott (The Office)|Michael Scott]]
+** [[Chris Colfer]] – ''[[Glee (TV series)|Glee]]'' ([[Fox Broadcasting Company|Fox]]) as [[Kurt Hummel]]
+** [[Ed O'Neill]] – ''[[Modern Family]]'' ([[American Broadcasting Company|ABC]]) as Jay Pritchett
+| valign="top" |
+* '''[[Betty White]] – ''[[Hot in Cleveland]]'' ([[TV Land]]) as Elka Ostrovsky'''
+** [[Edie Falco]] – ''[[Nurse Jackie]]'' ([[Showtime (TV network)|Showtime]]) as Jackie Peyton
+** [[Tina Fey]] – ''[[30 Rock]]'' ([[NBC]]) as [[Liz Lemon]]
+** [[Jane Lynch]] – ''[[Glee (TV series)|Glee]]'' ([[Fox Broadcasting Company|Fox]]) as [[Sue Sylvester]]
+** [[Sofía Vergara]] – ''[[Modern Family]]'' ([[American Broadcasting Company|ABC]]) as Gloria Delgado-Pritchett
+|-
+! colspan="2" style="background:#FAEB86"| [[Screen Actors Guild Award for Outstanding Performance by an Ensemble in a Drama Series|Outstanding Performance by an Ensemble in a Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Boardwalk Empire]]'' ([[HBO]]) – [[Greg Antonacci]], [[Steve Buscemi]], [[Dabney Coleman]], [[Stephen Graham (actor)|Stephen Graham]], [[Paz de la Huerta]], [[Anthony Laciura]], [[Kelly Macdonald]], [[Gretchen Mol]], [[Aleksa Palladino]], [[Vincent Piazza]], [[Michael Pitt]], [[Michael Shannon]], [[Paul Sparks]], [[Michael Stuhlbarg]], [[Erik Weiner]] and [[Shea Whigham]]'''
+** ''[[The Closer]]'' ([[TNT (American TV network)|TNT]]) – [[G. W. Bailey]], [[Michael Paul Chan]], [[Raymond Cruz]], [[Robert Gossett]], [[Tony Denison]], [[Corey Reynolds]], [[Kyra Sedgwick]], [[J. K. Simmons]] and [[Jon Tenney]]
+** ''[[Dexter (TV series)|Dexter]]'' ([[Showtime (TV network)|Showtime]]) – [[Julie Benz]], [[Jennifer Carpenter]], [[Michael C. Hall]], [[Desmond Harrington]], [[C. S. Lee]], [[Jonny Lee Miller]], [[James Remar]], [[Julia Stiles]], [[Lauren Velez]] and [[David Zayas]]
+** ''[[The Good Wife]]'' ([[CBS]]) – [[Christine Baranski]], [[Josh Charles]], [[Alan Cumming]], [[Matt Czuchry]], [[Julianna Margulies]], [[Chris Noth]], [[Archie Panjabi]] and [[Graham Phillips (actor)|Graham Phillips]]
+** ''[[Mad Men]]'' ([[AMC (TV channel)|AMC]]) – [[Jon Hamm]], [[Jared Harris]], [[Christina Hendricks]], [[January Jones]], [[Vincent Kartheiser]], [[Robert Morse]], [[Elisabeth Moss]], [[Kiernan Shipka]], [[John Slattery]], [[Rich Sommer]] and [[Aaron Staton]]
+|-
+! colspan="2" style="background:#FAEB86"| [[Screen Actors Guild Award for Outstanding Performance by an Ensemble in a Comedy Series|Outstanding Performance by an Ensemble in a Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Modern Family]]'' ([[American Broadcasting Company|ABC]]) – [[Julie Bowen]], [[Ty Burrell]], [[Jesse Tyler Ferguson]], [[Nolan Gould]], [[Sarah Hyland]], [[Ed O'Neill]], [[Rico Rodriguez (actor)|Rico Rodriguez]], [[Eric Stonestreet]], [[Sofía Vergara]] and [[Ariel Winter]]'''
+** ''[[30 Rock]]'' ([[NBC]]) – [[Scott Adsit]], [[Alec Baldwin]], [[Katrina Bowden]], [[Kevin Brown (actor)|Kevin Brown]], [[Grizz Chapman]], [[Tina Fey]], [[Judah Friedlander]], [[Jane Krakowski]], [[John Lutz]], [[Jack McBrayer]], [[Tracy Morgan]], [[Maulik Pancholy]] and [[Keith Powell]]
+** ''[[Glee (TV series)|Glee]]'' ([[Fox Broadcasting Company|Fox]]) – [[Max Adler (actor)|Max Adler]], [[Dianna Agron]], [[Chris Colfer]], [[Jane Lynch]], [[Jayma Mays]], [[Kevin McHale (actor)|Kevin McHale]], [[Lea Michele]], [[Cory Monteith]], [[Heather Morris]], [[Matthew Morrison]], [[Mike O'Malley]], [[Chord Overstreet]], [[Amber Riley]], [[Naya Rivera]], [[Mark Salling]], [[Harry Shum Jr.]], [[Iqbal Theba]] and [[Jenna Ushkowitz]]
+** ''[[Hot in Cleveland]]'' ([[TV Land]]) – [[Valerie Bertinelli]], [[Jane Leeves]], [[Wendie Malick]] and [[Betty White]]
+** ''[[The Office (American TV series)|The Office]]'' ([[NBC]]) – [[Leslie David Baker]], [[Brian Baumgartner]], [[Creed Bratton]], [[Steve Carell]], [[Jenna Fischer]], [[Kate Flannery]], [[Ed Helms]], [[Mindy Kaling]], [[Ellie Kemper]], [[Angela Kinsey]], [[John Krasinski]], [[Paul Lieberstein]], [[B. J. Novak]], [[Oscar Nunez]], [[Craig Robinson (actor)|Craig Robinson]], [[Phyllis Smith]], [[Rainn Wilson]] and [[Zach Woods]]
+|-
+! colspan="2" style="background:#FAEB86"| [[Screen Actors Guild Award for Outstanding Performance by a Stunt Ensemble in a Television Series|Outstanding Performance by a Stunt Ensemble in a Television Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[True Blood]]'' ([[HBO]])'''
+** ''[[Burn Notice]]'' ([[USA Network]])
+** ''[[CSI: NY]]'' ([[CBS]])
+** ''[[Dexter (TV series)|Dexter]]'' ([[Showtime (TV network)|Showtime]])
+** ''[[Southland (TV series)|Southland]]'' ([[TNT (American TV network)|TNT]])
+|}
+
+===Screen Actors Guild Life Achievement Award===
+* [[Ernest Borgnine]]
+
+==Multiple nominations==
+{{col-begin|width=70%}}
+{{col-1-of-2}}
+
+===Film===
+{| class="wikitable plainrowheaders" style="text-align: center"
+|-
+! scope="col" style="width:55px;"| Nominations
+! scope="col"| Film
+|-
+| rowspan=2| 4
+| ''[[The Fighter]]''
+|-
+| ''[[The King's Speech]]''
+|-
+| rowspan=2| 3
+| ''[[Black Swan (film)|Black Swan]]''
+|-
+| ''[[The Kids Are All Right (film)|The Kids Are All Right]]''
+|-
+| rowspan=3| 2
+| ''[[The Social Network]]''
+|-
+| ''[[True Grit (2010 film)|True Grit]]''
+|-
+| ''[[Winter's Bone]]''
+|}
+{{col-2-of-2}}
+
+===Television===
+{| class="wikitable plainrowheaders" style="text-align: center"
+|-
+! scope="col" style="width:55px;"| Nominations
+! scope="col"| Program
+|-
+| 4
+| ''[[Modern Family]]''
+|-
+| rowspan=6| 3
+| ''[[30 Rock]]''
+|-
+| ''[[Dexter (TV series)|Dexter]]''
+|-
+| ''[[Glee (TV series)|Glee]]''
+|-
+| ''[[Mad Men]]''
+|-
+| ''[[Temple Grandin (film)|Temple Grandin]]''
+|-
+| ''[[You Don't Know Jack (film)|You Don't Know Jack]]''
+|-
+| rowspan=5| 2
+| ''[[Boardwalk Empire]]''
+|-
+| ''[[The Closer]]''
+|-
+| ''[[The Good Wife]]''
+|-
+| ''[[Hot in Cleveland]]''
+|-
+| ''[[The Office (American TV series)|The Office]]''
+|}
+{{col-end}}
+
+==Multiple wins==
+{{col-begin|width=70%}}
+{{col-1-of-2}}
+
+===Film===
+{| class="wikitable plainrowheaders" style="text-align: center"
+|-
+! scope="col" style="width:55px;"| Wins
+! scope="col"| Film
+|-
+| rowspan=2| 2
+| ''[[The Fighter]]''
+|-
+| ''[[The King's Speech]]''
+|}
+{{col-2-of-2}}
+
+===Television===
+{| class="wikitable plainrowheaders" style="text-align: center"
+|-
+! scope="col" style="width:55px;"| Wins
+! scope="col"| Program
+|-
+| 2
+| ''[[Boardwalk Empire]]''
+|-
+|}
+{{col-end}}
+
+==In Memoriam==
+[[Hilary Swank]] introduced the "In Memoriam" segment which paid tribute to the life and career of actors who died in 2010:
+
+{{div col}}
+* [[Jill Clayburgh]]
+* [[Leslie Nielsen]]
+* [[Lynn Redgrave]]
+* [[Robert Culp]]
+* [[Gloria Stuart]]
+* [[Kevin McCarthy (actor)|Kevin McCarthy]]
+* [[John Forsythe]]
+* [[Anne Francis]]
+* [[Pernell Roberts]]
+* [[Harold Gould]]
+* [[David Nelson (actor)|David Nelson]]
+* [[Frances Reid]]
+* [[Larry Keith]]
+* [[Patricia Neal]]
+* [[Danny Aiello III]]
+* [[June Havoc]]
+* [[James MacArthur]]
+* [[Barbara Billingsley]]
+* [[Gary Coleman]]
+* [[Rue McClanahan]]
+* [[Zelda Rubinstein]]
+* [[Fred Foy]]
+* [[Janet MacLachlan]]
+* [[Fess Parker]]
+* [[Lena Horne]]
+* [[Peter Haskell]]
+* [[Peter Graves]]
+* [[Dixie Carter]]
+* [[Tom Bosley]]
+* [[Kathryn Grayson]]
+* [[Pete Postlethwaite]]
+* [[Steve Landesberg]]
+* [[Eddie Fisher]]
+* [[Tony Curtis]]
+* [[Jean Simmons]]
+* [[Dennis Hopper]]
+{{div col end}}
+
+==References==
+{{reflist}}
+
+==External links==
+* {{official website|http://www.sagawards.org/}}
+
+{{SAGAwards}}
+
+{{DEFAULTSORT:Screen Actors Guild Awards 2010}}
+[[Category:Screen Actors Guild Awards|*2010]]
+[[Category:2010 film awards]]
+[[Category:2010 television awards]]
+[[Category:2010 guild awards]]
+[[Category:2011 in Los Angeles|Screen Actors Guild]]
+[[Category:2010 in American cinema|Screen]]
+[[Category:2010 in American television|Screen]]
+[[Category:January 2011 in the United States]]

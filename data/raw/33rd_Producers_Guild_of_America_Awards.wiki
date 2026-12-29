@@ -1,0 +1,209 @@
+{{Use mdy dates|date=February 2025}}
+{{PGA awards short description|works-year=2021}}
+{{Infobox award
+| name          = 33rd Annual Producers Guild Awards
+| date          = {{start date|2022|03|19}}
+| location      = [[The Century Plaza Hotel|Fairmont Century Plaza]], [[Los Angeles]], [[California]]
+| country       = [[United States]]
+| presenter     = [[Producers Guild of America]]
+| award1_type   = Best Producer(s) Motion Picture:
+| award1_winner = ''[[CODA (2021 film)|CODA]]'' – Fabrice Gianfermi, [[Philippe Rousselet]], and Patrick Wachsberger
+| award2_type   = Best Producer(s) Animated&nbsp;Feature:
+| award2_winner = ''[[Encanto]]'' – [[Yvett Merino]] and [[Clark Spencer]]
+| award3_type   = Best Producer(s) Documentary Motion Picture:
+| award3_winner = ''[[Summer of Soul (...Or, When the Revolution Could Not Be Televised)]]'' – [[Joseph Patel]], David Dinerstein, and [[Robert Fyvolent]]
+| award4_type   = 
+| award4_winner = 
+| award5_type   = 
+| award5_winner = 
+| previous      = [[32nd Producers Guild of America Awards|32nd]]
+| main          = [[Producers Guild of America Awards|PGA Awards]]
+| next          = [[34th Producers Guild of America Awards|34th]]
+}}
+
+The '''33rd Producers Guild of America Awards''' (also known as '''2022 Producers Guild Awards''' or '''2022 PGA Awards'''), honoring the best [[Film producer|film]] and [[television producer]]s of 2021, were held at the [[The Century Plaza Hotel|Fairmont Century Plaza]] in [[Los Angeles]], [[California]] on March 19, 2022.<ref>{{cite news |last1=Donnelly |first1=Matt |title='CODA,' 'Succession' Take Top Prizes at Producers Guild Awards |url=https://variety.com/2022/film/news/producers-guild-awards-2022-winners-llist-1235209868/ |access-date=March 20, 2022 |work=Variety |date=March 19, 2022}}</ref><ref>{{cite web |last1=Tapp |first1=Tom |title=Producers Guild Awards Winners In Sports, Children's, Short Form & Innovation Categories Announced |url=https://deadline.com/2022/03/producers-guild-awards-winners-announced-1234978687/ |website=Deadline |access-date=March 20, 2022 |date=March 14, 2022}}</ref><ref>{{cite web |title=Producers Guild of America Awards Celebrates ''CODA'', ''Succession'', ''Encanto'', ''Summer of Soul'', ''Ted Lasso'', & More with Top Honors |url=https://producersguild.org/2022-pgaaward-winners/ |publisher=Producers Guild of America |access-date=March 22, 2022 |date=March 19, 2022}}</ref> Originally scheduled to take place on February 26, 2022, the ceremony was postponed amid a surge in [[COVID-19]] infections due to the [[SARS-CoV-2 Omicron variant|Omicron variant]].<ref name="PostponementTHR">{{cite news |last1=Verhoeven |first1=Beatrice |title=Producers Guild Postpones 2022 Awards Ceremony Amid COVID-19 Surge |url=https://www.hollywoodreporter.com/movies/movie-news/producers-guild-postpones-2022-awards-1235074315/ |access-date=January 13, 2022 |work=The Hollywood Reporter |date=January 13, 2022}}</ref><ref>{{cite web |last1=Haring |first1=Bruce |title=Producers Guild Awards Postponed Until Mid-March Amid Omicron Surge |url=https://deadline.com/2022/01/producers-guild-awards-postponed-covid-2022-1234909742/ |website=Deadline |access-date=January 13, 2022 |date=January 13, 2022}}</ref><ref>{{cite news |last1=Schneider |first1=Michael |title=PGA Awards Announce Show Date, Nomination Timeline and Return to In-Person Ceremony in 2022 |url=https://variety.com/2021/film/awards/pga-awards-2022-dates-eligibility-1235027592/ |access-date=December 10, 2021 |work=Variety |date=July 26, 2021}}</ref> The nominations in the documentary category were announced on December 10, 2021,<ref>{{cite web |last1=Pond |first1=Steve |title='Ascension,' 'Flee' and 'Summer of Soul' Land Producers Guild Documentary Nominations |url=https://www.thewrap.com/ascension-flee-summer-of-soul-producers-guild-nominations/ |website=TheWrap |access-date=December 10, 2021 |date=December 10, 2021}}</ref><ref>{{cite news |last1=Coates |first1=Tyler |title='Flee' and 'Summer of Soul' Among PGA Documentary Nominees |url=https://www.hollywoodreporter.com/movies/movie-news/pga-awards-2022-documentary-nominations-nominees-list-1235060736/ |access-date=December 10, 2021 |work=The Hollywood Reporter |date=December 10, 2021}}</ref> the nominees in the sports, children's and short-form categories were announced on January 18, 2022,<ref>{{cite web |last1=Lattanzio |first1=Ryan |title=PGA Awards Unveil First 2022 TV Nominees: 'Naomi Osaka,' 'Tiger,' and More |url=https://www.indiewire.com/2022/01/pga-award-nominees-2022-short-form-childrens-sports-programs-1234691252/ |website=IndieWire |access-date=January 18, 2022 |date=January 18, 2022}}</ref><ref name="PostponementTHR" /> and the remaining nominations for film and television were announced on January 27, 2022.<ref>{{cite web |last1=Pedersen |first1=Erik |title=PGA Awards Nominations: 'Licorice Pizza', 'Don't Look Up', 'Dune', 'King Richard' & 'CODA' Among Pics Vying For Marquee Prize |url=https://deadline.com/2022/01/pga-awards-nominations-2022-producers-guild-1234920746/ |website=Deadline |access-date=January 27, 2022 |date=January 27, 2022}}</ref><ref>{{cite news |last1=Verhoeven |first1=Beatrice |title='Dune,' 'West Side Story,' 'Squid Game' Among 2022 Producers Guild Award Nominees |url=https://www.hollywoodreporter.com/movies/movie-news/pga-awards-2022-nominations-nominees-list-1235082251/ |access-date=January 27, 2022 |work=The Hollywood Reporter |date=January 27, 2022}}</ref> The nominations for the PGA Innovation Award were announced on February 24, 2022.<ref>{{cite web |last1=Haring |first1=Bruce |title=Producers Guild Of America Innovation Award Nominees Set |url=https://deadline.com/2022/02/pga-innovation-award-nominees-2022-producers-guild-for-new-media-programs-1234959233/ |website=Deadline |access-date=March 1, 2022 |date=February 24, 2022}}</ref>
+
+== Winners and nominees ==
+
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Theatrical Motion Picture|Darryl F. Zanuck Award for Outstanding Producer of Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[CODA (2021 film)|CODA]]'' – Fabrice Gianfermi, [[Philippe Rousselet]], and Patrick Wachsberger'''
+** ''[[Being the Ricardos]]'' – [[Todd Black]]
+** ''[[Belfast (film)|Belfast]]'' – Laura Berwick, [[Kenneth Branagh]], Becca Kovacik, and Tamar Thomas
+** ''[[Don't Look Up]]'' – [[Adam McKay]] and [[Kevin Messick]]
+** ''[[Dune (2021 film)|Dune]]'' – [[Mary Parent]], [[Denis Villeneuve]], and [[Cale Boyter]]
+** ''[[King Richard (film)|King Richard]]'' – [[Tim White (American producer)|Tim White]], [[Trevor White (producer)|Trevor White]], and [[Will Smith]]
+** ''[[Licorice Pizza]]'' – [[Sara Murphy (film producer)|Sara Murphy]], [[Paul Thomas Anderson]], and [[Adam Somner]]
+** ''[[The Power of the Dog (film)|The Power of the Dog]]'' – [[Jane Campion]], [[Tanya Seghatchian]], [[Emile Sherman]], [[Iain Canning]], and [[Roger Frappier]]
+** ''[[Tick, Tick... Boom! (film)|Tick, Tick... Boom!]]'' – Julie Oh and [[Lin-Manuel Miranda]]
+** ''[[West Side Story (2021 film)|West Side Story]]'' – [[Steven Spielberg]] and [[Kristie Macosko Krieger]]
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Animated Motion Picture|Outstanding Producer of Animated Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Encanto]]'' – [[Yvett Merino]] and [[Clark Spencer]]'''
+** ''[[Luca (2021 film)|Luca]]'' – Andrea Warren
+** ''[[The Mitchells vs. the Machines]]'' – [[Phil Lord and Christopher Miller|Phil Lord]], [[Phil Lord and Christopher Miller|Christopher Miller]], and Kurt Albrecht
+** ''[[Raya and the Last Dragon]]'' – [[Osnat Shurer]] and [[Peter Del Vecho]]
+** ''[[Sing 2]]'' – [[Chris Meledandri]] and [[Janet Healy]]
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Documentary Motion Picture|Outstanding Producer of Documentary Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Summer of Soul|Summer of Soul (...Or, When the Revolution Could Not Be Televised)]]'' – [[Joseph Patel]], {{ill|David Dinerstein|de}}, and [[Robert Fyvolent]]'''
+** ''[[Ascension (film)|Ascension]]'' – [[Jessica Kingdon]], [[Kira Simon-Kennedy]], and [[Nathan Truesdell]]
+** ''[[The First Wave (film)|The First Wave]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Flee (film)|Flee]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[In the Same Breath]]'' – [[Nanfu Wang]], Jialing Zhang, [[Julie Goldman]], Christopher Clements, and Carolyn Hepburn
+** ''[[The Rescue (2021 film)|The Rescue]]'' <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Simple as Water]]'' – Robin Hessman and [[Megan Mylan]]
+** ''[[Writing with Fire]]'' – [[Rintu Thomas]] and [[Sushmit Ghosh]]
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Episodic Drama|Norman Felton Award for Outstanding Producer of Episodic Television, Drama]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Succession (TV series)|Succession]]'' (HBO) – [[Jesse Armstrong]], [[Adam McKay]], [[Will Ferrell]], [[Frank Rich]], Kevin Messick, [[Mark Mylod]], [[Jane Tranter]], [[Tony Roche (writer)|Tony Roche]], [[Scott Ferguson (producer)|Scott Ferguson]], Jon Brown, [[Lucy Prebble]], Will Tracy, Georgia Pritchett, Ted Cohen, Susan Soon He Stanton, Francesca Gardiner, Dara Schnapper, and Gabrielle Mahon'''
+** ''[[The Handmaid's Tale (TV series)|The Handmaid's Tale]]'' (Hulu)<!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[The Morning Show (American TV series)|The Morning Show]]'' (Apple TV+)<!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Squid Game]]'' (Netflix)<!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Yellowstone (American TV series)|Yellowstone]]'' (Paramount Network)<!-- Specific nominated producers TBD according to nominations announcement.-->
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Episodic Comedy|Danny Thomas Award for Outstanding Producer of Episodic Television, Comedy]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Ted Lasso]]'' (Apple TV+) – [[Bill Lawrence (TV producer)|Bill Lawrence]], [[Jason Sudeikis]], [[Brendan Hunt]], Joe Kelly, [[Jeff Ingold]], Bill Wrubel, Jane Becker, [[Jamie Lee (comedian)|Jamie Lee]], Liza Katzer, Kip Kroeger, [[Declan Lowney]], [[Leann Bowen]], and [[Ashley Nicole Black]]'''
+** ''[[Cobra Kai]]'' (Netflix) <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Curb Your Enthusiasm]]'' (HBO) <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Hacks (TV series)|Hacks]]'' (HBO Max) – [[Jen Statsky]], [[Paul W. Downs]], [[Lucia Aniello]], [[Michael Schur]], [[David Miner (television producer)|David Miner]], [[Morgan Sackett]], Joanna Calo, Andrew Law, David Hyman, [[Joe Mande]], and [[Jessica Chaffin]]
+** ''[[Only Murders in the Building]]'' (Hulu) <!-- Specific nominated producers TBD according to nominations announcement.-->
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Limited Series Television|David L. Wolper Award for Outstanding Producer of Limited or Anthology Series Television]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Mare of Easttown]]'' (HBO) – Paul Lee, Mark Roybal, [[Craig Zobel]], [[Kate Winslet]], [[Brad Ingelsby]], Ron Schmidt, and Karen Wacker'''
+** ''[[Dopesick (miniseries)|Dopesick]]'' (Hulu)<!-- Specific nominated producers TBD according to nominations announcement.--><!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[The Underground Railroad (miniseries)|The Underground Railroad]]'' (Amazon)<!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[WandaVision]]'' (Disney+)<!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[The White Lotus]]'' (HBO)<!-- Specific nominated producers TBD according to nominations announcement.-->
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Streamed or Televised Movie|Outstanding Producer of Streamed or Televised Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''Tom Petty, Somewhere You Feel Free: The Making of Wildflowers'' (YouTube) – Peter Afterman'''
+** ''[[8-Bit Christmas]]'' (HBO Max) – [[Tim White (American producer)|Tim White]], [[Trevor White (producer)|Trevor White]], and Allan Mandelbaum
+** ''[[Come from Away (film)|Come from Away]]'' (Apple TV+)<!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Oslo (film)|Oslo]]'' (HBO)<!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Robin Roberts Presents: Mahalia]]'' (Lifetime)<!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Single All the Way]]'' (Netflix) – [[Joel S. Rice]])<!-- Specific nominated producers TBD according to nominations announcement.-->
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Non-Fiction Television|Outstanding Producer of Non-Fiction Television]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The Beatles: Get Back]]'' (Disney+) – [[Paul McCartney]], [[Ringo Starr]], [[Yoko Ono Lennon]], [[Olivia Harrison]], [[Peter Jackson]], Clare Olssen, Jonathan Clyde, Jeff Jones, and Ken Kamins'''
+** ''[[60 Minutes]]'' (CBS) <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Allen v. Farrow]]'' (HBO) <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Queer Eye (2018 TV series)|Queer Eye]]'' (Netflix) <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Stanley Tucci: Searching for Italy]]'' (CNN) <!-- Specific nominated producers TBD according to nominations announcement.-->
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Producer of Game & Competition Television
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[RuPaul's Drag Race]]'' (VH1) – Fenton Bailey, Randy Barbato, Tom Campbell, [[RuPaul Charles]], Mandy Salangsang, Steven Corfe, Michele Mills, Zoe Jackson, John Polly, Lisa Steele, Camilo Valdes, Thairin Smothers, Alicia Gargaro-Magana, [[Carson Kressley]], [[Ross Mathews]], and [[Michelle Visage]]'''
+** ''[[America's Got Talent]]'' (NBC) <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Nailed It!]]'' (Netflix) <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Top Chef]]'' (Bravo) <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[The Voice (U.S. TV series)|The Voice]]'' (NBC) <!-- Specific nominated producers TBD according to nominations announcement.-->
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Producer of Live Entertainment, Variety, Sketch, Standup & Talk Television
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Last Week Tonight with John Oliver]]'' (HBO) – [[John Oliver]], [[Tim Carvell]], Liz Stanton, Jeremy Tchaban, Christopher Werner, Laura L. Griffin, Kate Mullaney, Catherine Owens, Matt Passet, Marian Wang, and Charles Wilson'''
+** ''[[The Daily Show with Trevor Noah]]'' (Comedy Central) <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[The Closer (2021 film)|Dave Chappelle: The Closer]]'' (Netflix) <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[The Late Show with Stephen Colbert]]'' (CBS) <!-- Specific nominated producers TBD according to nominations announcement.-->
+** ''[[Saturday Night Live]]'' (NBC) <!-- Specific nominated producers TBD according to nominations announcement.-->
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Outstanding Sports Program|Outstanding Sports Program]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[100 Foot Wave]]'' (HBO)'''
+** ''[[Formula 1: Drive to Survive]]'' (Netflix)
+** ''[[Naomi Osaka (TV series)|Naomi Osaka]]'' (Netflix)
+** ''[[Real Sports with Bryant Gumbel]]'' (HBO)
+** ''[[Tiger (miniseries)|Tiger]]'' (HBO)
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Outstanding Children's Program|Outstanding Children's Program]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Muppets Haunted Mansion]]'' (Disney+)'''
+** ''[[Animaniacs (2020 TV series)|Animaniacs]]'' (Hulu)
+** ''[[Harry Potter: Hogwarts Tournament of Houses]]'' (TBS)
+** ''See Us Coming Together: A [[Sesame Street]] Special'' (HBO Max)
+** ''[[Waffles + Mochi]]'' (Netflix)
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Short-Form Program
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Carpool Karaoke: The Series]]'' (Apple TV)'''
+** ''[[Full Frontal with Samantha Bee]] Presents: Pandemic Video Diaries: Vaxxed And Waxxed'' (TBS)
+** ''Jordan Klepper Fingers the Pulse – [[The Daily Show]]'' (Comedy Central)
+** ''[[Saturday Night Live]] Presents: Stories from the Show'' (NBC)
+** ''[[Tooning Out the News|Stephen Colbert Presents Tooning Out the News]]'' (Paramount+)
+|}
+
+===PGA Innovation Award===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| PGA Innovation Award
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[For All Mankind (TV series)|For All Mankind]]: Time Capsule'' (Apple)'''
+** ''Artificial: Factions'' (96 Next)
+** ''Breonna's Garden'' (YesUniverse)
+** ''Eschaton'' (Chorus Productions Holdings, INC)
+** ''[[Eternals (film)|Eternals]]: AR Story Experience'' (Walt Disney Studios)
+** ''Live@Expo'' (Hovercast)
+** ''Madrid Noir'' (Atlas V / No Ghost)
+** ''Namoo'' (Baobab Studios)
+** ''Pacha Mama'' (Noitom International, Inc.)
+** ''The MetaMovie Presents: Alien Rescue'' (The MetaMovie)
+** ''The Severance Theory: Welcome to Respite'' (Ferryman Collective)
+** ''[[Tutankhamun: Enter the Tomb]]'' (CityLights)
+|}
+
+===Milestone Award===
+* [[George Lucas]] and [[Kathleen Kennedy (producer)|Kathleen Kennedy]]<ref>{{cite web |last1=Tapp |first1=Tom |title=George Lucas And Kathleen Kennedy To Receive 2022 Milestone Award From PGA |url=https://deadline.com/2022/01/george-lucas-kathleen-kennedy-pga-milestone-award-1234912701/ |website=Deadline |access-date=January 18, 2022 |date=January 14, 2022}}</ref>
+
+===Stanley Kramer Award===
+* [[Rita Moreno]]<ref>{{cite news |last1=Murphy |first1=J. Kim |title=Rita Moreno to Be Honored With Stanley Kramer Award at 2022 PGA Awards |url=https://variety.com/2022/film/news/rita-moreno-pga-awards-2022-1235163667/ |access-date=January 27, 2022 |work=Variety |date=January 26, 2022}}</ref>
+
+===Visionary Award===
+* [[Issa Rae]]<ref>{{cite news |last1=Verhoeven |first1=Beatrice |title=Issa Rae to Receive 2022 Visionary Award From Producers Guild of America |url=https://www.hollywoodreporter.com/tv/tv-news/issa-rae-2022-visionary-award-producers-guild-of-america-1235091001/ |access-date=February 12, 2022 |work=The Hollywood Reporter |date=February 10, 2022}}</ref>
+
+===David O. Selznick Achievement Award in Theatrical Motion Pictures===
+* [[Mary Parent]]<ref>{{cite web |last1=Pedersen |first1=Erik |title=Mary Parent Set For Producers Guild's 2022 David O. Selznick Achievement Award |url=https://deadline.com/2022/01/mary-parent-pga-awards-2022-david-o-selznick-achievement-award-1234916281/ |website=Deadline |access-date=January 27, 2022 |date=January 20, 2022}}</ref>
+
+===Norman Lear Achievement Award in Television===
+* [[Greg Berlanti]]<ref>{{cite news |last1=Verhoeven |first1=Beatrice |title=Greg Berlanti to Receive PGA's Norman Lear Achievement Award |url=https://www.hollywoodreporter.com/tv/tv-news/greg-berlanti-pga-norman-lear-achievement-award-1235086943/ |access-date=February 6, 2022 |work=The Hollywood Reporter |date=February 4, 2022}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://producersguild.org/producers-guild-awards/ PGA Awards website]
+
+{{PGA Awards Chron}}
+
+[[Category:Producers Guild of America Awards|* 2021]]
+[[Category:2021 film awards|Producers Guild of America Awards]]
+[[Category:2021 television awards|Producers Guild of America Awards]]
+[[Category:2022 awards in the United States|Producers Guild of America Awards]]
+[[Category:Events postponed due to the COVID-19 pandemic]]

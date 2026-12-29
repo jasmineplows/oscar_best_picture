@@ -1,0 +1,152 @@
+{{Use mdy dates|date=February 2025}}
+{{DGA awards short description|works-year=2013}}
+{{Infobox award
+| name          = 66th Directors Guild of America Awards
+| date          = {{start date|2014|01|25}}
+| location      = [[Hyatt Regency Century Plaza]], [[Los Angeles, California]]
+| country       = United States
+| presenter     = [[Directors Guild of America]]
+| host          = [[Jane Lynch]]
+| award1_type   = Best Director Feature Film:
+| award1_winner = ''[[Gravity (2013 film)|Gravity]]'' – [[Alfonso Cuarón]]
+| award2_type   = Best Director Documentary:
+| award2_winner = ''[[The Square (2013 film)|The Square]]'' – [[Jehane Noujaim]]
+| previous      = [[65th Directors Guild of America Awards|65th]]
+| main          = [[Directors Guild of America Awards|DGA Awards]]
+| next          = [[67th Directors Guild of America Awards|67th]]
+}}
+
+The '''66th Directors Guild of America Awards''', honoring the outstanding directorial achievements in [[film director|film]]s, [[documentary film|documentary]] and [[television director|television]] in 2013, were presented on January 25, 2014, at the [[Hyatt Regency Century Plaza]].<ref>{{cite news|last1=McNary|first1=Dave|title=DGA: Alfonso Cuaron Wins Top Prize for 'Gravity'|url=https://variety.com/2014/film/news/live-from-the-dga-awards-1201070830/|access-date=January 19, 2018|work=Variety|date=January 25, 2014}}</ref><ref>{{cite news|title=DGA Awards: The Winners|url=https://www.hollywoodreporter.com/news/dga-awards-winners-674067|access-date=January 19, 2018|work=The Hollywood Reporter|date=January 25, 2014}}</ref><ref>{{cite web |title=Alfonso Cuarón wins DGA Feature Film Award for "Gravity." Other winners of 2013 DGA Awards announced. |url=https://www.dga.org/News/PressReleases/2014/140125-DGA-Awards-Winners.aspx |publisher=Directors Guild of America |access-date=August 9, 2018 |date=January 25, 2014}}</ref> The ceremony was hosted by [[Jane Lynch]].<ref>{{cite web|title=Jane Lynch to Host 66th Annual DGA Awards|url=https://www.dga.org/News/PressReleases/2013/121813-Jane-Lynch-to-Host-66th-Annual-DGA-Awards.aspx|publisher=Directors Guild of America|access-date=January 19, 2018|date=December 18, 2013}}</ref> The nominees for the feature film category were announced on January 7, 2014,<ref>{{cite web|title=No Shockers Among DGA Awards Film Nominees: Cuaron, Greengrass, McQueen, Russell, Scorsese|url=https://deadline.com/2014/01/directors-guild-awards-film-nominations-full-list-659827/|last=Hammond|first=Pete|website=[[Deadline Hollywood]]|date=January 7, 2014|access-date=January 7, 2014}}</ref> the nominations for the television and commercial categories were announced on January 9, 2014,<ref>{{cite web|title=DGA Awards TV Nominations Unveiled|url=https://deadline.com/2014/01/dga-awards-tv-nominations-unveiled-661138/|website=Deadline Hollywood|access-date=January 19, 2018|date=January 9, 2014}}</ref> and the nominees for documentary directing were announced on January 13, 2014.<ref>{{cite news|last1=McNary|first1=Dave|title=Directors Guild Taps Five Documentary Nominees|url=https://variety.com/2014/film/news/directors-guild-taps-five-documentary-nominees-1201052629/|access-date=January 19, 2018|work=Variety|date=January 13, 2014}}</ref>
+
+==Winners and nominees==
+
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Feature Film|Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Alfonso Cuarón]] – ''[[Gravity (2013 film)|Gravity]]'''''
+* [[Paul Greengrass]] – ''[[Captain Phillips (film)|Captain Phillips]]''
+* [[Steve McQueen (director)|Steve McQueen]] – ''[[12 Years a Slave (film)|12 Years a Slave]]''
+* [[David O. Russell]] – ''[[American Hustle]]''
+* [[Martin Scorsese]] – ''[[The Wolf of Wall Street (2013 film)|The Wolf of Wall Street]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Documentaries|Documentaries]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Jehane Noujaim]] – ''[[The Square (2013 film)|The Square]]'''''
+* Zachary Heinzerling – ''[[Cutie and the Boxer]]''
+* [[Joshua Oppenheimer]] – ''[[The Act of Killing]]''
+* [[Sarah Polley]] – ''[[Stories We Tell]]''
+* [[Lucy Walker (director)|Lucy Walker]] – ''[[The Crash Reel]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Drama Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Vince Gilligan]] – ''[[Breaking Bad]]'' for "[[Felina (Breaking Bad)|Felina]]"'''
+* [[Bryan Cranston]] – ''Breaking Bad'' for "[[Blood Money (Breaking Bad)|Blood Money]]"
+* [[David Fincher]] – ''[[House of Cards (U.S. TV series)|House of Cards]]'' for "[[Chapter 1 (House of Cards)|Chapter 1]]"
+* [[Lesli Linka Glatter]] – ''[[Homeland (TV series)|Homeland]]'' for "[[The Star (Homeland)|The Star]]"
+* [[David Nutter]] – ''[[Game of Thrones]]'' for "[[The Rains of Castamere]]"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Beth McCarthy-Miller]] – ''[[30 Rock]]'' for "[[Hogcock!]]" / "[[Last Lunch]]"'''
+* [[Mark Cendrowski]] – ''[[The Big Bang Theory]]'' for "[[The Hofstadter Insufficiency]]"
+* [[Bryan Cranston]] – ''[[Modern Family]]'' for "[[The Old Man & the Tree]]"
+* [[Gail Mancuso]] – ''Modern Family'' for "[[My Hero (Modern Family)|My Hero]]"
+* Anthony Rich – ''The Big Bang Theory'' for "The Love Spell Potential"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Television Film|Miniseries or TV Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Steven Soderbergh]] – ''[[Behind the Candelabra]]'''''
+* [[Stephen Frears]] – ''[[Muhammad Ali's Greatest Fight]]''
+* [[David Mamet]] – ''[[Phil Spector (film)|Phil Spector]]''
+* [[Beth McCarthy-Miller]] and [[Rob Ashford]] – ''[[The Sound of Music Live!]]''
+* [[Nelson McCormick (director)|Nelson McCormick]] – ''[[Killing Kennedy (film)|Killing Kennedy]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Series|Variety/Talk/News/Sports – Regularly Scheduled Programming]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Don Roy King]] – ''[[Saturday Night Live]]'' for "Host: Justin Timberlake"'''
+* Dave Diomedi – ''[[Late Night with Jimmy Fallon]]'' for "#799"
+* Andy Fisher – ''[[Jimmy Kimmel Live!]]'' for "#13-1810"
+* [[Jim Hoskinson]] – ''[[The Colbert Report]]'' for "#10004"
+* Chuck O'Neil – ''[[The Daily Show|The Daily Show with John Stewart]]'' for "#19018"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Specials|Variety/Talk/News/Sports – Specials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Glenn Weiss]] – ''[[67th Tony Awards|The 67th Annual Tony Awards]]'''''
+* [[Louis C.K.]] – ''[[Oh My God (Louis C.K. special)|Louis C.K.: Oh My God]]''
+* [[Joel Gallen]] – ''2013 Rock and Roll Hall of Fame Induction Ceremony''
+* [[Louis J. Horvitz]] – ''[[55th Grammy Awards|The 55th Annual Grammy Awards]]''
+* [[Don Mischer]] – ''[[85th Academy Awards|The 85th Annual Academy Awards]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Reality Programs|Reality Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Neil P. DeGroot – ''[[72 Hours (TV series)|72 Hours]]'' for "The Lost Coast"'''
+* Matthew Bartley – ''[[The Biggest Loser (U.S. TV series)|The Biggest Loser]]'' for "Episode #1501"
+* Paul Starkman – ''[[Top Chef]]'' for "Glacial Gourmand"
+* [[J. Rupert Thompson]] – ''[[The Hero (2013 TV series)|The Hero]]'' for "Teamwork"
+* [[Bertram van Munster]] – ''[[The Amazing Race (U.S. TV series)|The Amazing Race]]'' for "Beards in the Wind"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Children's Programs|Children's Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Amy Schatz]] – ''[[An Apology to Elephants]]'''''
+* [[Stephen Herek]] – ''[[Jinxed (2013 film)|Jinxed]]''
+* [[Jeffrey Hornaday]] – ''[[Teen Beach Movie]]''
+* [[Jonathan Judge]] – ''[[Swindle (2013 film)|Swindle]]''
+* Adam Weissman – ''[[A.N.T. Farm]]'' for "influANTces"
+|}
+
+===Commercials===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Commercials|Commercials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Martin de Thurah]] – [[Hennessy|Hennessy V.S]]' "The Man Who Couldn't Slow Down" and [[Acura]]'s "Human Race"'''
+* Fredrik Bond – [[Heineken]]'s "Voyage" and [[Johnnie Walker]]'s "From The Future"
+* John X. Carey – [[Dove (toiletries)|Dove]]'s "Real Beauty Sketches"
+* [[Noam Murro]] – [[Guinness]]' "Basketball", [[DirecTV]]'s "Kids", and [[Volkswagen]]'s "Mask"
+* [[Matthijs van Heijningen]] – [[PlayStation (console)|PlayStation]]'s "Perfect Day" and [[Verizon Communications|Verizon]]'s "#Forty Eight"
+|}
+
+===[[Frank Capra Achievement Award]]===
+* Lee Blaine
+
+===Robert B. Aldrich Service Award===
+* [[Steven Soderbergh]]
+
+===Franklin J. Schaffner Achievement Award===
+* Vince DeDario
+
+===Diversity Award===
+* [[Shonda Rhimes]]
+* [[Betsy Beers]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://www.dga.org/Awards/History/2010s/2013.aspx?value=2013|name=66th Annual Directors Guild of America Awards}}
+
+{{DGA Awards Chron}}
+
+{{DEFAULTSORT:Directors Guild of America Awards, 66}}
+[[Category:Directors Guild of America Awards]]
+[[Category:2013 film awards]]
+[[Category:2013 television awards]]
+[[Category:2013 in American cinema|Direct]]
+[[Category:2013 in American television|Direct]]
+[[Category:2014 awards in the United States]]

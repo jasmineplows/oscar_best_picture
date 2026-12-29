@@ -1,0 +1,152 @@
+{{Use mdy dates|date=February 2025}}
+{{DGA awards short description|works-year=2011}}
+{{Infobox award
+| name          = 64th Directors Guild of America Awards
+| date          = {{start date|2012|01|28}}
+| location      = [[Hollywood and Highland Center]], [[Los Angeles, California]]
+| country       = United States
+| presenter     = [[Directors Guild of America]]
+| host          = [[Kelsey Grammer]]
+| award1_type   = Best Director Feature Film:
+| award1_winner = ''[[The Artist (film)|The Artist]]'' – [[Michel Hazanavicius]]
+| award2_type   = Best Director Documentary:
+| award2_winner = ''[[Project Nim (film)|Project Nim]]'' – [[James Marsh (director)|James Marsh]]
+| previous      = [[63rd Directors Guild of America Awards|63rd]]
+| main          = [[Directors Guild of America Awards|DGA Awards]]
+| next          = [[65th Directors Guild of America Awards|65th]]
+}}
+
+The '''64th Directors Guild of America Awards''', honoring the outstanding directorial achievements in [[film director|film]]s, [[documentary film|documentary]] and [[television director|television]] in 2011, were presented on January 28, 2012, at the [[Hollywood and Highland Center]].<ref>{{cite news|last1=McNary|first1=Dave|title='The Artist' tops DGA Awards|url=https://variety.com/2012/film/awards/the-artist-tops-dga-awards-1118049423/|access-date=January 20, 2018|work=Variety|date=January 28, 2012}}</ref><ref>{{cite news|last1=Kilday|first1=Gregg|title=Directors Guild of America Awards 2012: Complete Winners List|url=https://www.hollywoodreporter.com/race/dga-awards-winners-directors-guild-nominations-285487|access-date=20 January 2018|work=The Hollywood Reporter|date=January 28, 2012|archive-url=https://web.archive.org/web/20190526131955/https://www.hollywoodreporter.com/race/dga-awards-winners-directors-guild-nominations-285487|archive-date=May 26, 2019|url-status=dead}}</ref><ref>{{cite web |title=Michel Hazanavicius wins DGA Feature Film Award for "The Artist." Other winners of 2011 DGA Awards announced. |url=https://www.dga.org/News/PressReleases/2012/0128-DGA-Awards-Winners.aspx |publisher=Directors Guild of America |access-date=August 9, 2018 |date=January 28, 2012}}</ref> The ceremony was hosted by [[Kelsey Grammer]].<ref>{{cite web|title=Kelsey Grammer to Host 64th Annual DGA Awards|url=https://www.dga.org/News/PressReleases/2011/1219-Kelsey-Grammer-to-Host-64th-Annual-DGA-Awards.aspx|publisher=Directors Guild of America|access-date=January 20, 2018|date=December 19, 2011}}</ref> The nominees for the feature film category were announced on January 9, 2012,<ref>{{cite web|last1=Knegt|first1=Peter|title=Directors Guild of America Announces 2011 DGA Award Nominees|url=https://www.indiewire.com/2012/01/directors-guild-of-america-announces-2011-dga-award-nominees-49954/|website=IndieWire|access-date=January 20, 2018|date=January 9, 2012}}</ref> the nominations for the television and commercial categories were announced on January 10, 2012,<ref>{{cite web|title=64th Annual DGA Awards Television Nominees Announced|url=https://www.dga.org/News/PressReleases/2012/0110-DGA-Awards-Announcement-TV-Nominations.aspx|publisher=Directors Guild of America|access-date=January 21, 2018|date=January 10, 2012}}</ref><ref>{{cite web|title=DGA Announces TV & Commercials Nominees|url=https://deadline.com/2012/01/dga-announces-tv-commericals-nominees-212695/|website=Deadline Hollywood|access-date=January 20, 2018|date=January 10, 2012}}</ref> and the nominees for documentary directing were announced on January 12, 2012.<ref>{{cite news|last1=McNary|first1=Dave|title=DGA noms high-profile documentaries|url=https://variety.com/2012/film/awards/dga-noms-high-profile-documentaries-1118048524/|access-date=January 20, 2018|work=Variety|date=January 12, 2012}}</ref>
+
+==Winners and nominees==
+
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Feature Film|Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Michel Hazanavicius]] – ''[[The Artist (film)|The Artist]]'''''
+* [[Woody Allen]] – ''[[Midnight in Paris]]''
+* [[David Fincher]] – ''[[The Girl with the Dragon Tattoo (2011 film)|The Girl with the Dragon Tattoo]]''
+* [[Alexander Payne]] – ''[[The Descendants]]''
+* [[Martin Scorsese]] – ''[[Hugo (film)|Hugo]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Documentaries|Documentaries]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[James Marsh (director)|James Marsh]] – ''[[Project Nim (film)|Project Nim]]'''''
+* [[Joe Berlinger and Bruce Sinofsky]] – ''[[Paradise Lost 3: Purgatory]]''
+* [[Steve James (producer)|Steve James]] – ''[[The Interrupters (film)|The Interrupters]]''
+* Richard Press – ''[[Bill Cunningham New York]]''
+* [[Martin Scorsese]] – ''[[George Harrison: Living in the Material World]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Drama Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Patty Jenkins]] – ''[[The Killing (U.S. TV series)|The Killing]]'' for "[[Pilot (The Killing)|Pilot]]"'''
+* [[Michael Cuesta]] – ''[[Homeland (TV series)|Homeland]]'' for "[[Pilot (Homeland)|Pilot]]"
+* [[Vince Gilligan]] – ''[[Breaking Bad]]'' for "[[Face Off (Breaking Bad)|Face Off]]"
+* [[Tim Van Patten]] – ''[[Game of Thrones]]'' for "[[Winter Is Coming]]"
+* [[Michael Waxman]] – ''[[Friday Night Lights (TV series)|Friday Night Lights]]'' for "Always"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Robert B. Weide]] – ''[[Curb Your Enthusiasm]]'' for "Palestinian Chicken"'''
+* [[Fred Savage]] – ''[[Modern Family]]'' for "[[After the Fire (Modern Family)|After the Fire]]"
+* [[Don Scardino]] – ''[[30 Rock]]'' for "[[Double-Edged Sword (30 Rock)|Double-Edged Sword]]"
+* [[Michael Spiller]] – ''Modern Family'' for "[[Express Christmas]]"
+* [[David Steinberg]] – ''Curb Your Enthusiasm'' for "The Divorce"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Television Film|Miniseries or TV Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Jon Cassar]] – ''[[The Kennedys (miniseries)|The Kennedys]]'''''
+* [[Jennifer Aniston]], [[Patty Jenkins]], [[Alicia Keys]], [[Demi Moore]], and [[Penelope Spheeris]] – ''[[Five (2011 film)|Five]]''
+* [[Jeff Bleckner]] – ''[[Beyond the Blackboard]]''
+* [[Stephen Gyllenhaal]] – ''[[Girl Fight (film)|Girl Fight]]''
+* [[Michael Stevens (producer)|Michael Stevens]] – ''[[Thurgood (play)|Thurgood]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Musical Variety|Musical Variety]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Glenn Weiss]] – ''[[65th Tony Awards|The 65th Annual Tony Awards]]'''''
+* [[Louis J. Horvitz]] – ''[[Kennedy Center Honors|2011 Kennedy Center Honors]]''
+* [[Don Roy King]] – ''[[Saturday Night Live]]'' for "Host: Justin Timberlake"
+* [[Don Mischer]] – ''[[83rd Academy Awards|The 83rd Annual Academy Awards]]''
+* Chuck O'Neil – ''[[The Daily Show|The Daily Show with John Stewart]]'' for "Episode #16070"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Daytime Serials|Daytime Serials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[William Ludel]] – ''[[General Hospital]]'' for "Intervention"'''
+* [[Larry Carpenter]] – ''[[One Life to Live]]'' for "Erika's 40th"
+* [[Casey Childs]] – ''[[All My Children]]'' for "The Send Off"
+* [[Mike Denney]] – ''[[The Young and the Restless]]'' for "From the Grave"
+* [[Scott McKinsey]] – ''General Hospital'' for "Forces of Nature"
+* [[Cynthia J. Popp]] – ''[[The Bold and the Beautiful]]'' for "Brooke Berry"
+* [[Angela Tessinari]] – ''All My Children'' for "In the Wee Small Hours..."
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Reality Programs|Reality Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Neil P. DeGroot – ''[[The Biggest Loser (U.S. TV series)|The Biggest Loser]]'' for "Episode #1115"'''
+* Eytan Keller – ''[[The Next Iron Chef]]: Super Chefs'' for "Episode #401"
+* Brian Smith – ''[[MasterChef (U.S. TV series)|MasterChef]]'' for "Episode #201"
+* [[J. Rupert Thompson]] – ''[[Fear Factor#Revived series (2011–12)|Fear Factor 2.0]]'' for "Scorpion Tales"
+* [[Bertram van Munster]] – ''[[The Amazing Race (U.S. TV series)|The Amazing Race]]'' for "You Don't Get Paid Unless You Win?"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Children's Programs|Children's Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Amy Schatz]] – ''A Child's Garden of Poetry'''''
+* [[John Fortenberry]] – ''[[Fred 2: Night of the Living Fred]]''
+* [[Jeffrey Hornaday]] – ''[[Geek Charming]]''
+* [[Michael Lembeck]] – ''[[Sharpay's Fabulous Adventure]]''
+* [[Patricia Riggen]] – ''[[Lemonade Mouth (film)|Lemonade Mouth]]''
+* [[Damon Santostefano]] – ''[[Best Player]]''
+|}
+
+===Commercials===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Commercials|Commercials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Noam Murro]] – [[Heineken]]'s "Handlebar Mustache", [[DirecTV]]'s "Hot House", [[Battlefield 3]]'s "Is It Real?", and [[Volkswagens]]'s "Pinata"'''
+* [[Lance Acord]] – [[Nike, Inc.|Nike]]'s "Paint the Town" and "The Chosen", Volkswagen's "The Force", and [[NBA]]'s "Sweetest Moment"
+* Dante Ariola – Volkswagen's "Black Betty", [[Nissan]]'s "Gas Powered Everything", and [[Jim Beam]]'s "Parallels"
+* Fredrik Bond – Heineken's "Date" and "The Entrance"
+* Steven Miller – [[Cheetos]]' "Fort", [[GEICO]]'s "Guinea Pigs" and "Sushi", Ortega's "Parking Lot", and [[Dos Equis]]' "Pommel Horse", "Pygmy" and "Speed Dating"
+|}
+
+===[[Frank Capra Achievement Award]]===
+* [[Katy Garretson]]
+
+===Franklin J. Schaffner Achievement Award===
+* Dennis W. Mazzocco
+
+===Honorary Life Member===
+* [[Edwin Sherin]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://www.dga.org/Awards/History/2010s/2011.aspx?value=2011|name=64th Annual Directors Guild of America Awards}}
+
+{{DGA Awards Chron}}
+
+{{DEFAULTSORT:Directors Guild of America Awards, 64}}
+[[Category:Directors Guild of America Awards]]
+[[Category:2011 film awards]]
+[[Category:2011 television awards]]
+[[Category:2011 guild awards]]
+[[Category:2011 in American cinema|Direct]]
+[[Category:2011 in American television|Direct]]
+[[Category:2012 awards in the United States]]

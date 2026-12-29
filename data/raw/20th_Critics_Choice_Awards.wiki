@@ -1,0 +1,393 @@
+{{Short description|2015 US film awards}}
+{{Infobox film awards
+| number           = 20
+| award            = Critics' Choice Awards
+| date             = January 15, 2015
+| site             = [[Hollywood Palladium]], [[California]], [[United States]]
+| host             = [[Michael Strahan]]
+| best_film        = '''''[[Boyhood (2014 film)|Boyhood]]'''''
+| most_wins        = ''[[Birdman (film)|Birdman]]'' (7)
+| most_nominations = ''Birdman'' (13)
+| website          = {{URL|http://www.criticschoice.com}}
+| network          = [[A&E (TV network)|A&E]]
+| last             = 19th
+| next             = 21st
+}}
+
+The '''20th Critics' Choice Awards''' were presented on January 15, 2015, at the [[Hollywood Palladium]], honoring the finest achievements of [[2014 in film|2014 filmmaking]].<ref>{{cite web |url=https://deadline.com/2015/01/critics-choice-awards-winners-2015-list-movie-1201351280/ |title=Critics' Choice Awards: 'Boyhood' Wins Best Picture; 'Birdman' Leads With 7 Nods |last=Pedersen |first=Erik |date=January 15, 2015 |work=[[Deadline Hollywood]] |access-date=January 16, 2015}}</ref><ref>{{cite web|url= https://variety.com/2015/film/news/critics-choice-awards-winners-2015-list-movie-1201405494/ |title= Critics Choice Awards Winners |author= Variety Staff |work= [[Variety (magazine)|Variety]] |date= January 15, 2015 |access-date= October 6, 2023 |archive-date= October 6, 2023 |archive-url= https://web.archive.org/web/20231006160648/https://variety.com/2015/film/news/critics-choice-awards-winners-2015-list-movie-1201405494/ |url-status=live}}</ref> The ceremony was broadcast on [[A&E (TV network)|A&E]] and hosted by [[Michael Strahan]].<ref>{{cite web |url=https://www.thewrap.com/michael-strahan-will-host-the-critics-choice-movie-awards-on-ae/ |title=Michael Strahan Will Host the 'Critics' Choice Movie Awards' on A&E |last=Reilly |first=Travis |date=December 8, 2014 |work=[[TheWrap]] |access-date=December 8, 2014}}</ref> The nominees were announced on December 15, 2014.<ref>{{cite web |url=https://deadline.com/2014/12/birdman-budapest-boyhood-critics-choice-movie-award-jolie-rebounds-1201325310/ |title='Birdman', 'Budapest' And 'Boyhood' Get Key Oscar Boost To Lead Critics' Choice Movie Award Nominations; Jolie Rebounds From Globe Snub |last=Hammond |first=Pete |date=December 15, 2014 |work=[[Deadline Hollywood]] |access-date=December 16, 2014}}</ref>
+
+In recognition of the breadth of her accomplishments in 2014, [[Jessica Chastain]] received the first-ever Critics' Choice MVP Award. The honor celebrates "one extraordinary actor for his/her standout work in several movies throughout a single year".<ref>{{cite web |url=https://www.hollywoodreporter.com/news/general-news/critics-choice-awards-jessica-chastain-757228/ |title=Critics' Choice Awards: Jessica Chastain Named 2014's MVP of Film |last=Feinberg |first=Scott |date=December 12, 2014 |work=[[The Hollywood Reporter]] |access-date=December 12, 2014}}</ref>
+
+==Winners and nominees==
+[[File:Richard Linklater.jpg|thumb|right|150px|[[Richard Linklater]], Best Director winner]]
+[[File:Michael Keaton Face.jpg|thumb|right|150px|[[Michael Keaton]], Best Actor and Best Actor in a Comedy Movie winner]]
+[[File:Julianne Moore (15011443428).jpg|thumb|right|150px|[[Julianne Moore]], Best Actress winner]]
+[[File:JK Simmons 2009.jpg|thumb|right|150px|[[J. K. Simmons]], Best Supporting Actor winner]]
+[[File:Patricia Arquette 2015.jpg|thumb|right|150px|[[Patricia Arquette]], Best Supporting Actress winner]]
+[[File:Ellar Coltrane 2015.jpg|thumb|right|150px|[[Ellar Coltrane]], Best Young Actor/Actress winner]]
+[[File:Alejandro González Iñárritu 2014.jpg|thumb|right|150px|[[Alejandro González Iñárritu|Alejandro G. Iñárritu]], Best Original Screenplay co-winner]]
+[[File:Gillian Flynn 2014 (cropped).jpg|thumb|right|150px|[[Gillian Flynn]], Best Adapted Screenplay winner]]
+[[File:Bradley Cooper (3699322472) (cropped).jpg|thumb|right|150px|[[Bradley Cooper]], Best Actor in an Action Movie winner]]
+[[File:Emily Blunt avp 2014 (headshot).jpg|thumb|right|150px|[[Emily Blunt]], Best Actress in an Action Movie winner]]
+[[File:Jenny Slate Obvious Child Premiere 2014 (cropped).jpg|thumb|right|150px|[[Jenny Slate]], Best Actress in a Comedy Movie winner]]
+
+{| class=wikitable
+|-
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Picture}}
+'''''[[Boyhood (2014 film)|Boyhood]]'''''
+* ''[[Birdman (film)|Birdman]]''
+* ''[[Gone Girl (film)|Gone Girl]]''
+* ''[[The Grand Budapest Hotel]]''
+* ''[[The Imitation Game]]''
+* ''[[Nightcrawler (film)|Nightcrawler]]''
+* ''[[Selma (film)|Selma]]''
+* ''[[The Theory of Everything (2014 film)|The Theory of Everything]]''
+* ''[[Unbroken (film)|Unbroken]]''
+* ''[[Whiplash (2014 film)|Whiplash]]''
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Director}}
+'''[[Richard Linklater]] – ''[[Boyhood (2014 film)|Boyhood]]'''''
+* [[Wes Anderson]] – ''[[The Grand Budapest Hotel]]''
+* [[Ava DuVernay]] – ''[[Selma (film)|Selma]]''
+* [[David Fincher]] – ''[[Gone Girl (film)|Gone Girl]]''
+* [[Alejandro González Iñárritu|Alejandro G. Iñárritu]] – ''[[Birdman (film)|Birdman]]''
+* [[Angelina Jolie]] – ''[[Unbroken (film)|Unbroken]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Actor}}
+'''[[Michael Keaton]] – ''[[Birdman (film)|Birdman]]'' as Riggan Thomson'''
+* [[Benedict Cumberbatch]] – ''[[The Imitation Game]]'' as [[Alan Turing]]
+* [[Ralph Fiennes]] – ''[[The Grand Budapest Hotel]]'' as Monsieur Gustave H.
+* [[Jake Gyllenhaal]] – ''[[Nightcrawler (film)|Nightcrawler]]'' as Louis "Lou" Bloom
+* [[David Oyelowo]] – ''[[Selma (film)|Selma]]'' as [[Martin Luther King Jr.]]
+* [[Eddie Redmayne]] – ''[[The Theory of Everything (2014 film)|The Theory of Everything]]'' as [[Stephen Hawking]]
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Actress}}
+'''[[Julianne Moore]] – ''[[Still Alice]]'' as Dr. Alice Howland'''
+* [[Jennifer Aniston]] – ''[[Cake (2014 film)|Cake]]'' as Claire Bennett
+* [[Marion Cotillard]] – ''[[Two Days, One Night]]'' as Sandra Bya
+* [[Felicity Jones]] – ''[[The Theory of Everything (2014 film)|The Theory of Everything]]'' as [[Jane Hawking]]
+* [[Rosamund Pike]] – ''[[Gone Girl (film)|Gone Girl]]'' as Amy Elliott Dunne
+* [[Reese Witherspoon]] – ''[[Wild (2014 film)|Wild]]'' as [[Cheryl Strayed]]
+|-
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Supporting Actor}}
+'''[[J. K. Simmons]] – ''[[Whiplash (2014 film)|Whiplash]]'' as Terence Fletcher'''
+* [[Josh Brolin]] – ''[[Inherent Vice (film)|Inherent Vice]]'' as Lt. Det. Christian F. "Bigfoot" Bjornsen
+* [[Robert Duvall]] – ''[[The Judge (2014 film)|The Judge]]'' as Judge Joseph Palmer
+* [[Ethan Hawke]] – ''[[Boyhood (2014 film)|Boyhood]]'' as Mason Evans Sr.
+* [[Edward Norton]] – ''[[Birdman (film)|Birdman]]'' as Mike Shiner
+* [[Mark Ruffalo]] – ''[[Foxcatcher]]'' as [[Dave Schultz (amateur wrestler)|Dave Schultz]]
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Supporting Actress}}
+'''[[Patricia Arquette]] – ''[[Boyhood (2014 film)|Boyhood]]'' as Olivia Evans'''
+* [[Jessica Chastain]] – ''[[A Most Violent Year]]'' as Anna Morales
+* [[Keira Knightley]] – ''[[The Imitation Game]]'' as [[Joan Clarke]]
+* [[Emma Stone]] – ''[[Birdman (film)|Birdman]]'' as Sam Thomson
+* [[Meryl Streep]] – ''[[Into the Woods (film)|Into the Woods]]'' as The Witch
+* [[Tilda Swinton]] – ''[[Snowpiercer]]'' as Minister Mason
+|-
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Young Actor/Actress}}
+'''[[Ellar Coltrane]] – ''[[Boyhood (2014 film)|Boyhood]]'' as Mason Evans Jr.'''
+* [[Ansel Elgort]] – ''[[The Fault in Our Stars (film)|The Fault in Our Stars]]'' as Augustus "Gus" Waters
+* [[Mackenzie Foy]] – ''[[Interstellar (film)|Interstellar]]'' as Murphy "Murph" Cooper
+* [[Jaeden Martell|Jaeden Lieberher]] – ''[[St. Vincent (film)|St. Vincent]]'' as Oliver Bronstein
+* [[Tony Revolori]] – ''[[The Grand Budapest Hotel]]'' as Zero Moustafa
+* [[Quvenzhané Wallis]] – ''[[Annie (2014 film)|Annie]]'' as [[Little Orphan Annie|Annie Bennett]]
+* Noah Wiseman – ''[[The Babadook]]'' as Samuel Vanek
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Acting Ensemble}}
+'''''[[Birdman (film)|Birdman]]'''''
+* ''[[Boyhood (2014 film)|Boyhood]]''
+* ''[[The Grand Budapest Hotel]]''
+* ''[[The Imitation Game]]''
+* ''[[Into the Woods (film)|Into the Woods]]''
+* ''[[Selma (film)|Selma]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Original Screenplay}}
+'''[[Alejandro González Iñárritu|Alejandro G. Iñárritu]], [[Nicolás Giacobone]], [[Alexander Dinelaris Jr.]], and [[Armando Bó (screenwriter)|Armando Bó]] – ''[[Birdman (film)|Birdman]]'''''
+* [[Wes Anderson]] and [[Hugo Guinness]] – ''[[The Grand Budapest Hotel]]''
+* [[Damien Chazelle]] – ''[[Whiplash (2014 film)|Whiplash]]''
+* [[Dan Gilroy]] – ''[[Nightcrawler (film)|Nightcrawler]]''
+* [[Richard Linklater]] – ''[[Boyhood (2014 film)|Boyhood]]''
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Adapted Screenplay}}
+'''[[Gillian Flynn]] – ''[[Gone Girl (film)|Gone Girl]]'''''
+* [[Paul Thomas Anderson]] – ''[[Inherent Vice (film)|Inherent Vice]]''
+* [[Coen brothers|Joel Coen]], [[Coen brothers|Ethan Coen]], [[Richard LaGravenese]], and [[William Nicholson (writer)|William Nicholson]] – ''[[Unbroken (film)|Unbroken]]''
+* [[Anthony McCarten]] – ''[[The Theory of Everything (2014 film)|The Theory of Everything]]''
+* [[Graham Moore (writer)|Graham Moore]] – ''[[The Imitation Game]]''
+* [[Nick Hornby]] – ''[[Wild (2014 film)|Wild]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Animated Feature}}
+'''''[[The Lego Movie]]'''''
+* ''[[Big Hero 6 (film)|Big Hero 6]]''
+* ''[[The Book of Life (2014 film)|The Book of Life]]''
+* ''[[The Boxtrolls]]''
+* ''[[How to Train Your Dragon 2]]''
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Action Movie}}
+'''''[[Guardians of the Galaxy (film)|Guardians of the Galaxy]]'''''
+* ''[[American Sniper]]''
+* ''[[Captain America: The Winter Soldier]]''
+* ''[[Edge of Tomorrow]]''
+* ''[[Fury (2014 film)|Fury]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Actor in an Action Movie}}
+'''[[Bradley Cooper]] – ''[[American Sniper]]'' as [[Chris Kyle]]'''
+* [[Tom Cruise]] – ''[[Edge of Tomorrow]]'' as Major William Cage
+* [[Chris Evans]] – ''[[Captain America: The Winter Soldier]]'' as [[Steve Rogers (Marvel Cinematic Universe)|Steve Rogers / Captain America]]
+* [[Brad Pitt]] – ''[[Fury (2014 film)|Fury]]'' as First Sergeant Don "Wardaddy" Collier
+* [[Chris Pratt]] – ''[[Guardians of the Galaxy (film)|Guardians of the Galaxy]]'' as [[Peter Quill (Marvel Cinematic Universe)|Peter Quill / Star-Lord]]
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Actress in an Action Movie}}
+'''[[Emily Blunt]] – ''[[Edge of Tomorrow]]'' as Sergeant Rita Vrataski'''
+* [[Scarlett Johansson]] – ''[[Lucy (2014 film)|Lucy]]'' as Lucy
+* [[Jennifer Lawrence]] – ''[[The Hunger Games: Mockingjay – Part 1]]'' as [[Katniss Everdeen]]
+* [[Zoe Saldaña]] – ''[[Guardians of the Galaxy (film)|Guardians of the Galaxy]]'' as [[Gamora (Marvel Cinematic Universe)|Gamora]]
+* [[Shailene Woodley]] – ''[[Divergent (film)|Divergent]]'' as Beatrice "Tris" Prior
+|-
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Documentary Feature}}
+'''''[[Life Itself (2014 film)|Life Itself]]'''''
+* ''[[Citizenfour]]''
+* ''[[Glen Campbell: I'll Be Me]]''
+* ''[[Jodorowsky's Dune]]''
+* ''[[Last Days in Vietnam]]''
+* ''[[The Overnighters]]''
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Comedy Movie}}
+'''''[[The Grand Budapest Hotel]]'''''
+* ''[[22 Jump Street]]''
+* ''[[Birdman (film)|Birdman]]''
+* ''[[St. Vincent (film)|St. Vincent]]''
+* ''[[Top Five]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Actor in a Comedy Movie}}
+'''[[Michael Keaton]] – ''[[Birdman (film)|Birdman]]'' as Riggan Thomson'''
+* [[Jon Favreau]] – ''[[Chef (2014 film)|Chef]]'' as Carl Casper
+* [[Ralph Fiennes]] – ''[[The Grand Budapest Hotel]]'' as Monsieur Gustave H.
+* [[Bill Murray]] – ''[[St. Vincent (film)|St. Vincent]]'' as Vincent MacKenna
+* [[Chris Rock]] – ''[[Top Five]]'' as Andre Allen
+* [[Channing Tatum]] – ''[[22 Jump Street]]'' as Greg Jenko
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Actress in a Comedy Movie}}
+'''[[Jenny Slate]] – ''[[Obvious Child]]'' as Donna Stern'''
+* [[Rose Byrne]] – ''[[Neighbors (2014 film)|Neighbors]]'' as Kelly Radner
+* [[Rosario Dawson]] – ''[[Top Five]]'' as Chelsea Brown
+* [[Melissa McCarthy]] – ''[[St. Vincent (film)|St. Vincent]]'' as Maggie Bronstein
+* [[Kristen Wiig]] – ''[[The Skeleton Twins]]'' as Maggie Dean
+|-
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Sci-Fi/Horror Movie}}
+'''''[[Interstellar (film)|Interstellar]]'''''
+* ''[[The Babadook]]''
+* ''[[Dawn of the Planet of the Apes]]''
+* ''[[Snowpiercer]]''
+* ''[[Under the Skin (2013 film)|Under the Skin]]''
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Foreign Language Film}}
+'''''[[Force Majeure (film)|Force Majeure (Turist)]]'' • [[France]] / [[Norway]] / [[Sweden]]'''
+* ''[[Ida (film)|Ida]]'' • [[Denmark]] / [[France]] / [[Poland]] / [[United Kingdom|UK]]
+* ''[[Leviathan (2014 film)|Leviathan (Leviafan)]]'' • [[Russia]]
+* ''[[Two Days, One Night|Two Days, One Night (Deux jours, une nuit)]]'' • [[Belgium]] / [[France]] / [[Italy]]
+* ''[[Wild Tales (film)|Wild Tales (Relatos salvajes)]]'' • [[Argentina]] / [[Spain]]
+|-
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Art Direction}}
+'''[[Adam Stockhausen]] (Production Designer), [[Anna Pinnock]] (Set Decorator) – ''[[The Grand Budapest Hotel]]'''''
+* [[David Crank]] (Production Designer), Amy Wells (Set Decorator) – ''[[Inherent Vice (film)|Inherent Vice]]''
+* [[Nathan Crowley]] (Production Designer), [[Gary Fettis]] (Set Decorator) – ''[[Interstellar (film)|Interstellar]]''
+* [[Dennis Gassner]] (Production Designer), [[Anna Pinnock]] (Set Decorator) – ''[[Into the Woods (film)|Into the Woods]]''
+* Ondřej Nekvasil (Production Designer), Beatrice Brentnerovà (Set Decorator) – ''[[Snowpiercer]]''
+* Kevin Thompson (Production Designer), [[George DeTitta Jr.]] (Set Decorator) – ''[[Birdman (film)|Birdman]]''
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Cinematography}}
+'''[[Emmanuel Lubezki]] – ''[[Birdman (film)|Birdman]]'''''
+* [[Roger Deakins]] – ''[[Unbroken (film)|Unbroken]]''
+* [[Dick Pope (cinematographer)|Dick Pope]] – ''[[Mr. Turner]]''
+* [[Hoyte van Hoytema]] – ''[[Interstellar (film)|Interstellar]]''
+* [[Robert Yeoman]] – ''[[The Grand Budapest Hotel]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Costume Design}}
+'''[[Milena Canonero]] – ''[[The Grand Budapest Hotel]]'''''
+* [[Colleen Atwood]] – ''[[Into the Woods (film)|Into the Woods]]''
+* [[Mark Bridges (costume designer)|Mark Bridges]] – ''[[Inherent Vice (film)|Inherent Vice]]''
+* [[Jacqueline Durran]] – ''[[Mr. Turner]]''
+* [[Anna B. Sheppard]] – ''[[Maleficent (film)|Maleficent]]''
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Editing}}
+'''[[Douglas Crise]] and [[Stephen Mirrione]] – ''[[Birdman (film)|Birdman]]'''''
+* [[Sandra Adair]] – ''[[Boyhood (2014 film)|Boyhood]]''
+* [[Kirk Baxter]] – ''[[Gone Girl (film)|Gone Girl]]''
+* [[Tom Cross (film editor)|Tom Cross]] – ''[[Whiplash (2014 film)|Whiplash]]''
+* [[Lee Smith (film editor)|Lee Smith]] – ''[[Interstellar (film)|Interstellar]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Score}}
+'''[[Antonio Sánchez (drummer)|Antonio Sánchez]] – ''[[Birdman (film)|Birdman]]'''''
+* [[Alexandre Desplat]] – ''[[The Imitation Game]]''
+* [[Jóhann Jóhannsson]] – ''[[The Theory of Everything (2014 film)|The Theory of Everything]]''
+* [[Trent Reznor]] and [[Atticus Ross]] – ''[[Gone Girl (film)|Gone Girl]]''
+* [[Hans Zimmer]] – ''[[Interstellar (film)|Interstellar]]''
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Song}}
+'''"[[Glory (Common and John Legend song)|Glory]]" ([[Common (rapper)|Common]] and [[John Legend]]) – ''[[Selma (film)|Selma]]'''''
+* "[[Big Eyes (song)|Big Eyes]]" ([[Lana Del Rey]]) – ''[[Big Eyes]]''
+* "[[Everything Is Awesome]]" (Jo Li and [[The Lonely Island]]) – ''[[The Lego Movie]]''
+* "[[Lost Stars]]" ([[Keira Knightley]]) – ''[[Begin Again (film)|Begin Again]]''
+* "[[Yellow Flicker Beat]]" ([[Lorde]]) – ''[[The Hunger Games: Mockingjay – Part 1]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Hair and Makeup}}
+'''''[[Guardians of the Galaxy (film)|Guardians of the Galaxy]]'''''
+* ''[[Foxcatcher]]''
+* ''[[The Hobbit: The Battle of the Five Armies]]''
+* ''[[Into the Woods (film)|Into the Woods]]''
+* ''[[Maleficent (film)|Maleficent]]''
+| valign="top" width="50%"|
+{{Award category|#A07EC9|Best Visual Effects}}
+'''''[[Dawn of the Planet of the Apes]]'''''
+* ''[[Edge of Tomorrow]]''
+* ''[[Guardians of the Galaxy (film)|Guardians of the Galaxy]]''
+* ''[[The Hobbit: The Battle of the Five Armies]]''
+* ''[[Interstellar (film)|Interstellar]]''
+|}
+
+===Louis XIII Genius Award===
+'''[[Ron Howard]]'''<ref name="A&E">{{cite web |url=https://www.aenetworks.com/article/kevin-costner-ron-howard-and-jessica-chastain-be-honored-20th-annual-critics-choice-movie |title=Kevin Costner, Ron Howard and Jessica Chastain to be Honored at the "20th Annual Critics' Choice Movie Awards" |date=January 7, 2015 |publisher=[[A&E Networks|A+E Networks]] |access-date=January 7, 2015}}</ref>
+
+===Critics' Choice MVP Award===
+'''[[Jessica Chastain]]''' <small>(for ''[[The Disappearance of Eleanor Rigby]]'', ''[[Interstellar (film)|Interstellar]]'', ''[[Miss Julie (2014 film)|Miss Julie]]'', and ''[[A Most Violent Year]]'')</small><ref name="A&E"/>
+
+===Lifetime Achievement Award===
+'''[[Kevin Costner]]'''<ref name="A&E"/>
+
+==Films by multiple nominations and wins==
+{{col-begin}}
+
+{{col-1-of-2}}
+
+The following thirty-two films received multiple nominations:
+
+{| class="wikitable" rowspan="2" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="width:55px;"| Nominations
+! scope="col" style="text-align:center;"| Film
+|-
+| 13
+| ''[[Birdman (film)|Birdman]]''
+|-
+| 11
+| ''[[The Grand Budapest Hotel]]''
+|-
+| 8
+| ''[[Boyhood (2014 film)|Boyhood]]''
+|-
+| 7
+| ''[[Interstellar (film)|Interstellar]]''
+|-
+| rowspan=2 style="text-align:center" | 6
+| ''[[Gone Girl (film)|Gone Girl]]''
+|-
+| ''[[The Imitation Game]]''
+|-
+| rowspan=4 style="text-align:center" | 5
+| ''[[Guardians of the Galaxy (film)|Guardians of the Galaxy]]''
+|-
+| ''[[Into the Woods (film)|Into the Woods]]''
+|-
+| ''[[Selma (film)|Selma]]''
+|-
+| ''[[The Theory of Everything (2014 film)|The Theory of Everything]]''
+|-
+| rowspan=5 style="text-align:center" | 4
+| ''[[Edge of Tomorrow]]''
+|-
+| ''[[Inherent Vice (film)|Inherent Vice]]''
+|-
+| ''[[St. Vincent (film)|St. Vincent]]''
+|-
+| ''[[Unbroken (film)|Unbroken]]''
+|-
+| ''[[Whiplash (2014 film)|Whiplash]]''
+|-
+| rowspan=3 style="text-align:center" | 3
+| ''[[Nightcrawler (film)|Nightcrawler]]''
+|-
+| ''[[Snowpiercer]]''
+|-
+| ''[[Top Five]]''
+|-
+| rowspan=14 style="text-align:center" | 2
+| ''[[22 Jump Street]]''
+|-
+| ''[[American Sniper]]''
+|-
+| ''[[The Babadook]]''
+|-
+| ''[[Captain America: The Winter Soldier]]''
+|-
+| ''[[Dawn of the Planet of the Apes]]''
+|-
+| ''[[Foxcatcher]]''
+|-
+| ''[[Fury (2014 film)|Fury]]''
+|-
+| ''[[The Hobbit: The Battle of the Five Armies]]''
+|-
+| ''[[The Hunger Games: Mockingjay – Part 1]]''
+|-
+| ''[[The Lego Movie]]''
+|-
+| ''[[Maleficent (film)|Maleficent]]''
+|-
+| ''[[Mr. Turner]]''
+|-
+| ''[[Two Days, One Night]]''
+|-
+| ''[[Wild (2014 film)|Wild]]''
+|}
+
+{{col-2-of-2}}
+
+The following four films received multiple awards:
+
+{| class="wikitable" rowspan="2" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="width:55px;" | Awards
+! scope="col" style="text-align:center;" | Film
+|-
+| 7
+| ''[[Birdman (film)|Birdman]]''
+|-
+| 4
+| ''[[Boyhood (2014 film)|Boyhood]]''
+|-
+| 3
+| ''[[The Grand Budapest Hotel]]''
+|-
+| 2
+| ''[[Guardians of the Galaxy (film)|Guardians of the Galaxy]]''
+|}
+
+{{col-end}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://members.criticschoice.com/movie-awards/20th-annual-critics-choice-awards-winners/ 20th Annual Critics' Choice Awards – Winners]
+
+{{BFCA Awards Chron}}
+
+{{DEFAULTSORT:Critics' Choice Awards, 20}}
+[[Category:Broadcast Film Critics Association Awards]]
+[[Category:2014 film awards]]
