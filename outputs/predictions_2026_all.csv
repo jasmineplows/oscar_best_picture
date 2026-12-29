@@ -1,0 +1,31 @@
+rank,title,nomination_probability,predicted_nominee,n_group_a_precursors,major4_count,precursor_summary,gg_drama_nom,gg_comedy_nom,cca_picture_nom,afi_top10,nbr_best_film,nbr_top10,nyfcc_best_film,lafca_best_film,gotham_feature_nom,cannes_palme_dor,cannes_grand_prix,venice_golden_lion,tiff_peoples_choice,tiff_peoples_choice_runner_up
+1,The Odyssey,0.9686,True,4,4,Golden Globe (Drama); Critics Choice; AFI Top 10; NBR Top 10,1.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2,Possible Love,0.9615,True,3,2,Golden Globe (Drama); Critics Choice; LAFCA Best Film,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+3,La bola negra,0.9456,True,3,2,Golden Globe (Drama); Critics Choice; TIFF People's Choice,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+4,Project Hail Mary,0.8867,True,5,4,Golden Globe (Comedy/Musical); Critics Choice; AFI Top 10; NBR Best Film; NBR Top 10,0.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+5,Wild Horse Nine,0.869,True,4,4,Golden Globe (Comedy/Musical); Critics Choice; AFI Top 10; NBR Top 10,0.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+6,I Play Rocky,0.8453,True,5,4,Golden Globe (Comedy/Musical); Critics Choice; AFI Top 10; NBR Top 10; TIFF People's Choice runner-up,0.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+7,The Invite,0.7743,True,4,3,Golden Globe (Comedy/Musical); Critics Choice; AFI Top 10; Gotham Best Feature,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+8,Fjord,0.5229,True,2,1,Golden Globe (Drama); Cannes Palme d'Or,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+9,You Can See Everything,0.4973,True,3,2,Critics Choice; NBR Top 10; NYFCC Best Film,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10,Club Kid,0.484,True,3,2,Golden Globe (Drama); NBR Top 10; Gotham Best Feature,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+11,Dune: Part Three,0.4257,False,2,2,Critics Choice; AFI Top 10,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+12,Elsinore,0.4257,False,2,2,Critics Choice; AFI Top 10,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13,All of a Sudden,0.4024,False,1,1,Golden Globe (Drama),1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14,Obsession,0.1406,False,2,2,Golden Globe (Comedy/Musical); AFI Top 10,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+15,The Further Mis-Adventures of Cliff Booth,0.0991,False,2,2,AFI Top 10; NBR Top 10,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+16,The Debut,0.0898,False,2,1,Golden Globe (Comedy/Musical); Gotham Best Feature,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+17,Disclosure Day,0.0644,False,1,1,AFI Top 10,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18,Heart of the Beast,0.0568,False,1,1,NBR Top 10,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+19,Tender Loving Care,0.0568,False,1,1,NBR Top 10,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+20,Paper Tiger,0.0565,False,2,1,NBR Top 10; Gotham Best Feature,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+21,Woman Unknown,0.0448,False,1,0,Venice Golden Lion,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+22,Being Heumann,0.0408,False,1,0,TIFF People's Choice runner-up,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+23,Minotaur,0.0387,False,1,0,Cannes Grand Prix,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+24,Clarissa,0.0338,False,1,0,Gotham Best Feature,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+25,Dreams in Nightmares,0.0338,False,1,0,Gotham Best Feature,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+26,Josephine,0.0338,False,1,0,Gotham Best Feature,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+27,Mouse,0.0338,False,1,0,Gotham Best Feature,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+28,Primetime,0.0338,False,1,0,Gotham Best Feature,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+29,Teenage Sex and Death at Camp Miasma,0.0338,False,1,0,Gotham Best Feature,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+30,Your Mother Your Mother Your Mother,0.0338,False,1,0,Gotham Best Feature,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
