@@ -1,0 +1,158 @@
+{{Use mdy dates|date=February 2025}}
+{{DGA awards short description|works-year=2022}}
+{{Infobox award
+| name          = 75th Directors Guild of America Awards
+| date          = {{start date|2023|02|18}}
+| location      = [[The Beverly Hilton]], [[Beverly Hills, California]]
+| country       = United States
+| presenter     = [[Directors Guild of America]]
+| host          = [[Judd Apatow]]
+| award1_type   = Best Director Feature Film:
+| award1_winner = ''[[Everything Everywhere All at Once]]'' – [[Daniels (directors)|Daniel Kwan and Daniel Scheinert]]
+| award2_type   = Best Director Documentary:
+| award2_winner = ''[[Fire of Love (2022 film)|Fire of Love]]'' – [[Sara Dosa]]
+| award3_type   = Best Director First-Time Feature Film:
+| award3_winner = ''[[Aftersun]]'' – [[Charlotte Wells]]
+| previous      = [[74th Directors Guild of America Awards|74th]]
+| main          = [[Directors Guild of America Awards|DGA Awards]]
+| next          = [[76th Directors Guild of America Awards|76th]]
+}}
+
+The '''75th Directors Guild of America Awards''', honoring the outstanding directorial achievement in feature [[Film director|films]], [[Documentary film|documentary]], [[Television director|television]] and [[Television advertisement|commercials]] of 2022, were presented on February 18, 2023, at [[the Beverly Hilton]] in [[Beverly Hills, California]].<ref>{{cite web |last1=Tapp |first1=Tom |title=DGA Awards: Daniel Kwan & Daniel Scheinert Win for ''Everything Everywhere All At Once'' – Complete Winners List |url=https://deadline.com/2023/02/dga-awards-winners-list-2-1235263721/ |website=Deadline |access-date=February 19, 2023 |date=February 18, 2023}}</ref><ref>{{cite press release |author=<!--Not stated--> |title= 75th Annual DGA Awards Winners|url=https://www.dga.org/News/PressReleases/2023/220312_75th_Annual_DGA_Awards_Winners.aspx |location=Los Angeles |publisher=[[Directors Guild of America]] |agency= |date=February 18, 2023 |access-date=February 19, 2023}}</ref> The ceremony was hosted by [[Judd Apatow]], who previously hosted the [[70th Directors Guild of America Awards|ceremonies in 2018]], [[72nd Directors Guild of America Awards|2020]] and [[74th Directors Guild of America Awards|2022]].<ref>{{cite news |last1=Verhoeven |first1=Beatrice |title=Judd Apatow to Return as Host of 2023 DGA Awards |url=https://www.hollywoodreporter.com/movies/movie-news/judd-apatow-host-2023-dga-awards-1235303587/ |access-date=February 19, 2023 |work=The Hollywood Reporter |date=January 19, 2023}}</ref> The nominations for the television and documentary categories were announced on January 10, 2023,<ref>{{cite news |last1=Schneider |first1=Michael |title=''Severance'', ''Station Eleven'', ''The Daily Show'' Lead 2023 DGA Awards Television Nominations |url= https://variety.com/2023/tv/news/severance-station-eleven-2023-dga-awards-tv-nominations-1235484034/|access-date=January 10, 2023 |work=Variety |date=January 10, 2023}}</ref><ref>{{cite web |title=DGA Announces Nominees for Outstanding Directorial Achievement in Television, Commercials and Documentary for 2022 |url=https://www.dga.org/News/PressReleases/2023/230110_75thAnnualDGAAwardsTelevisionNomineesAnnounced.aspx |publisher=Directors Guild of America |access-date=January 10, 2023 |date=January 10, 2023}}</ref> while the nominations for the feature film categories were announced on January 11, 2023.<ref>{{cite web |last1=Pedersen |first1=Erik |title=DGA Awards Film Nominations: Steven Spielberg, Martin McDonagh, Todd Field, Joseph Kosinski & The Daniels Vying for Top Prize |url=https://deadline.com/2023/01/2023-dga-awards-nominations-film-nominees-1235218262/ |website=Deadline |access-date=January 11, 2023 |date=January 11, 2023}}</ref><ref>{{cite web |title=DGA Announces Nominees for Outstanding Directorial Achievement in Theatrical Feature Film for 2022 |url=https://www.dga.org/News/PressReleases/2023/230111_75thAnnualDGAAwardsFeatureFilmNomineesAnnounced.aspx |publisher=Directors Guild of America |access-date=January 11, 2023 |date=January 11, 2023}}</ref><ref>{{cite news |last1=Chapman |first1=Wilson |title=75th DGA Awards Set for February 2023, Key Dates Announced |url=https://variety.com/2022/film/news/dga-awards-dates-2023-1235322318/ |access-date=January 4, 2023 |work=Variety |date=July 21, 2022}}</ref><ref>{{cite web |title=DGA Announces 2023 Awards Date, Venue and Schedule |url=https://www.dga.org/News/PressReleases/2022/220721_75th_DGA_Awards_Schedule.aspx |publisher=Directors Guild of America |access-date=January 4, 2023 |date=July 21, 2022}}</ref>
+
+==Winners and nominees==
+
+===Film===
+{| class=wikitable style="width="100%"
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Feature Film|Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Daniels (directors)|Daniel Kwan and Daniel Scheinert]] – ''[[Everything Everywhere All at Once]]'''''
+* [[Todd Field]] – ''[[Tár]]''
+* [[Joseph Kosinski]] – ''[[Top Gun: Maverick]]''
+* [[Martin McDonagh]] – ''[[The Banshees of Inisherin]]''
+* [[Steven Spielberg]] – ''[[The Fabelmans]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Documentaries|Documentaries]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Sara Dosa]] – ''[[Fire of Love (2022 film)|Fire of Love]]'''''
+* [[Matthew Heineman]] – ''[[Retrograde (2022 American film)|Retrograde]]''
+* [[Laura Poitras]] – ''[[All the Beauty and the Bloodshed]]''
+* [[Daniel Roher]] – ''[[Navalny (film)|Navalny]]''
+* [[Shaunak Sen]] – ''[[All That Breathes]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – First-Time Feature Film|First-Time Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Charlotte Wells]] – ''[[Aftersun]]'''''
+* [[Alice Diop]] – ''[[Saint Omer (film)|Saint Omer]]''
+* [[Audrey Diwan]] – ''[[Happening (film)|Happening]]''
+* John Patton Ford – ''[[Emily the Criminal]]''
+* [[Antoneta Alamat Kusijanović]] – ''[[Murina (film)|Murina]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Drama Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Sam Levinson]] – ''[[Euphoria (American TV series)|Euphoria]]'' for "[[Stand Still Like the Hummingbird]]" ([[HBO]])'''
+* [[Jason Bateman]] – ''[[Ozark (TV series)|Ozark]]'' for "A Hard Way To Go" ([[Netflix]])
+* [[Vince Gilligan]] – ''[[Better Call Saul]]'' for "[[Waterworks (Better Call Saul)|Waterworks]]" ([[AMC (TV channel)|AMC]])
+* [[Aoife McArdle]] – ''[[Severance (TV series)|Severance]]'' for "[[Hide and Seek (Severance)|Hide and Seek]]" ([[Apple TV+]])
+* [[Ben Stiller]] – ''Severance'' for "[[The We We Are]]" (Apple TV+)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Bill Hader]] – ''[[Barry (TV series)|Barry]]'' for "[[710N]]" (HBO)'''
+* [[Tim Burton]] – ''[[Wednesday (TV series)|Wednesday]]'' for "Wednesday's Child is Full of Woe" (Netflix)
+* [[Amy Sherman-Palladino]] – ''[[The Marvelous Mrs. Maisel]]'' for "How Do You Get to Carnegie Hall?" ([[Amazon Prime Video|Prime Video]])
+* [[Christopher Storer]] – ''[[The Bear (TV series)|The Bear]]'' for "[[Review (The Bear)|Review]]" ([[FX on Hulu]])
+* [[Mike White (filmmaker)|Mike White]] – ''[[The White Lotus]]'' for "[[Arrivederci (The White Lotus)|Arrivederci]]" (HBO)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Miniseries or TV Film|Movies for Television and Limited Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Helen Shaver]] – ''[[Station Eleven (miniseries)|Station Eleven]]'' for "Who's There?" ([[HBO Max]])'''
+* [[Eric Appel]] – ''[[Weird: The Al Yankovic Story]]'' ([[The Roku Channel]])
+* [[Deborah Chow]] – ''[[Obi-Wan Kenobi (TV series)|Obi-Wan Kenobi]]'' ([[Disney+]])
+* [[Jeremy Podeswa]] – ''Station Eleven'' for "Unbroken Circle" (HBO Max)
+* [[Tom Verica]] – ''[[Inventing Anna]]'' for "The Devil Wore Anna" (Netflix)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Series|Variety/Talk/News/Sports – Regularly Scheduled Programming]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Liz Patrick – ''[[Saturday Night Live]]'' for "Jack Harlow" ([[NBC]])'''
+* Paul G. Casey – ''[[Real Time with Bill Maher]]'' for "#2010" (HBO)
+* [[Jim Hoskinson]] – ''[[The Late Show with Stephen Colbert]]'' for "#1333" ([[CBS]])
+* David Paul Meyer – ''[[The Daily Show|The Daily Show with Trevor Noah]]'' for "Brandi Carlile Discusses Her New Deluxe Album and Performs 'You and Me on the Rock'" ([[Comedy Central]])
+* Paul Pennolino – ''[[Last Week Tonight with John Oliver]]'' for "Afghanistan" (HBO)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Specials|Variety/Talk/News/Sports – Specials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Glenn Weiss]] – ''[[75th Tony Awards|The 75th Annual Tony Awards]]'' (CBS)'''
+* Ian Berger – ''[[The Daily Show|The Daily Show with Trevor Noah Presents]]'' "Jordan Klepper Fingers the Pulse – Hungary for Democracy" (Comedy Central)
+* [[Hamish Hamilton (director)|Hamish Hamilton]] – ''[[Super Bowl LVI halftime show]]'' (NBC)
+* James Merryman – ''Norman Lear: 100 Years of Music and Laughter'' ([[American Broadcasting Company|ABC]])
+* [[Marcus Raboy]] – ''[[Mark Twain Prize]] 2022: Celebrating Jon Stewart'' ([[PBS]])
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Reality Programs|Reality Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Ben Simms – ''[[Running Wild with Bear Grylls]]'' for "Florence Pugh in the Volcanic Rainforests of Costa Rica" ([[National Geographic Channel|Nat Geo]])'''
+* Joseph Guidry – ''[[The Big Brunch]]'' for "Carb Loading Brunch" (HBO Max)
+* Carrie Havel – ''The Go-Big Show'' for "Only One Can Win" ([[TBS (American TV channel)|TBS]])
+* Rich Kim – ''[[Lego Masters (American TV series)|Lego Masters]]'' for "Jurass-brick World" ([[Fox Broadcasting Company|Fox]])
+* Michael Shea – ''[[FBoy Island|FBOY Island]]'' for "Do You Like Cats?" (HBO Max)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Children's Programs|Children's Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Anne Renton – ''Best Foot Forward'' for "Halloween" (Apple TV+)'''
+* [[Tim Federle]] – ''[[Better Nate Than Ever (film)|Better Nate Than Ever]]'' (Disney+)
+* [[Bonnie Hunt]] – ''[[Amber Brown (TV series)|Amber Brown]]'' for "I, Amber Brown" (Apple TV+)
+* [[Dean Israelite]] – ''[[Are You Afraid of the Dark?]]'' for "The Tale of Room 13" ([[Nickelodeon]])
+* [[Michael Lembeck]] – ''[[Snow Day (2022 film)|Snow Day]]'' (Nickelodeon)
+|}
+
+===Commercials===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Commercials|Commercials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Kim Gehrig]] – Apple's "Accessibility" and "Run Baby Run"'''
+* [[Juan Cabral (director)|Juan Cabral]] – [[John Lewis & Partners]]' "For All Life's Moments" and [[Apple Inc.|Apple]]'s "Share the Joy"
+* [[Craig Gillespie]] – Apple's "Hard Knocks", [[Jimmy John's]]' "Problem", and [[Nissan]]'s "Thrill Driver"
+* David Shane – Apple's "Detectives", [[ITVX]]'s "Smile", and [[Procter & Gamble]]'s "Traffic Stop"
+* [[Ivan Zachariáš]] – Apple's "Data Auction" and [[Upwork]]'s "This Is How We Work Now"
+|}
+
+===Lifetime Achievement in Television===
+* Robert A. Fishman<ref>{{cite web |last1=Robb |first1=David |title=Robert A. Fishman to Receive DGA Lifetime Achievement Award for Television Direction |url=https://deadline.com/2022/12/robert-fishman-directors-guild-lifetime-achievement-award-television-direction-1235203050/ |website=Deadline |access-date=January 4, 2023 |date=December 20, 2022}}</ref>
+
+===Frank Capra Achievement Award===
+* Mark Hansson<ref name="DGASpecialAwards">{{cite web |title=DGA Announces Special Award Winners for 75th Annual DGA Awards|url=https://www.dga.org/News/PressReleases/2022/221222_DGAAnnouncesSpecialAwardWinnersFor75thAnnualDGAAwards.aspx |publisher=Directors Guild of America |access-date=January 4, 2023 |date=December 22, 2022}}</ref>
+
+===Franklin J. Schaffner Achievement Award===
+* Valdez Flagg<ref name="DGASpecialAwards" />
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://www.dga.org/Awards/Annual.aspx}}
+
+{{DGA Awards Chron}}
+
+{{DEFAULTSORT:Directors Guild Of America Awards, 75}}
+[[Category:Directors Guild of America Awards]]
+[[Category:2022 film awards]]
+[[Category:2022 television awards]]
+[[Category:2022 in American cinema]]
+[[Category:2022 in American television]]
+[[Category:2023 awards in the United States]]

@@ -1,0 +1,68 @@
+{{Short description|88th New York Film Critics Circle Awards}}
+{{Use mdy dates|date=February 2026}}
+{{pp-sock|small=yes}}
+{{Infobox award
+| name          = 88th NYFCC Awards
+| date          = December 2, 2022
+| award1_type   = Best Picture
+| award1_winner = ''[[Tár]]''
+| previous      = [[2021 New York Film Critics Circle Awards|87th]]
+| main          = [[New York Film Critics Circle|NYFCC]] Awards
+| next          = [[2023 New York Film Critics Circle Awards|89th]]
+}}
+
+The '''88th New York Film Critics Circle Awards''', honoring the best in film for [[2022 in film|2022]], were announced on December 2, 2022.<ref>{{cite web |url=https://deadline.com/2022/04/new-york-film-critics-circle-nyfcc-awards-ceremony-scheduled-1234995431/ |title=New York Film Critics Circle Awards Ceremony Sets January 2023 Date |first=Valerie |last=Complex |work=[[Deadline Hollywood]] |date=April 5, 2022 |access-date=December 2, 2022}}</ref><ref>{{cite web |url=https://variety.com/2022/awards/awards/new-york-film-critics-circle-winners-list-full-list-2022-1235447464/ |title='Tár' Leads New York Film Critics Circle, 'RRR' and Keke Palmer Surprise (Full Winners List) |first=Clayton |last=Davis |work=[[Variety (magazine)|Variety]] |date=December 2, 2022 |access-date=December 2, 2022}}</ref><ref>{{cite web |url=https://deadline.com/2022/12/new-york-film-critics-circle-awards-2023-1235187157/ |title=New York Film Critics Circle Names 'Tár' as Best Film; Cate Blanchett and Colin Farrell Take Lead Acting Prize: Winners List |first=Anthony |last=D'Alessandro |work=[[Deadline Hollywood]] |date=December 2, 2022 |access-date=December 2, 2022}}</ref><ref>{{cite web |url=https://www.hollywoodreporter.com/movies/movie-news/2022-new-york-film-critics-circle-winners-full-list-1235274021/ |title=New York Film Critics Circle Names 'Tár' as Best Film of 2022 |first=Hilary |last=Lewis |work=[[The Hollywood Reporter]] |date=December 2, 2022 |access-date=December 2, 2022}}</ref><ref>{{cite web |url=https://www.indiewire.com/awards/industry/nyfcc-winners-2022-1234787562/ |title=NYFCC 2022: 'Tár' Wins Best Film |first1=Samantha |last1=Bergeson |first2=Ryan |last2=Lattanzio |work=[[IndieWire]] |date=December 2, 2022 |access-date=December 2, 2022}}</ref>
+
+The annual gala awards dinner took place at [[Tao Asian Bistro|Tao Downtown]] in [[New York (state)|New York]] on January 4, 2023.<ref>{{cite web |url=https://deadline.com/2023/01/new-york-film-critics-circle-awards-martin-scorseses-tar-stephen-colbert-seth-meyers-rrr-banshees-eo-1235212112/ |title=New York Film Critics Circle Awards: Martin Scorsese's 'Tár' Rave; Surprise Appearances by Stephen Colbert, Seth Meyers, and David Byrne |first=Jill |last=Goldsmith |work=[[Deadline Hollywood]] |date=January 5, 2023 |access-date=January 5, 2023}}</ref>
+
+==Winners==
+[[File:SS Rajamouli, 2021.jpg|thumb|right|150px|[[S. S. Rajamouli]], Best Director winner]]
+[[File:BansheesBFI131022 (21 of 22) (52447275762) (cropped).jpg|thumb|right|150px|[[Colin Farrell]], Best Actor winner]]
+[[File:Cate Blanchett Berlinale 2023 (cropped).jpg|thumb|right|150px|[[Cate Blanchett]], Best Actress winner]]
+
+* '''Best Film:'''
+** ''[[Tár]]''
+* '''Best Director:'''
+** [[S. S. Rajamouli]] – ''[[RRR]]''
+* '''Best Actor:'''
+** [[Colin Farrell]] – ''[[The Banshees of Inisherin]]'' / ''[[After Yang]]''
+* '''Best Actress:'''
+** [[Cate Blanchett]] – ''[[Tár]]''
+* '''Best Supporting Actor:'''
+** [[Ke Huy Quan]] – ''[[Everything Everywhere All at Once]]''
+* '''Best Supporting Actress:'''
+** [[Keke Palmer]] – ''[[Nope (film)|Nope]]''
+* '''Best Screenplay:'''
+** [[Martin McDonagh]] – ''[[The Banshees of Inisherin]]''
+* '''Best Animated Film:'''
+** ''[[Marcel the Shell with Shoes On (2021 film)|Marcel the Shell with Shoes On]]''
+* '''Best Cinematography:'''
+** [[Claudio Miranda]] – ''[[Top Gun: Maverick]]''
+* '''Best Non-Fiction Film:'''
+** ''[[All the Beauty and the Bloodshed]]''
+* '''Best International Film:'''
+** ''[[EO (film)|EO]]'' • [[Poland]]
+* '''Best First Film:'''
+** ''[[Aftersun]]''
+* '''Special Awards:'''
+** [[Jafar Panahi]], "for his dogged bravery as an artist, and for the humanity and beauty of a body of work created under the most oppressive circumstances".
+** Jake Perlin (curator, distributor, and publisher), "in recognition of his indispensable contributions to film culture".
+** [[dGenerate Films]], "for their invaluable work bringing [[independent film]]s from [[China]] to a wider audience".
+* '''Special Mentions:'''
+** Cash prizes were awarded to two students focusing on [[film criticism]]/[[journalism]] attending [[college]] in the region:
+*** Undergraduate – Nico Pedrero-Setzer
+*** Graduate – Greg Nussen
+
+==References==
+{{reflist|2}}
+
+==External links==
+* {{Official website|https://www.nyfcc.com/awards/}}
+
+{{NYFCC Awards Chron}}
+
+[[Category:New York Film Critics Circle Awards]]
+[[Category:2022 film awards|New York]]
+[[Category:2022 in American cinema]]
+[[Category:2022 in New York City]]
+[[Category:2022 awards in the United States|New]]

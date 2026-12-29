@@ -1,0 +1,83 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox film award
+| name          = 40th LAFCA Awards
+| date          = December 7, 2014
+| award1_type   = Best Picture
+| award1_winner = ''[[Boyhood (2014 film)|Boyhood]]''
+| previous      = [[2013 Los Angeles Film Critics Association Awards|39th]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2015 Los Angeles Film Critics Association Awards|41st]]
+}}
+
+The '''40th Los Angeles Film Critics Association Awards''', given by the [[Los Angeles Film Critics Association]] (LAFCA), honored the best in film for [[2014 in film|2014]].<ref>{{cite web |url=https://www.hollywoodreporter.com/news/la-film-critics-name-boyhood-754711 |title=L.A. Film Critics Name 'Boyhood' Best Picture |last2=Appelo |first2=Tim |last1=Gajewski |first1=Ryan |date=7 December 2014 |work=[[The Hollywood Reporter]] |accessdate=7 December 2014}}</ref>
+
+==Winners==
+[[File:Richard Linklater.jpg|thumb|right|150px|[[Richard Linklater]], Best Director winner]]
+[[File:TomHardyJuly10.jpg|thumb|right|150px|[[Tom Hardy]], Best Actor winner]]
+[[File:Patricia Arquette 2015.jpg|thumb|right|150px|[[Patricia Arquette]], Best Actress winner]]
+[[File:JK Simmons 2009.jpg|thumb|right|150px|[[J. K. Simmons]], Best Supporting Actor winner]]
+[[File:Agata Kulesza (2018).jpg|thumb|right|150px|[[Agata Kulesza]], Best Supporting Actress winner]]
+[[File:Wes Anderson at the 2018 Berlin Film Festival.jpg|thumb|right|150px|[[Wes Anderson]], Best Screenplay winner]]
+
+*'''Best Picture:'''
+**'''''[[Boyhood (2014 film)|Boyhood]]'''''
+***Runner-up: ''[[The Grand Budapest Hotel]]''
+*'''Best Director:'''
+**'''[[Richard Linklater]]''' – '''''[[Boyhood (2014 film)|Boyhood]]'''''
+***Runner-up: [[Wes Anderson]] – ''[[The Grand Budapest Hotel]]''
+*'''Best Actor:'''
+**'''[[Tom Hardy]]''' – '''''[[Locke (film)|Locke]]'''''
+***Runner-up: [[Michael Keaton]] – ''[[Birdman (film)|Birdman]]''
+*'''Best Actress:'''
+**'''[[Patricia Arquette]]''' – '''''[[Boyhood (2014 film)|Boyhood]]'''''
+***Runner-up: [[Julianne Moore]] – ''[[Still Alice]]''
+*'''Best Supporting Actor:'''
+**'''[[J. K. Simmons]]''' – '''''[[Whiplash (2014 film)|Whiplash]]'''''
+***Runner-up: [[Edward Norton]] – ''[[Birdman (film)|Birdman]]''
+*'''Best Supporting Actress:'''
+**'''[[Agata Kulesza]]''' – '''''[[Ida (film)|Ida]]'''''
+***Runner-up: [[Rene Russo]] – ''[[Nightcrawler (film)|Nightcrawler]]''
+*'''Best Screenplay:'''
+**'''[[Wes Anderson]]''' – '''''[[The Grand Budapest Hotel]]'''''
+***Runner-up: [[Alejandro González Iñárritu|Alejandro G. Iñárritu]], [[Nicolás Giacobone]], [[Alexander Dinelaris Jr.]], and [[Armando Bó (screenwriter)|Armando Bó]] – ''[[Birdman (film)|Birdman]]''
+*'''Best Cinematography:'''
+**'''[[Emmanuel Lubezki]]''' – '''''[[Birdman (film)|Birdman]]'''''
+***Runner-up: [[Dick Pope (cinematographer)|Dick Pope]] – ''[[Mr. Turner]]''
+*'''Best Editing:'''
+**'''[[Sandra Adair]]''' – '''''[[Boyhood (2014 film)|Boyhood]]'''''
+***Runner-up: [[Barney Pilling]] – ''[[The Grand Budapest Hotel]]''
+*'''Best Production Design:'''
+**'''[[Adam Stockhausen]]''' – '''''[[The Grand Budapest Hotel]]'''''
+***Runner-up: Ondřej Nekvasil – ''[[Snowpiercer]]''
+*'''Best Music Score (TIE):'''
+**'''[[Jonny Greenwood]]''' – '''''[[Inherent Vice (film)|Inherent Vice]]'''''
+**'''[[Micachu|Mica Levi]]''' – '''''[[Under the Skin (2013 film)|Under the Skin]]'''''
+*'''Best Foreign Language Film:'''
+**'''''[[Ida (film)|Ida]]''''' • '''[[Poland]]'''
+***Runner-up: ''[[Winter Sleep (film)|Winter Sleep]]'' • [[Turkey]]
+*'''Best Documentary/Non-Fiction Film:'''
+**'''''[[Citizenfour]]'''''
+***Runner-up: ''[[Life Itself (2014 film)|Life Itself]]''
+*'''Best Animation:'''
+**'''''[[The Tale of the Princess Kaguya (film)|The Tale of the Princess Kaguya]]'''''
+***Runner-up: ''[[The Lego Movie]]''
+*'''New Generation Award:'''
+**[[Ava DuVernay]]
+*'''Career Achievement Award:'''
+**[[Gena Rowlands]]
+*'''The Douglas Edwards Experimental/Independent Film/Video Award:'''
+**Walter Reuben – ''The David Whiting Story''
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://web.archive.org/web/20141230034221/http://www.lafca.net/years/2014.html 40th Annual Los Angeles Film Critics Association Awards]
+
+{{LAFCA Awards Chron}}
+
+[[Category:Los Angeles Film Critics Association Awards|2014]]
+[[Category:2014 film awards|Los Angeles Film Critics Association Awards]]
+[[Category:2014 in American cinema|Los Angeles Film Critics Association Awards]]
+[[Category:2014 in Los Angeles|Los Angeles Film Critics Association Awards]]
+[[Category:December 2014 in the United States|Los Angeles Film Critics Association Awards]]

@@ -1,0 +1,478 @@
+{{Use mdy dates|date=October 2020}}
+{{Short description|37th annual film festival held in Toronto, Canada}}
+{{Infobox Film Festival
+| name           = 2012 Toronto International Film Festival
+| image          = 2012 Toronto International Film Festival poster.jpg
+| caption        = Festival poster
+| host           = Toronto International Film Festival Group
+| number         = 289 feature films and 83 shorts<ref>{{cite web|url=https://www.indiewire.com/article/tiff-list-2012-an-updated-list-of-all-films-at-the-toronto-international-film-festival|title=TIFF List 2012: A Complete List of All Films at the Toronto International Film Festival|access-date=October 19, 2013}}</ref>
+| opening        = ''[[Looper (film)|Looper]]''<ref>{{cite news|url=https://www.cbc.ca/news2/interactives/tiff-openers/|title=TIFF: A history of opening nights|access-date=October 19, 2013 | work=CBC News}}</ref>
+| closing        = ''[[Song for Marion]]''<ref>{{cite web|url=https://www.theguardian.com/film/2012/aug/14/song-marion-toronto-film-festival|title=Song for Marion to close Toronto film festival|access-date=October 19, 2013}}</ref>
+| awards         = ''[[Silver Linings Playbook]]'' ([[Toronto International Film Festival People's Choice Award|People's Choice Award]])
+| location       = [[Toronto]], Ontario, Canada
+| language       = English
+| date           = {{Start date|2012|09|06}}–{{End date|2012|09|16}}
+| website        = {{URL|tiff.net}}
+| previous       = [[2011 Toronto International Film Festival|2011]]
+| next           = [[2013 Toronto International Film Festival|2013]]
+}}
+
+The 37th annual '''[[Toronto International Film Festival]]''' ('''TIFF''') was held in [[Toronto]], [[Ontario]], Canada between September 6 and September 16, 2012. TIFF announced the films that were accepted on August 21, 2012. On its 37th edition the TIFF included a 289 feature films and 83 short films. Directed by [[Rian Johnson]], ''[[Looper (film)|Looper]]''  was selected as the opening film.<ref name="OpeningFilm">{{cite news|url=https://www.bbc.co.uk/news/entertainment-arts-18967125 |title=Looper to launch Toronto film festival |access-date=2012-07-25|work=BBC News|date=July 24, 2012}}</ref><ref>{{cite web|url=http://gpintegrated.ca/TIFF/TIFF_AR12/TIFFCorpAR12.html#p=1|title=2012 Toronto International Film Festival Annual report|access-date=October 11, 2013|archive-url=https://web.archive.org/web/20131027190108/http://gpintegrated.ca/TIFF/TIFF_AR12/TIFFCorpAR12.html#p=1|archive-date=2013-10-27|url-status=dead}}</ref>
+
+==Awards==
+{| class="wikitable"
+|-
+! Award<ref name="awards">{{cite web|url=http://tiff.net/thefestival/festivalawards/awardsarchive |title=Awards |access-date=September 16, 2012 |work=tiff.net |url-status=dead |archive-url=https://web.archive.org/web/20120927032100/http://tiff.net/thefestival/festivalawards/awardsarchive |archive-date=September 27, 2012 }}</ref><ref>{{cite web|url=https://collider.com/toronto-international-film-festival-2012-winners/|title=2012 Toronto International Film Festival Awards Announced; SILVER LININGS PLAYBOOK and SEVEN PSYCHOPATHS Among Winners|access-date=October 11, 2013}}</ref>
+! Film
+! Director
+|-
+| People's Choice Award
+| ''[[Silver Linings Playbook]]''
+| [[David O. Russell]]
+|-
+| People's Choice Award, First Runner Up
+| ''[[Argo (2012 film)|Argo]]''
+| [[Ben Affleck]]
+|-
+| People's Choice Award, Second Runner Up
+| ''[[Zaytoun (film)|Zaytoun]]''
+| [[Eran Riklis]]
+|-
+| People's Choice Award (Documentary)
+| ''[[Artifact (film)|Artifact]]''
+| [[Jared Leto]]
+|-
+| People's Choice Award (Documentary), First Runner Up
+| ''[[Storm Surfers 3D]]''
+| [[Christopher Nelius]], Justin McMillan
+|-
+| People's Choice Award (Documentary), Second Runner Up
+| ''[[Revolution (2012 film)|Revolution]]''
+| [[Rob Stewart (filmmaker)|Rob Stewart]]
+|-
+| People's Choice Award (Midnight Madness)
+| ''[[Seven Psychopaths]]''
+| [[Martin McDonagh]]
+|-
+| People's Choice Award (Midnight Madness), First Runner Up
+| ''[[The Bay (film)|The Bay]]''
+| [[Barry Levinson]]
+|-
+| People's Choice Award (Midnight Madness), Second Runner Up
+| ''[[John Dies at the End (film)|John Dies at the End]]''
+| [[Don Coscarelli]]
+|-
+| Best Canadian Feature Film
+| ''[[Laurence Anyways]]''
+| [[Xavier Dolan]]
+|-
+| Best Canadian Short Film
+| ''[[Keep a Modest Head]] (Ne crâne pas sois modeste)''
+| [[Deco Dawson]]
+|-
+| Best Canadian Short Film, Honorable Mention
+| ''[[Crackin' Down Hard]]''
+| [[Mike Clattenburg]]
+|-
+|rowspan="2"| Best Canadian First Feature Film
+| ''[[Antiviral (film)|Antiviral]]''
+| [[Brandon Cronenberg]]
+|-
+| ''[[Blackbird (2012 film)|Blackbird]]''
+| [[Jason Buxton]]
+|-
+| [[Toronto International Film Festival International Critics' Prizes|FIPRESCI Discovery]]
+| ''[[Call Girl (2012 film)|Call Girl]]''
+| [[Mikael Marcimain]]
+|-
+| FIPRESCI Special Presentations
+| ''[[In the House (film)|In the House]]''
+| [[François Ozon]]
+|-
+| [[Toronto International Film Festival NETPAC Prize|NETPAC Award]]
+| ''[[The Land of Hope (2012 film)|The Land of Hope]]''
+| [[Sion Sono]]
+|}
+
+On 17 September 2012, it was announced that [[David O. Russell]]'s romantic comedy-drama film, ''[[Silver Linings Playbook]]'', had been awarded the People's Choice Award.<ref name="Child">{{cite news|url=https://www.theguardian.com/film/2012/sep/17/silver-linings-playbook-toronto-film-festival|title=Silver Linings Playbook wins people's choice award at Toronto film festival|last=Child|first=Ben|date=September 17, 2012|work=The Guardian|access-date=September 18, 2012|location=London}}</ref> The film, in which [[Bradley Cooper]] and [[Jennifer Lawrence]] appear as "neurotic lovers obsessed with their exes", is based on a novel by [[Matthew Quick]].<ref name="Child"/><ref>{{cite news|url=http://artsbeat.blogs.nytimes.com/2012/09/17/silver-linings-playbook-wins-peoples-choice-award-in-toronto/|title='Silver Linings Playbook' Wins People's Choice Award in Toronto|last=Murphy|first=Mekado|date=September 17, 2012|work=The New York Times|access-date=September 18, 2012}}</ref> The festival director, Piers Handling, stated that the film is "a deeply emotional story."<ref>{{cite news|url=https://vancouversun.com/entertainment/movie-guide/Silver+Linings+Playbook+steals+show+TIFF/7252389/story.html|title=Silver Linings Playbook steals the show at TIFF|last=Szklarski|first=Cassandra|date=September 17, 2012|publisher=[[The Vancouver Sun]]|access-date=September 18, 2012}}</ref> [[Ben Affleck]]'s ''[[Argo (2012 film)|Argo]]'' was the runner-up for the prize.<ref>{{cite news|url=https://www.independent.co.uk/arts-entertainment/films/news/silver-linings-playbook-wins-top-prize-at-toronto-festival-8144196.html|archive-url=https://web.archive.org/web/20120917101147/http://www.independent.co.uk/arts-entertainment/films/news/silver-linings-playbook-wins-top-prize-at-toronto-festival-8144196.html|url-status=dead|archive-date=September 17, 2012|title='Silver Linings Playbook' wins top prize at Toronto festival|last=Gordon|first=Julie|date=September 17, 2012|work=[[The Independent]]|access-date=September 18, 2012|location=London}}</ref> [[Jared Leto]]'s ''[[Artifact (film)|Artifact]]'' was given the People's Choice Award for best documentary, while [[Martin McDonagh]]'s ''[[Seven Psychopaths]]'' won the Midnight Madness audience award.<ref name="Child"/>
+
+==Programme==
+
+===Gala Presentations===
+*''[[Argo (2012 film)|Argo]]'' by [[Ben Affleck]]
+*''[[The Company You Keep (film)|The Company You Keep]]'' by [[Robert Redford]]
+*''[[Dangerous Liaisons (2012 film)|Dangerous Liaisons]]'' by [[Hur Jin-ho]]
+*''[[Emperor (2012 Film)|Emperor]]'' by [[Peter Webber]]
+*''[[English Vinglish]]'' by [[Gauri Shinde]]
+*''Free Angela & All Political Prisoners'' by [[Shola Lynch]]
+*''[[Great Expectations (2012 film)|Great Expectations]]'' by [[Mike Newell (director)|Mike Newell]]
+*''[[Hyde Park on Hudson]]'' by [[Roger Michell]]
+*''[[Inescapable (film)|Inescapable]]'' by [[Ruba Nadda]]
+*''[[Jayne Mansfield's Car]]'' by [[Billy Bob Thornton]]
+*''[[Looper (film)|Looper]]'' by [[Rian Johnson]]
+*''[[Love, Marilyn]]'' by [[Liz Garbus]]
+*''[[Midnight's Children (film)|Midnight's Children]]'' by [[Deepa Mehta]]
+*''[[The Reluctant Fundamentalist (film)|The Reluctant Fundamentalist]]'' by [[Mira Nair]]
+*''[[A Royal Affair]]'' by [[Nikolaj Arcel]]
+*''[[Silver Linings Playbook]]'' by [[David O. Russell]]
+*''[[Song for Marion]]'' by [[Paul Andrew Williams]]
+*''[[Thermae Romae]]'' by Hideki Takeuchi
+*''[[Twice Born]]'' by [[Sergio Castellitto]]
+*''[[What Maisie Knew (film)|What Maisie Knew]]'' by [[Scott McGehee]] and [[David Siegel (screenwriter)|David Siegel]]
+
+===Special Presentations===
+*''[[Anna Karenina (2012 film)|Anna Karenina]]'' by [[Joe Wright]]
+*''[[Antiviral (film)|Antiviral]]'' by [[Brandon Cronenberg]]
+*''[[Arthur Newman (film)|Arthur Newman]]'' by Dante Ariola
+*''[[At Any Price (film)|At Any Price]]'' by [[Ramin Bahrani]]
+*''[[The Attack (2012 film)|The Attack]]'' by [[Ziad Doueiri]]
+*''[[Bad 25 (film)|Bad 25]]'' by [[Spike Lee]]
+*''[[Byzantium (film)|Byzantium]]'' by [[Neil Jordan]]
+*''[[Capital (film)|Capital]]'' by [[Costa-Gavras]]
+*''[[Cloud Atlas (film)|Cloud Atlas]]'' by [[Tom Tykwer]], [[The Wachowskis|Andy Wachowski and Lana Wachowski]]
+*''[[The Deep (2012 film)|The Deep]]'' by [[Baltasar Kormákur]]
+*''[[Disconnect (2012 film)|Disconnect]]'' by [[Henry Alex Rubin]]
+*''Do Not Disturb'' by [[Yvan Attal]]
+*''[[Dormant Beauty]]'' by [[Marco Bellocchio]]
+*''[[Dreams for Sale (2012 film)|Dreams for Sale]]'' by [[Nishikawa Miwa]]
+*''[[End of Watch]]'' by [[David Ayer]]
+*''[[Everybody Has a Plan|Everybody Has A Plan]]'' by [[Ana Piterbarg]]
+*''[[Foxfire: Confessions of a Girl Gang (film)|Foxfire]]'' by [[Laurent Cantet]]
+*''[[Frances Ha]]'' by [[Noah Baumbach]]
+*''[[Ginger & Rosa]]'' by [[Sally Potter]]
+*''[[Greetings from Tim Buckley]]'' by [[Daniel Algrant|Dan Algrant]]
+*''[[Hannah Arendt (film)|Hannah Arendt]]'' by [[Margarethe von Trotta]]
+*''[[The Hunt (2012 film)|The Hunt]]'' by [[Thomas Vinterberg]]
+*''[[The Iceman (film)|The Iceman]]'' by [[Ariel Vromen]]
+*''[[Imogene (film)|Imogene]]'' by [[Robert Pulcini]] and [[Shari Springer Berman]]
+*''[[The Impossible (2012 film)|The Impossible]]'' by [[J.A. Bayona]]
+*''[[In the House (film)|In the House]]'' by [[François Ozon]]
+*''[[Inch'Allah (2012 film)|Inch'Allah]]'' by [[Anaïs Barbeau-Lavalette]]
+*''[[Kon-Tiki (2012 film)|Kon-Tiki]]'' by [[Joachim Rønning]] and [[Espen Sandberg]]
+*''[[The Last Supper (2012 film)|The Last Supper]]'' by [[Lu Chuan]]
+*''[[A Late Quartet]]'' by Yaron Zilberman
+*''[[Laurence Anyways]]'' by [[Xavier Dolan]]
+*''[[A Liar's Autobiography: Volume VI#Film adaptation|A Liar's Autobiography — The Untrue Story of Monty Python's Graham Chapman]]'' by Ben Timlett
+*''[[Lines of Wellington]]'' by [[Valeria Sarmiento]]
+*''[[Liverpool (2012 film)|Liverpool]]'' by [[Manon Briand]]
+*''[[Lore (2012 film)|Lore]]'' by [[Cate Shortland]]
+*''[[Love is All You Need]]'' by [[Susanne Bier]]
+*''[[The Master (2012 film)|The Master]]'' by [[Paul Thomas Anderson]]
+*''[[Mr. Pip]]'' by [[Andrew Adamson]]
+*''[[Much Ado About Nothing (2012 film)|Much Ado About Nothing]]'' by [[Joss Whedon]]
+*''[[No (2012 film)|No]]'' by [[Pablo Larraín]]
+*''[[On the Road (2012 film)|On The Road]]'' by [[Walter Salles]]
+*''[[Outrage Beyond]]'' by [[Takeshi Kitano]]
+*''[[The Paperboy (2012 film)|The Paperboy]]'' by [[Lee Daniels]]
+*''[[Passion (2012 film)|Passion]]'' by [[Brian De Palma]]
+*''[[The Perks of Being a Wallflower (film)|The Perks of Being a Wallflower]]'' by [[Stephen Chbosky]]
+*''[[The Place Beyond the Pines]]'' by [[Derek Cianfrance]]
+*''[[Quartet (2012 film)|Quartet]]'' by [[Dustin Hoffman]]
+*''[[Reality (2012 film)|Reality]]'' by [[Matteo Garrone]]
+*''[[War Witch]] (Rebelle)'' by [[Kim Nguyen]]
+*''[[Rhino Season]]'' by [[Bahman Ghobadi]]
+*''[[Rust and Bone]]'' by [[Jacques Audiard]]
+*''[[The Sapphires (film)|The Sapphires]]'' by [[Wayne Blair (director)|Wayne Blair]]
+*''[[The Sessions (2012 film)|The Sessions]]'' by [[Ben Lewin]]
+*''The Son Did It'' by [[Daniele Ciprì]]
+*''[[Spring Breakers]]'' by [[Harmony Korine]]
+*''[[Still Mine|Still]]'' by [[Michael McGowan (director)|Michael McGowan]]
+*''[[Stories We Tell]]'' by [[Sarah Polley]]<ref>{{cite news|first=Adam|last=Benzine|title=Exclusive: TIFF to host Polley's "Stories," Kastner's "Disco"|url=http://realscreen.com/2012/07/23/exclusive-tiff-to-host-polleys-stories-kastners-disco|access-date=18 September 2012|newspaper=Realscreen|date=23 July 2012}}</ref>
+*''[[The Suicide Shop]]'' by [[Patrice Leconte]]
+*''[[Tai Chi]]'' by [[Stephen Fung]]
+*''[[Thanks for Sharing (film)|Thanks for Sharing]]'' by [[Stuart Blumberg]]
+*''[[Thérèse Desqueyroux (2012 film)|Thérèse Desqueyroux]]'' by [[Claude Miller]]
+*''[[The Time Being]]'' by Nenad Cicin-Sain
+*''[[To the Wonder]]'' by [[Terrence Malick]]
+*''[[Venus and Serena (film)|Venus and Serena]]'' by [[Maiken Baird]]
+*''[[White Elephant (2012 film)|White Elephant]]'' by [[Pablo Trapero]]
+*''[[Writers (film)|Writers]]'' by [[Josh Boone (director)|Josh Boone]]
+*''Yellow'' by [[Nick Cassavetes]]
+*''[[Zaytoun (film)|Zaytoun]]'' by [[Eran Riklis]]
+
+===Documentaries===
+*''9.79*'' - [[Daniel Gordon (film director)|Daniel Gordon]]
+*''A World Not Ours'' - [[Mahdi Fleifel]]
+*''[[The Act of Killing]]'' - [[Joshua Oppenheimer]]
+*''[[Artifact (film)|Artifact]]'' - [[Jared Leto|Bartholomew Cubbins]]
+*''As if We Were Catching a Cobra'' - Hala Alabdalla
+*''[[Camp 14–Total Control Zone]]'' - [[Marc Wiese]]
+*''[[The Central Park Five (documentary film)|The Central Park Five]]'' - [[Ken Burns]], David McMahon and Sarah Burns
+*''[[Far Out Isn't Far Enough: The Tomi Ungerer Story]]'' - Brad Bernstein
+*''First Comes Love'' - Nina Davenport
+*''[[The Gatekeepers (film)|The Gatekeepers]]'' - [[Dror Moreh]]
+*''The Girl from the South'' - [[José Luis Garci|José Luis García]]
+*''[[How to Make Money Selling Drugs]]'' - [[Matthew Cooke (filmmaker)|Matthew Cooke]]
+*''[[Iceberg Slim: Portrait of a Pimp]]'' - Jorge Hinojosa
+*''London – The Modern Babylon'' - [[Julien Temple]]
+*''[[Lunarcy!]]'' - Simon Ennis
+*''[[Mea Maxima Culpa: Silence in the House of God]]'' - [[Alex Gibney]]
+*''[[Men At Lunch]]'' - [[Seán Ó Cualáin]]
+*''[[More Than Honey]]'' - [[Markus Imhoof]]
+*''[[No Place on Earth]]'' - [[Janet Tobias]]
+*''Reincarnated'' - Andrew Capper
+*''[[Revolution (2012 film)|Revolution]]'' - [[Rob Stewart (filmmaker)|Rob Stewart]]
+*''Roman Polanski: Odd Man Out'' - [[Marina Zenovich]]
+*''[[The Secret Disco Revolution]]'' - [[Jamie Kastner]]
+*''Shepard & Dark'' - Treva Wurmfeld
+*''Show Stopper: The Theatrical Life of Garth Drabinsky'' - [[Barry Avrich]]
+*''[[State 194]]'' - [[Dan Setton]]
+*''[[Storm Surfers 3D]]'' - [[Christopher Nelius]], Justin McMillan
+*''The Walls of Dakar'' - Abdoul Aziz Cissé
+
+===Midnight Madness===
+*''[[The ABCs of Death]]'' - Multiple directors
+*''[[Aftershock (2012 film)|Aftershock]]'' - [[Nicolás López (director)|Nicolás López]]
+*''[[The Bay (film)|The Bay]]'' - [[Barry Levinson]]
+*''[[Come Out and Play (film)|Come Out and Play]]'' - Makinov
+*''[[Dredd]]'' - [[Pete Travis]]
+*''Hellbenders'' - [[JT Petty]]
+*''[[John Dies at the End (film)|John Dies at the End]]'' - [[Don Coscarelli]]
+*''[[The Lords of Salem (film)|The Lords of Salem]]'' - [[Rob Zombie]]
+*''[[No One Lives]]'' - [[Ryuhei Kitamura]]
+*''[[Seven Psychopaths]]'' - [[Martin McDonagh]]
+<ref>{{cite web|url=http://www.ultra8.ca/content2/mmhistory.html|title=History of the Toronto International Film Festival's MIDNIGHT MADNESS Programme|access-date=October 19, 2013|archive-url=https://web.archive.org/web/20131019173241/http://www.ultra8.ca/content2/mmhistory.html|archive-date=2013-10-19|url-status=dead}}</ref>
+
+===Vanguard===
+*''90 Minutes'' - Eva Sørhaug
+*''Beijing Flickers'' - [[Zhang Yuan (director)|Zhang Yuan]]
+*''[[Berberian Sound Studio]]'' - [[Peter Strickland (director)|Peter Strickland]]
+*''[[Blondie (2012 film)|Blondie]]'' - Jesper Ganslandt
+*''[[Here Comes the Devil]]'' - Adrian Garcia Bogliano
+*''[[I Declare War (film)|I Declare War]]'' - Jason Lapeyre and Robert Wilson
+*''[[iLL Manors]]'' - [[Plan B (musician)|Ben Drew]]
+*''[[Motorway (film)|Motorway]]'' - [[Soi Cheang]]
+*''Painless'' - Juan Carlos Medina
+*''[[Peaches Does Herself]]'' - [[Peaches (musician)|Peaches]]
+*''[[Pusher (2012 film)|Pusher]]'' - [[Luis Prieto (director)|Luis Prieto]]
+*''[[Room 237]]'' - Rodney Ascher
+*''[[Sightseers]]'' - [[Ben Wheatley]]
+*''[[Thale (film)|Thale]]'' - Aleksander Nordaas
+*''[[The We and the I]]'' - [[Michel Gondry]]
+
+===Contemporary World Cinema===
+*''3'' - Pablo Stoll Ward
+*''[[After the Battle (film)|After the Battle]]'' - [[Yousry Nasrallah]]
+*''[[All That Matters Is Past]]'' - Sara Johnsen
+*''[[Baby Blues (2012 film)|Baby Blues]]'' - Katarzyna Rosłaniec
+*''[[Barbara (2012 film)|Barbara]]'' - [[Christian Petzold (director)|Christian Petzold]]
+*''[[Bwakaw]]'' - Jun Robles Lana
+*''[[Camion]]'' - Rafaël Ouellet
+*''[[Children of Sarajevo]]'' - Aida Begic
+*''[[Clandestine Childhood]]'' - Benjamín Ávila
+*''[[Comrade Kim Goes Flying]]'' - Anja Daelemans
+*''The Cowards Who Looked to the Sky'' - [[Yuki Tanada]]
+*''The Cremator'' - Peng Tao
+*''[[Crimes of Mike Recket]]'' - [[Bruce Sweeney]]
+*''[[Dead Europe]]'' - Tony Krawitz
+*''[[Dust (2012 film)|Dust]]'' - Julio Hernández Cordón
+*''[[Eagles (2012 film)|Eagles]]'' - Dror Sabo
+*''[[The End (2012 film)|Fin]]'' - Jorge Torregrossa
+*''[[The Fitzgerald Family Christmas]]'' - [[Edward Burns]]
+*''[[Fly with the Crane]]'' - [[Li Ruijun]]
+*''[[Ghost Graduation]]'' - Javier Ruiz Caldera
+*''[[God Loves Caviar]]'' - [[Yannis Smaragdis]]
+*''[[Gone Fishing (2012 film)|Gone Fishing]]'' - [[Carlos Sorín]]
+*''[[The Great Kilapy]]'' - [[Zézé Gamboa]]
+*''[[A Hijacking]]'' - [[Tobias Lindholm]]
+*''Him, Here, After'' - [[Asoka Handagama]]
+*''The Holy Quaternity'' - [[Jan Hřebejk]]
+*''[[Home Again (2012 film)|Home Again]]'' - [[Sudz Sutherland]]
+*''[[Imagine (2012 film)|Imagine]]'' - [[Andrzej Jakimowski]]
+*''[[In the Fog]]'' - [[Sergei Loznitsa]]
+*''[[In the Name of Love (2012 film)|In the Name of Love]]'' - [[Luu Huynh]]
+*''[[Jackie (2012 film)|Jackie]]'' - [[Antoinette Beumer]]
+*''[[Jump (2012 film)|Jump]]'' - Kieron J. Walsh
+*''[[Just the Wind]]'' - Bence Fliegauf
+*''[[Juvenile Offender]]'' - Yikwan Kang
+*''Key of Life'' - [[Kenji Uchida]]
+*''[[Kinshasa Kids]]'' - [[Marc-Henri Wajnberg]]
+*''[[The Land of Hope (2012 film)|The Land of Hope]]'' - [[Sion Sono]]
+*''[[The Lesser Blessed (film)|The Lesser Blessed]]'' - [[Anita Doron]]
+*''[[Middle of Nowhere (2012 film)|Middle of Nowhere]]'' - [[Ava DuVernay]]
+*''[[Museum Hours]]'' - [[Jem Cohen]]
+*''[[My Awkward Sexual Adventure]]'' - [[Sean Garrity (director)|Sean Garrity]]
+*''[[Once Upon a Time Was I, Verônica]]'' - [[Marcelo Gomes (director)|Marcelo Gomes]]
+*''[[Paradise: Love]]'' - [[Ulrich Seidl]]
+*''[[The Patience Stone]]'' - [[Atiq Rahimi]]
+*''Penance'' - Kioshi Kurosawa
+*''Peripeteia'' - [[John Akomfrah]]
+*''Road North'' - [[Mika Kaurismäki]]
+*''Shores of Hope'' - Toke Constantin Hebbeln
+*''Sleeper's Wake'' - Barry Berk
+*''[[Smashed (film)|Smashed]]'' - [[James Ponsoldt]]
+*''[[The Thieves]]'' - [[Choi Dong-hoon]]
+*''Three Kids'' - Jonas d'Adesky
+*''[[Three Worlds (film)|Three Worlds]]'' - [[Catherine Corsini]]
+*''[[Thy Womb]]'' - [[Brillante Mendoza]]
+*''The Tortoise, An Incarnation'' - [[Girish Kasaravalli]]
+*''[[Underground: The Julian Assange Story]]'' - [[Robert Connolly]]
+*''Virgin Margarida'' - [[Licínio Azevedo]]
+*''Watchtower'' - [[Pelin Esmer]]
+*''[[A Werewolf Boy]]'' - [[Jo Sung-hee]]
+*''[[What Richard Did]]'' - [[Lenny Abrahamson]]
+*''[[When I Saw You (film)|When I Saw You]]'' - [[Annemarie Jacir]]
+*''[[Zabana!]]'' - [[Saïd Ould Khelifa]]
+
+===Masters===
+*''[[Amour (2012 film)|Amour]]'' - [[Michael Haneke]]
+*''[[Beyond the Hills (Dupa Dealuri)]]'' - [[Cristian Mungiu]]
+*''[[The End of Time (2012 film)|The End of Time]]'' - [[Peter Mettler]]
+*''Everyday'' - [[Michael Winterbottom]]
+*''[[Gebo and the Shadow (Gebo et l'ombre)]]'' - [[Manoel de Oliveira]]
+*''[[In Another Country (film)|In Another Country (Da-Reun Na-ra-e-suh)]]'' - [[Hong Sang-soo]]
+*''[[Like Someone in Love (film)|Like Someone in Love]]'' - [[Abbas Kiarostami]]
+*''[[Me and You (film)|Me and You]]'' - [[Bernardo Bertolucci]]
+*''[[Night Across the Street (La Noche de Enfrente)]]'' - [[Raúl Ruiz (director)|Raúl Ruiz]]
+*''[[Pietà (film)|Pietà]]'' - [[Kim Ki-duk]]
+*''[[Something in the Air (Après mai)]]'' - [[Olivier Assayas]]
+*''[[Student (film)|Student]]'' - [[Darezhan Omirbayev]]
+*''[[All That You Possess|Tout ce que tu possèdes (All That You Possess)]]'' - [[Bernard Émond]]
+*''[[When Day Breaks]]'' - [[Goran Paskaljevic]]
+
+===City To City: Mumbai===
+*''[[The Bright Day]]'' - Mohit Takalkar
+*''[[Gangs of Wasseypur - Part 1]]'' - [[Anurag Kashyap]]
+*''[[Gangs of Wasseypur - Part 2]]'' - [[Anurag Kashyap]]
+*''[[Ishaqzaade]]'' - [[Habib Faisal]]
+*''[[Miss Lovely]]'' - [[Ashim Ahluwalia]]
+*''Mumbai's King'' - Manjeet Singh
+*''[[Peddlers (film)|Peddlers]]'' - Vasan Bala
+*''[[Shahid (film)|Shahid]]'' - [[Hansal Mehta]]
+*''[[Shanghai (2012 film)|Shanghai]]'' - [[Dibakar Banerjee]]
+*''[[Ship of Theseus (film)|Ship of Theseus]]'' - [[Anand Gandhi]]
+
+===TIFF Kids===
+*''[[Ernest & Célestine]]'' - [[Benjamin Renner]]
+*''[[Finding Nemo 3D]]'' - [[Andrew Stanton]]
+*''[[Hotel Transylvania (film)|Hotel Transylvania]]'' - [[Genndy Tartakovsky]]
+*''Igor & the Cranes' Journey'' - [[Evgeny Ruman]]
+
+===TIFF Cinematheque===
+*''[[The Bitter Ash]]'' - [[Larry Kent (filmmaker)|Larry Kent]]
+*''The Cloud Capped Star'' - [[Ritwik Ghatak]]
+*''[[Dial M for Murder]]'' - [[Alfred Hitchcock]]
+*''Loin du Viêtnam'' - [[Joris Ivens]], [[William Klein (photographer)|William Klein]], [[Claude Lelouch]], [[Agnès Varda]], [[Jean-Luc Godard]], [[Chris Marker]], [[Alain Resnais]]
+*''[[Stromboli (1950 film)|Stromboli]]'' - [[Roberto Rossellini]]
+*''[[Tess (1979 film)|Tess]]'' - [[Roman Polanski]]
+
+===Discovery===
+*''[[7 Boxes]]'' - [[Juan Carlos Maneglia]]
+*''[[Augustine (film)|Augustine]]'' - [[Alice Winocour]]
+*''[[Blackbird (2012 film)|Blackbird]]'' - [[Jason Buxton]]
+*''[[Blancanieves]]'' - [[Pablo Berger]]
+*''[[Boy Eating the Bird's Food]]'' - Ektoras Lygizos
+*''[[The Brass Teapot]]'' - [[Ramaa Mosley]]
+*''Burn It Up'' - Djassa Lonesome Solo
+*''[[Call Girl (2012 film)|Call Girl]]'' - [[Mikael Marcimain]]
+*''[[Clip (film)|Clip]]'' - [[Maja Miloš]]
+*''[[The Color of the Chameleon]]'' - Emil Christov
+*''The Deflowering of Eva van End'' - Michiel ten Horn
+*''Detroit Unleaded'' - [[Rola Nashef]]
+*''[[Eat Sleep Die]]'' - [[Gabriela Pichler]]
+*''[[Fill the Void]]'' - [[Rama Burshtein]]
+*''The Interval'' - Leonardo Di Costanzo
+*''Janeane from Des Moines'' - Grace Lee
+*''Krivina'' - [[Igor Drljaca]]
+*''The Land of Eb'' - Andrew Williamson
+*''[[Mushrooming (film)|Mushrooming]]'' - Toomas Hussar
+*''Nights with Theodore'' - Sébastien Betbeder
+*''Our Little Differences'' - Sylvie Michel
+*''[[Out in the Dark]]'' - Michael Mayer
+*''[[Picture Day (film)|Picture Day]]'' - Kate Mellville
+*''[[Satellite Boy]]'' - [[Catriona McKenzie]]
+*''La Sirga'' - William Vega
+*''[[Tower (2012 Canadian film)|Tower]]'' - [[Kazik Radwanski]]
+*''Wasteland'' - Rowan Athale
+
+===Short Cuts Canada===
+*''100 Musicians'' - [[Charles Officer]]
+*''A Pretty Funny Story'' - [[Evan Morgan (filmmaker)|Evan Morgan]]
+*''American Sisyphus'' - [[Frieda Luk]]
+*''Asian Gangs'' - Lewis Bennett and Calum MacLeod
+*''Aubade (L'Aubade)'' - Carla Susanto
+*''Bardo Light'' - [[Connor Gaston]]
+*''Barefoot'' - [[Danis Goulet]]
+*''Broken Heart Syndrome'' - [[Dusty Mancinelli]]
+*''[[Bydlo (film)|Bydlo]]'' - [[Patrick Bouchard]]
+*''CanoeJacked'' - Jonathan Williams
+*''[[Crackin' Down Hard]]'' - [[Mike Clattenburg]]
+*''The Dancing Cop'' - Kelvin Redvers
+*''Dear Scavengers'' - Aaron Phelan
+*''[[Frost (2012 film)|Frost]]'' - Jeremy Ball
+*''The Genius from Quintino'' - [[Johnny Ma]]
+*''[[Herd Leader]] (Chef de meute)'' - [[Chloé Robichaud]]
+*''H'Mong Sisters'' - Jeff Wong
+*''Horrible Things (Les choses horrible)'' - [[Vincent Biron]]
+*''[[How to Be Deadly]]'' - [[Nik Sexton]]
+*''I'm Beginning to Miss You'' - Sakay Ottawa
+*''[[Joda (film)|Joda]]'' - [[Theodore Ushev]]
+*''[[Keep a Modest Head]] (Ne crâne pas sois modeste)'' - [[Deco Dawson]]
+*''[[Let the Daylight Into the Swamp]]'' - [[Jeffrey St. Jules]]
+*''Life Doesn't Frighten Me'' - [[Stephen Dunn (director)|Stephen Dunn]]
+*''[[Lingo (film)|Lingo]]'' - Bahar Noorizadeh
+*''Lost in Motion'' - [[Ben Shirinian]]
+*''[[Malody]]'' - [[Phillip Barker (film director)|Philip Barker]]
+*''Model'' - Dylan Reibling
+*''[[The Near Future (film)|The Near Future]] (Le futur proche)'' - [[Sophie Goyette]]
+*''Nostradamos'' - Maxence Bradley
+*''[[Old Growth (film)|Old Growth]]'' - [[Tess Girard]]
+*''The Pool Date'' - Patrick Sisam
+*''[[Reflexions (film)|Reflexions]]'' - Martin Thibaudeau
+*''Safe Room'' - [[Elizabeth Lazebnik]]
+*''[[Shit Girls Say]]'' - Graydon Sheppard and Kyle Humphrey
+*''Struggle (Faillir)'' - [[Sophie Dupuis]]
+*''Sullivan's Applicant'' - [[Jeanne Leblanc]]
+*''The Tape'' - Matt Austin
+*''Their Feast (Waleematehom)'' - [[Reem Morsi]]
+*''Tuesday'' - [[Fantavious Fritz]]
+*''Vive la Canadienne'' - [[Joe Cobden]]
+*''When You Sleep'' - [[Ashley McKenzie (director)|Ashley McKenzie]]
+*''[[With Jeff]] (Avec Jeff, à moto)'' - [[Marie-Ève Juste]]
+*''The Worst Day Ever'' - [[Sophie Jarvis]]
+
+==Canada's Top Ten==
+===Features===
+*''[[Cosmopolis (film)|Cosmopolis]]'', [[David Cronenberg]]
+*''[[The End of Time (2012 film)|The End of Time]]'', [[Peter Mettler]]
+*''[[Goon (film)|Goon]]'', [[Michael Dowse]]
+*''[[Laurence Anyways]]'', [[Xavier Dolan]]
+*''[[Midnight's Children (film)|Midnight's Children]]'', [[Deepa Mehta]]
+*''[[My Awkward Sexual Adventure]]'', [[Sean Garrity (director)|Sean Garrity]]
+*''[[War Witch]] (Rebelle)'', [[Kim Nguyen]]
+*''[[Still Mine]]'', [[Michael McGowan (director)|Michael McGowan]]
+*''[[Stories We Tell]]'', [[Sarah Polley]]
+*''[[The World Before Her]]'', [[Nisha Pahuja]]
+
+===Short films===
+*''[[Bydlo (film)|Bydlo]]'', [[Patrick Bouchard]]
+*''[[Crackin' Down Hard]]'', [[Mike Clattenburg]]
+*''[[Herd Leader]] (Chef de meute)'', [[Chloé Robichaud]]
+*''[[Kaspar (film)|Kaspar]]'', [[Diane Obomsawin]]
+*''[[Keep a Modest Head]] (Ne crâne pas sois modeste)'', [[Deco Dawson]]
+*''[[Lingo (film)|Lingo]]'', [[Bahar Noorizadeh]]
+*''[[Malody]]'', [[Phillip Barker (film director)|Phillip Barker]]
+*''[[Old Growth (film)|Old Growth]]'', [[Tess Girard]]
+*''[[Reflexions (film)|Reflexions]]'', [[Martin Thibaudeau]]
+*''[[Wintergreen (film)|Wintergreen]] (Paparmane)'', [[Joëlle Desjardins Paquette]]
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Commons category}}
+* [https://www.tiff.net Official site]
+* [https://www.reddit.com/r/tifftalk Crowd Based Reviews of TIFF]
+* [https://www.shannonnkelly.com/ TIFF Reviews by an Indie Film Festival Director]
+* [https://collider.com/?tag=tiff TIFF Reviews by Collider.com]
+* [https://www.imdb.com/event/ev0000659/2012 2012 Toronto International Film Festival] at [[IMDb]]
+
+{{TIFF}}
+
+{{DEFAULTSORT:Toronto International Film Festival 2012}}
+[[Category:Toronto International Film Festival by year|2012]]
+[[Category:2012 film festivals]]
+[[Category:2012 in Toronto]]
+[[Category:2012 in Canadian cinema]]
+[[Category:2012 festivals in North America]]
+[[Category:September 2012 in Canada]]

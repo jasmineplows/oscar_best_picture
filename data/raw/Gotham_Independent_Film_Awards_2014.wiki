@@ -1,0 +1,105 @@
+{{Short description|Independent film awards ceremony}}
+{{Infobox award
+| name          = 24th Annual Gotham Independent Film Awards
+| date          = {{start date|2014|12|01}}
+| host          = [[Uma Thurman]]
+| location      = 
+| country       = United States
+| presenter     = [[Independent Filmmaker Project]]
+| most_wins     = ''[[Birdman (film)|Birdman]]'' (2)
+| most_nominations = ''[[Boyhood (2014 film)|Boyhood]]'' (5)
+| award1_type   = Best Feature
+| award1_winner = ''Birdman''
+| award2_type   = Breakthrough Director
+| award2_winner = [[Ana Lily Amirpour]] – ''[[A Girl Walks Home Alone at Night]]''
+| previous      = [[Gotham Independent Film Awards 2013|23rd]]
+| main          = [[Gotham Awards]]
+| next          = [[Gotham Independent Film Awards 2015|25th]]
+}}
+
+The '''24th Annual Gotham Independent Film Awards''', presented by the [[Independent Filmmaker Project]], were held on December 1, 2014.<ref>{{cite web|title=Gotham Awards: ''Birdman'' Named Best Feature; Julianne Moore & Michael Keaton Score Acting Wins (Complete Winners List)|url=https://deadline.com/2014/12/gotham-awards-2014-winners-list-1201305127/|website=Deadline Hollywood|accessdate=February 19, 2017|date=December 1, 2014|archive-date=December 3, 2021|archive-url=https://web.archive.org/web/20211203103642/https://deadline.com/2014/12/gotham-awards-2014-winners-list-1201305127/|url-status=live}}</ref><ref>{{cite web |last1=Luers |first1=Erik |title=24th Annual Gotham Independent Film Awards by IFP Winners Announced |url=http://www.ifp.org/press/24th-annual-gotham-independent-film-awards-by-ifp-winners-announced/ |publisher=Independent Filmmaker Project |accessdate=October 6, 2018 |date=December 2, 2014 |archive-date=October 6, 2018 |archive-url=https://web.archive.org/web/20181006194625/http://www.ifp.org/press/24th-annual-gotham-independent-film-awards-by-ifp-winners-announced/ |url-status=dead }}</ref> The nominees were announced on October 23, 2014.<ref>{{cite web|last1=Lewis|first1=Hilary|url=https://www.hollywoodreporter.com/news/2014-gotham-award-nominations-revealed-743289|title=2014 Gotham Award Nominations Revealed|date=October 23, 2014|work=[[The Hollywood Reporter]]|accessdate=October 28, 2014|archive-date=October 19, 2017|archive-url=https://web.archive.org/web/20171019220917/http://www.hollywoodreporter.com/news/2014-gotham-award-nominations-revealed-743289|url-status=live}}</ref><ref>{{cite web|last1=Lyttelton|first1=Oliver|url=https://www.indiewire.com/2014/10/boyhood-leads-gotham-award-nominations-oscar-isaac-gets-best-actor-nod-for-a-most-violent-year-271024/|title=''Boyhood'' Leads Gotham Award Nominations, Oscar Isaac Gets Best Actor Nod for ''A Most Violent Year''|date=October 23, 2014|work=[[IndieWire]]|accessdate=October 28, 2014|archive-date=November 29, 2016|archive-url=https://web.archive.org/web/20161129023435/http://www.indiewire.com/2014/10/boyhood-leads-gotham-award-nominations-oscar-isaac-gets-best-actor-nod-for-a-most-violent-year-271024/|url-status=live}}</ref> The ceremony was hosted by [[Uma Thurman]].<ref>{{cite news |last1=Setoodeh |first1=Ramin |title=Uma Thurman to Host a Star-Studded Gotham Awards |url=https://variety.com/2014/film/news/uma-thurman-to-host-a-star-studded-gotham-awards-1201364527/ |accessdate=October 6, 2018 |work=Variety |date=November 25, 2014 |archive-date=June 17, 2021 |archive-url=https://web.archive.org/web/20210617211535/https://variety.com/2014/film/news/uma-thurman-to-host-a-star-studded-gotham-awards-1201364527/ |url-status=live }}</ref>
+
+==Winners and nominees==
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Feature|Best Feature]]}}
+* '''''[[Birdman (film)|Birdman]]'''''
+** ''[[Boyhood (2014 film)|Boyhood]]''
+** ''[[The Grand Budapest Hotel]]''
+** ''[[Love Is Strange (film)|Love Is Strange]]''
+** ''[[Under the Skin (2013 film)|Under the Skin]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Documentary|Best Documentary Feature]]}}
+* '''''[[Citizenfour]]'''''
+** ''[[Actress (2014 film)|Actress]]''
+** ''[[Life Itself (2014 film)|Life Itself]]''
+** ''[[Manakamana (film)|Manakamana]]''
+** ''[[Point and Shoot (film)|Point and Shoot]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Director|Breakthrough Director]]}}
+* '''[[Ana Lily Amirpour]] – ''[[A Girl Walks Home Alone at Night]]'''''
+** [[James Ward Byrkit]] – ''[[Coherence (film)|Coherence]]''
+** [[Dan Gilroy]] – ''[[Nightcrawler (film)|Nightcrawler]]''
+** [[Eliza Hittman]] – ''[[It Felt Like Love]]''
+** [[Justin Simien]] – ''[[Dear White People]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Performer|Breakthrough Actor]]}}
+* '''[[Tessa Thompson]] – ''[[Dear White People]]'' as Samantha "Sam" White'''
+** [[Riz Ahmed]] – ''[[Nightcrawler (film)|Nightcrawler]]'' as Rick
+** [[Macon Blair]] – ''[[Blue Ruin]]'' as Dwight Evans
+** [[Ellar Coltrane]] – ''[[Boyhood (2014 film)|Boyhood]]'' as Mason Evans Jr.
+** [[Joey King]] – ''[[Wish I Was Here]]'' as Grace
+** [[Jenny Slate]] – ''[[Obvious Child]]'' as Donna Stern
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actor|Best Actor]]}}
+* '''[[Michael Keaton]] – ''[[Birdman (film)|Birdman]]'' as Riggan Thomson'''
+** [[Bill Hader]] – ''[[The Skeleton Twins]]'' as Milo Dean
+** [[Ethan Hawke]] – ''[[Boyhood (2014 film)|Boyhood]]'' as Mason Evans Sr.
+** [[Oscar Isaac]] – ''[[A Most Violent Year]]'' as Abel Morales
+** [[Miles Teller]] – ''[[Whiplash (2014 film)|Whiplash]]'' as Andrew Neiman
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actress|Best Actress]]}}
+* '''[[Julianne Moore]] – ''[[Still Alice]]'' as Dr. Alice Howland'''
+** [[Patricia Arquette]] – ''[[Boyhood (2014 film)|Boyhood]]'' as Olivia Evans
+** [[Scarlett Johansson]] – ''[[Under the Skin (2013 film)|Under the Skin]]'' as The Female
+** [[Gugu Mbatha-Raw]] – ''[[Beyond the Lights]]'' as Noni Jean
+** [[Mia Wasikowska]] – ''[[Tracks (2013 film)|Tracks]]'' as [[Robyn Davidson]]
+|-
+| colspan="2" style="vertical-align:top;"| {{Award category|#ccccff|[[Gotham Independent Film Audience Award|Audience Award]]}}
+* '''''[[Boyhood (2014 film)|Boyhood]]'''''
+** ''[[Actress (2014 film)|Actress]]''
+** ''[[Birdman (film)|Birdman]]''
+** ''[[Citizenfour]]''
+** ''[[Coherence (film)|Coherence]]''
+** ''[[Dear White People]]''
+** ''[[A Girl Walks Home Alone at Night]]''
+** ''[[The Grand Budapest Hotel]]''
+** ''[[It Felt Like Love]]''
+** ''[[Life Itself (2014 film)|Life Itself]]''
+** ''[[Love Is Strange (film)|Love Is Strange]]''
+** ''[[Manakamana (film)|Manakamana]]''
+** ''[[Nightcrawler (film)|Nightcrawler]]''
+** ''[[Point and Shoot (film)|Point and Shoot]]''
+** ''[[Under the Skin (2013 film)|Under the Skin]]''
+|}
+
+==Special awards==
+===Special Jury Award – Ensemble Performance===
+* '''''[[Foxcatcher]]'' – [[Steve Carell]], [[Mark Ruffalo]], and [[Channing Tatum]]'''
+
+===Spotlight on Women Filmmakers "Live the Dream" Grant===
+* '''[[Chloé Zhao]] – ''[[Songs My Brothers Taught Me]]'''''
+** Garrett Bradley – ''Below Dreams''
+** Claire Carré – ''Embers''
+
+===Gotham Tributes===
+* [[Tilda Swinton]]
+* [[Bennett Miller]]
+* [[Ted Sarandos]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://gotham.ifp.org/}}
+
+{{Gotham Awards}}
+
+[[Category:2014 film awards]]
+[[Category:Gotham Awards|2014]]

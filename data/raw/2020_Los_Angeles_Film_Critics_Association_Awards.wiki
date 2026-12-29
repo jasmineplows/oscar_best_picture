@@ -1,0 +1,82 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox film award
+| name          = 46th LAFCA Awards
+| date          = December 20, 2020
+| award1_type   = Best Picture
+| award1_winner = ''[[Small Axe (anthology)|Small Axe]]''
+| previous      = [[2019 Los Angeles Film Critics Association Awards|45th]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2021 Los Angeles Film Critics Association Awards|47th]]
+}}
+
+The '''46th Los Angeles Film Critics Association Awards''', given by the [[Los Angeles Film Critics Association]] (LAFCA), honored the best in film for [[2020 in film|2020]].<ref>{{cite web |url=https://variety.com/2020/film/awards/lafca-winners-2020-1234867257/ |title=Los Angeles Film Critics Winners Full List: Entire 'Small Axe' Series Tops Despite Not Being Submitted for Oscars |last=Davis |first=Clayton |date=December 20, 2020 |work=[[Variety (magazine)|Variety]] |access-date=December 20, 2020}}</ref>
+
+==Winners==
+[[File:Chloe Zhao by Gage Skidmore.jpg|thumb|right|150px|[[Chloé Zhao]], Best Director winner]]
+[[File:Chadwick Boseman (28017825484) (cropped 2).jpg|thumb|right|150px|[[Chadwick Boseman]], Best Actor winner]]
+[[File:Carey Mulligan - 2018 (45646489364) (cropped).jpg|thumb|right|150px|[[Carey Mulligan]], Best Actress winner]]
+[[File:Glynn Turman headshot.jpg|thumb|right|150px|[[Glynn Turman]], Best Supporting Actor winner]]
+[[File:Yoon Yeo-jeong (2016).jpg|thumb|right|150px|[[Youn Yuh-jung]], Best Supporting Actress winner]]
+[[File:Emerald Fennell, 2023 (2).jpg|thumb|right|150px|[[Emerald Fennell]], Best Screenplay winner]]
+
+*'''Best Film:'''
+**'''''[[Small Axe (anthology)|Small Axe]]'''''
+***Runner-up: ''[[Nomadland (film)|Nomadland]]''
+*'''Best Director:'''
+**'''[[Chloé Zhao]]''' – '''''[[Nomadland (film)|Nomadland]]'''''
+***Runner-up: [[Steve McQueen (director)|Steve McQueen]] – ''[[Small Axe (anthology)|Small Axe]]''
+*'''Best Actor:'''
+**'''[[Chadwick Boseman]]''' – '''''[[Ma Rainey's Black Bottom (film)|Ma Rainey's Black Bottom]]'''''
+***Runner-up: [[Riz Ahmed]] – ''[[Sound of Metal]]''
+*'''Best Actress:'''
+**'''[[Carey Mulligan]]''' – '''''[[Promising Young Woman]]'''''
+***Runner-up: [[Viola Davis]] – ''[[Ma Rainey's Black Bottom (film)|Ma Rainey's Black Bottom]]''
+*'''Best Supporting Actor:'''
+**'''[[Glynn Turman]]''' – '''''[[Ma Rainey's Black Bottom (film)|Ma Rainey's Black Bottom]]'''''
+***Runner up: [[Paul Raci]] – ''[[Sound of Metal]]''
+*'''Best Supporting Actress:'''
+**'''[[Youn Yuh-jung]]''' – '''''[[Minari (film)|Minari]]'''''
+***Runner-up: [[Amanda Seyfried]] – ''[[Mank]]''
+*'''Best Screenplay:'''
+**'''[[Emerald Fennell]]''' – '''''[[Promising Young Woman]]'''''
+***Runner-up: [[Eliza Hittman]] – ''[[Never Rarely Sometimes Always]]''
+*'''Best Cinematography:'''
+**'''[[Shabier Kirchner]]''' – '''''[[Small Axe (anthology)|Small Axe]]'''''
+***Runner-up: Joshua James Richards – ''[[Nomadland (film)|Nomadland]]''
+*'''Best Editing:'''
+**'''[[Yorgos Lamprinos]]''' – '''''[[The Father (2020 film)|The Father]]'''''
+***Runner-up: Gabriel Rhodes – ''[[Time (2020 film)|Time]]''
+*'''Best Production Design:'''
+**'''[[Donald Graham Burt]]''' – '''''[[Mank]]'''''
+***Runner-up: Sergey Ivanov – ''[[Beanpole (film)|Beanpole]]''
+*'''Best Music Score:'''
+**'''[[Trent Reznor]] and [[Atticus Ross]]''' – '''''[[Soul (2020 film)|Soul]]'''''
+***Runner-up: [[Mica Levi]] – ''[[Lovers Rock (2020 film)|Lovers Rock]]''
+*'''Best Foreign Language Film:'''
+**'''''[[Beanpole (film)|Beanpole]]'''''
+***Runner-up: ''[[Martin Eden (2019 film)|Martin Eden]]''
+*'''Best Documentary/Non-Fiction Film:'''
+**'''''[[Time (2020 film)|Time]]'''''
+***Runner-up: ''[[Collective (2019 film)|Collective]]''
+*'''Best Animation:'''
+**'''''[[Wolfwalkers]]'''''
+***Runner-up: ''[[Soul (2020 film)|Soul]]''
+*'''New Generation Award:'''
+**[[Radha Blank]] – ''[[The Forty-Year-Old Version]]''
+*'''Career Achievement Award:'''
+**[[Harry Belafonte]] and [[Hou Hsiao-hsien]]
+*'''The Douglas Edwards Experimental/Independent Film/Video Award:'''
+**[[John Gianvito]] – ''Her Socialist Smile''
+*'''Legacy Award:'''
+**[[Norman Lloyd]]
+
+==References==
+{{reflist}}
+
+{{LAFCA Awards Chron}}
+
+[[Category:Los Angeles Film Critics Association Awards|2020]]
+[[Category:2020 film awards|Los Angeles Film Critics Association Awards]]
+[[Category:2020 in American cinema|Los Angeles Film Critics Association Awards]]
+[[Category:2020 in Los Angeles|Los Angeles Film Critics Association Awards]]
+[[Category:December 2020 in the United States|Los Angeles Film Critics Association Awards]]

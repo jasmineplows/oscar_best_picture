@@ -1,0 +1,79 @@
+{{Short description|91st New York Film Critics Circle Awards}}
+{{Use mdy dates|date=December 2025}}
+{{Infobox award
+| name          = 91st NYFCC Awards
+| date          = December 2, 2025
+| award1_type   = Best Picture
+| award1_winner = ''[[One Battle After Another]]''
+| previous      = [[2024 New York Film Critics Circle Awards|90th]]
+| main          = [[New York Film Critics Circle|NYFCC]] Awards
+| next          = [[92nd New York Film Critics Circle Awards|92nd]]
+}}
+
+The '''91st New York Film Critics Circle Awards''', honoring the best in film for [[2025 in film|2025]], were announced on December 2, 2025.<ref>{{cite web |url=https://variety.com/2025/film/awards/new-york-film-critics-winners-2025-1236596995/ |title=New York Film Critics 2025: 'One Battle After Another' Wins Best Film, Rose Byrne and Wagner Moura Take Top Acting Prizes |first=Clayton |last=Davis |work=[[Variety (magazine)|Variety]] |date=December 2, 2025 |access-date=December 3, 2025}}</ref><ref>{{cite web |url=https://deadline.com/2025/12/new-york-film-critics-2025-winners-1236632990/ |title=New York Film Critics Circle: 'One Battle After Another' Takes Best Film; Panahi, Moura and Madigan Among Winners |first=Anthony |last=D'Alessandro |work=[[Deadline Hollywood]] |date=December 2, 2025 |access-date=December 3, 2025}}</ref><ref>{{cite web |url=https://www.indiewire.com/awards/results/2025-new-york-film-critics-circle-awards-winners-list-1235164103/ |title='One Battle After Another' Wins Best Film at 2025 New York Film Critics Circle Awards: Full Winners List |first=Christian |last=Blauvelt |work=[[IndieWire]] |date=December 2, 2025 |access-date=December 3, 2025}}</ref><ref>{{cite web |url=https://www.hollywoodreporter.com/movies/movie-news/new-york-film-critics-circle-2025-winners-list-1236439462/ |title=New York Film Critics Circle Names 'One Battle After Another' as Best Film of 2025 |first=Hilary |last=Lewis |work=[[The Hollywood Reporter]] |date=December 2, 2025 |access-date=December 3, 2025}}</ref>
+
+The annual awards gala dinner took place at [[Tao Asian Bistro|Tao Downtown]] in [[New York (state)|New York]] on January 6, 2026.<ref>{{cite web |url=https://variety.com/2025/film/awards/new-york-film-critics-circle-2026-awards-date-1236351315/ |title=New York Film Critics Circle Sets January 2026 Awards Date |first=Clayton |last=Davis |work=[[Variety (magazine)|Variety]] |date=March 31, 2025 |access-date=December 3, 2025}}</ref><ref>{{cite web |url=https://www.goldderby.com/film/2026/new-york-film-critics-circle-awards-ceremony-2026-best-moments/ |title=The Best Moments from the 2026 New York Film Critics Circle Awards Ceremony |first=Ethan |last=Alter |publisher=Gold Derby |date=January 6, 2026 |access-date=January 8, 2026}}</ref><ref>{{cite web |url=https://variety.com/2026/film/news/nyfcc-awards-netflix-warner-bros-deal-concerns-kpop-demon-hunters-sequel-status-1236625085/ |title=Inside the New York Film Critics Circle Awards: Netflix-Warner Bros. Deal Concerns, 'KPop Demon Hunters' Producer Says They 'Haven't Figured Out' a Sequel Yet and More |first=Michaela |last=Zee |work=[[Variety (magazine)|Variety]] |date=January 6, 2026 |access-date=January 8, 2026}}</ref><ref>{{cite web |url=https://www.usatoday.com/picture-gallery/entertainment/movies/2026/01/07/new-york-film-critics-circle-awards-red-carpet/88064199007/ |title=Chase Infiniti, Rose Byrne, stars shine at NYFCC Awards red carpet |work=[[USA Today]] |date=January 6, 2026 |access-date=January 8, 2026}}</ref>
+
+==Winners==
+[[File:Jafar Panahi at 2025 Cannes Film Festival Photocall.jpg|thumb|right|135px|[[Jafar Panahi]], Best Director winner]]
+[[File:Wagner Moura-6546 (3x4).jpg|thumb|right|135px|[[Wagner Moura]], Best Actor winner]]
+[[File:Rose Byrne Blue Moon-21 (cropped).jpg|thumb|right|135px|[[Rose Byrne]], Best Actress winner]]
+
+* '''Best Film:'''
+** ''[[One Battle After Another]]''
+
+* '''Best Director:'''
+** [[Jafar Panahi]] – ''[[It Was Just an Accident]]''
+
+* '''Best Actor:'''
+** [[Wagner Moura]] – ''[[The Secret Agent (2025 film)|The Secret Agent]]''
+
+* '''Best Actress:'''
+** [[Rose Byrne]] – ''[[If I Had Legs I'd Kick You]]''
+
+* '''Best Supporting Actor:'''
+** [[Benicio del Toro]] – ''[[One Battle After Another]]''
+
+* '''Best Supporting Actress:'''
+** [[Amy Madigan]] – ''[[Weapons (2025 film)|Weapons]]''
+
+* '''Best Screenplay:'''
+** [[Josh Safdie]] and [[Ronald Bronstein]] – ''[[Marty Supreme]]''
+
+* '''Best Animated Film:'''
+** ''[[KPop Demon Hunters]]''
+
+* '''Best Cinematography:'''
+** [[Autumn Durald Arkapaw]] – ''[[Sinners (2025 film)|Sinners]]''
+
+* '''Best Non-Fiction Film:'''
+** ''[[My Undesirable Friends: Part I — Last Air in Moscow]]''
+
+* '''Best International Film:'''
+** ''[[The Secret Agent (2025 film)|The Secret Agent]]'' • [[Brazil]]
+
+* '''Best First Film:'''
+** ''[[Eephus]]''
+
+* '''Special Awards:'''
+** [[Screen Slate]]
+** Museum of the Modern Image
+
+* '''Special Mentions:'''
+** Cash prizes were awarded to two students focusing on [[film criticism]]/[[journalism]] attending college in the region:
+*** Undergraduate – London Xhudo ([[New York University]])
+*** Graduate – Tan Zhiyuan ([[The New School]])
+
+==References==
+{{reflist|2}}
+
+==External links==
+* {{Official|https://www.nyfcc.com/awards/}}
+
+{{NYFCC Awards Chron}}
+
+[[Category:New York Film Critics Circle Awards]]
+[[Category:2025 film awards|New York]]
+[[Category:2025 in American cinema]]
+[[Category:2025 in New York City]]
+[[Category:2025 awards in the United States|New]]

@@ -1,0 +1,128 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox award
+| name          = 28th Annual Gotham Independent Film Awards
+| date          = {{start date|2018|11|26}}
+| host          = 
+| location      = 
+| country       = United States
+| presenter     = [[Independent Filmmaker Project]]
+| most_wins     = ''[[Eighth Grade (film)|Eighth Grade]]'' and ''[[First Reformed]]'' (2)
+| most_nominations = ''First Reformed'' (4)
+| award1_type   = Best Feature
+| award1_winner = ''[[The Rider (film)|The Rider]]''
+| award2_type   = Breakthrough Director
+| award2_winner = [[Bo Burnham]] – ''Eighth Grade''
+| previous      = [[Gotham Independent Film Awards 2017|27th]]
+| main          = [[Gotham Awards]]
+| next          = [[Gotham Independent Film Awards 2019|29th]]
+}}
+
+The '''28th Annual Gotham Independent Film Awards''', presented by the [[Independent Filmmaker Project]], were held on November 26, 2018.<ref>{{cite news |last1=Wagmeister |first1=Elizabeth |title=Gotham Awards: A24 Sweeps with Five Wins, Including ''First Reformed'', ''Eighth Grade'' (Full Winners List) |url=https://variety.com/2018/film/news/gotham-awards-winners-list-2018-new-york-1203037073/ |accessdate=November 27, 2018 |work=Variety |date=November 26, 2018 |archive-date=November 27, 2018 |archive-url=https://web.archive.org/web/20181127031716/https://variety.com/2018/film/news/gotham-awards-winners-list-2018-new-york-1203037073/ |url-status=live }}</ref><ref>{{cite news |last1=Lewis |first1=Hilary |last2=Crist |first2=Allison |title=''The Rider'' Tops Gotham Awards; Full Winners List |url=https://www.hollywoodreporter.com/lists/gotham-awards-winners-2018-list-full-1153638 |accessdate=November 27, 2018 |work=The Hollywood Reporter |date=November 26, 2018 |archive-date=June 14, 2020 |archive-url=https://web.archive.org/web/20200614040644/https://www.hollywoodreporter.com/lists/gotham-awards-winners-2018-list-full-1153638 |url-status=live }}</ref> The nominees were announced on October 18, 2018.<ref>{{cite web |last1=Sharf |first1=Zach |title=2018 Gotham Awards Nominations: ''The Favourite'' and ''First Reformed'' Lead the Pack |url=https://www.indiewire.com/2018/10/2018-gotham-awards-nominations-1202012918/ |website=IndieWire |accessdate=October 18, 2018 |date=October 18, 2018 |archive-date=October 20, 2018 |archive-url=https://web.archive.org/web/20181020174602/https://www.indiewire.com/2018/10/2018-gotham-awards-nominations-1202012918/ |url-status=live }}</ref><ref>{{cite news |last1=Setoodeh |first1=Ramin |title=Ethan Hawke's ''First Reformed'' Leads Gotham Awards Nominations |url=https://variety.com/2018/film/news/gotham-awards-nominations-new-york-first-reformed-1202984141/ |accessdate=October 18, 2018 |work=Variety |date=October 18, 2018 |archive-date=April 19, 2023 |archive-url=https://web.archive.org/web/20230419064702/https://variety.com/2018/film/news/gotham-awards-nominations-new-york-first-reformed-1202984141/ |url-status=live }}</ref> Actors [[Willem Dafoe]] and [[Rachel Weisz]], director [[Paul Greengrass]] and producer Jon Kamen received tribute awards.<ref>{{cite web |last1=Hayes |first1=Dade |title=Rachel Weisz, RadicalMedia's Jon Kamen to Get Gotham Awards Tributes |url=https://deadline.com/2018/09/rachel-weisz-jon-kamen-gotham-awards-tributes-1202464582/ |website=Deadline Hollywood |accessdate=October 15, 2018 |date=September 14, 2018 |archive-date=October 17, 2018 |archive-url=https://web.archive.org/web/20181017002022/https://deadline.com/2018/09/rachel-weisz-jon-kamen-gotham-awards-tributes-1202464582/ |url-status=live }}</ref><ref>{{cite news |last1=Nickolai |first1=Nate |title=Willem Dafoe and Paul Greengrass to Receive Tributes at IFP Gotham Awards |url=https://variety.com/2018/film/news/willem-dafoe-paul-greengrass-2018-ifp-gotham-awards-1202958935/ |accessdate=October 15, 2018 |work=Variety |date=September 26, 2018 |archive-date=October 17, 2018 |archive-url=https://web.archive.org/web/20181017002027/https://variety.com/2018/film/news/willem-dafoe-paul-greengrass-2018-ifp-gotham-awards-1202958935/ |url-status=live }}</ref>
+
+==Winners and nominees==
+===Film===
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Feature|Best Feature]]}}
+* '''''[[The Rider (film)|The Rider]]'''''
+** ''[[The Favourite (2018 film)|The Favourite]]''
+** ''[[First Reformed]]''
+** ''[[If Beale Street Could Talk (film)|If Beale Street Could Talk]]''
+** ''[[Madeline's Madeline]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Documentary|Best Documentary Feature]]}}
+* '''''[[Hale County This Morning, This Evening]]'''''
+** ''[[Bisbee '17]]''
+** ''[[Minding the Gap]]''
+** ''[[Shirkers]]''
+** ''[[Won't You Be My Neighbor? (film)|Won't You Be My Neighbor?]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Director|Breakthrough Director]]}}
+* '''[[Bo Burnham]] – ''Eighth Grade'''''
+** [[Ari Aster]] – ''Hereditary''
+** [[Jennifer Fox (documentary filmmaker)|Jennifer Fox]] – ''The Tale''
+** [[Crystal Moselle]] – ''[[Skate Kitchen]]''
+** [[Boots Riley]] – ''Sorry to Bother You''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Performer|Breakthrough Actor]]}}
+* '''[[Elsie Fisher]] – ''[[Eighth Grade (film)|Eighth Grade]]'' as Kayla Day'''
+** [[Yalitza Aparicio]] – ''[[Roma (2018 film)|Roma]]'' as Cleo
+** [[Helena Howard]] – ''Madeline's Madeline'' as Madeline
+** [[KiKi Layne]] – ''If Beale Street Could Talk'' as Clementine "Tish" Rivers
+** [[Thomasin McKenzie]] – ''Leave No Trace'' as Tom
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actor|Best Actor]]}}
+* '''[[Ethan Hawke]] – ''First Reformed'' as Reverend Ernst Toller'''
+** [[Adam Driver]] – ''[[BlacKkKlansman]]'' as Detective Flip Zimmerman
+** [[Ben Foster (actor)|Ben Foster]] – ''[[Leave No Trace (film)|Leave No Trace]]'' as Will
+** [[Richard E. Grant]] – ''[[Can You Ever Forgive Me? (film)|Can You Ever Forgive Me?]]'' as Jack Hock
+** [[Lakeith Stanfield]] – ''[[Sorry to Bother You (film)|Sorry to Bother You]]'' as Cassius "Cash" Green
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actress|Best Actress]]}}
+* '''[[Toni Collette]] – ''[[Hereditary (film)|Hereditary]]'' as Annie Graham'''
+** [[Glenn Close]] – ''[[The Wife (2017 film)|The Wife]]'' as Joan Castleman
+** [[Kathryn Hahn]] – ''[[Private Life (2018 film)|Private Life]]'' as Rachel Biegler
+** [[Regina Hall]] – ''[[Support the Girls]]'' as Lisa Conroy
+** [[Michelle Pfeiffer]] – ''[[Where Is Kyra?]]'' as Kyra Johnson
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Screenplay|Best Screenplay]]}}
+* '''[[Paul Schrader]] – ''First Reformed'''''
+** Deborah Davis and [[Tony McNamara (writer)|Tony McNamara]] – ''The Favourite''
+** [[Tamara Jenkins]] – ''Private Life''
+** [[Andrew Bujalski]] – ''Support the Girls''
+** Cory Finley – ''[[Thoroughbreds (2017 film)|Thoroughbreds]]''
+| style="vertical-align:top; width:50%;"|  {{Award category|#ccccff|[[Gotham Independent Film Audience Award|Audience Award]]}}
+* '''''[[Won't You Be My Neighbor? (film)|Won't You Be My Neighbor?]]'''''
+** ''[[Bisbee '17]]''
+** ''[[Eighth Grade (film)|Eighth Grade]]''
+** ''[[The Favourite (2018 film)|The Favourite]]''
+** ''[[First Reformed]]''
+** ''[[Hale County This Morning, This Evening]]''
+** ''[[Hereditary (film)|Hereditary]]''
+** ''[[If Beale Street Could Talk (film)|If Beale Street Could Talk]]''
+** ''[[Madeline's Madeline]]''
+** ''[[Minding the Gap]]''
+** ''[[The Rider (film)|The Rider]]''
+** ''[[Shirkers]]''
+** ''[[Skate Kitchen]]''
+** ''[[Sorry to Bother You (film)|Sorry to Bother You]]''
+** ''[[The Tale]]''
+|}
+
+===Television===
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Series – Long Form|Breakthrough Series – Long Form]]}}
+* '''''[[Killing Eve]]'''''
+** ''[[Alias Grace (miniseries)|Alias Grace]]''
+** ''[[Big Mouth (American TV series)|Big Mouth]]''
+** ''[[The End of the F***ing World]]''
+** ''[[Pose (TV series)|Pose]]''
+** ''[[Sharp Objects (miniseries)|Sharp Objects]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Series – Short Form|Breakthrough Series – Short Form]]}}
+* '''''[[195 Lewis]]'''''
+** ''Cleaner Daze''
+** ''Distance''
+** ''The F Word''
+** ''She's the Ticket''
+|-
+|}
+
+==Special awards==
+===Special Jury Award – Ensemble Performance===
+* '''''The Favourite'' – [[Olivia Colman]], [[Emma Stone]], and [[Rachel Weisz]]'''
+
+===Made in NY Award===
+* [[Sandra Lee (chef)|Sandra Lee]]<ref>{{cite news |last1=Feinberg |first1=Scott |title=Gotham Awards: Sandra Lee Tapped for Made in NY Award (Exclusive) |url=https://www.hollywoodreporter.com/race/gotham-awards-sandra-lee-tapped-made-ny-award-1156893 |accessdate=November 14, 2018 |work=The Hollywood Reporter |date=November 8, 2018 |archive-date=April 12, 2021 |archive-url=https://web.archive.org/web/20210412144338/https://www.hollywoodreporter.com/race/gotham-awards-sandra-lee-tapped-made-ny-award-1156893 |url-status=live }}</ref>
+
+===Gotham Tributes===
+* [[Willem Dafoe]]
+* [[Paul Greengrass]]
+* Jon Kamen
+* Rachel Weisz
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://gotham.ifp.org/}}
+
+{{Gotham Awards}}
+
+[[Category:2018 film awards]]
+[[Category:Gotham Awards|2018]]

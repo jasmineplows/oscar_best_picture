@@ -1,0 +1,86 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox award
+| name          = 20th Annual Gotham Independent Film Awards
+| date          = {{start date|2010|11|29}}
+| host          = [[Patricia Clarkson]] and [[Stanley Tucci]]
+| location      = 
+| country       = United States
+| presenter     = [[Independent Filmmaker Project]]
+| most_wins     = ''[[Winter's Bone]]'' (2)
+| most_nominations = ''Winter's Bone'' (4)
+| award1_type   = Best Feature
+| award1_winner = ''Winter's Bone''
+| award2_type   = Breakthrough Director
+| award2_winner = Kevin Asch – ''[[Holy Rollers (film)|Holy Rollers]]''
+| previous      = [[Gotham Independent Film Awards 2009|19th]]
+| main          = [[Gotham Awards]]
+| next          = [[Gotham Independent Film Awards 2011|21st]]
+}}
+
+The '''20th Annual Gotham Independent Film Awards''', presented by the [[Independent Filmmaker Project]], were held on November 29, 2010 and were hosted by [[Patricia Clarkson]] and [[Stanley Tucci]].<ref>{{cite news |last1=Cox |first1=Gordon |title=''Winter's Bone'' nabs Gothams buzz |url=https://variety.com/2010/film/news/winter-s-bone-nabs-gothams-buzz-1118028145/ |accessdate=October 5, 2018 |work=Variety |date=November 29, 2010 |archive-date=October 6, 2018 |archive-url=https://web.archive.org/web/20181006075127/https://variety.com/2010/film/news/winter-s-bone-nabs-gothams-buzz-1118028145/ |url-status=live }}</ref><ref>{{cite news|last1=Ryzik|first1=Melena|url=https://carpetbagger.blogs.nytimes.com/2010/11/29/winters-bone-dominates-at-gothams/|title=''Winter's Bone'' Dominates at Gothams|date=November 29, 2010|work=The New York Times|accessdate=December 2, 2010|archive-date=March 20, 2022|archive-url=https://web.archive.org/web/20220320163633/https://carpetbagger.blogs.nytimes.com/2010/11/29/winters-bone-dominates-at-gothams/|url-status=live}}</ref> The nominees were announced on October 18, 2010.<ref>{{cite news |last1=Cox |first1=Gordon |title=Women at the helm of Gotham nominations |url=https://variety.com/2010/film/news/women-at-the-helm-of-gotham-nominations-1118025886/ |accessdate=October 5, 2018 |work=Variety |date=October 19, 2010 |archive-date=October 3, 2022 |archive-url=https://web.archive.org/web/20221003020331/https://variety.com/2010/film/news/women-at-the-helm-of-gotham-nominations-1118025886/ |url-status=live }}</ref><ref>{{cite web|title=2010 Gotham Awards nominees|url=http://www.independentfilm.com/resources/gotham-awards-ifp-2010.shtml|website=IndependentFilm|accessdate=February 18, 2017|date=October 19, 2010|archive-date=October 27, 2022|archive-url=https://web.archive.org/web/20221027020057/http://www.independentfilm.com/resources/gotham-awards-ifp-2010.shtml|url-status=live}}</ref><ref>{{cite web|title=2010 Winners and nominees|url=http://gotham.ifp.org/flash/Timeline/2010.html|publisher=Gotham Independent Film Awards|accessdate=November 9, 2017|archiveurl=https://web.archive.org/web/20170219094437/http://gotham.ifp.org/flash/Timeline/2010.html|archivedate=February 19, 2017|url-status=dead}}</ref>
+
+==Winners and nominees==
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Feature|Best Feature]]}}
+* '''''[[Winter's Bone]]'''''
+** ''[[Black Swan (film)|Black Swan]]''
+** ''[[Blue Valentine (film)|Blue Valentine]]''
+** ''[[The Kids Are All Right (film)|The Kids Are All Right]]''
+** ''[[Let Me In (film)|Let Me In]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Documentary|Best Documentary Feature]]}}
+* '''''[[The Oath (2010 film)|The Oath]]'''''
+** ''[[12th & Delaware]]''
+** ''[[Inside Job (2010 film)|Inside Job]]''
+** ''[[Public Speaking (film)|Public Speaking]]''
+** ''[[Sweetgrass (film)|Sweetgrass]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Director|Breakthrough Director]]}}
+* '''Kevin Asch – ''[[Holy Rollers (film)|Holy Rollers]]'''''
+** [[Lena Dunham]] – ''[[Tiny Furniture]]''
+** [[Glenn Ficarra]] and [[John Requa]] – ''[[I Love You Phillip Morris]]''
+** [[Tanya Hamilton]] – ''[[Night Catches Us]]''
+** [[John Wells (filmmaker)|John Wells]] – ''[[The Company Men]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Performer|Breakthrough Actor]]}}
+* '''[[Ronald Bronstein]] – ''[[Daddy Longlegs (2009 film)|Daddy Longlegs]]'' as Lenny'''
+** Prince Adu – ''[[Prince of Broadway (film)|Prince of Broadway]]'' as Lucky
+** [[Greta Gerwig]] – ''[[Greenberg (film)|Greenberg]]'' as Florence Marr
+** [[Jennifer Lawrence]] – ''[[Winter's Bone]]'' as Ree Dolly
+** [[John Ortiz]] – ''[[Jack Goes Boating (film)|Jack Goes Boating]]'' as Clyde
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Audience Award|Audience Award]]}}
+* '''''[[Waiting for "Superman"]]'''''
+** ''[[9000 Needles]]''
+** ''[[Brotherhood (2010 film)|Brotherhood]]''
+** ''[[Winter's Bone]]''
+** ''[[White Irish Drinkers]]''
+| style="vertical-align:top; width:50%;"|{{Award category|#ccccff|Best Film Not Playing at a Theater Near You}}
+* '''''[[Littlerock (film)|Littlerock]]'''''
+** ''Kati with an i''
+** ''On Coal River''
+** ''[[Summer Pasture]]''
+** ''The Wolf Knife''
+|-
+| colspan="2" style="vertical-align:top;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Ensemble Cast|Best Ensemble Performance]]}}
+* '''''[[Winter's Bone]]'' – Kevin Breznahan, [[Dale Dickey]], [[Garret Dillahunt]], [[John Hawkes (actor)|John Hawkes]], [[Jennifer Lawrence]], and Lauren Sweetser'''
+** ''[[The Kids Are All Right (film)|The Kids Are All Right]]'' – [[Annette Bening]], [[Josh Hutcherson]], [[Julianne Moore]], [[Mark Ruffalo]], and [[Mia Wasikowska]]
+** ''[[Life During Wartime (film)|Life During Wartime]]'' – [[Shirley Henderson]], [[Ciarán Hinds]], [[Allison Janney]], [[Michael Lerner (actor)|Michael Lerner]], [[Chris Marquette]], Rich Pecci, [[Paul Reubens]], [[Charlotte Rampling]], [[Ally Sheedy]], [[Dylan Riley Snyder]], [[Renée Taylor]], and [[Michael K. Williams]]
+** ''[[Please Give]]'' – [[Ann Guilbert]], [[Rebecca Hall]], [[Catherine Keener]], [[Thomas Ian Nicholas]], [[Amanda Peet]], [[Oliver Platt]], [[Lois Smith]], and [[Sarah Steele]]
+** ''[[Tiny Furniture]]'' – [[David Call]], [[Grace Dunham]], [[Lena Dunham]], Sarah Sophie Flicker, Rachel Howe, Garland Hunter, Isen Hunter, [[Alex Karpovsky]], [[Jemima Kirke]],  [[Amy Seimetz]], [[Laurie Simmons]], and [[Merritt Wever]]
+|}
+
+===Gotham Tributes===
+* [[Darren Aronofsky]]
+* [[Robert Duvall]]
+* [[James Schamus]]
+* [[Hilary Swank]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://gotham.ifp.org/}}
+
+[[Category:2010 film awards]]
+[[Category:Gotham Awards|2010]]
+
+{{Gotham Awards}}

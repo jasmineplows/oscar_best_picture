@@ -1,0 +1,109 @@
+{{Short description|American film awards}}
+{{Use mdy dates|date=February 2026}}
+{{pp-sock|small=yes}}
+{{Infobox award
+| name          = 50th LAFCA Awards
+| date          = December 8, 2024
+| award1_type   = Best Picture
+| award1_winner = ''[[Anora]]''
+| previous      = [[2023 Los Angeles Film Critics Association Awards|49th]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2025 Los Angeles Film Critics Association Awards|51st]]
+}}
+
+The '''50th Los Angeles Film Critics Association Awards,''' presented by the [[Los Angeles Film Critics Association]] (LAFCA), honoured the best in film for [[2024 in film|2024]]. Winners were announced on December 8, 2024. ''[[Anora]]'' received the most awards with three wins: [[Los Angeles Film Critics Association Award for Best Film|Best Film]], [[Los Angeles Film Critics Association Award for Best Lead Performance|Best Lead Performance]] ([[Mikey Madison]]), and [[Los Angeles Film Critics Association Award for Best Supporting Performance|Best Supporting Performance]] ([[Yura Borisov]]).<ref>{{cite web |url=https://deadline.com/2024/12/50th-los-angeles-film-critics-association-award-winners-list-1236197703/ |title='Anora' Named Best Picture at 50th Los Angeles Film Critics Association Award: Winners List |last=Garner |first=Glenn |work=[[Deadline Hollywood]] |date=December 8, 2024 |access-date=December 8, 2024}}</ref><ref>{{cite web |url=https://www.indiewire.com/awards/results/2024-los-angeles-film-critics-association-awards-winners-list-1235073900/ |title='Anora' Wins Best Picture from Los Angeles Film Critics Association — Winners List |last=Richlin |first=Harrison |work=[[IndieWire]] |date=December 8, 2024 |access-date=December 8, 2024}}</ref><ref name="Variety">{{cite web |url=https://variety.com/2024/film/awards/los-angeles-film-critics-lafca-winners-2024-1236242522/ |title='Anora' Nabs Best Picture at L.A. Film Critics Awards, Marianne Jean-Baptiste Makes History With Lead Win (Full Winners List) |last=Davis |first=Clayton |work=[[Variety (magazine)|Variety]] |date=December 8, 2024 |access-date=December 8, 2024}}</ref> [[Marianne Jean-Baptiste]] (for ''[[Hard Truths]]'') became the first Black woman in LAFCA's history to win in the lead performance category (or when they were awarding it under the name [[Los Angeles Film Critics Association Award for Best Actress|Best Actress]]).<ref name="Variety"/>
+
+Originally scheduled to be held on January 11, 2025, the association's annual banquet where the winners are honored in the [[The Biltmore Los Angeles|Biltmore Hotel]], was canceled due to the [[January 2025 Southern California wildfires|series of wildfires in Southern California]].<ref>{{cite tweet |number=1877398344214913233 |title=LAFCA has postponed our Jan. 11 awards banquet out of regard for the impact of the devastating wildfires in Los Angeles. Stay tuned for updates. And until then, wishing safety and strength for our community |user=LAFilmCritics |date=January 8, 2025 |access-date=February 1, 2026}}</ref><ref>{{cite web |url=https://www.vulture.com/article/oscar-nominations-award-shows-postponed-fires.html |title=Oscar Noms Postponed by L.A. Fires: What Other Awards Shows? |last=Alter |first=Rebecca |work=[[Vulture (website)|Vulture]] |date=January 18, 2025 |access-date=February 1, 2026}}</ref><ref>{{cite web |url=https://www.indiewire.com/news/business/los-angeles-fires-premieres-events-canceled-full-list-1235083329/ |title=Los Angeles Fires: Premieres and Events Canceled (Full List) |last1=Maglio |first1=Tony |last2=Welk |first2=Brian |work=[[IndieWire]] |date=January 18, 2025 |access-date=February 1, 2026}}</ref>
+
+==Winners==
+[[File:Mohammad Rasoulof at 2024 Cannes Film Festival (cropped).jpg|thumb|right|150px|[[Mohammad Rasoulof]], Best Director winner]]
+{{multiple image
+<!-- Essential parameters -->
+| align     = right
+| direction = vertical
+| footer    = [[Marianne Jean-Baptiste]] and [[Mikey Madison]], Best Lead Performance winners
+<!-- Image 1 -->
+| image1    = Marianne Jean-Baptiste and Mike Leigh at the 2024 Toronto International Film Festival (cropped).jpg
+| width1    = 150
+<!-- Image 2 -->
+| image2    = Mikey Madison at the 2024 Toronto International Film Festival 3 (cropped).jpg
+| width2    = 150
+}}
+{{multiple image
+<!-- Essential parameters -->
+| align     = right
+| direction = vertical
+| footer    = [[Yura Borisov]] and [[Kieran Culkin]], Best Supporting Performance winners
+<!-- Image 1 -->
+| image1    = Yura Borisov at the 2024 Toronto International Film Festival (Cropped).jpg
+| width1    = 150
+<!-- Image 2 -->
+| image2    = Kieran Culkin at the 2024 New York Film Festival 2 (cropped II).jpg
+| width2    = 150
+}}
+
+* '''Best Film:'''
+** '''''[[Anora]]'''''
+*** Runner-up: ''[[The Brutalist]]''
+* '''Best Director:'''
+** '''[[Mohammad Rasoulof]] – ''[[The Seed of the Sacred Fig]]'''''
+*** Runner-up: [[Sean Baker]] – ''[[Anora]]''
+* '''Best Lead Performance:'''
+** '''[[Marianne Jean-Baptiste]] – ''[[Hard Truths]]'''''
+** '''[[Mikey Madison]] – ''[[Anora]]'''''
+*** Runner-up: [[Demi Moore]] – ''[[The Substance]]''
+*** Runner-up: [[Fernanda Torres]] – ''[[I'm Still Here (2024 film)|I'm Still Here]]''
+* '''Best Supporting Performance:'''
+** '''[[Yura Borisov]] – ''[[Anora]]'''''
+** '''[[Kieran Culkin]] – ''[[A Real Pain]]'''''
+*** Runner-up: [[Clarence Maclin]] – ''[[Sing Sing (2023 film)|Sing Sing]]''
+*** Runner-up: [[Adam Pearson (actor)|Adam Pearson]] – ''[[A Different Man]]''
+* '''Best Screenplay:'''
+** '''[[Jesse Eisenberg]] – ''[[A Real Pain]]'''''
+*** Runner-up: [[Sean Baker]] – ''[[Anora]]''
+* '''Best Cinematography:'''
+** '''[[Jomo Fray]] – ''[[Nickel Boys]]'''''
+*** Runner-up: [[Lol Crawley]] – ''[[The Brutalist]]''
+* '''Best Editing:'''
+** '''Nicholas Monsour – ''[[Nickel Boys]]'' (TIE)'''
+** '''[[Hansjörg Weißbrich]] – ''[[September 5 (film)|September 5]]'' (TIE)'''
+* '''Best Music Score:'''
+** '''[[Trent Reznor]] and [[Atticus Ross]] – ''[[Challengers (film)|Challengers]]'''''
+*** Runner-up: [[Eiko Ishibashi]] – ''[[Evil Does Not Exist]]''
+* '''Best Production Design:'''
+** '''[[Judy Becker]] – ''[[The Brutalist]]'''''
+*** Runner-up: [[Adam Stockhausen]] – ''[[Blitz (2024 film)|Blitz]]''
+* '''Best Film Not in the English Language:'''
+** '''''[[All We Imagine as Light]]'''''
+*** Runner-up: ''[[The Seed of the Sacred Fig]]''
+* '''Best Documentary/Non-Fiction Film:'''
+** '''''[[No Other Land]]'''''
+*** Runner-up: ''[[Dahomey (film)|Dahomey]]''
+* '''Best Animation:'''
+** '''''[[Flow (2024 film)|Flow]]'''''
+*** Runner-up: ''[[Chicken for Linda!]]''
+* '''New Generation Award:'''
+** [[Vera Drew]] – ''[[The People's Joker]]''
+* '''Career Achievement Award:'''
+** [[John Carpenter]]
+* '''The Douglas Edwards Experimental Film Award:'''
+** [[Eduardo Williams]]' ''[[The Human Surge 3]]''
+* '''Special Citation:'''
+** Adam Hyman {{small|(for decades of curating, programming, and administrating the screenings and other events of LA Filmforum)}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://www.lafca.net/Years/2024.php 50th Annual Los Angeles Film Critics Association Awards]
+
+{{LAFCA Awards Chron}}
+
+{{DEFAULTSORT:Los Angeles Film Critics Association Awards, 2024}}
+[[Category:2024 film awards]]
+[[Category:2024 in Los Angeles]]
+[[Category:2024 in American cinema]]
+[[Category:2024 film critics awards]]
+[[Category:2024 awards in the United States]]
+[[Category:Los Angeles Film Critics Association Awards|2024]]
+[[Category:December 2024 entertainment awards in the United States]]

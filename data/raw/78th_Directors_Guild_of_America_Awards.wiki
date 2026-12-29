@@ -1,0 +1,159 @@
+{{DGA awards short description|works-year=2025}}
+{{Use mdy dates|date=January 2026}}
+{{Infobox award
+| name          = 78th Directors Guild of America Awards
+| date          = {{start date|2026|02|07}}
+| location      = [[The Beverly Hilton]], [[Beverly Hills, California]]
+| country       = United States
+| presenter     = [[Directors Guild of America]]
+| host          = [[Kumail Nanjiani]]
+| award1_type   = Best Director Feature Film:
+| award1_winner = ''[[One Battle After Another]]'' – [[Paul Thomas Anderson]]
+| award2_type   = Best Director Documentary:
+| award2_winner = ''[[2000 Meters to Andriivka]]'' – [[Mstyslav Chernov]]
+| award3_type   = Best Director First-Time Feature Film:
+| award3_winner = ''[[The Plague (2025 film)|The Plague]]'' – [[Charlie Polinger]]
+| previous      = [[77th Directors Guild of America Awards|77th]]
+| main          = [[Directors Guild of America Awards|DGA Awards]]
+| next          = 79th
+}}
+
+The '''78th Directors Guild of America Awards''', honoring the outstanding directorial achievement in feature [[Film director|films]], [[Documentary film|documentary]], [[Television director|television]] and [[Television advertisement|commercials]] of 2025, were presented on February 7, 2026, at [[the Beverly Hilton]] in [[Beverly Hills, California]].<ref>{{cite news |last1=Davis |first1=Clayton |last2=Schneider |first2=Michael |title=''One Battle After Another'' Director Paul Thomas Anderson Wins Top DGA Awards Prize; ''The Pitt'', ''The Studio'' Lead TV (Full Winners List) |url=https://variety.com/2026/film/awards/dga-awards-winners-2026-1236655846/ |access-date=March 25, 2026 |work=[[Variety (magazine)|Variety]] |date=February 7, 2026}}</ref><ref>{{cite web |last1=Hipes |first1=Patrick |title=DGA Awards: ''One Battle After Another'' Takes Top Film Prize; ''The Studio'', ''The Pitt'', ''Dying For Sex'' Lead TV – Full Winners List |url=https://deadline.com/2026/02/2026-dga-awards-winners-list-1236710431/ |website=[[Deadline Hollywood]] |access-date=March 25, 2026 |date=February 7, 2026}}</ref><ref>{{cite press release|title=78th Annual DGA Awards Winners |url=https://www.dga.org/news/pressreleases/2026/260207_78th_annual-dga-award-winners |location=Los Angeles |publisher=[[Directors Guild of America]] |access-date=March 25, 2026 |date=February 7, 2026}}</ref><ref>{{cite web |last1=Pedersen |first1=Erik |title=DGA Awards 2026 Date & Timeline Set; Ceremony Returns to Beverly Hilton – Update |url=https://deadline.com/2025/07/dga-awards-2026-date-venue-1236387166/ |website=[[Deadline Hollywood]] |access-date=January 7, 2026 |date=July 24, 2025}}</ref> The ceremony was hosted by [[Kumail Nanjiani]].<ref>{{cite news |last1=Verhoeven |first1=Beatrice |title=Kumail Nanjiani to Host 2026 DGA Awards |url=https://www.hollywoodreporter.com/movies/movie-news/kumail-nanjiani-host-2026-dga-awards-1236485454/ |access-date=March 25, 2026 |work=[[The Hollywood Reporter]] |date=January 26, 2026}}</ref> The nominations for the television and documentary categories were announced on January 7, 2026,<ref>{{cite news |last1=Lewis |first1=Hilary |last2=Verhoeven |first2=Beatrice |title=Directors Guild Awards TV, Documentary, Commercial Nominations: ''The Pitt'' and ''The Bear'' Land Two Nods Each |url=https://www.hollywoodreporter.com/tv/tv-news/2026-directors-guild-tv-documentary-nominations-1236466645/ |access-date=January 7, 2026 |work=[[The Hollywood Reporter]] |date=January 7, 2026}}</ref><ref>{{cite news |last1=Schneider |first1=Michael |title=''The Pitt'', ''The Bear'', ''SNL50'' Lead DGA Awards 2026 TV Nominations |url=https://variety.com/2026/tv/awards/dga-awards-2026-tv-nominations-the-pitt-bear-snl50-1236625461/ |access-date=January 7, 2026 |work=[[Variety (magazine)|Variety]] |date=January 7, 2026}}</ref><ref>{{cite press release|title=DGA Announces Nominees for Outstanding Directorial Achievement in Television, Commercials and Documentary for 2025 |url=https://www.dga.org/News/PressReleases/2026/260107_78thAnnualDGAAwardsTelevisionNomineesAnnounced |location=Los Angeles |publisher=[[Directors Guild of America]] |access-date=January 7, 2026 |date=January 7, 2026}}</ref> while the nominations for the feature film categories were announced on January 8, 2026.<ref>{{cite news |last1=Lewis |first1=Hilary |title=Directors Guild Reveals Film, First-Time Feature Director Nominees |url=https://www.hollywoodreporter.com/movies/movie-news/2026-directors-guild-film-nominations-1236467520/ |access-date=January 8, 2026 |work=[[The Hollywood Reporter]] |date=January 8, 2026}}</ref><ref>{{cite web |last1=Lattanzio |first1=Ryan |title=DGA Nominees 2026: Ryan Coogler, Paul Thomas Anderson, Guillermo del Toro, Eva Victor, and More |url=https://www.indiewire.com/awards/results/dga-award-nominations-2026-1235171871/ |website=[[IndieWire]] |access-date=January 8, 2026 |date=January 8, 2026}}</ref><ref>{{cite press release|title=DGA Announces Nominees for Outstanding Directorial Achievement in Theatrical Feature Film for 2025 |url=https://www.dga.org/News/PressReleases/2026/260108_78thAnnualDGAAwardsFeatureFilmNomineesAnnounced |location=Los Angeles |publisher=[[Directors Guild of America]] |access-date=January 8, 2026 |date=January 8, 2026}}</ref>
+
+==Winners and nominees==
+===Film===
+{| class=wikitable style="width="100%"
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Feature Film|Feature Film]]
+|-
+|
+'''[[Paul Thomas Anderson]] – ''[[One Battle After Another]]'''''
+* [[Ryan Coogler]] – ''[[Sinners (2025 film)|Sinners]]''
+* [[Guillermo del Toro]] – ''[[Frankenstein (2025 film)|Frankenstein]]''
+* [[Josh Safdie]] – ''[[Marty Supreme]]''
+* [[Chloé Zhao]] – ''[[Hamnet (film)|Hamnet]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Documentaries|Documentary Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Mstyslav Chernov]] – ''[[2000 Meters to Andriivka]]'''''
+* [[Geeta Gandbhir]] – ''[[The Perfect Neighbor]]''
+* Sara Khaki and Mohammadreza Eyni – ''[[Cutting Through Rocks]]''
+* [[Elizabeth Lo]] – ''[[Mistress Dispeller]]''
+* [[Laura Poitras]] and Mark Obenhaus – ''[[Cover-Up (2025 film)|Cover-Up]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – First-Time Feature Film|First-Time Feature Film]]
+|-
+|
+'''Charlie Polinger – ''[[The Plague (2025 film)|The Plague]]'''''
+* Hasan Hadi – ''[[The President's Cake]]''
+* [[Harry Lighton]] – ''[[Pillion (film)|Pillion]]''
+* Alex Russell – ''[[Lurker (film)|Lurker]]''
+* [[Eva Victor]] – ''[[Sorry, Baby (2025 film)|Sorry, Baby]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Drama Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Amanda Marsalis]] – ''[[The Pitt]]'' for "[[6:00 P.M. (The Pitt season 1)|6:00 P.M.]]" ([[HBO Max]])'''
+* [[Liza Johnson]] – ''[[The Diplomat (American TV series)|The Diplomat]]'' for "Amagansett" ([[Netflix]])
+* [[Janus Metz Pedersen]] – ''[[Andor]]'' for "[[Who Are You? (Andor)|Who Are You?]]" ([[Disney+]])
+* [[Ben Stiller]] – ''[[Severance (TV series)|Severance]]'' for "[[Cold Harbor (Severance)|Cold Harbor]]" ([[Apple TV (streaming service)|Apple TV]])
+* [[John Wells (filmmaker)|John Wells]] – ''The Pitt'' for "[[7:00 A.M. (The Pitt season 1)|7:00 A.M.]]" (HBO Max)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Seth Rogen]] and [[Evan Goldberg]] – ''[[The Studio (TV series)|The Studio]]'' for "[[The Oner]]" (Apple TV)'''
+* [[Lucia Aniello]] – ''[[Hacks (TV series)|Hacks]]'' for "A Slippery Slope" (HBO Max)
+* [[Janicza Bravo]] – ''[[The Bear (TV series)|The Bear]]'' for "[[Worms (The Bear)|Worms]]" ([[FX Networks|FX]])
+* [[Christopher Storer]] – ''The Bear'' for "[[Bears (The Bear)|Bears]]" (FX)
+* [[Mike White (filmmaker)|Mike White]] – ''[[The White Lotus]]'' for "[[Denials (The White Lotus)|Denials]]" ([[HBO]])
+|-
+! colspan="2" style="background:#abcdef;"| Limited and Anthology Series
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Shannon Murphy]] – ''[[Dying for Sex]]'' for "It's Not That Serious" (FX)'''
+* [[Jason Bateman]] – ''[[Black Rabbit]]'' for "The Black Rabbits" (Netflix)
+* [[Antonio Campos (director)|Antonio Campos]] – ''[[The Beast in Me (TV series)|The Beast in Me]]'' for "Sick Puppy" (Netflix)
+* [[Lesli Linka Glatter]] – ''[[Zero Day (American TV series)|Zero Day]]'' for "Episode 6" (Netflix)
+* [[Ally Pankiw]] – ''[[Black Mirror]]'' for "[[Common People (Black Mirror)|Common People]]" (Netflix)
+|-
+! colspan="2" style="background:#abcdef;"| Movies for Television
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Stephen Chbosky]] – ''[[Nonnas]]'' (Netflix)'''
+* [[Jesse Armstrong]] – ''[[Mountainhead]]'' (HBO)
+* [[Scott Derrickson]] – ''[[The Gorge (film)|The Gorge]]'' (Apple TV)
+* [[Michael Morris (director)|Michael Morris]] – ''[[Bridget Jones: Mad About the Boy]]'' ([[Peacock (streaming service)|Peacock]])
+* [[Kyle Newacheck]] – ''[[Happy Gilmore 2]]'' (Netflix)
+|-
+! colspan="2" style="background:#abcdef;"| Variety
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Liz Patrick]] – ''[[Saturday Night Live 50th Anniversary Special|SNL50: The Anniversary Special]]'' ([[NBC]])'''
+* Yvonne De Mare – ''[[The Late Show with Stephen Colbert]]'' for "Julia Roberts; Sam Smith" ([[CBS]])
+* Andy Fisher – ''[[Jimmy Kimmel Live!]]'' for "Stephen Colbert; Kumail Nanjiani; Reneé Rapp" ([[American Broadcasting Company|ABC]])
+* [[Beth McCarthy-Miller]] – ''[[SNL50: The Homecoming Concert]]'' (Peacock)
+* Paul Pennolino – ''[[Last Week Tonight with John Oliver]]'' for "Public Media" (HBO)
+|-
+! colspan="2" style="background:#abcdef;"|  Sports
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Matthew Gangl – ''[[2025 World Series]] – Game 7'' ([[Fox Broadcasting Company|Fox]])'''
+* Steve Milton – ''[[2025 Masters Tournament]]'' (CBS)
+* Rich Russo – ''[[Super Bowl LIX]]'' (Fox)
+|-
+! colspan="2" style="background:#abcdef;"| Reality / Quiz & Game
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Mike Sweeney – ''[[Conan O'Brien Must Go]]'' for "Austria" (HBO Max)'''
+* Lucinda M. Margolis – ''[[Jeopardy!]]'' for "Ep. 9341" ([[Broadcast syndication|Syndicated]])
+* Adam Sandler – ''[[The Price Is Right]]'' for "10,000th Episode" (CBS)
+|-
+! colspan="2" style="background:#abcdef;"| Documentary Series / News
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Rebecca Miller]] – ''[[Mr. Scorsese]]'' for "All This Filming Isn't Healthy" (Apple TV)'''
+* [[Marshall Curry]] – ''[[SNL50: Beyond Saturday Night]]'' for "Written By: A Week Inside the SNL Writers Room" (Peacock)
+* [[Susan Lacy (producer)|Susan Lacy]] and Jessica Levin – ''[[Billy Joel: And So It Goes]]'' for "Part Two" (HBO)
+* [[Alex Stapleton]] – ''[[Sean Combs: The Reckoning]]'' for "Official Girl" (Netflix)
+* [[Matt Wolf (filmmaker)|Matt Wolf]] – ''[[Pee-wee as Himself]]'' for "Part 1" (HBO)
+|}
+
+===Commercials===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Commercials|Commercials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Kim Gehrig]] – [[Nike, Inc.|Nike]]'s "You Can't Win. So Win." and [[Apple Inc.|Apple]]'s "I'm Not Remarkable"'''
+* [[Miles Jay]] – [[ChatGPT]]'s "Dish", "Pull Up", and "Trip", and [[Meta Platforms|Meta]]'s "Home for the Holidays" and "Secret Santa"
+* [[Spike Jonze]] – Apple's "Someday"
+* [[Andreas Nilsson (film director)|Andreas Nilsson]] – [[Andrex]]' "Conquer the First School Poo", Apple's "Garrett" and "Big Flex", and [[Virgin Media]]'s "Trunk Trucker"
+* Steve Rogers – [[Amazon (company)|Amazon]]'s "Bring a Book to Life", [[Squarespace]]'s "A Tale as Old as Websites", and [[Coinbase]]'s "Everything is Fine"
+|}
+
+===Frank Capra Achievement Award===
+* Gregory G. McCollum<ref name="DGASpecialAwards">{{cite press release|title=DGA Announces Special Award Winners for 78th Annual DGA Awards |url=https://www.dga.org/News/PressReleases/2025/251212_DGAAnnouncesSpecialAwardWinnersFor78thAnnualDGAAwards |location=Los Angeles |publisher=[[Directors Guild of America]] |access-date=January 7, 2026 |date=December 12, 2025}}</ref>
+
+===Franklin J. Schaffner Achievement Award===
+* David Charles<ref name="DGASpecialAwards" />
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://www.dga.org/Awards/Annual.aspx}}
+
+{{DGA Awards Chron}}
+
+{{DEFAULTSORT:Directors Guild Of America Awards, 78}}
+[[Category:Directors Guild of America Awards]]
+[[Category:2025 film awards]]
+[[Category:2025 television awards]]
+[[Category:2025 in American cinema]]
+[[Category:2025 in American television]]
+[[Category:2026 awards in the United States]]

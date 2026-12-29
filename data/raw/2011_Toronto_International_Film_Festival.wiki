@@ -1,0 +1,532 @@
+{{Short description|Annual Canadian film festival}}
+{{Infobox Film Festival
+| name           = 2011 Toronto International Film Festival
+| image          = 2011 Toronto International Film Festival poster.jpg
+| caption        = Festival poster
+| host           = Toronto International Film Festival Group
+| number         = Over 200 feature films<ref>{{cite web|url=http://www.indiewire.com/article/tiff_list_2011_the_announced_toronto_film_festival_lineup/|title=TIFF List 2011: A Complete Guide To The Toronto International Film Festival|access-date=October 19, 2013}}</ref> 
+| opening        = ''[[From the Sky Down]]''<ref>{{cite news|url=http://www.cbc.ca/news2/interactives/tiff-openers/|title=TIFF: A history of opening nights|access-date=October 19, 2013 | work=CBC News}}</ref> 
+| closing        = ''[[Page Eight]]''<ref>{{cite web|url=http://www.criticizethis.ca/2011/08/tiff-2011-announces-closing-night-film-and-final-lineup-of-galas-and-special-presentations.html |title=TIFF 2011 announces closing night film and final lineup of Galas and Special Presentations |access-date=October 19, 2013 |url-status=dead|archive-url=https://web.archive.org/web/20130329173835/http://www.criticizethis.ca/2011/08/tiff-2011-announces-closing-night-film-and-final-lineup-of-galas-and-special-presentations.html |archive-date=March 29, 2013 }}</ref> 
+| awards         = ''[[Where Do We Go Now?]]'' ([[Toronto International Film Festival People's Choice Award|People's Choice Award]])
+| location       = [[Toronto]], Ontario, Canada
+| language       = English
+| date           = {{Start date|2011|09|08}}–{{End date|2011|09|18}}
+| website        = [http://tiff.net/ tiff.net]
+| previous       = [[2010 Toronto International Film Festival|2010]]
+| next           = [[2012 Toronto International Film Festival|2012]]
+}}
+
+The 36th annual [[Toronto International Film Festival]] (TIFF) was held in [[Toronto, Ontario]], Canada, between September 8 and September 18, 2011.<ref>{{cite web|url=http://tiff.net/pdfs/TIFF%20Annual%20Report%202011.pdf |title=2011 Toronto International Film Festival Annual report |access-date=October 11, 2013 |url-status=dead|archive-url=https://web.archive.org/web/20120617012923/http://tiff.net/pdfs/TIFF%20Annual%20Report%202011.pdf |archive-date=June 17, 2012 }}</ref><ref name="thefestival">{{cite press release |url=http://www.tiff.net/thefestival |title=The Festival |date=2011-03-01 |access-date=2011-03-01 |archive-url=https://web.archive.org/web/20110901233915/http://tiff.net/thefestival |archive-date=2011-09-01 |url-status=dead }}</ref>
+[[Buenos Aires]], [[Argentina]] was selected to be showcased for the 2011 City to City programme.<ref name="Toronto International Film Festival Selects Buenos Aires As 2011 City To City Selection">{{cite press release |url=http://www.tiff.net/press/pressreleases/2011/ctc11 |title=Toronto International Film Festival Selects Buenos Aires As 2011 City To City Selection |date=2011-02-08 |access-date=2011-03-01 |archive-url=https://web.archive.org/web/20110312073012/http://tiff.net/press/pressreleases/2011/ctc11 |archive-date=2011-03-12 |url-status=dead}}</ref> The opening film was ''[[From the Sky Down]]'', a documentary film about the band [[U2]], directed by [[Davis Guggenheim]].<ref name="BBCU2">{{cite news |url=https://www.bbc.co.uk/news/entertainment-arts-14308535 |title=U2 documentary to open Toronto Film Festival |access-date=2011-07-28 |work=BBC News |date=2011-07-27| archive-url= https://web.archive.org/web/20110728001915/http://www.bbc.co.uk/news/entertainment-arts-14308535| archive-date= 28 July 2011 <!--DASHBot-->| url-status= live}}</ref> Considerable media attention at the time focused on Madonna's behaviour during the festival.
+
+==Awards==
+{| class="wikitable"
+|-
+! Award<ref name="awards">{{cite web|url=http://tiff.net/thefestival/about/awards/awards2011 |title=TIFF: Awards 2011 |access-date=2011-09-28 |work=tiff.net |url-status=dead|archive-url=https://web.archive.org/web/20110923174431/http://tiff.net/thefestival/about/awards/awards2011 |archive-date=2011-09-23 }}</ref>
+! Film
+! Director
+|-
+| [[Toronto International Film Festival People's Choice Award|People's Choice Award (Drama)]]
+| ''[[Where Do We Go Now?]]''
+| [[Nadine Labaki]]
+|-
+| People's Choice Award (Drama), First Runner Up
+| ''[[Starbuck (film)|Starbuck]]''
+| [[Ken Scott (writer)|Ken Scott]]
+|-
+| People's Choice Award (Drama), Second Runner Up
+| ''[[A Separation]]''
+| [[Asghar Farhadi]]
+|-
+| [[Toronto International Film Festival People's Choice Award: Documentaries|People's Choice Award (Documentary)]]
+| ''[[The Island President]]''<ref>{{Cite web |url=http://www.maldivestraveller.mv/news/international/the-island-president-predominates-international-festival/2674/ |title = ‘The Island President’ predominates international festival {{!}} International {{!}} Maldives Traveller {{!}} Travel News {{!}} Resort, Honeymoon, Diving & Spa  |access-date=2011-09-21 |archive-url=https://web.archive.org/web/20110923213008/http://www.maldivestraveller.mv/news/international/the-island-president-predominates-international-festival/2674/ |archive-date=2011-09-23 |url-status=dead}}</ref>
+| [[Jon Shenk]]
+|-
+| People's Choice Award (Documentary), First Runner Up
+| ''[[First Position]]''
+| [[Bess Kargman]]
+|-
+| People's Choice Award (Documentary), Second Runner Up
+| ''[[Pearl Jam 20]]'' 
+| [[Cameron Crowe]]
+|-
+| [[Toronto International Film Festival People's Choice Award: Midnight Madness|People's Choice Award (Midnight Madness)]]
+| ''[[The Raid (2011 film)|The Raid]]''
+| [[Gareth Evans (director)|Gareth Evans]]
+|-
+| People's Choice Award (Midnight Madness), First Runner Up
+| ''[[You're Next]]''
+| [[Adam Wingard]]
+|-
+| People's Choice Award (Midnight Madness), Second Runner Up
+| ''[[God Bless America (film)|God Bless America]]''
+| [[Bobcat Goldthwait]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian Film|Best Canadian Feature Film]]
+| ''[[Monsieur Lazhar]]''
+| [[Philippe Falardeau]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian First Feature Film|Best Canadian First Feature Film]]
+| ''[[Citizen Gangster]]''
+| [[Nathan Morlando]]
+|-
+| Best Canadian First Feature Film, Honorable Mention
+| ''[[Nuit 1|Nuit #1]]''
+| [[Anne Émond]]
+|- 
+| [[Toronto International Film Festival Award for Best Canadian Short Film|Best Canadian Short Film]]
+| ''[[Doubles with Slight Pepper]]''
+| [[Ian Harnarine]]
+|-
+| Best Canadian Short Film, Honorable Mention
+| ''[[No Words Came Down]]''
+| [[Ryan Flowers]], [[Lisa Pham]]
+|-
+| Best Canadian Short Film, Honorable Mention
+| ''[[Of Events]] (D'aléas)''
+| [[Mathieu Tremblay]]
+|- 
+| [[Toronto International Film Festival International Critics' Prizes#FIPRESCI Special Presentations|FIPRESCI Special Presentations]]
+| ''[[The First Man (film)|The First Man]]''
+| [[Gianni Amelio]]
+|-
+| [[Toronto International Film Festival International Critics' Prizes#FIPRESCI Discovery|FIPRESCI Discovery]]
+| ''[[Avalon (2011 film)|Avalon]]''
+| [[Axel Petersén]] 
+|}
+
+==Programme==
+
+===Gala Presentations===
+*''[[Albert Nobbs]]'' by [[Rodrigo García (director)|Rodrigo García]]
+*''[[The Awakening (2011 film)|The Awakening]]'' by [[Nick Murphy (director)|Nick Murphy]]
+*''[[Beloved (2011 film)|Beloved]]'' by [[Christophe Honoré]]
+*''[[Butter (2011 film)|Butter]]'' by [[Jim Field Smith]]
+*''[[A Dangerous Method]]'' by [[David Cronenberg]]
+*''[[From the Sky Down]]'' by [[Davis Guggenheim]]
+*''[[A Happy Event]]'' by [[Rémi Bezançon]]
+*''[[Hysteria (2011 film)|Hysteria]]'' by [[Tanya Wexler]]
+*''[[The Ides of March (2011 film)|The Ides of March]]'' by [[George Clooney]]
+*''[[Killer Elite (film)|Killer Elite]]'' by [[Gary McKendry]]
+*''[[The Lady (2011 film)|The Lady]]'' by [[Luc Besson]]
+*''[[Machine Gun Preacher]]'' by [[Marc Forster]]
+*''[[Moneyball (film)|Moneyball]]'' by [[Bennett Miller]]
+*''[[Page Eight]]'' by [[David Hare (playwright)|David Hare]]
+*''[[Peace, Love and Misunderstanding]]'' by [[Bruce Beresford]]
+*''[[Starbuck (film)|Starbuck]]'' by [[Ken Scott (writer)|Ken Scott]]
+*''[[Take This Waltz (film)|Take This Waltz]]'' by [[Sarah Polley]]
+*''[[Trespass (2011 film)|Trespass]]'' by [[Joel Schumacher]]
+*''[[W.E. (film)|W.E.]]'' by [[Madonna (entertainer)|Madonna]]
+*''[[Winnie Mandela (film)|Winnie]]'' by [[Darrell Roodt]]
+
+===Masters===
+*''[[Almayer's Folly (film)|Almayer's Folly]]'' by [[Chantal Akerman]]
+*''[[Faust (2011 film)|Faust]]'' by [[Alexander Sokurov]]
+*''[[Hard Core Logo 2]]'' by [[Bruce McDonald (director)|Bruce McDonald]]
+*''[[Le Havre (film)|Le Havre]]'' by [[Aki Kaurismäki]]
+*''[[I Wish (film)|I Wish]]'' by [[Hirokazu Koreeda]]
+*''[[The Kid with a Bike]]'' by [[Dardenne brothers]]
+*''[[Once Upon a Time in Anatolia]]'' by [[Nuri Bilge Ceylan]]
+*''[[Hors Satan|Outside Satan]]'' by [[Bruno Dumont]]
+*''[[Pina (film)|Pina]]'' by [[Wim Wenders]]
+*''[[Restless (2011 film)|Restless]]'' by [[Gus Van Sant]]
+*''[[The Snows of Kilimanjaro (2011 film)|The Snows of Kilimanjaro]]'' by [[Robert Guédiguian]]
+*''[[This Is Not a Film]]'' by [[Mojtaba Mirtahmasb]] and [[Jafar Panahi]]
+*''[[The Turin Horse]]'' by [[Béla Tarr]] and [[Ágnes Hranitzky]]
+
+===Special Presentations===
+[[File:PearlJamTwenty-TIFF.jpg|thumb|right|Q&A session after the second screening of ''[[Pearl Jam Twenty]]'' at the 2011 Toronto International Film Festival with the band's frontman [[Eddie Vedder]] (far right)]]
+*''[[11 Flowers]]'' by [[Wang Xiaoshuai]]
+*''[[360 (film)|360]]'' by [[Fernando Meirelles]]
+*''[[50/50 (2011 film)|50/50]]'' by [[Jonathan Levine]]
+*''[[Afghan Luke]]'' by [[Mike Clattenburg]]
+*''[[Americano (2011 film)|Americano]]'' by [[Mathieu Demy]]
+*''[[Anonymous (2011 film)|Anonymous]]'' by [[Roland Emmerich]]
+*''[[The Artist (film)|The Artist]]'' by [[Michel Hazanavicius]]
+*''[[Une vie meilleure]]'' by [[Cédric Kahn]]
+*''[[Speedy Singhs|Breakaway]]'' by [[Robert Lieberman]]
+*''[[Burning Man (film)|Burning Man]]'' by [[Jonathan Teplitzky]]
+*''[[Café de Flore (film)|Café de Flore]]'' by [[Jean-Marc Vallée]]
+*''[[The Cardboard Village]]'' by [[Ermanno Olmi]]
+*''[[Chicken with Plums (film)|Chicken with Plums]]'' by [[Vincent Paronnaud]] and [[Marjane Satrapi]]
+*''[[Coriolanus (film)|Coriolanus]]'' by [[Ralph Fiennes]]
+*''[[Countdown (2011 film)|Countdown]]'' by [[Huh Jong-ho]]
+*''[[Damsels in Distress (film)|Damsels in Distress]]'' by [[Whit Stillman]]
+*''[[Dark Horse (2011 film)|Dark Horse]]'' by [[Todd Solondz]]
+*''[[Death of a Superhero]]'' by [[Ian Fitzgibbon]]
+*''[[The Deep Blue Sea (2011 film)|The Deep Blue Sea]]'' by [[Terence Davies]]
+*''[[The Descendants]]'' by [[Alexander Payne]]
+*''[[Drive (2011 film)|Drive]]'' by [[Nicolas Winding Refn]]
+*''[[Citizen Gangster]]'' by [[Nathan Morlando]]
+*''[[Elles (film)|Elles]]'' by [[Małgorzata Szumowska]]
+*''[[The Eye of the Storm (2011 film)|The Eye of the Storm]]'' by [[Fred Schepisi]]
+*''[[The First Man (film)|The First Man]]'' by [[Gianni Amelio]]
+*''[[Friends with Kids]]'' by [[Jennifer Westfeldt]]
+*''[[Goon (film)|Goon]]'' by [[Michael Dowse]]
+*''[[We Have a Pope (film)|We Have a Pope]]'' by [[Nanni Moretti]]
+*''[[Headhunters (film)|Headhunters]]'' by [[Morten Tyldum]]
+*''[[Hick (film)|Hick]]'' by [[Derick Martini]]
+*''[[The Hunter (Australian film)|The Hunter]]'' by [[Daniel Nettheim]]
+*''[[In Darkness (2011 film)|In Darkness]]'' by [[Agnieszka Holland]]
+*''[[Intruders (2011 film)|Intruders]]'' by [[Juan Carlos Fresnadillo]]
+*''[[Jeff Who Lives at Home]]'' by [[Jay Duplass]] and [[Mark Duplass]]
+*''[[Keyhole (film)|Keyhole]]'' by [[Guy Maddin]]
+*''[[Killer Joe (film)|Killer Joe]]'' by [[William Friedkin]]
+*''[[Life Without Principle (film)|Life Without Principle]]'' by [[Johnnie To]]
+*''[[Like Crazy (2011 film)|Like Crazy]]'' by [[Drake Doremus]]
+*''[[Low Life (2011 film)|Low Life]]'' by [[Nicolas Klotz]]
+*''[[Martha Marcy May Marlene]]'' by [[Sean Durkin]]
+*''[[Mausam (2011 film)|Mausam]]'' by [[Pankaj Kapoor]]
+*''[[Melancholia (2011 film)|Melancholia]]'' by [[Lars von Trier]]
+*''[[Monsieur Lazhar]]'' by [[Philippe Falardeau]]
+*''[[The Moth Diaries (film)|The Moth Diaries]]'' by [[Mary Harron]]
+*''[[My Worst Nightmare]]'' by [[Anne Fontaine (filmmaker)|Anne Fontaine]]
+*''[[The Oranges (film)|The Oranges]]'' by [[Julian Farino]]
+*''[[Pearl Jam Twenty]]'' by [[Cameron Crowe]]
+*''[[Rampart (film)|Rampart]]'' by [[Oren Moverman]]
+*''[[Rebellion (2011 film)|Rebellion]]'' by [[Mathieu Kassovitz]]
+*''[[Salmon Fishing in the Yemen]]'' by [[Lasse Hallström]]
+*''[[Shame (2011 film)|Shame]]'' by [[Steve McQueen (director)|Steve McQueen]]
+*''[[A Simple Life]]'' by [[Ann Hui]]
+*''[[The Skin I Live In]]'' by [[Pedro Almodóvar]]
+*''[[Sleeping Beauty (2011 film)|Sleeping Beauty]]'' by [[Julia Leigh]]
+*''[[Take Shelter]]'' by [[Jeff Nichols]]
+*''[[10 Years (2011 film)|10 Years]]'' by [[Jamie Linden (writer)|Jamie Linden]]
+*''[[Terraferma (film)|Terraferma]]'' by [[Emanuele Crialese]]
+*''[[A Burning Hot Summer|A Burning Hot Summer (That Summer)]]'' by [[Philippe Garrel]]
+*''[[Trishna (2011 film)|Trishna]]'' by [[Michael Winterbottom]]
+*''[[Twixt (film)|Twixt]]'' by [[Francis Ford Coppola]]
+*''[[Tyrannosaur (film)|Tyrannosaur]]'' by [[Paddy Considine]]
+*''[[Violet & Daisy]]'' by [[Geoffrey S. Fletcher]]
+*''[[Seediq Bale|Warriors of the Rainbow: Seediq Bale]]'' by [[Wei Te-sheng]]
+*''[[We Need to Talk About Kevin (film)|We Need to Talk About Kevin]]'' by [[Lynne Ramsay]]
+*''[[Where Do We Go Now?]]'' by [[Nadine Labaki]]
+*''[[The Woman in the Fifth]]'' by [[Paweł Pawlikowski]]
+*''[[Wuthering Heights (2011 film)|Wuthering Heights]]'' by [[Andrea Arnold]]
+
+===Discovery===
+*''[[Las Acacias (film)|Las acacias]]'' by [[Pablo Giorgelli]]
+*''[[Alois Nebel]]'' by [[Tomáš Luňák]]
+*''[[Among Us (film)|Among Us]]'' by [[Marco van Geffen]]
+*''[[Avalon (2011 film)|Avalon]]'' by [[Axel Petersén]]
+*''[[Back to Stay]]'' by [[Milagros Mumenthaler]]
+*''[[Behold the Lamb]]'' by [[John McIlduff]]
+*''[[Breathing (film)|Breathing]]'' by [[Karl Markovics]]
+*''[[The Brooklyn Brothers Beat the Best]]'' by [[Ryan O'Nan]]
+*''[[Bunohan]]'' by [[Dain Said]]
+*''[[Cuchera]]'' by [[Joseph Israel Laban]]
+*''[[The Good Son (2011 film)|The Good Son]]'' by [[Zaida Bergroth]]
+*''[[Habibi (film)|Habibi]]'' by [[Susan Youssef]]
+*''[[Hanaan]]'' by [[Ruslan Pak]]
+*''[[Historias que so existem quando lembradas]]'' by [[Júlia Murat]]
+*''[[The Invader (2011 film)|The Invader]]'' by [[Nicolas Provost]]
+*''[[J'aime regarder les filles]]'' by [[Fred Louf]]
+*''[[Lost in Paradise (film)|Lost in Paradise]]'' by [[Vũ Ngọc Đãng]]
+*''[[The Other Side of Sleep]]'' by [[Rebecca Daly]]
+*''[[Pariah (2011 film)|Pariah]]'' by [[Dee Rees]]
+*''[[El circuito de Román]]'' by [[Sebastian Brahm]]
+*''[[Summer Games (2011 film)|Summer Games]]'' by [[Rolando Colla]]
+*''[[The Sword Identity]]'' by [[Xu Haofeng]]
+*''[[La brindille]]'' by [[Emmanuelle Millet]]
+*''[[Twilight Portrait]]'' by [[Angelina Nikonova]]
+*''[[Volcano (2011 film)|Volcano]]'' by [[Rúnar Rúnarsson]]
+
+===Reel to Reel===
+*''[[Arirang (2011 film)|Arirang]]'' by [[Kim Ki-duk]]
+*''[[The Boy Who Was a King]]'' by [[Andrey Paounov]]
+*''[[Comic-Con Episode Four: A Fan's Hope (film)|Comic-Con Episode Four: A Fan's Hope]]'' by [[Morgan Spurlock]]
+*''[[Crazy Horse (2011 film)|Crazy Horse]]'' by [[Frederick Wiseman]]
+*''[[Dark Girls]]'' by [[D. Channsin Berry]] and [[Bill Duke]]
+*''[[Duch, Master of the Forges of Hell]]'' by [[Rithy Panh]]
+*''[[The Education of Auma Obama]]'' by [[Branwen Okpako]]
+*''[[Gerhard Richter - Painting]]'' by [[Corinna Belz]]
+*''[[Girl Model]]'' by [[David Redmon (director)|David Redmon]] and [[Ashley Sabin]]
+*''[[I'm Carolyn Parker]]'' by [[Jonathan Demme]]
+*''[[In My Mother's Arms]]'' by [[Atea Al-Daradji]] and [[Mohamed Al-Daradji]]
+*''[[Into the Abyss (film)|Into the Abyss]]'' by [[Werner Herzog]]
+*''[[Last Call at the Oasis]]'' by [[Jessica Yu]]
+*''[[The Last Dogs of Winter]]'' by [[Costa Botes]]
+*''[[The Last Gladiators (2011 film)|The Last Gladiators]]'' by [[Alex Gibney]]
+*''[[Paradise Lost 3: Purgatory]]'' by [[Joe Berlinger]] and [[Bruce Sinofsky]]
+*''[[Paul Williams Still Alive]]'' by [[Stephen Kessler (director)|Stephen Kessler]]
+*''[[Pink Ribbons, Inc.]]'' by [[Léa Pool]]
+*''[[Samsara (2011 film)|Samsara]]'' by [[Ron Fricke]]
+*''[[Sarah Palin: You Betcha!]]'' by [[Nick Broomfield]] and [[Joan Churchill]]
+*''[[The Story of Film: An Odyssey]]'' by [[Mark Cousins (film critic)|Mark Cousins]]
+*''[[Surviving Progress]]'' by [[Mathieu Roy (director)|Mathieu Roy]] and [[Harold Crooks]]
+*''[[The Tall Man (documentary)|The Tall Man]]'' by [[Tony Krawitz]]
+*''[[Undefeated (2011 film)|Undefeated]]'' by [[Daniel Lindsay]] and [[T.J. Martin]]
+*''[[Urbanized]]'' by [[Gary Hustwit]]
+*''[[Whores' Glory]]'' by [[Michael Glawogger]]
+
+===Vanguard===
+*''[[Carré blanc]]'' by [[Jean-Baptiste Léonetti]]
+*''[[Doppelgänger Paul]]'' by [[Kris Elgstrand]] and [[Dylan Akio Smith]] 
+*''[[Generation P (film)|Generation P]]'' by [[Victor Ginzburg (director)|Victor Ginzburg]]
+*''[[Headshot (2011 film)|Headshot]]'' by [[Pen-Ek Ratanaruang]]
+*''[[Hidden Driveway]]'' by [[Sarah Goodman]]
+*''[[i am a good person/i am a bad person]]'' by [[Ingrid Veninger]]
+*''[[Love and Bruises]]'' by [[Lou Ye]]
+*''[[Oslo, August 31st]]'' by [[Joachim Trier]]
+*''[[Snowtown (film)|Snowtown]]'' by [[Justin Kurzel (director)|Justin Kurzel]]
+*''[[The Year of the Tiger (2011 film)|The Year of the Tiger]]'' by [[Sebastián Lelio]]
+
+===TIFF Kids===
+*''[[First Position]]'' by [[Bess Kargman]]
+*''[[The Flying Machine (film)|The Flying Machine]]'', by [[Martin Clapp]], [[Geoff Lindsey]] and [[Dorota Kobiela]]
+*''[[A Letter to Momo]]'' by [[Hiroyuki Okiura]]
+*''[[A Monster in Paris]]'' by [[Bibo Bergeron]]
+
+===Mavericks===
+*''[[Barrymore (film)|Barrymore]]'' by [[Érik Canuel]]
+*''Deepa Mehta and Salman Rushdie''
+*''In Conversation With...Francis Ford Coppola''
+*''[[The Island President]]'' by [[Jon Shenk]]
+*''[[The Love We Make]]'' by [[Bradley Kaplan]] [[Albert and David Maysles|Albert Maysles]]
+*''[[Neil Young Journeys]]'' by [[Jonathan Demme]]
+*''Sony Pictures Classics 20th Anniversary: Michael Barker and Tom Bernard''
+*''[[Tahrir 2011: The Good, the Bad, and the Politician]]'' by [[Tamer Ezzat]], [[Ahmad Abdalla]], [[Ayten Amin]] and [[Amr Salama]]
+*''[[Tilda Swinton]]''
+
+===City to City: Buenos Aires===
+*''[[Caprichosos de San Telmo]]'' by [[Alison Murray (director)|Alison Murray]]
+*''[[The Cat Vanishes]]'' by [[Carlos Sorín]]
+*''City to City Panel: Buenos Aires''
+*''[[Crane World]]'' by [[Pablo Trapero]]
+*''[[Fatherland (2011 film)|Fatherland]]'' by [[Nicolás Prividera]]
+*''[[Invasión]]'' by [[Hugo Santiago]]
+*''[[A Mysterious World]]'' by [[Rodrigo Moreno]]
+*''[[Pompeya (film)|Pompeya]]'' by [[Tamae Garateguy]]
+*''[[Las piedras]]'' by [[Román Cárdenas]]
+*''[[The Student (2011 film)|The Student]]'' by [[Santiago Mitre]]
+*''[[Vaquero (film)|Vaquero]]'' by [[Juan Minujín]]
+
+===Contemporary World Cinema===
+*''[[388 Arletta Avenue]]'' by [[Randall Cole]]
+*''[[Always Brando]]'' by [[Ridha Behi]]
+*''[[Azhagarsamiyin Kuthirai]]'' by [[Suseenthiran]]
+*''[[Beauty (2011 film)|Beauty]]'' by [[Oliver Hermanus]]
+*''[[Billy Bishop Goes to War (film)|Billy Bishop Goes to War]]'' by [[Barbara Willis Sweete]]
+*''[[Blood of My Blood (2011 film)|Blood of My Blood]]'' by [[João Canijo]]
+*''[[Bonsai (2011 film)|Bonsai]]'' by [[Cristián Jiménez]]
+*''[[Color of the Ocean]]'' by [[Maggie Peren]]
+*''[[Death for Sale]]'' by [[Faouzi Bensaïdi]]
+*''[[Elena (2011 film)|Elena]]'' by [[Andrey Zvyagintsev]]
+*''[[Extraterrestre|Extraterrestrial]]'' by [[Nacho Vigalondo]]
+*''[[Footnote (film)|Footnote]]'' by [[Joseph Cedar]]
+*''[[The Forgiveness of Blood]]'' by [[Joshua Marston]]
+*''[[Free Men (film)|Free Men]]'' by [[Ismaël Ferroukhi]]
+*''[[From up on Poppy Hill]]'' by [[Gorō Miyazaki]]
+*''[[A Funny Man]]'' by [[Martin Zandvliet]]
+*''[[Future Lasts Forever]]'' by [[Özcan Alper]]
+*''[[Goodbye (2011 film)|Goodbye]] (Bé omid é didar)'' by [[Mohammad Rasoulof]]
+*''[[Goodbye First Love]]'' by [[Mia Hansen-Løve]]
+*''[[Guilty (2011 film)|Guilty]]'' by [[Vincent Garenq]]
+*''[[Gypsy (2011 film)|Gypsy]]'' by [[Martin Šulík]]
+*''[[Heleno]]'' by [[José Henrique Fonseca]]
+*''[[Himizu (film)|Himizu]]'' by [[Sion Sono]]
+*''[[Hotel Swooni]]'' by [[Kaat Beels]]
+*''[[I'm Yours (2011 film)|I'm Yours]]'' by [[Leonard Farlinger]]
+*''[[Islands (2011 film)|Islands]]'' by [[Stefano Chiantini]]
+*''[[Juan of the Dead]]'' by [[Alejandro Brugués]]
+*''[[Land of Oblivion]]'' by [[Michale Boganim]]
+*''[[Last Days in Jerusalem]]'' by [[Tawfik Abu Wael]]
+*''[[Last Winter]]'' by [[John Shank (director)|John Shank]]
+*''[[Lena (film)|Lena]]'' by [[Christophe Van Rompaey]]
+*''[[Lipstikka]]'' by [[Jonathan Sagall]]
+*''[[Lucky (2005 film)|Lucky]]'' by [[Avie Luthra]]
+*''[[Man on Ground]]'' by [[Akin Omotoso]]
+*''[[Michael (2011 Austrian film)|Michael]]'' by [[Markus Schleinzer]]
+*''[[Michael (Indian film)|Michael]]'' by [[Ribhu Dasgupta]]
+*''[[Miss Bala (2011 film)|Miss Bala]]'' by [[Gerardo Naranjo]]
+*''[[Mr. Tree]]'' by [[Han Jie]]
+*''[[Omar Killed Me]]'' by [[Roschdy Zem]]
+*''[[Boker tov adon fidelman|Restoration]]'' by [[Yossi Madmoni]]
+*''[[Rose (2011 film)|Rose]]'' by [[Wojciech Smarzowski]]
+*''[[Rough Hands (2011 film)|Rough Hands]]'' by [[Mohamed Asli]]
+*''[[Nader and Simin, A Separation|A Separation]]'' by [[Asghar Farhadi]]
+*''[[The Silver Cliff]]'' by [[Karim Aïnouz]]
+*''[[Sisters & Brothers]]'' by [[Carl Bessai]]
+*''[[Sons of Norway (film)|Sons of Norway]]'' by [[Jens Lien]]
+*''[[SuperClásico]]'' by [[Ole Christian Madsen]]
+*''[[Think of Me (film)|Think of Me]]'' by [[Bryan Wizemann]]
+*''{{ill|UFO in Her Eyes|it}}'' by [[Xiaolu Guo]]
+*''[[Union Square (film)|Union Square]]'' by [[Nancy Savoca]]
+*''[[Your Sister's Sister]]'' by [[Lynn Shelton]]
+
+===Canada First!===
+*''[[Amy George]]'' by [[Yonah Lewis]] and [[Calvin Thomas (director)|Calvin Thomas]]
+*''[[Leave It on the Floor]]'' by [[Sheldon Larry]]
+*''[[Nuit 1]]'' by [[Anne Émond]]
+*''[[The Odds (film)|The Odds]]'' by [[Simon Davidson]]
+*''[[The Patron Saints]]'' by [[Brian M. Cassidy]] and [[Melanie Shatzky]]
+*''[[Romeo Eleven]] (Roméo Onze)'' by [[Ivan Grbovic]]
+*''[[Wetlands (2011 film)|Wetlands]] (Marécages)'' by [[Guy Édoin]]
+
+===Short Cuts Canada===
+[[File:Lightbox 2010-09-11 IV.JPG|thumb|The [[TIFF Bell Lightbox]] had its formal opening on September 12, 2010, during the 2010 festival. This shot was taken the day before the opening.]]
+*''[[4am (film)|4am]]'' by [[Janine Fung]]
+*''[[Acqua (film)|Acqua]]'' by [[Raha Shirazi]]
+*''[[Afternoon Tea]]'' by [[DJ Parmar]]
+*''[[Combustion (short film)|Combustion]]'' by [[Renaud Hallée]]
+*''[[Derailments (short film)|Derailments]]'' by [[Chelsea McMullan]]
+*''[[The Devil's Due]]'' by [[Alexander Gorelick]]
+*''[[Doubles with Slight Pepper]]'' by [[Ian Harnarine]]
+*''[[The Encounter (short film)|The Encounter]]'' by [[Nicholas Pye]]
+*''[[A Film Portrait on Reconstructing 12 Possibilities that Preceded the Disappearance of Zoe Dean Drum]]'' by [[Eduardo Menz]]
+*''[[The Fuse: Or How I Burned Simon Bolivar]]'' by [[Igor Drljača]]
+*''[[Heart of Rhyme]]'' by [[Cory Bowles]]
+*''[[Hope (2011 film)|Hope]]'' by [[Pedro Pires (director)|Pedro Pires]]
+*''[[If I Can Fly]]'' by [[Yoakim Bélanger]]
+*''[[Issues (film)|Issues]]'' by [[Enrico Colantoni]] and [[Hugh Dillon]] 
+*''[[Lie Down and Die]]'' by [[Kyle Sanderson]]
+*''[[Little Theatres: Homage to the Mineral of Cabbage]]'' by [[Stephanie Dudley]]
+*''[[Mandeep]]'' by [[Darrin Klimek]]
+*''[[No Words Came Down]]'' by [[Ryan Flowers]]
+*''[[Of Events]]'' by [[Mathieu Tremblay]]
+*''[[One Night with You (short film)|One Night with You]]'' by [[Jeanne Leblanc]]
+*''[[Ora (film)|Ora]]'' by [[Philippe Baylaucq]]
+*''[[The Paris Quintet in Practice Makes Perfect]]'' by [[Benjamin Schuetze]]
+*''[[Patch Town (2014 film)|Patch Town]]'' by Craig Goodwill
+*''[[Pathways (film)|Pathways]]'' by [[Dusty Mancinelli]]
+*''[[The Pedestrian Jar]]'' by [[Evan Morgan (filmmaker)|Evan Morgan]]
+*''[[The Red Virgin (2011 film)|The Red Virgin]]'' by [[Sheila Pye]]
+*''[[A River in the Woods]]'' by [[Christian Sparkes]]
+*''[[La Ronde (2011 film)|La Ronde]]'' by [[Sophie Goyette]]
+*''[[Vent solaire]]'' by [[Ian Lagarde]]
+*''[[Sorry, Rabbi]]'' by [[Mark Slutsky]]
+*''[[Spirit of the Bluebird]]'' by [[Xstine Cook]] and [[Jesse Gouchey]]
+*''[[Les dimanches]]'' by [[Jean-Guillaume Bastien]]
+*''[[Surveillant]]'' by [[Yan Giroux]]
+*''[[Tabula Rasa (short film)|Tabula Rasa]]'' by [[Matthew Rankin]]
+*''[[Throat Song]]'' by [[Miranda de Pencier]]
+*''[[Trotteur]]'' by [[Arnaud Brisebois]] and [[Francis Leclerc]]
+*''[[Up in Cottage Country]]'' by [[Simon Ennis]]
+*''[[Waning (short film)|Waning]]'' by [[Gina Haraszti]]
+*''[[We Ate the Children Last]]'' by [[Andrew Cividino]]
+*''The Weight of Emptiness (Le poids du vide)'' by [[Alain Fournier (animator)|Alain Fournier]]
+*''[[The Yodeling Farmer]]'' by [[Mike Maryniuk]] and [[John Scoles]]
+
+===Canada Open Vault===
+*''[[Hard Core Logo]]'' by [[Bruce McDonald (director)|Bruce McDonald]]
+
+===Visions===
+*''[[Alps (film)|Alps]]'' by [[Yorgos Lanthimos]]
+*''Century of Birthing'' by [[Lav Diaz]]
+*''[[Cut (2011 film)|Cut]]'' by [[Amir Naderi]]
+*''[[Dreileben - Etwas Besseres als den Tod]]'' by [[Christian Petzold (director)|Christian Petzold]]
+*''[[Dreileben - Komm mir nicht nach]]'' by [[Dominik Graf]]
+*''[[Dreileben - Eine Minute Dunkel]]'' by [[Christoph Hochhäusler]]
+*''[[Fable of the Fish]]'' by [[Adolfo Alix, Jr.]]
+*''[[House of Tolerance]]'' by [[Bertrand Bonello]]
+*''[[Kotoko (film)|Kotoko]]'' by [[Shinya Tsukamoto]]
+*''[[The Last Christeros]]'' by [[Matias Meyer]]
+*''[[The Loneliest Planet]]'' by [[Julia Loktev]]
+*''[[Monsters Club]]'' by [[Toshiaki Toyoda]]
+*''[[The Mountain (2011 film)|The Mountain]]'' by [[Ghassan Salhab]]
+*''[[Mushrooms (2011 film)|Mushrooms]]'' by [[Vimukthi Jayasundara]]
+*''[[Play (2011 film)|Play]]'' by [[Ruben Östlund]]
+*''[[Porfirio (film)|Porfirio]]'' by [[Alejandro Landes]]
+*''[[Random(film)|Random]]'' by [[Debbie Tucker Green]]
+*''[[The River Used to Be a Man]]'' by [[Jan Zabeil]]
+*''[[Swirl (film)|Swirl]]'' by [[Helvécio Marins Jr.]]
+*''[[This Side of Resurrection]]'' by [[Joaquim Sapinho]]
+
+===Wavelengths===
+* ''[[349 (for Sol LeWitt)]]'' by [[Chris Kennedy (Canadian director)|Chris Kennedy]]
+* ''[[99 Clerkenwell Road]]'' by [[Sophie Michael]]
+* ''[[Aberration of Light: Dark Chamber Disclosure]]'' by [[Sandra Gibson]], [[Luis Recoder]] and [[Olivia Block]]
+* ''[[American Colour]]'' by [[Joshua Bonnetta]]
+* ''[[Ars colonia]]'' by [[Raya Martin]]
+* ''[[Black Mirror at the National Gallery]]'' by [[Mark Lewis (artist)|Mark Lewis]]
+* ''[[Bouquets 11-20]]'' by [[Rose Lowder]]
+* ''[[Chevelle (short film)|Chevelle]]'' by [[Kevin Jerome Everson]]
+* ''[[Coorow-Latham Road]]'' by [[Blake Williams (director)|Blake Williams]]
+* ''[[Edwin Parker (film)|Edwin Parker]]'' by [[Tacita Dean]]
+* ''[[Empire (short film)|Empire]]'' by [[Apichatpong Weerasethakul]]
+* ''[[Found Cuban Mounts]]'' by [[Adriana Salazar Arroyo]]
+* ''[[I Will Forget This Day]]'' by [[Alina Rudnitskaya]]
+* ''[[Loutra/Baths]]'' by [[Nick Collins (director)|Nick Collins]]
+* ''[[Optra Field VII-IX]]'' by [[T. Marie]]
+* ''[[A Preface to Red]]'' by [[Jonathan Schwartz (filmmaker)|Jonathan Schwartz]]
+* ''[[Resonance (short film)|Resonance]]'' by [[Karen Johannesen]]
+* ''[[The Return (2011 film)|The Return]]'' by [[Nathaniel Dorsky]]
+* ''[[Sack Barrow]]'' by [[Ben Rivers]]
+* ''[[Sailboat (short film)|Sailboat]]'' by [[Joyce Wieland]]
+* ''[[Sea Series#10]]'' by [[John Price (filmmaker)|John Price]]
+* ''[[Space is the Place (short film)|Space is the Place]]'' by [[Eriko Sonoda]]
+* ''[[Twenty Cigarettes]]'' by [[James Benning (film director)|James Benning]]
+* ''[[Untitled (short film)|Untitled]]'' by [[Neïl Beloufa]]
+* ''[[Young Pines]]'' by [[Ute Aurand]]
+
+===Future Projections===
+* ''[[Buffalo Days]]'' by [[Peter Lynch (director)|Peter Lynch]]
+* ''[[Light as a Feather, Stiff as a Board]]'' by [[Nicholas Pye]] and [[Sheila Pye]]
+* ''[[Memories of Idaho]]'' by [[James Franco]] and [[Gus Van Sant]]
+* ''[[Mr. Brainwash in Toronto]]'' by [[Mr. Brainwash]]
+* ''[[Plot against Time]]'' by [[David Rokeby]]
+* ''[[Road Movie (short film)|Road Movie]]'' by [[Elle Flanders]] and [[Tamira Sawatzky]]
+* ''[[Sanctuary (experimental film)|Sanctuary]]'' by [[Gregory Crewdson]]
+* ''[[Slow Action]]'' by [[Ben Rivers]]
+* ''[[Sunday (experimental film)|Sunday]]'' by [[Duane Hopkins]]
+* ''[[Time as Activity (Buenos Aires)]]'' by [[David Lamelas]]
+* ''[[whiteonwhite:algorithmicnoir]]'' by [[Eve Sussman Rufus Corporation]]
+
+===Midnight Madness===
+* ''[[The Day (2011 film)|The Day]]'' by [[Doug Aarniokoski]]
+* ''[[God Bless America (film)|God Bless America]]'' by [[Bobcat Goldthwait]]
+* ''[[The Incident (2011 film)|The Incident]]'' by [[Alexandre Courtes]]
+* ''[[Kill List]]'' by [[Ben Wheatley]]
+* ''[[Livid (film)|Livid]]'' by [[Julien Maury]] and [[Alexandre Bustillo]]
+* ''[[Lovely Molly]]'' by [[Eduardo Sánchez (director)|Eduardo Sánchez]]
+* ''[[The Raid (2011 film)|The Raid]]'' by [[Gareth Evans (director)|Gareth Evans]]
+* ''[[Sleepless Night (2011 film)|Sleepless Night]]'' by [[Frédéric Jardin]]
+* ''[[Smuggler (2011 film)|Smuggler]]'' by [[Katsuhito Ishii]]
+* ''[[You're Next]]'' by [[Adam Wingard]]
+<ref>{{cite web|url=http://www.ultra8.ca/content2/mmhistory.html|title=History of the Toronto International Film Festival's MIDNIGHT MADNESS Programme|access-date=October 19, 2013|archive-url=https://web.archive.org/web/20131019173241/http://www.ultra8.ca/content2/mmhistory.html|archive-date=2013-10-19|url-status=dead}}</ref>
+
+==Canada's Top Ten==
+TIFF's annual [[Canada's Top Ten]] list, its national critics and festival programmers poll of the ten best feature and short films of the year, was released on December 7, 2011.<ref>"The Festival group releases Canada's annual top ten". [[Postmedia News]], December 7, 2011.</ref>
+
+===Feature films===
+*''[[Café de Flore (film)|Café de Flore]]'' — [[Jean-Marc Vallée]]
+*''[[Citizen Gangster]]'' — [[Nathan Morlando]]
+*''[[A Dangerous Method]]'' — [[David Cronenberg]]
+*''[[Hobo With a Shotgun]]'' — [[Jason Eisener]]
+*''[[Keyhole (film)|Keyhole]]'' — [[Guy Maddin]]
+*''[[Monsieur Lazhar]]'' — [[Philippe Falardeau]]
+*''[[The Salesman (2011 film)|The Salesman]] (Le Vendeur)'' — [[Sébastien Pilote]]
+*''[[Starbuck (film)|Starbuck]]'' — [[Ken Scott (writer)|Ken Scott]]
+*''[[Take This Waltz (film)|Take This Waltz]]'' — [[Sarah Polley]]
+*''[[Wetlands (2011 film)|Wetlands]] (Marécages)'' — [[Guy Édoin]]
+
+===Short films===
+*''[[Choke (2011 film)|Choke]]'' — [[Michelle Latimer]]
+*''[[Doubles with Slight Pepper]]'' — [[Ian Harnarine]]
+*''[[The Fuse: Or How I Burned Simon Bolivar]]'' — [[Igor Drljaca]]
+*''[[Hope (2011 film)|Hope]]'' — [[Pedro Pires]]
+*''[[No Words Came Down]]'' — [[Ryan Flowers]], [[Lisa Pham]]
+*''[[Ora (film)|Ora]]'' — [[Philippe Baylaucq]]
+*''[[Rhonda's Party]]'' — [[Ashley McKenzie (director)|Ashley McKenzie]]
+*''[[La Ronde (2011 film)|La Ronde]]'' — [[Sophie Goyette]]
+*''[[Trotteur]]'' — [[Arnaud Brisebois]], [[Francis Leclerc]]
+*''[[We Ate the Children Last]]'' — [[Andrew Cividino]]
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://web.archive.org/web/20130208135012/http://tiff.net/THEFESTIVAL Official site]
+* [https://www.imdb.com/event/ev0000659/2011 2011 Toronto International Film Festival] at [[IMDb]]
+
+{{Commons category}}
+
+{{TIFF}}
+
+{{DEFAULTSORT:Toronto International Film Festival 2011}}
+[[Category:Toronto International Film Festival by year|2011]]
+[[Category:2011 film festivals]]
+[[Category:2011 in Toronto]]
+[[Category:2011 in Canadian cinema]]
+[[Category:2011 festivals in North America]]
+[[Category:September 2011 in Canada]]

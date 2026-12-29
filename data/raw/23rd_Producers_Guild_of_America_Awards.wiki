@@ -1,0 +1,188 @@
+{{PGA awards short description|works-year=2011}}
+{{Use mdy dates|date=April 2020}}
+{{Infobox award
+| name          = 23rd Annual Producers Guild Awards
+| date          = {{start date|2012|01|21}}
+| location      = [[The Beverly Hilton]], [[Beverly Hills, California]]
+| country       = [[United States]]
+| presenter     = [[Producers Guild of America]]
+| award1_type   = Best Producer(s) Motion Picture:
+| award1_winner = ''[[The Artist (film)|The Artist]]'' – [[Thomas Langmann]]
+| award2_type   = Best Producer(s) Animated&nbsp;Feature:
+| award2_winner = ''[[The Adventures of Tintin (film)|The Adventures of Tintin]]'' – [[Peter Jackson]], [[Kathleen Kennedy (producer)|Kathleen Kennedy]], and [[Steven Spielberg]]
+| award3_type   = Best Producer(s) Documentary Motion Picture:
+| award3_winner = ''[[Beats, Rhymes & Life: The Travels of A Tribe Called Quest]]'' – [[Michael Rapaport]], Edward Parks, Frank Mele, and Debra Koffler
+| award4_type   = 
+| award4_winner = 
+| award5_type   = 
+| award5_winner = 
+| previous      = [[22nd Producers Guild of America Awards|22nd]]
+| main          = [[Producers Guild of America Awards|PGA Awards]]
+| next          = [[24th Producers Guild of America Awards|24th]]
+}}
+
+The '''23rd Producers Guild of America Awards''' (also known as '''2012 Producers Guild Awards'''), honoring the best [[Film producer|film]] and [[television producer]]s of 2011, were held at [[The Beverly Hilton|The Beverly Hilton Hotel]] in [[Beverly Hills, California]] on January 21, 2012.<ref>{{cite news|last1=Kilday|first1=Gregg|title=Producers Guild Awards Name ''The Artist'' Motion Picture of Year; ''Boardwalk Empire'' Scores TV Drama (Winners List)|url=https://www.hollywoodreporter.com/movies/movie-news/pga-awards-the-artist-modern-family-tin-tin-2012-winners-list-283808/|accessdate=August 24, 2023|work=The Hollywood Reporter|date=January 21, 2012}}</ref><ref>{{cite web|last1=Brevet|first1=Brad|title=2012 Producers Guild Award Winners: ''The Artist'' and ''Tintin'' Take Home the Honors|url=http://www.comingsoon.net/movies/news/560255-2012-producers-guild-award-winners|website=ComingSoon.net|accessdate=September 21, 2017|date=January 21, 2012}}</ref><ref>{{cite press release|title=Producers Guild of America Announces 2012 Producers Guild Award Winners|url=http://www.producersguild.org/news/81677/PRODUCERS-GUILD-OF-AMERICA-ANNOUNCES-2012-PRODUCERS-GUILD-AWARD-WINNERS-.htm|location=Los Angeles|publisher=[[Producers Guild of America]]|accessdate=September 21, 2017|date=January 21, 2012|archive-url=https://web.archive.org/web/20120125074800/http://www.producersguild.org/news/81677/PRODUCERS-GUILD-OF-AMERICA-ANNOUNCES-2012-PRODUCERS-GUILD-AWARD-WINNERS-.htm|archive-date=January 25, 2012|url-status=dead}}</ref> The documentary nominations were announced on December 2, 2011,<ref>{{cite press release|title=Documentary Theatrical Motion Picture Nominations for the 2012 Producers Guild Awards|url=http://www.producersguild.org/news/78460/DOCUMENTARY-THEATRICAL-MOTION-PICTURE-NOMINATIONS-FOR-THE-2012-PRODUCERS-GUILD-AWARDS.htm|location=Los Angeles|publisher=[[Producers Guild of America]]|accessdate=September 21, 2017|date=December 2, 2011|archive-url=https://web.archive.org/web/20120205051840/http://www.producersguild.org/news/78460/DOCUMENTARY-THEATRICAL-MOTION-PICTURE-NOMINATIONS-FOR-THE-2012-PRODUCERS-GUILD-AWARDS.htm|archive-date=February 5, 2012|url-status=dead}}</ref> the television nominations on December 7, 2011,<ref>{{cite press release|title=Television Series Nominations for the 2012 Producers Guild Awards|url=http://www.producersguild.org/news/78760/TELEVISION-SERIES-NOMINATIONS-FOR-THE-2012-PRODUCERS-GUILD-AWARDS.htm|location=Los Angeles|publisher=[[Producers Guild of America]]|accessdate=September 21, 2017|date=December 7, 2011|archive-url=https://web.archive.org/web/20120110115359/http://www.producersguild.org/news/78760/TELEVISION-SERIES-NOMINATIONS-FOR-THE-2012-PRODUCERS-GUILD-AWARDS.htm|archive-date=January 10, 2012|url-status=dead}}</ref> and the motion picture nominations on January 3, 2012.<ref>{{cite press release|title=PGA Announces Theatrical Motion Picture and Long-Form Television Nominations for 2012 PGA Awards|url=http://www.producersguild.org/news/80252/PGA-ANNOUNCES-THEATRICAL-MOTION-PICTURE-AND-LONG-FORM-TELEVISION-NOMINATIONS-FOR-2012-PGA-AWARDS.htm|location=Los Angeles|publisher=[[Producers Guild of America]]|accessdate=August 27, 2017|date=January 3, 2012|archive-url=https://web.archive.org/web/20120108051113/http://www.producersguild.org/news/80252/PGA-ANNOUNCES-THEATRICAL-MOTION-PICTURE-AND-LONG-FORM-TELEVISION-NOMINATIONS-FOR-2012-PGA-AWARDS.htm|archive-date=January 8, 2012|url-status=dead}}</ref>
+
+==Winners and nominees==
+
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Theatrical Motion Picture|Darryl F. Zanuck Award for Outstanding Producer of Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The Artist (film)|The Artist]]'' – [[Thomas Langmann]]'''
+** ''[[Bridesmaids (2011 film)|Bridesmaids]]'' – [[Judd Apatow]], [[Barry Mendel]], and [[Clayton Townsend]]
+** ''[[The Descendants]]'' – [[Jim Burke (film producer)|Jim Burke]], [[Alexander Payne]], and [[Jim Taylor (writer)|Jim Taylor]]
+** ''[[The Girl with the Dragon Tattoo (2011 film)|The Girl with the Dragon Tattoo]]'' – [[Ceán Chaffin]] and [[Scott Rudin]]
+** ''[[The Help (film)|The Help]]'' – [[Michael Barnathan]], [[Chris Columbus (filmmaker)|Chris Columbus]], and [[Brunson Green]]
+** ''[[Hugo (film)|Hugo]]'' – [[Graham King]] and [[Martin Scorsese]]
+** ''[[The Ides of March (2011 film)|The Ides of March]]'' – [[George Clooney]], [[Grant Heslov]], and [[Brian Oliver (producer)|Brian Oliver]]
+** ''[[Midnight in Paris]]'' – [[Letty Aronson]] and [[Stephen Tenenbaum]]
+** ''[[Moneyball (film)|Moneyball]]'' – [[Michael De Luca]], [[Rachael Horovitz]], and [[Brad Pitt]]
+** ''[[War Horse (film)|War Horse]]'' – [[Kathleen Kennedy (producer)|Kathleen Kennedy]] and [[Steven Spielberg]]
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Animated Motion Picture|Outstanding Producer of Animated Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The Adventures of Tintin (film)|The Adventures of Tintin]]'' – [[Steven Spielberg]], [[Peter Jackson]], and [[Kathleen Kennedy (producer)|Kathleen Kennedy]]'''
+** ''[[Cars 2]]'' – Denise Ream
+** ''[[Kung Fu Panda 2]]'' – Melissa Cobb
+** ''[[Puss in Boots (2011 film)|Puss in Boots]]''  – Latifa Ouaou and Joe M. Aguilar
+** ''[[Rango (2011 film)|Rango]]'' – [[Gore Verbinski]] and John B. Carls
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Documentary Motion Picture|Outstanding Producer of Documentary Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Beats, Rhymes & Life: The Travels of A Tribe Called Quest]]'' – [[Michael Rapaport]], Edward Parks, Frank Mele, and Debra Koffler'''
+** ''[[Bill Cunningham New York]]'' – [[Philip Gefter]]
+** ''[[Project Nim (film)|Project Nim]]'' – [[Simon Chinn]]
+** ''[[Senna (film)|Senna]]'' – [[James Gay-Rees]]
+** ''[[The Union (2011 film)|The Union]]'' – [[Cameron Crowe]] and Michelle Panek
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Episodic Drama|Norman Felton Award for Outstanding Producer of Episodic Television, Drama]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Boardwalk Empire]]'''''
+** ''[[Dexter (TV series)|Dexter]]''
+** ''[[Game of Thrones]]''
+** ''[[The Good Wife]]''
+** ''[[Mad Men]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Episodic Comedy|Danny Thomas Award for Outstanding Producer of Episodic Television, Comedy]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Modern Family]]'''''
+** ''[[30 Rock]]''
+** ''[[The Big Bang Theory]]''
+** ''[[Glee (TV series)|Glee]]''
+** ''[[Parks and Recreation]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Long-Form Television|David L. Wolper Award for Outstanding Producer of Long-Form Television]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Downton Abbey]]'''''
+** ''[[Cinema Verite (2011 film)|Cinema Verite]]''
+** ''[[The Kennedys (miniseries)|The Kennedys]]''
+** ''[[Mildred Pierce (miniseries)|Mildred Pierce]]''
+** ''[[Too Big to Fail (film)|Too Big to Fail]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Non-Fiction Television|Outstanding Producer of Non-Fiction Television]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[American Masters]]'''''
+** ''[[30 for 30]]''
+** ''[[Anthony Bourdain: No Reservations]]''
+** ''[[Deadliest Catch]]''
+** ''[[Undercover Boss (American TV series)|Undercover Boss]]''
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Producer of Competition Television
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The Amazing Race (American TV series)|The Amazing Race]]'''''
+** ''[[American Idol]]''
+** ''[[Dancing with the Stars (American TV series)|Dancing with the Stars]]''
+** ''[[Project Runway]]''
+** ''[[Top Chef]]''
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Producer of Live Entertainment & Talk Television
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The Colbert Report]]'''''
+** ''[[The Ellen DeGeneres Show]]''
+** ''[[Real Time with Bill Maher]]''
+** ''[[Saturday Night Live]]''
+** ''[[64th Tony Awards|The 64th Annual Tony Awards]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Outstanding Sports Program|Outstanding Sports Program]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[30 for 30]]'''''
+** ''[[2010 FIFA World Cup]]''
+** ''[[2011 US Open (tennis)|2011 US Open]]''
+** ''[[Monday Night Football]]''
+** ''[[Real Sports with Bryant Gumbel]]''
+** ''[[SportsCenter]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Outstanding Children's Program|Outstanding Children's Program]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Sesame Street]]'''''
+** ''[[Dora the Explorer (TV series)|Dora the Explorer]]''
+** ''[[iCarly]]''
+** ''[[Phineas and Ferb]]''
+** ''[[SpongeBob SquarePants]]''
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding News Program
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[60 Minutes]]'''''
+** ''[[Anderson Cooper 360°]]''
+** ''[[BBC World News America]]''
+** ''[[NBC News|NBC News with Brian Williams]]''
+** ''[[The Rachel Maddow Show]]''
+|}
+
+===Digital===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Web Series
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[30 Rock|30 Rock: Jack Donaghy, Executive Superhero]]'''''
+** ''[[Ask a Ninja]]''
+** ''[[The Guild (web series)|The Guild]]''
+** ''[[Parks and Recreation|Parks and Recreation: April and Andy's Road Trip]]''
+** ''[[Web Therapy]]''
+|}
+
+===David O. Selznick Achievement Award in Theatrical Motion Pictures===
+*'''[[Steven Spielberg]]'''
+
+===Milestone Award===
+*'''[[Les Moonves]]'''
+
+===Norman Lear Achievement Award in Television===
+*'''[[Don Mischer]]'''
+
+===Stanley Kramer Award===
+*'''''[[In the Land of Blood and Honey]]'''''
+
+===Visionary Award===
+*'''[[Stan Lee]]'''
+
+==References==
+{{reflist}}
+
+{{PGA Awards Chron}}
+
+{{DEFAULTSORT:Producers Guild of America Awards 23rd}}
+[[Category:Producers Guild of America Awards|* 2010]]
+[[Category:2011 film awards]]
+[[Category:2011 guild awards]]
+[[Category:2011 television awards]]
+[[Category:2012 awards in the United States]]

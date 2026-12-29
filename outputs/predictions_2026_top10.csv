@@ -1,0 +1,11 @@
+rank,title,nomination_probability,predicted_nominee,n_group_a_precursors,major4_count,precursor_summary,gg_drama_nom,gg_comedy_nom,cca_picture_nom,afi_top10,nbr_best_film,nbr_top10,nyfcc_best_film,lafca_best_film,gotham_feature_nom,cannes_palme_dor,cannes_grand_prix,venice_golden_lion,tiff_peoples_choice,tiff_peoples_choice_runner_up
+1,The Odyssey,0.9686,True,4,4,Golden Globe (Drama); Critics Choice; AFI Top 10; NBR Top 10,1.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2,Possible Love,0.9615,True,3,2,Golden Globe (Drama); Critics Choice; LAFCA Best Film,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+3,La bola negra,0.9456,True,3,2,Golden Globe (Drama); Critics Choice; TIFF People's Choice,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+4,Project Hail Mary,0.8867,True,5,4,Golden Globe (Comedy/Musical); Critics Choice; AFI Top 10; NBR Best Film; NBR Top 10,0.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+5,Wild Horse Nine,0.869,True,4,4,Golden Globe (Comedy/Musical); Critics Choice; AFI Top 10; NBR Top 10,0.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+6,I Play Rocky,0.8453,True,5,4,Golden Globe (Comedy/Musical); Critics Choice; AFI Top 10; NBR Top 10; TIFF People's Choice runner-up,0.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+7,The Invite,0.7743,True,4,3,Golden Globe (Comedy/Musical); Critics Choice; AFI Top 10; Gotham Best Feature,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+8,Fjord,0.5229,True,2,1,Golden Globe (Drama); Cannes Palme d'Or,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+9,You Can See Everything,0.4973,True,3,2,Critics Choice; NBR Top 10; NYFCC Best Film,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10,Club Kid,0.484,True,3,2,Golden Globe (Drama); NBR Top 10; Gotham Best Feature,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0

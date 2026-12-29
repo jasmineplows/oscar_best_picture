@@ -1,0 +1,84 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox film award
+| name          = 44th LAFCA Awards
+| date          = December 9, 2018
+| award1_type   = Best Picture
+| award1_winner = ''[[Roma (2018 film)|Roma]]''
+| previous      = [[2017 Los Angeles Film Critics Association Awards|43rd]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2019 Los Angeles Film Critics Association Awards|45th]]
+}}
+
+The '''44th Los Angeles Film Critics Association Awards''', given by the [[Los Angeles Film Critics Association]] (LAFCA), honored the best in film for [[2018 in film|2018]].<ref>{{cite web |url=https://www.hollywoodreporter.com/news/la-film-critics-association-voting-under-way-1167808 |title='Roma' Named Best Picture by L.A. Film Critics Association |last=Shanley |first=Patrick |date=9 December 2018 |work=[[The Hollywood Reporter]] |accessdate=9 December 2018}}</ref>
+
+==Winners==
+[[File:Debra Granik.jpg|thumb|right|150px|[[Debra Granik]], Best Director winner]]
+[[File:Ethan Hawke 2018.jpg|thumb|right|150px|[[Ethan Hawke]], Best Actor winner]]
+[[File:Olivia Colman at Moet BIFA 2014 (cropped).jpg|thumb|right|150px|[[Olivia Colman]], Best Actress winner]]
+[[File:Steven Yeun 2016.jpg|thumb|right|150px|[[Steven Yeun]], Best Supporting Actor winner]]
+[[File:Regina King by Gage Skidmore.jpg|thumb|right|150px|[[Regina King]], Best Supporting Actress winner]]
+
+*'''Best Picture:'''
+**'''''[[Roma (2018 film)|Roma]]'''''
+***Runner-up: ''[[Burning (2018 film)|Burning]]''
+*'''Best Director:'''
+**'''[[Debra Granik]]''' – '''''[[Leave No Trace (film)|Leave No Trace]]'''''
+***Runner-up: [[Alfonso Cuarón]]''' – '''''[[Roma (2018 film)|Roma]]''
+*'''Best Actor:'''
+**'''[[Ethan Hawke]]''' – '''''[[First Reformed]]'''''
+***Runner-up: [[Ben Foster (actor)|Ben Foster]] – ''[[Leave No Trace (film)|Leave No Trace]]''
+*'''Best Actress:'''
+**'''[[Olivia Colman]]''' – '''''[[The Favourite (2018 film)|The Favourite]]'''''
+***Runner-up: [[Toni Collette]] – ''[[Hereditary (film)|Hereditary]]''
+*'''Best Supporting Actor:'''
+**'''[[Steven Yeun]]''' – '''''[[Burning (2018 film)|Burning]]'''''
+***Runner-up: [[Hugh Grant]] – ''[[Paddington 2]]''
+*'''Best Supporting Actress:'''
+**'''[[Regina King]]''' – '''''[[If Beale Street Could Talk (film)|If Beale Street Could Talk]]'''''
+***Runner-up: [[Elizabeth Debicki]] – ''[[Widows (2018 film)|Widows]]''
+*'''Best Screenplay:'''
+**'''[[Nicole Holofcener]] and [[Jeff Whitty]]''' – '''''[[Can You Ever Forgive Me?]]'''''
+***Runner-up: Deborah Davis and [[Tony McNamara (writer)|Tony McNamara]] – ''[[The Favourite (2018 film)|The Favourite]]''
+*'''Best Cinematography:'''
+**'''[[Alfonso Cuarón]]''' – '''''[[Roma (2018 film)|Roma]]'''''
+***Runner-up: [[James Laxton]] – ''[[If Beale Street Could Talk (film)|If Beale Street Could Talk]]''
+*'''Best Editing:'''
+**'''Joshua Altman and [[Bing Liu (filmmaker)|Bing Liu]]''' – '''''[[Minding the Gap]]'''''
+***Runner-up: [[Alfonso Cuarón]] and Adam Gough – ''[[Roma (2018 film)|Roma]]''
+*'''Best Production Design:'''
+**'''[[Hannah Beachler]]''' – '''''[[Black Panther (film)|Black Panther]]'''''
+***Runner-up: [[Fiona Crombie]] – ''[[The Favourite (2018 film)|The Favourite]]''
+*'''Best Music Score:'''
+**'''[[Nicholas Britell]]''' – '''''[[If Beale Street Could Talk (film)|If Beale Street Could Talk]]'''''
+***Runner-up: [[Justin Hurwitz]] – ''[[First Man (film)|First Man]]''
+*'''Best Foreign Language Film (TIE):'''
+**'''''[[Burning (2018 film)|Burning]]''''' • '''[[South Korea]]'''
+**'''''[[Shoplifters (film)|Shoplifters]]''''' • '''[[Japan]]'''
+*'''Best Documentary/Non-Fiction Film:'''
+**'''''[[Shirkers]]'''''
+***Runner-up: ''[[Minding the Gap]]''
+*'''Best Animation:'''
+**'''''[[Spider-Man: Into the Spider-Verse]]'''''
+***Runner-up: ''[[Incredibles 2]]''
+*'''New Generation Award:'''
+**[[Chloé Zhao]]
+*'''Career Achievement Award:'''
+**[[Hayao Miyazaki]]
+*'''The Douglas Edwards Experimental/Independent Film/Video Award:'''
+**Evan Johnson, Galen Johnson, and Guy Maddin – ''The Green Fog''
+*'''Special Citation:'''
+**''[[The Other Side of the Wind]]''
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://web.archive.org/web/20181210165003/http://www.lafca.net/years/2018.html 44th Annual Los Angeles Film Critics Association Awards]
+
+{{LAFCA Awards Chron}}
+
+[[Category:Los Angeles Film Critics Association Awards|2018]]
+[[Category:2018 film awards|Los Angeles Film Critics Association Awards]]
+[[Category:2018 in American cinema|Los Angeles Film Critics Association Awards]]
+[[Category:2018 in Los Angeles|Los Angeles Film Critics Association Awards]]
+[[Category:December 2018 in the United States|Los Angeles Film Critics Association Awards]]

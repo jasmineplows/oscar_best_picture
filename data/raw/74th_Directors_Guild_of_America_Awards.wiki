@@ -1,0 +1,159 @@
+{{Use mdy dates|date=February 2025}}
+{{DGA awards short description|works-year=2021}}
+{{Infobox award
+| name          = 74th Directors Guild of America Awards
+| date          = {{start date|2022|03|12}}
+| location      = [[The Beverly Hilton]], [[Beverly Hills, California]]
+| country       = United States
+| presenter     = [[Directors Guild of America]]
+| host          = [[Judd Apatow]]
+| award1_type   = Best Director Feature Film:
+| award1_winner = ''[[The Power of the Dog (film)|The Power of the Dog]]'' – [[Jane Campion]]
+| award2_type   = Best Director Documentary:
+| award2_winner = ''[[Attica (2021 film)|Attica]]'' – [[Stanley Nelson Jr.]]
+| award3_type   = Best Director First-Time Feature Film:
+| award3_winner = ''[[The Lost Daughter (film)|The Lost Daughter]]'' – [[Maggie Gyllenhaal]]
+| previous      = [[73rd Directors Guild of America Awards|73rd]]
+| main          = [[Directors Guild of America Awards|DGA Awards]]
+| next          = [[75th Directors Guild of America Awards|75th]]
+}}
+
+The '''74th Directors Guild of America Awards''', honoring the outstanding directorial achievement in feature [[Film director|films]], [[Documentary film|documentary]], [[Television director|television]] and [[Television advertisement|commercials]] of 2021, were presented on March 12, 2022, at [[the Beverly Hilton]] in [[Beverly Hills, California]].<ref>{{cite news |last1=Chuba |first1=Kirsten |last2=Gajewski |first2=Ryan |last3=Lewis |first3=Hilary |title=DGA Awards: Jane Campion and 'The Power of the Dog' Take Top Honor |url=https://www.hollywoodreporter.com/movies/movie-news/dga-awards-2022-winners-list-1235109846/ |access-date=March 13, 2022 |work=The Hollywood Reporter |date=March 12, 2022}}</ref><ref>{{cite web |title=74th Annual DGA Awards Winners |url=https://www.dga.org/News/PressReleases/2022/220312_74th_Annual_DGA_Awards_Winners.aspx |publisher=Directors Guild of America |access-date=March 13, 2022 |date=March 12, 2022}}</ref> The ceremony was hosted by [[Judd Apatow]], who previously hosted the [[70th Directors Guild of America Awards|ceremonies in 2018]] and [[72nd Directors Guild of America Awards|2020]].<ref>{{cite web |title=74th Annual DGA Awards: Judd Apatow Returning as Host, Beth McCarthy-Miller to Chair |url=https://www.dga.org/News/PressReleases/2022/220210_DGAAnnouncesHostChairFor74ththAnnualDGAAwards.aspx |publisher=Directors Guild of America |access-date=February 23, 2022 |date=February 10, 2022}}</ref> The nominations for the television and documentary categories were announced on January 26, 2022,<ref>{{cite web |title=DGA Announces Nominees for Outstanding Directorial Achievement in Television, Commercials and Documentary for 2021 |url=https://www.dga.org/News/PressReleases/2022/220126_74thAnnualDGAAwardsTelevisionNomineesAnnounced.aspx |publisher=Directors Guild of America |access-date=January 26, 2022 |date=January 26, 2022}}</ref><ref>{{cite news |last1=Lewis |first1=Hilary |title=DGA Awards: 'Succession' Dominates Drama Series Nominees; 'Summer of Soul' and 'The Rescue' Up for Documentary Prize |url=https://www.hollywoodreporter.com/tv/tv-news/dga-awards-2022-tv-commercial-documentary-nominations-nominees-list-1235081364/ |access-date=January 26, 2022 |work=The Hollywood Reporter |date=January 26, 2022}}</ref> while the nominations for the feature film categories were announced on January 27, 2022.<ref>{{cite web |title=DGA Announces Nominees for Outstanding Directorial Achievement in Theatrical Feature Film for 2021 |url=https://www.dga.org/News/PressReleases/2022/2201279_74thAnnualDGAAwardsFeatureFilmNomineesAnnounced.aspx |publisher=Directors Guild of America |access-date=January 27, 2022 |date=January 27, 2022}}</ref><ref>{{cite news |last1=Davis |first1=Clayton |title=DGA Nominations: Jane Campion, Kenneth Branagh and Denis Villeneuve Lead the Directors Field |url=https://variety.com/2022/film/awards/dga-awards-nominations-2022-jane-campion-kenneth-branagh-denis-villeneuve-1235164705/ |access-date=January 27, 2022 |work=Variety |date=January 27, 2022}}</ref><ref>{{cite web |last1=Hammond |first1=Pete |last2=Hipes |first2=Patrick |title=DGA Awards Set 2022 Date & Timeline, Reinstate Theatrical First-Run Rule For Best Picture – Update |url=https://deadline.com/2021/08/dga-awards-2022-date-eligibility-rules-1234783496/ |website=Deadline |access-date=January 8, 2022 |date=August 18, 2021}}</ref><ref>{{cite web |title=DGA Announces 2022 Awards Schedule |url=https://www.dga.org/News/PressReleases/2021/210818_74th_DGA_Awards_Schedule.aspx |publisher=Directors Guild of America |access-date=January 8, 2022 |date=August 18, 2021}}</ref>
+
+==Winners and nominees==
+
+===Film===
+{| class=wikitable style="width="100%"
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Feature Film|Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Jane Campion]] – ''[[The Power of the Dog (film)|The Power of the Dog]]'''''
+* [[Paul Thomas Anderson]] – ''[[Licorice Pizza]]''
+* [[Kenneth Branagh]] – ''[[Belfast (film)|Belfast]]''
+* [[Steven Spielberg]] – ''[[West Side Story (2021 film)|West Side Story]]''
+* [[Denis Villeneuve]] – ''[[Dune (2021 film)|Dune]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Documentaries|Documentaries]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Stanley Nelson Jr.]] – ''[[Attica (2021 film)|Attica]]'''''
+* [[Jessica Kingdon]] – ''[[Ascension (film)|Ascension]]''
+* [[Raoul Peck]] – ''[[Exterminate All the Brutes (2021 film)|Exterminate All the Brutes]]''
+* [[Questlove|Ahmir "Questlove" Thompson]] – ''[[Summer of Soul|Summer of Soul (...Or, When the Revolution Could Not Be Televised)]]''
+* [[Elizabeth Chai Vasarhelyi]] and [[Jimmy Chin]] – ''[[The Rescue (2021 film)|The Rescue]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – First-Time Feature Film|First-Time Feature Film]]
+|-
+|colspan="2" style="vertical-align:top;"|
+'''[[Maggie Gyllenhaal]] – ''[[The Lost Daughter (film)|The Lost Daughter]]'''''
+* [[Rebecca Hall]] – ''[[Passing (film)|Passing]]''
+* [[Tatiana Huezo]] – ''[[Prayers for the Stolen]]''
+* [[Lin-Manuel Miranda]] – ''[[Tick, Tick... Boom! (film)|Tick, Tick... Boom!]]''
+* Michael Sarnoski – ''[[Pig (2021 film)|Pig]]''
+* [[Emma Seligman]] – ''[[Shiva Baby]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Drama Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Mark Mylod]] – ''Succession'' for "[[All the Bells Say]]"'''
+* [[Kevin Bray (director)|Kevin Bray]] – ''[[Succession (TV series)|Succession]]'' for "[[Retired Janitors of Idaho]]"
+* [[Andrij Parekh]] – ''Succession'' for "[[What It Takes (Succession)|What It Takes]]"
+* [[Shari Springer Berman and Robert Pulcini|Robert Pulcini and Shari Springer Berman]] – ''Succession'' for "[[Lion in the Meadow (Succession)|Lion in the Meadow]]"
+* [[Lorene Scafaria]] – ''Succession'' for "[[Too Much Birthday]]"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Lucia Aniello]] – ''[[Hacks (TV series)|Hacks]]'' for "[[There Is No Line]]"'''
+* [[MJ Delaney]] – ''[[Ted Lasso]]'' for "[[No Weddings and a Funeral (Ted Lasso)|No Weddings and a Funeral]]"
+* [[Erica Dunton]] – ''Ted Lasso'' for "[[Rainbow (Ted Lasso)|Rainbow]]"
+* Sam Jones – ''Ted Lasso'' for "[[Beard After Hours]]"
+* [[Mike White (filmmaker)|Mike White]] – ''[[The White Lotus]]'' for "[[Mysterious Monkeys (The White Lotus)|Mysterious Monkeys]]"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Miniseries or TV Film|Movies for Television and Limited Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Barry Jenkins]] – ''[[The Underground Railroad (miniseries)|The Underground Railroad]]'''''
+* [[Barry Levinson]] – ''[[Dopesick (miniseries)|Dopesick]]'' for "First Bottle"
+* [[Hiro Murai]] – ''[[Station Eleven (miniseries)|Station Eleven]]'' for "Wheel of Fire"
+* [[Danny Strong]] – ''Dopesick'' for "The People vs. Purdue Pharma"
+* [[Craig Zobel]] – ''[[Mare of Easttown]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Series|Variety/Talk/News/Sports – Regularly Scheduled Programming]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Don Roy King]] – ''[[Saturday Night Live]]'' for "Keegan-Michael Key/Olivia Rodrigo"'''
+* Paul G. Casey – ''[[Real Time with Bill Maher]]'' for "#1935"
+* [[Jim Hoskinson]] – ''[[The Late Show with Stephen Colbert]]'' for "#1105"
+* David Paul Meyer – ''[[The Daily Show|The Daily Show with Trevor Noah]]'' for "#26112"
+* Paul Pennolino and Christopher Werner – ''[[Last Week Tonight with John Oliver]]'' for "#830"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Specials|Variety/Talk/News/Sports – Specials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Paul Dugdale – ''[[Adele One Night Only]]'''''
+* Ian Berger – ''[[The Daily Show|The Daily Show with Trevor Noah Presents]]'' "Jordan Klepper Fingers the Pulse – Into the Magaverse"
+* [[Bo Burnham]] – ''[[Bo Burnham: Inside]]''
+* [[Stan Lathan]] – ''[[The Closer (2021 film)|Dave Chappelle: The Closer]]''
+* [[Glenn Weiss]] – ''[[Kennedy Center Honors|The 43rd Annual Kennedy Center Honors]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Reality Programs|Reality Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Adam Vetri – ''Getaway Driver'' for "Electric Shock"'''
+* Joseph Guidry – ''Full Bloom'' for "Final Floral Face Off"
+* Patrick McManus – ''[[American Ninja Warrior]]'' for "1304: Qualifiers 4" 
+* [[Ramy Romany]] – ''[[Making the Cut (2020 TV series)|Making the Cut]]'' for "Brand Statement" 
+* Ben Simms – ''[[Running Wild with Bear Grylls]]'' for "Gina Carano In The Dolomites"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Children's Programs|Children's Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Smriti Mundhra]] – ''Through Our Eyes'' for "Shelter"'''
+* [[James Bobin]] – ''[[The Mysterious Benedict Society (TV series)|The Mysterious Benedict Society]]'' for "A Bunch of Smart Orphans"
+* [[Michael Lembeck]] – ''[[The J Team]]''
+* [[Phill Lewis]] – ''[[Head of the Class (2021 TV series)|Head of the Class]]'' for "Three More Years"
+* [[Jeff Wadlow]] – ''[[Are You Afraid of the Dark?]]'' for "The Tale of the Darkhouse"
+|}
+
+===Commercials===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Commercials|Commercials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Bradford Young]] – [[Channel 4]]'s "Super. Human."''' 
+* Steve Ayson – [[Mattress Firm]]'s "Anthem", and [[Miller Lite]]'s "Award Speech" and "Networking"
+* [[Kathryn Bigelow]] – [[Apple Inc.|Apple]]'s "Hollywood In Your Pocket"
+* Ian Pons Jewell – Apple's "ECG" and "Sleep", [[Squarespace]]'s "Time", and [[Instacart]]'s "Your Mom’s Short Ribs"
+* [[Henry-Alex Rubin]] – [[Sandy Hook Promise]]'s "Teenage Dream"
+|}
+
+===Lifetime Achievement in Feature Film===
+* [[Spike Lee]]<ref>{{cite web |last1=Evans |first1=Greg |title=Spike Lee To Receive DGA Lifetime Achievement Award |url=https://deadline.com/2022/01/spike-lee-dga-awards-lifetime-achievement-1234915213/ |website=Deadline |access-date=January 19, 2022 |date=January 19, 2022}}</ref>
+
+===Frank Capra Achievement Award===
+* Joseph P. Reidy<ref name="DGASpecialAwards">{{cite web |title=DGA Announces Special Award Winners for 74th Annual DGA Awards|url=https://www.dga.org/News/PressReleases/2022/220120_DGAAnnouncesSpecialAwardWinnersFor74ththAnnualDGAAwards.aspx |publisher=Directors Guild of America |access-date=January 26, 2022 |date=January 20, 2022}}</ref>
+
+===Franklin J. Schaffner Achievement Award===
+* Garry W. Hood<ref name="DGASpecialAwards" />
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://www.dga.org/Awards/Annual.aspx}}
+
+{{DGA Awards Chron}}
+
+{{DEFAULTSORT:Directors Guild Of America Awards, 74}}
+[[Category:Directors Guild of America Awards]]
+[[Category:2021 film awards]]
+[[Category:2021 television awards]]
+[[Category:2021 in American cinema]]
+[[Category:2021 in American television]]
+[[Category:2022 awards in the United States]]

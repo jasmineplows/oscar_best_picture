@@ -1,0 +1,162 @@
+{{Use mdy dates|date=February 2025}}
+{{DGA awards short description|works-year=2016}}
+{{Infobox award
+| name          = 69th Directors Guild of America Awards
+| date          = {{start date|2017|02|04}}
+| location      = [[The Beverly Hilton]],<br/> [[Beverly Hills, California]]
+| country       = United States
+| presenter     = [[Directors Guild of America]]
+| host          = [[Jane Lynch]]
+| award1_type   = Best Director Feature Film:
+| award1_winner = ''[[La La Land]]'' – [[Damien Chazelle]]
+| award2_type   = Best Director Documentary:
+| award2_winner = ''[[O.J.: Made in America]]'' – [[Ezra Edelman]]
+| award3_type   = Best Director First-Time Feature Film:
+| award3_winner = ''[[Lion (2016 film)|Lion]]'' – [[Garth Davis]]
+| previous      = [[68th Directors Guild of America Awards|68th]]
+| main          = [[Directors Guild of America Awards|DGA Awards]]
+| next          = [[70th Directors Guild of America Awards|70th]]
+}}
+
+The '''69th Directors Guild of America Awards''', honoring the outstanding directorial achievements in [[film director|film]]s, [[documentary film|documentary]] and [[television director|television]] in 2016, were presented on February 4, 2017, at the [[The Beverly Hilton|Beverly Hilton]].<ref>{{cite web|last1=McNary|first1=Dave|title=Damien Chazelle Wins Directors Guild's Top Film Award for 'La La Land'|url=https://variety.com/2017/film/news/dga-awards-2017-winners-directors-guild-of-america-1201978355/|work=[[Variety (magazine)|Variety]]|date=February 4, 2017|access-date=February 5, 2017}}</ref><ref>{{cite web |last1=Petski |first1=Denise |title=DGA Awards: Damien Chazelle Wins Feature Film Prize For 'La La Land'; 'Game Of Thrones' & 'Veep' Repeat – Full List |url=https://deadline.com/2017/02/dga-awards-winners-list-1201902674/ |website=Deadline Hollywood |access-date=August 9, 2018 |date=February 4, 2017}}</ref> The ceremony was hosted by [[Jane Lynch]].<ref>{{cite web|title=69th Annual DGA Awards Winners|url=https://www.dga.org/News/PressReleases/2017/170204-DGA-Awards-Winners.aspx|publisher=Directors Guild of America|access-date=January 19, 2018|date=February 4, 2017}}</ref> The nominations for the television and documentary categories were announced on January 11, 2017,<ref>{{cite web|last1=Hipes|first1=Patrick|title=DGA TV Awards Nominations: 'Stranger Things', 'Westworld' & 'Atlanta' On List; Docus Include 'OJ: Made In America'|url=https://deadline.com/2017/01/2017-dga-tv-awards-nominees-directors-guild-nominations-1201883327/|website=[[Deadline Hollywood]]|date=January 11, 2017|access-date=January 11, 2017}}</ref><ref>{{cite web |title=DGA Announces Nominees for Outstanding Directorial Achievement in Television, Commercials and Documentary for 2016 |url=https://www.dga.org/News/PressReleases/2017/170111-69th-Annual-DGA-Awards-Television-Commercial-and-Documentary-Nominees-Announced.aspx |publisher=Directors Guild of America |access-date=August 9, 2018 |date=January 11, 2017}}</ref> while the nominations for the film categories were announced on January 12, 2017.<ref>{{cite web|last1=Nolfi|first1=Joey|title=Damien Chazelle, Barry Jenkins lead DGA nominations |url=http://ew.com/movies/2017/01/12/dga-award-nominations-2017/|work=[[Entertainment Weekly]]|date=January 12, 2017|access-date=January 12, 2017}}</ref><ref>{{cite news |last1=McNary |first1=Dave |title='La La Land,' 'Moonlight,' 'Manchester by the Sea' Earn Directors Guild Nominations |url=https://variety.com/2017/film/in-contention/la-la-land-moonlight-manchester-by-the-sea-earn-directors-guild-1201958476/ |access-date=August 9, 2018 |work=Variety |date=January 12, 2017}}</ref>
+
+==Winners and nominees==
+
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Feature Film|Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Damien Chazelle]] – ''[[La La Land]]'''''
+* [[Garth Davis]] – ''[[Lion (2016 film)|Lion]]''
+* [[Barry Jenkins]] – ''[[Moonlight (2016 film)|Moonlight]]''
+* [[Kenneth Lonergan]] – ''[[Manchester by the Sea (film)|Manchester by the Sea]]''
+* [[Denis Villeneuve]] – ''[[Arrival (film)|Arrival]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Documentaries|Documentaries]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Ezra Edelman]] – ''[[O.J.: Made in America]]'''''
+* Otto Bell – ''[[The Eagle Huntress]]''
+* Josh Kriegman and Elyse Steinberg – ''[[Weiner (film)|Weiner]]''
+* [[Raoul Peck]] – ''[[I Am Not Your Negro]]''
+* [[Roger Ross Williams]] – ''[[Life, Animated]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – First-Time Feature Film|First-Time Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Garth Davis]] – ''[[Lion (2016 film)|Lion]]'''''
+* [[Kelly Fremon Craig]] – ''[[The Edge of Seventeen]]''
+* [[Tim Miller (director)|Tim Miller]] – ''[[Deadpool (film)|Deadpool]]''
+* [[Nate Parker]] – ''[[The Birth of a Nation (2016 film)|The Birth of a Nation]]''
+* [[Dan Trachtenberg]] – ''[[10 Cloverfield Lane]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Drama Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Miguel Sapochnik]] – ''[[Game of Thrones]]'' for "[[Battle of the Bastards]]"'''
+* [[The Duffer Brothers]] – ''[[Stranger Things]]'' for "[[Chapter One: The Vanishing of Will Byers]]"
+* [[Ryan Murphy (writer)|Ryan Murphy]] – ''[[The People v. O. J. Simpson: American Crime Story]]'' for "From the Ashes of Tragedy"
+* [[Jonathan Nolan]] – ''[[Westworld (TV series)|Westworld]]'' for "[[The Original (Westworld)|The Original]]"
+* [[John Singleton]] – ''The People v. O. J. Simpson: American Crime Story'' for "The Race Card"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Becky Martin]] – ''[[Veep]]'' for "Inauguration"'''
+* [[Alec Berg]] – ''[[Silicon Valley (TV series)|Silicon Valley]]'' for "Daily Active Users"
+* [[Donald Glover]] – ''[[Atlanta (TV series)|Atlanta]]'' for "[[B.A.N. (Atlanta)|B.A.N.]]"
+* [[Mike Judge]] – ''Silicon Valley'' for "Founder Friendly"
+* Dale Stern – ''Veep'' for "Mother"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Television Film|Miniseries or TV Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Steven Zaillian]] – ''[[The Night Of]]'' for "The Beach"'''
+* [[Raymond De Felitta]] – ''[[Madoff (miniseries)|Madoff]]''
+* [[Thomas Kail]] and Alec Rudzinski – ''[[Grease: Live]]''
+* [[Kenny Leon]] and Alec Rudzinski – ''[[Hairspray Live!]]''
+* [[Jay Roach]] – ''[[All the Way (2016 film)|All the Way]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Series|Variety/Talk/News/Sports – Regularly Scheduled Programming]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Don Roy King]] – ''[[Saturday Night Live]]'' for "Host: Dave Chappelle"'''
+* Paul G. Casey – ''[[Real Time with Bill Maher]]'' for "Show #1437"
+* Nora Gerard – ''[[CBS News Sunday Morning]]'' for "Charles Osgood Farewell Broadcast"
+* [[Jim Hoskinson]] – ''[[The Late Show with Stephen Colbert]]'' for "Episode #0179"
+* Paul Pennolino – ''[[Full Frontal with Samantha Bee]]'' for "Episode #1030"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Specials|Variety/Talk/News/Sports – Specials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Glenn Weiss]] – ''[[70th Tony Awards|The 70th Annual Tony Awards]]'''''
+* [[Jerry Foley]] – ''[[Tony Bennett Celebrates 90: The Best Is Yet to Come]]''
+* Tim Mancinelli – ''[[The Late Late Show with James Corden]]'' for "The Late Late Show Carpool Karaoke Primetime Special"
+* [[Linda Mendoza]] – ''Smithsonian Salutes Ray Charles: In Performance at the White House''
+* Paul Myers – ''[[Full Frontal with Samantha Bee]]'' for "A Very Special Full Frontal Special"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Reality Programs|Reality Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[J. Rupert Thompson]] – ''[[American Grit]]'' for "Over the Falls"'''
+* Ken Fuchs – ''[[Shark Tank]]'' for "801"
+* John Gonzalez – ''[[Live PD]]'' for "Episode 5"
+* Brian Smith – ''[[Strong (TV series)|Strong]]'' for "Welcome to Strong"
+* [[Bertram van Munster]] – ''[[The Amazing Race (U.S. TV series)|The Amazing Race]]'' for "We're Only Doing Freaky Stuff Today"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Children's Programs|Children's Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Tina Mabry]] – ''[[An American Girl Story – Melody 1963: Love Has to Win]]'''''
+* [[Elizabeth Allen Rosenbaum|Liz Allen]] – ''[[The Kicks]]'' for "Pilot"
+* Alethea Jones – ''[[Gortimer Gibbon's Life on Normal Street]]'' for "Gortimer and the Jacks of All Trades"
+* [[Michael Lembeck]] – ''A Nutcracker Christmas''
+* [[John Schultz (director)|John Schultz]] – ''[[Adventures in Babysitting (2016 film)|Adventures in Babysitting]]''
+|}
+
+===Commercials===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Commercials|Commercials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Derek Cianfrance]] – [[Nike, Inc.|Nike Golf]]'s "Chase", [[Powerade]]'s "Doubts" and "Expectations", and [[Squarespace]]'s "Manifesto"'''
+* [[Lance Acord]] – [[Apple Inc.|Apple]]'s "Frankie's Holiday" and [[Kohl's]]' "Movie Night"
+* Dante Ariola – [[SunTrust Banks|SunTrust]]'s "Hold Your Breath", [[Lyft]]'s "Riding is the New Driving", and [[Beats Electronics|Beats]]' "Tell Me When To Go"
+* Fredrik Bond – Apple's "Dive", [[Philips]]' "Everyday Hero", and [[LG Corporation|LG]]'s "World of Play"
+* A.G. Rojas – [[S7 Airlines]]' "The Best Planet" and [[Samsung]]'s "The Snail"
+|}
+
+===[[Directors Guild of America Lifetime Achievement Award – Feature Film|Lifetime Achievement in Feature Film]]===
+* [[Ridley Scott]]
+
+===[[Frank Capra Achievement Award]]===
+* Marie Cantin
+
+===Robert B. Aldrich Service Award===
+* [[Thomas Schlamme]]
+
+===Presidents Award===
+* [[Jay Roth]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://www.dga.org/Awards/History/2010s/2016.aspx?value=2016|name=69th Annual Directors Guild of America Awards}}
+
+{{DGA Awards Chron}}
+
+{{DEFAULTSORT:Directors Guild Of America Awards, 68}}
+[[Category:Directors Guild of America Awards]]
+[[Category:2016 film awards]]
+[[Category:2016 television awards]]
+[[Category:2016 in American cinema|Direct]]
+[[Category:2016 in American television|Direct]]
+[[Category:2017 awards in the United States]]

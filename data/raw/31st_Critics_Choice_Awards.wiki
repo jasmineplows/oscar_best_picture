@@ -1,0 +1,775 @@
+{{Short description|2026 US film and television awards}}
+{{Use American English|date=January 2026}}
+{{Use mdy dates|date=January 2026}}
+{{Infobox award
+| name             = 31st Critics' Choice Awards
+| image            = 31st Critics' Choice Awards.jpg
+| caption          = Official poster
+| date             = {{Start date|2026|01|04}}
+| site             = [[Santa Monica Airport#Barker Hangar|Barker Hangar]], [[Santa Monica, California]], United States
+| host             = [[Chelsea Handler]]
+| most_wins        = {{nowrap|Film: ''[[Frankenstein (2025 film)|Frankenstein]]'' / ''[[Sinners (2025 film)|Sinners]]'' (4)}}<br>Television: ''[[Adolescence (TV series)|Adolescence]]'' (4)
+| most_nominations = Film: ''[[Sinners (2025 film)|Sinners]]'' (17)<br>Television: ''[[Adolescence (TV series)|Adolescence]]'' (6)
+| award1_type      = [[Critics' Choice Movie Award for Best Picture|Best Picture]]
+| award1_winner    = ''[[One Battle After Another]]''
+| award2_type      = [[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+| award2_winner    = ''[[The Studio (TV series)|The Studio]]''
+| award3_type      = [[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+| award3_winner    = ''[[The Pitt]]''
+| award4_type      = [[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]
+| award4_winner    = ''[[Adolescence (TV series)|Adolescence]]''
+| website          = {{URL|https://www.criticschoice.com}}
+| network          = [[E!]] / [[USA Network]]
+| viewership       = 730,000<ref>{{cite web |url=http://www.thetvratingsguide.com/2026/01/sunday-tv-ratings-1426-best-medicine.html |title=Sunday TV Ratings 1/4/26: 'Best Medicine' Off to Meager Start Behind the NFL, 'The Simpsons' Sinks to Season Low, Critics' Choice Awards Heavily Up from 2025, '60 Minutes' Down from Last Post-NFL Night [+ Analysis] |last=Bunch |first=Rebecca |publisher=The TV Ratings Guide |date=January 6, 2026 |access-date=February 15, 2026}}</ref>
+| previous         = [[30th Critics' Choice Awards|30th]]
+| next             = [[32nd Critics' Choice Awards|32nd]]
+}}
+
+The '''31st Critics' Choice Awards''' were presented on January 4, 2026, at the [[Santa Monica Airport#Barker Hangar|Barker Hangar]] at the [[Santa Monica Airport]] in [[Santa Monica, California]], honoring the finest achievements of filmmaking and television programming in 2025.<ref name="Critics">{{cite web |url=https://deadline.com/2025/04/2026-critics-choice-awards-date-1236377202/ |title=Critics Choice Awards Set to Kick Off Televised Awards Season Events in 2026 |last=Hammond |first=Pete |work=[[Deadline Hollywood]] |date=April 25, 2025 |access-date=December 5, 2025}}</ref><ref>{{cite web |url=https://www.hollywoodreporter.com/lists/critics-choice-awards-2026-winners-list-full/ |title=Critics Choice Awards: Full Winners List |last=Nordyke |first=Kimberly |work=[[The Hollywood Reporter]] |date=January 4, 2026 |access-date=January 5, 2026}}</ref><ref>{{cite web |url=https://variety.com/2026/film/news/critics-choice-awards-2026-winners-list-1236621119/ |title=Critics Choice Awards 2026: 'One Battle After Another' Wins Best Film; 'The Pitt', 'Adolescence' and 'The Studio' Dominate TV Prizes |last=Lang |first=Brent |work=[[Variety (magazine)|Variety]] |date=January 4, 2026 |access-date=January 5, 2026}}</ref> The ceremony was broadcast on [[E!]] and [[USA Network]], and was hosted by comedian [[Chelsea Handler]] for the fourth consecutive year.<ref name="Critics"/><ref name="Chelsea">{{cite web |url=https://www.hollywoodreporter.com/tv/tv-news/critics-choice-awards-variety-stunts-casting-sound-1236428871/ |title=Critics Choice Awards Adds New Categories as Chelsea Handler Returns to Host |last=Lewis |first=Hilary |work=[[The Hollywood Reporter]] |date=November 18, 2025 |access-date=December 5, 2025}}</ref><ref name="Nominations">{{cite web |url=https://www.criticschoice.com/2025/12/05/nominations-announced-for-the-31st-annual-critics-choice-awards-hosted-by-chelsea-handler/ |title=Nominations Announced for the 31st Annual Critics Choice Awards Hosted by Chelsea Handler |publisher=[[Critics Choice Association]] |date=December 5, 2025 |access-date=December 5, 2025 |archive-date=December 5, 2025 |archive-url=https://web.archive.org/web/20251205171832/https://www.criticschoice.com/2025/12/05/nominations-announced-for-the-31st-annual-critics-choice-awards-hosted-by-chelsea-handler/ |url-status=dead}}</ref><ref>{{cite web |url=https://deadline.com/2026/01/chelsea-handler-critics-choice-awards-monologue-rob-reiner-1236661502/ |title=Chelsea Handler Pays Tribute to Rob Reiner, Goes After David Zaslav & Shouts Out 'Heated Rivalry' in Critics Choice Opening Monologue |last=Oganesyan |first=Natalie |work=[[Deadline Hollywood]] |date=January 4, 2026 |access-date=January 5, 2026}}</ref>
+
+The nominations for both the film and television categories were announced on cable's E! and USA Network's channels. Additionally, the announcement of the nominations were streamed on criticschoice.com, as well as the CCA, E!, E! Online and the USA Network's [[YouTube]] channels; the nominations were also announced on the CCA's [[social media]] channels. The livestream was hosted by television personalities [[Keltie Knight]] and Erin Lim Rhodes.<ref name="Nominations"/><ref>{{cite web |url=https://www.forbes.com/sites/timlammers/2025/12/04/critics-choice-awards-nominations-how-to-watch-on-streaming-and-cable/ |title=Critics Choice Awards Nominations: How to Watch on Streaming and Cable |last=Lammers |first=Tim |work=[[Forbes]] |date=December 5, 2025 |access-date=December 5, 2025}}</ref><ref name="E!">{{cite web |url=https://www.eonline.com/news/1425672/critics-choice-awards-2026-nominations-livestream-details/ |title=Critics Choice Awards 2026 Nominations: Watch the Livestream |last=Malec |first=Brett M. |publisher=[[E!]] |date=December 5, 2025 |access-date=December 5, 2025}}</ref>
+
+[[Ryan Coogler]]'s [[Historical drama|period]] [[Supernatural horror film|supernatural horror]] film ''[[Sinners (2025 film)|Sinners]]'' led the film nominations with seventeen, followed by [[Paul Thomas Anderson]]'s action thriller ''[[One Battle After Another]]'' with fourteen. For the television categories, the [[Netflix]] limited series ''[[Adolescence (TV series)|Adolescence]]'' led the nominations with six, followed by the romantic comedy series ''[[Nobody Wants This]]'' with five.<ref>{{cite web |url=https://variety.com/2025/film/awards/critics-choice-nominations-2026-sinners-1236601214/ |title=Critics Choice Awards Nominations: 'Sinners' Dominates with 17 Noms, Cynthia Erivo Snubbed for 'Wicked: For Good' |last=Davis |first=Clayton |work=[[Variety (magazine)|Variety]] |date=December 5, 2025 |access-date=December 5, 2025}}</ref><ref>{{cite web |url=https://deadline.com/2025/12/critics-choice-awards-2026-nominations-list-1236636613/ |title=Critics Choice Awards Nominations: 'Sinners' Leads with 17; 'Adolescence' Tops TV – Full List |last=Pedersen |first=Erik |work=[[Deadline Hollywood]] |date=December 5, 2025 |access-date=December 5, 2025}}</ref><ref>{{cite web |url=https://www.hollywoodreporter.com/movies/movie-news/2026-critics-choice-awards-nominations-full-list-1236443345/ |title=Critics Choice Awards Nominations: 'Sinners' Leads with 17 Nods |last=Lewis |first=Hilary |work=[[The Hollywood Reporter]] |date=December 5, 2025 |access-date=December 5, 2025}}</ref>
+
+==Ceremony information==
+For the first time, shortlists for eleven "[[Below-the-line (filmmaking)|below-the-line]]" categories were unveiled in November 2025. ''[[Sinners (2025 film)|Sinners]]'' received the most mentions with thirteen, being the only film to be named on all eleven of the lists and earning across-the-board recognition in every category. Additionally, four new categories were introduced: three for film ([[Critics' Choice Movie Award for Best Casting and Ensemble|Best Casting and Ensemble]], [[Critics' Choice Movie Award for Best Sound|Best Sound]], and [[Critics' Choice Movie Award for Best Stunt Design|Best Stunt Design]]) and one for television ([[Critics' Choice Television Award for Best Variety Series|Best Variety Series]]).<ref name="Chelsea"/><ref name="Nominations"/><ref>{{cite web |url=https://variety.com/2025/film/awards/critics-choice-below-the-line-shortlist-2025-1236590249/ |title=Critics Choice Awards Unveil First Below-the-Line Shortlists in 11 Categories: 'Sinners', 'Frankenstein', 'Wicked: For Good' and 'F1' Lead Craft Contenders |last=Davis |first=Clayton |work=[[Variety (magazine)|Variety]] |date=November 24, 2025 |access-date=December 5, 2025}}</ref>
+
+Preceding the ceremony, the red carpet special ''LIVE from E!: Critics Choice Awards'' aired live from 2:00–4:00 p.m. [[Pacific Time Zone|PT]]/5:00–7:00 p.m. [[Eastern Time Zone|ET]] on both [[E!]] and [[USA Network]]. The special was hosted by [[Keltie Knight]] and Justin Sylvester, along with Will Marfuggi and Erin Lim Rhodes. Throughout the ceremony, ''Real Time Recap'' (a live format that activated on the E! Entertainment [[Instagram]] during the commercial breaks) delivered exclusive and instant content as they unfolded.<ref name="E!"/><ref>{{cite web |url=https://www.criticschoice.com/2026/01/02/how-to-watch-31st-annual-critics-choice-awards/ |title=How to Watch: 31st Annual Critics Choice Awards |publisher=[[Critics Choice Association]] |date=January 2, 2026 |access-date=January 3, 2026 |archive-date=January 2, 2026 |archive-url=https://web.archive.org/web/20260102215240/https://www.criticschoice.com/2026/01/02/how-to-watch-31st-annual-critics-choice-awards/ |url-status=dead}}</ref><ref>{{cite web |url=https://www.usmagazine.com/entertainment/news/how-to-watch-the-critics-choice-awards-2026-plus-everything-to-know/ |title=How to Watch the Critics Choice Awards 2026: Plus, Everything to Know About the Show |last=Harp |first=Justin |work=[[Us Weekly]] |date=December 26, 2025 |access-date=December 28, 2025}}</ref>
+
+==Winners and nominees==
+[[File:Paul Thomas Anderson in 2025.jpg|right|thumb|150px|[[Paul Thomas Anderson]], Best Director and Best Adapted Screenplay winner]]
+[[File:Timothée Chalamet 2025 2 (cropped).jpg|right|thumb|150px|[[Timothée Chalamet]], Best Actor winner]]
+[[File:Jessie Buckley at the Toronto International Film Festival 01.jpg (Cropped & Centered).jpg|right|thumb|150px|[[Jessie Buckley]], Best Actress winner]]
+[[File:JacobElordi-TIFF2025-01 (cropped 2).png|right|thumb|150px|[[Jacob Elordi]], Best Supporting Actor winner]]
+[[File:Amy Madigan (40389212382).jpg|right|thumb|150px|[[Amy Madigan]], Best Supporting Actress winner]]
+[[File:Ryan Coogler - Sinners 2025 (cropped).jpg|right|thumb|150px|[[Ryan Coogler]], Best Original Screenplay winner]]
+[[File:Miles Caton - Sinners.jpg|right|thumb|150px|[[Miles Caton]], Best Young Actor/Actress winner]]
+[[File:Francine Maisler at Berlinale 2023.jpg|right|thumb|150px|[[Francine Maisler]], Best Casting and Ensemble winner]]
+[[File:Mirrione.jpg|right|thumb|150px|[[Stephen Mirrione]], Best Editing winner]]
+[[File:Ludwig Göransson in 2018.jpg|right|thumb|150px|[[Ludwig Göransson]], Best Score winner]]
+[[File:EJAE Apr 2026 w Oscar.jpg|right|thumb|150px|[[Ejae]], Best Song co-winner]]
+
+===Film===
+{| class="wikitable"
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Picture|Best Picture]]}}
+* '''''[[One Battle After Another]]'''''
+** ''[[Bugonia (film)|Bugonia]]''{{efn|name="BestScienceFictionFantasyMovie"|Nominated for [[Critics' Choice Super Award for Best Science Fiction/Fantasy Movie|Best Science Fiction/Fantasy Movie]] at the 6th Critics' Choice Super Awards<ref name="2026 Super Nominations">{{cite web |url=https://www.criticschoice.com/nominations-announced-for-the-critics-choice-associations-6th-annual-critics-choice-super-awards/ |title=Nominations Announced for the Critics Choice Association's 6th Annual 'Critics Choice Super Awards' |publisher=[[Critics Choice Association]] |date=July 15, 2026 |access-date=July 16, 2026}}</ref>}}
+** ''[[Frankenstein (2025 film)|Frankenstein]]''{{efn|name="BestScienceFictionFantasyMovie"}}
+** ''[[Hamnet (film)|Hamnet]]''
+** ''[[Jay Kelly]]''
+** ''[[Marty Supreme]]''
+** ''[[Sentimental Value]]''
+** ''[[Sinners (2025 film)|Sinners]]''{{efn|Won [[Critics' Choice Super Award for Best Horror Movie|Best Horror Movie]] at the 5th Critics' Choice Super Awards<ref name="2025 Super Winners">{{cite web |url=https://www.criticschoice.com/winners-announced-for-the-critics-choice-associations-5th-annual-critics-choice-super-awards-honoring-superhero-science-fiction-fantasy-horror-and-action-movies-and-serie/ |title=Winners Announced for the Critics Choice Association's 5th Annual 'Critics Choice Super Awards' Honoring Superhero, Science Fiction/Fantasy, Horror, and Action Movies and Series |publisher=[[Critics Choice Association]] |date=August 8, 2025 |access-date=December 5, 2025}}</ref>}}
+** ''[[Train Dreams (film)|Train Dreams]]''
+** ''[[Wicked: For Good]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Director|Best Director]]}}
+* '''[[Paul Thomas Anderson]] – ''[[One Battle After Another]]'''''
+** [[Ryan Coogler]] – ''[[Sinners (2025 film)|Sinners]]''
+** [[Guillermo del Toro]] – ''[[Frankenstein (2025 film)|Frankenstein]]''
+** [[Josh Safdie]] – ''[[Marty Supreme]]''
+** [[Joachim Trier]] – ''[[Sentimental Value]]''
+** [[Chloé Zhao]] – ''[[Hamnet (film)|Hamnet]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Actor|Best Actor]]}}
+* '''[[Timothée Chalamet]] – ''[[Marty Supreme]]'' as Marty Mauser'''
+** [[Leonardo DiCaprio]] – ''[[One Battle After Another]]'' as Bob Ferguson
+** [[Joel Edgerton]] – ''[[Train Dreams (film)|Train Dreams]]'' as Robert Grainier
+** [[Ethan Hawke]] – ''[[Blue Moon (2025 film)|Blue Moon]]'' as [[Lorenz Hart]]
+** [[Michael B. Jordan]] – ''[[Sinners (2025 film)|Sinners]]'' as Elijah "Smoke" Moore / Elias "Stack" Moore{{efn|Won [[Critics' Choice Super Award for Best Actor in a Horror Movie|Best Actor in a Horror Movie]] at the 5th Critics' Choice Super Awards<ref name="2025 Super Winners"/>}}
+** [[Wagner Moura]] – ''[[The Secret Agent (2025 film)|The Secret Agent]]'' as Marcelo Alves / Armando Solimões / Fernando Solimões
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Actress|Best Actress]]}}
+* '''[[Jessie Buckley]] – ''[[Hamnet (film)|Hamnet]]'' as [[Anne Hathaway (wife of Shakespeare)|Agnes Shakespeare]]'''
+** [[Rose Byrne]] – ''[[If I Had Legs I'd Kick You]]'' as Linda
+** [[Chase Infiniti]] – ''[[One Battle After Another]]'' as Willa Ferguson
+** [[Renate Reinsve]] – ''[[Sentimental Value]]'' as Nora Borg
+** [[Amanda Seyfried]] – ''[[The Testament of Ann Lee]]'' as [[Ann Lee]]
+** [[Emma Stone]] – ''[[Bugonia (film)|Bugonia]]'' as Michelle Fuller{{efn|Nominated for [[Critics' Choice Super Award for Best Actress in a Science Fiction/Fantasy Movie|Best Actress in a Science Fiction/Fantasy Movie]] at the 6th Critics' Choice Super Awards<ref name="2026 Super Nominations"/>}}
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Supporting Actor|Best Supporting Actor]]}}
+* '''[[Jacob Elordi]] – ''[[Frankenstein (2025 film)|Frankenstein]]'' as [[Frankenstein's monster|The Creature]]'''{{efn|Nominated for [[Critics' Choice Super Award for Best Actor in a Science Fiction/Fantasy Movie|Best Actor in a Science Fiction/Fantasy Movie]] at the 6th Critics' Choice Super Awards<ref name="2026 Super Nominations"/>}}
+** [[Benicio del Toro]] – ''[[One Battle After Another]]'' as Sensei Sergio St. Carlos
+** [[Paul Mescal]] – ''[[Hamnet (film)|Hamnet]]'' as [[William Shakespeare]]
+** [[Sean Penn]] – ''One Battle After Another'' as Col. Steven J. Lockjaw
+** [[Adam Sandler]] – ''[[Jay Kelly]]'' as Ron Sukenick
+** [[Stellan Skarsgård]] – ''[[Sentimental Value]]'' as Gustav Borg
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Supporting Actress|Best Supporting Actress]]}}
+* '''[[Amy Madigan]] – ''[[Weapons (2025 film)|Weapons]]'' as [[Aunt Gladys|Gladys]]'''{{efn|Nominated for [[Critics' Choice Super Award for Best Actress in a Horror Movie|Best Actress in a Horror Movie]] at the 6th Critics' Choice Super Awards<ref name="2026 Super Nominations"/>}}{{efn|Won [[Critics' Choice Super Award for Best Villain in a Movie|Best Villain in a Movie]] in a Movie at the 6th Critics' Choice Super Awards<ref name="2026 Super Winners">{{cite web |url=https://www.criticschoice.com/winners-announced-for-the-critics-choice-associations-6th-annual-critics-choice-super-awards/ |title=Winners Announced for the Critics Choice Association's 6th Annual 'Critics Choice Super Awards' |publisher=[[Critics Choice Association]] |date=August 6, 2026 |access-date=August 8, 2026}}</ref>}}
+** [[Elle Fanning]] – ''[[Sentimental Value]]'' as Rachel Kemp
+** [[Ariana Grande]] – ''[[Wicked: For Good]]'' as [[Glinda|Galinda "Glinda" Upland]]
+** [[Inga Ibsdotter Lilleaas]] – ''Sentimental Value'' as Agnes Borg Pettersen
+** [[Wunmi Mosaku]] – ''[[Sinners (2025 film)|Sinners]]'' as Annie{{efn|Nominated for [[Critics' Choice Super Award for Best Actress in a Horror Movie|Best Actress in a Horror Movie]] at the 5th Critics' Choice Super Awards<ref name="2025 Super Nominations">{{cite web |url=https://www.criticschoice.com/2025/06/11/nominations-announced-for-the-critics-choice-associations-5th-annual-critics-choice-super-awards/ |title=Nominations Announced for the Critics Choice Association's 5th Annual 'Critics Choice Super Awards' |publisher=[[Critics Choice Association]] |date=June 11, 2025 |access-date=December 5, 2025 |archive-date=July 1, 2025 |archive-url=https://web.archive.org/web/20250701102220/https://www.criticschoice.com/2025/06/11/nominations-announced-for-the-critics-choice-associations-5th-annual-critics-choice-super-awards/ |url-status=dead}}</ref>}}
+** [[Teyana Taylor]] – ''[[One Battle After Another]]'' as Perfidia Beverly Hills
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Young Performer|Best Young Actor/Actress]]}}
+* '''[[Miles Caton]] – ''[[Sinners (2025 film)|Sinners]]'' as Samuel "Sammie" Moore'''
+** Everett Blunck – ''[[The Plague (2025 film)|The Plague]]'' as Ben
+** [[Cary Christopher]] – ''[[Weapons (2025 film)|Weapons]]'' as Alex Lilly
+** Shannon Mahina Gorman – ''[[Rental Family]]'' as Mia Kawasaki
+** [[Jacobi Jupe]] – ''[[Hamnet (film)|Hamnet]]'' as [[Hamnet Shakespeare]]
+** [[Nina Ye]] – ''[[Left-Handed Girl]]'' as I-Jing
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Casting and Ensemble|Best Casting and Ensemble]]}}
+* '''''[[Sinners (2025 film)|Sinners]]'' – [[Francine Maisler]]'''
+** ''[[Hamnet (film)|Hamnet]]'' – [[Nina Gold]]
+** ''[[Jay Kelly]]'' – [[Douglas Aibel]] and Nina Gold
+** ''[[Marty Supreme]]'' – [[Jennifer Venditti]]
+** ''[[One Battle After Another]]'' – [[Cassandra Kulukundis]]
+** ''[[Wicked: For Good]]'' – Tiffany Little Canfield and [[Bernard Telsey]]
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Original Screenplay|Best Original Screenplay]]}}
+* '''[[Ryan Coogler]] – ''[[Sinners (2025 film)|Sinners]]'''''
+** [[Noah Baumbach]] and [[Emily Mortimer]] – ''[[Jay Kelly]]''
+** [[Ronald Bronstein]] and [[Josh Safdie]] – ''[[Marty Supreme]]''
+** [[Zach Cregger]] – ''[[Weapons (2025 film)|Weapons]]''
+** [[Eva Victor]] – ''[[Sorry, Baby (2025 film)|Sorry, Baby]]''
+** [[Eskil Vogt]] and [[Joachim Trier]] – ''[[Sentimental Value]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Adapted Screenplay|Best Adapted Screenplay]]}}
+* '''[[Paul Thomas Anderson]] – ''[[One Battle After Another]]'''''
+** [[Clint Bentley]] and [[Greg Kwedar]] – ''[[Train Dreams (film)|Train Dreams]]''
+** [[Park Chan-wook]], [[Lee Kyoung-mi]], [[Don McKellar]], and Lee Ja-hye – ''[[No Other Choice]]''
+** [[Guillermo del Toro]] – ''[[Frankenstein (2025 film)|Frankenstein]]''
+** [[Will Tracy]] – ''[[Bugonia (film)|Bugonia]]''
+** [[Chloé Zhao]] and [[Maggie O'Farrell]] – ''[[Hamnet (film)|Hamnet]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Cinematography|Best Cinematography]]}}
+* '''''[[Train Dreams (film)|Train Dreams]]'' – [[Adolpho Veloso]]'''
+** ''[[F1 (film)|F1]]'' – [[Claudio Miranda]]
+** ''[[Frankenstein (2025 film)|Frankenstein]]'' – [[Dan Laustsen]]
+** ''[[Hamnet (film)|Hamnet]]'' – [[Łukasz Żal]]
+** ''[[One Battle After Another]]'' – [[Michael Bauman (cinematographer)|Michael Bauman]]
+** ''[[Sinners (2025 film)|Sinners]]'' – [[Autumn Durald Arkapaw]]
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Editing|Best Editing]]}}
+* '''''[[F1 (film)|F1]]'' – [[Stephen Mirrione]]'''
+** ''[[A House of Dynamite]]'' – [[Kirk Baxter]]
+** ''[[Marty Supreme]]'' – [[Ronald Bronstein]] and [[Josh Safdie]]
+** ''[[One Battle After Another]]'' – [[Andy Jurgensen]]
+** ''[[The Perfect Neighbor]]'' – Viridiana Lieberman
+** ''[[Sinners (2025 film)|Sinners]]'' – [[Michael Shawver|Michael P. Shawver]]
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Costume Design|Best Costume Design]]}}
+* '''''[[Frankenstein (2025 film)|Frankenstein]]'' – [[Kate Hawley]]'''
+** ''[[Hamnet (film)|Hamnet]]'' – [[Malgosia Turzanska]]
+** ''[[Hedda (2025 film)|Hedda]]'' – Lindsay Pugh
+** ''[[Kiss of the Spider Woman (2025 film)|Kiss of the Spider Woman]]'' – [[Colleen Atwood]] and Christine Cantella
+** ''[[Sinners (2025 film)|Sinners]]'' – [[Ruth E. Carter]]
+** ''[[Wicked: For Good]]'' – [[Paul Tazewell]]
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Production Design|Best Production Design]]}}
+* '''''[[Frankenstein (2025 film)|Frankenstein]]'' – [[Tamara Deverell]] and [[Shane Vieau]]'''
+** ''[[The Fantastic Four: First Steps]]'' – Jille Azis and Kasra Farahani
+** ''[[Hamnet (film)|Hamnet]]'' – [[Fiona Crombie]] and [[Alice Felton]]
+** ''[[Marty Supreme]]'' – [[Jack Fisk]] and [[Adam Willis (set decorator)|Adam Willis]]
+** ''[[Sinners (2025 film)|Sinners]]'' – [[Hannah Beachler]] and [[Monique Champagne]]
+** ''[[Wicked: For Good]]'' – [[Nathan Crowley]] and [[Lee Sandales]]
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Score|Best Score]]}}
+* '''''[[Sinners (2025 film)|Sinners]]'' – [[Ludwig Göransson]]'''
+** ''[[F1 (film)|F1]]'' – [[Hans Zimmer]]
+** ''[[Frankenstein (2025 film)|Frankenstein]]'' – [[Alexandre Desplat]]
+** ''[[Hamnet (film)|Hamnet]]'' – [[Max Richter]]
+** ''[[Marty Supreme]]'' – [[Oneohtrix Point Never|Daniel Lopatin]]
+** ''[[One Battle After Another]]'' – [[Jonny Greenwood]]
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Song|Best Song]]}}
+* '''"[[Golden (Huntrix song)|Golden]]" ([[Ejae]], [[Mark Sonnenblick]], Ido, 24, and [[Teddy Park|Teddy]]) – ''[[KPop Demon Hunters]]'''''
+** "Clothed by the Sun" ([[Daniel Blumberg]]) – ''[[The Testament of Ann Lee]]''
+** "[[Drive (Ed Sheeran song)|Drive]]" ([[Ed Sheeran]], [[John Mayer]], and [[Blake Slatkin]]) – ''[[F1 (film)|F1]]''
+** "[[I Lied to You]]" ([[Raphael Saadiq]] and [[Ludwig Göransson]]) – ''[[Sinners (2025 film)|Sinners]]''
+** "[[The Girl in the Bubble]]" ([[Stephen Schwartz]]) – ''[[Wicked: For Good]]''
+** "Train Dreams" ([[Nick Cave]] and [[Bryce Dessner]]) – ''[[Train Dreams (film)|Train Dreams]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Makeup|Best Hair and Makeup]]}}
+* '''''[[Frankenstein (2025 film)|Frankenstein]]'' – [[Mike Hill (make-up artist)|Mike Hill]], [[Jordan Samuel]], and [[Cliona Furey]]'''
+** ''[[28 Years Later]]'' – Flora Moody and John Nolan
+** ''[[Sinners (2025 film)|Sinners]]'' – Siân Richards, [[Ken Diaz]], [[Mike Fontaine]], and [[Shunika Terry]]
+** ''[[The Smashing Machine (2025 film)|The Smashing Machine]]'' – [[Kazu Hiro]], Felix Fox, and [[Mia Neal]]
+** ''[[Weapons (2025 film)|Weapons]]'' – Leo Satkovich, Melizah Wheat, and Jason Collins
+** ''[[Wicked: For Good]]'' – [[Frances Hannon]], [[Mark Coulier]], and [[Laura Blount]]
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Sound|Best Sound]]}}
+* '''''[[F1 (film)|F1]]'' – [[Al Nelson (sound engineer)|Al Nelson]], [[Gwendolyn Yates Whittle]], [[Gary Rizzo|Gary A. Rizzo]], [[Juan Peralta (sound engineer)|Juan Peralta]], and [[Gareth John (sound engineer)|Gareth John]]'''
+** ''[[Frankenstein (2025 film)|Frankenstein]]'' – [[Nathan Robitaille]], [[Nelson Ferreira (sound editor)|Nelson Ferreira]], [[Christian Cooke (sound engineer)|Christian Cooke]], [[Brad Zoern]], and [[Greg Chapman]]
+** ''[[One Battle After Another]]'' – [[José Antonio García (sound mixer)|José Antonio García]], [[Christopher Scarabosio]], and [[Tony Villaflor]]
+** ''[[Sinners (2025 film)|Sinners]]'' – [[Chris Welcker]], [[Benjamin A. Burtt|Benny Burtt]], [[Brandon Proctor]], [[Steve Boeddeker]], [[Felipe Pacheco]], and David V. Butler
+** ''[[Sirāt (film)|Sirāt]]'' – [[Laia Casanovas]]
+** ''[[Warfare (film)|Warfare]]'' – Mitch Low, [[Glenn Freemantle]], Ben Barker, Howard Bargroff, and Richard Spooner
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Visual Effects|Best Visual Effects]]}}
+* '''''[[Avatar: Fire and Ash]]'' – [[Joe Letteri]], [[Richard Baneham]], [[Eric Saindon]], and [[Daniel Barrett (visual effects supervisor)|Daniel Barrett]]'''
+** ''[[F1 (film)|F1]]'' – [[Ryan Tudhope]], Nikeah Forde, [[Robert Harrington (visual effects artist)|Robert Harrington]], [[Nicolas Chevallier]], Eric Leven, Edward Price, and [[Keith Dawson]]
+** ''[[Frankenstein (2025 film)|Frankenstein]]'' – Dennis Berardi, Ayo Burgess, Ivan Busquets, and José Granell
+** ''[[Mission: Impossible – The Final Reckoning]]'' – [[Alex Wuttke]], Ian Lowe, [[Jeff Sutherland (visual effects artist)|Jeff Sutherland]], and Kirstin Hall
+** ''[[Sinners (2025 film)|Sinners]]'' – [[Michael Ralla]], [[Espen Nordahl]], [[Guido Wolter]], and [[Donnie Dean]]
+** ''[[Superman (2025 film)|Superman]]'' – [[Stéphane Ceretti]], Enrico Damm, Stéphane Nazé, and [[Guy Williams (visual effects)|Guy Williams]]
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Stunt Design|Best Stunt Design]]}}
+* '''''[[Mission: Impossible – The Final Reckoning]]'' – Wade Eastwood'''
+** ''[[Ballerina (2025 film)|Ballerina]]'' – Stephen Dunlevy, Kyle Gardiner, Jackson Spidell, Jeremy Marinas, Jan Petřina, Domonkos Párdányi, and Kinga Kósa-Gavalda
+** ''[[F1 (film)|F1]]'' – Gary Powell, [[Luciano Bacheta]], and [[Craig Dolby]]
+** ''[[One Battle After Another]]'' – Brian Machleit
+** ''[[Sinners (2025 film)|Sinners]]'' – Andy Gill
+** ''[[Warfare (film)|Warfare]]'' – Giedrius Nagys
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Animated Feature|Best Animated Feature]]}}
+* '''''[[KPop Demon Hunters]]'''''
+** ''[[Arco (film)|Arco]]''
+** ''[[Elio (film)|Elio]]''
+** ''[[In Your Dreams (film)|In Your Dreams]]''
+** ''[[Little Amélie or the Character of Rain]]''
+** ''[[Zootopia 2]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Comedy|Best Comedy]]}}
+* '''''[[The Naked Gun (2025 film)|The Naked Gun]]'''''{{efn|Nominated for [[Critics' Choice Super Award for Best Action Movie|Best Action Movie]] at the 6th Critics' Choice Super Awards<ref name="2026 Super Nominations"/>}}
+** ''[[The Ballad of Wallis Island]]''
+** ''[[Eternity (2025 film)|Eternity]]''
+** ''[[Friendship (2024 film)|Friendship]]''
+** ''[[The Phoenician Scheme]]''
+** ''[[Splitsville (film)|Splitsville]]''
+|-
+| colspan="2" valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Foreign Language Film|Best Foreign Language Film]]}}
+* '''''[[The Secret Agent (2025 film)|The Secret Agent]]'' • Brazil'''
+** ''[[Belén (film)|Belén]]'' • Argentina
+** ''[[It Was Just an Accident]]'' • Iran
+** ''[[Left-Handed Girl]]'' • Taiwan
+** ''[[No Other Choice]]'' • South Korea
+** ''[[Sirāt (film)|Sirāt]]'' • Spain
+|}
+
+===Television===
+[[File:Noah Wyle - Walk of Fame-01.jpg|right|thumb|150px|[[Noah Wyle]], Best Actor in a Drama Series winner]]
+[[File:Rhea Seehorn at 53rd Saturn Awards 2026-03.jpg|right|thumb|150px|[[Rhea Seehorn]], Best Actress in a Drama Series winner]]
+[[File:TramellTillman.jpg|right|thumb|150px|[[Tramell Tillman]], Best Supporting Actor in a Drama Series winner]]
+[[File:Katherine LaNasa 2016 (cropped).jpg|right|thumb|150px|[[Katherine LaNasa]], Best Supporting Actress in a Drama Series winner]]
+[[File:Seth Rogen - Good Fortune LA Premiere.jpg|right|thumb|150px|[[Seth Rogen]], Best Actor in a Comedy Series winner]]
+[[File:Jean Smart by Gage Skidmore.jpg|right|thumb|150px|[[Jean Smart]], Best Actress in a Comedy Series winner]]
+[[File:Ike Barinholtz (2018 crop).jpg|right|thumb|150px|[[Ike Barinholtz]], Best Supporting Actor in a Comedy Series winner]]
+[[File:Janelle James at Televerse 2026.jpg|right|thumb|150px|[[Janelle James]], Best Supporting Actress in a Comedy Series winner]]
+[[File:Stephen Graham Springsteen-23 (cropped).jpg|right|thumb|150px|[[Stephen Graham]], Best Actor in a Limited Series or Movie Made for Television winner]]
+[[File:SarahSnook-byPhilipRomano3 (cropped).jpg|right|thumb|150px|[[Sarah Snook]], Best Actress in a Limited Series or Movie Made for Television winner]]
+[[File:Owen Cooper at BAFTA 2026 02 (cropped).jpg|right|thumb|150px|[[Owen Cooper]], Best Supporting Actor in a Limited Series or Movie Made for Television winner]]
+[[File:Erin Doherty at BAFTAs 2026 03.jpg|right|thumb|150px|[[Erin Doherty]], Best Supporting Actress in a Limited Series or Movie Made for Television winner]]
+
+{| class="wikitable"
+|-
+| colspan="2" valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]}}
+* '''''[[The Pitt]]'' ([[HBO Max]])'''
+** ''[[Alien: Earth]]'' ([[FX (TV channel)|FX]]){{efn|name="BestScienceFictionFantasySeries"|Nominated for [[Critics' Choice Super Award for Best Science Fiction/Fantasy Series|Best Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie]] at the 6th Critics' Choice Super Awards<ref name="2026 Super Nominations"/>}}
+** ''[[Andor]]'' ([[Disney+]]){{efn|Won [[Critics' Choice Super Award for Best Science Fiction/Fantasy Series|Best Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="2025 Super Winners"/>}}
+** ''[[The Diplomat (American TV series)|The Diplomat]]'' ([[Netflix]])
+** ''[[Paradise (2025 TV series)|Paradise]]'' ([[Hulu]]){{efn|name="BestScienceFictionFantasySeries"}}
+** ''[[Pluribus (TV series)|Pluribus]]'' ([[Apple TV (streaming service)|Apple TV]]){{efn|Won [[Critics' Choice Super Award for Best Science Fiction/Fantasy Series|Best Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie]] at the 6th Critics' Choice Super Awards<ref name="2026 Super Winners"/>}}
+** ''[[Severance (TV series)|Severance]]'' (Apple TV){{efn|Nominated for [[Critics' Choice Super Award for Best Science Fiction/Fantasy Series|Best Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="2025 Super Nominations"/>}}
+** ''[[Task (TV series)|Task]]'' (HBO Max){{efn|Won [[Critics' Choice Super Award for Best Action Series|Best Action Series, Limited Series or Made-for-TV Movie]] at the 6th Critics' Choice Super Awards<ref name="2026 Super Winners"/>}}
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Drama Series|Best Actor in a Drama Series]]}}
+* '''[[Noah Wyle]] – ''[[The Pitt]]'' as [[Michael Robinavitch|Dr. Michael "Robby" Robinavitch]] (HBO Max)'''
+** [[Sterling K. Brown]] – ''[[Paradise (2025 TV series)|Paradise]]'' as Xavier Collins (Hulu){{efn|Nominated for [[Critics' Choice Super Award for Best Actor in an Action Series|Best Actor in an Action Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="2025 Super Nominations"/>}}{{efn|Won [[Critics' Choice Super Award for Best Actor in an Action Series|Best Actor in an Action Series, Limited Series or Made-for-TV Movie]] & [[Critics' Choice Super Award for Best Actor in a Science Fiction/Fantasy Series|Best Actor in a Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie]] at the 6th Critics' Choice Super Awards<ref name="2026 Super Winners"/>}}
+** [[Diego Luna]] – ''[[Andor]]'' as [[Cassian Andor]] (Disney+){{efn|Won [[Critics' Choice Super Award for Best Actor in a Science Fiction/Fantasy Series|Best Actor in a Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="2025 Super Winners"/>}}
+** [[Mark Ruffalo]] – ''[[Task (TV series)|Task]]'' as Tom Brandis (HBO Max){{efn|Nominated for [[Critics' Choice Super Award for Best Actor in an Action Series|Best Actor in an Action Series, Limited Series or Made-for-TV Movie]] at the 6th Critics' Choice Super Awards<ref name="2026 Super Nominations"/>}}
+** [[Adam Scott]] – ''[[Severance (TV series)|Severance]]'' as [[Mark Scout|Mark Scout / Mark S.]] (Apple TV){{efn|name="Best Actor in a Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie"|Nominated for [[Critics' Choice Super Award for Best Actor in a Science Fiction/Fantasy Series|Best Actor in a Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="2025 Super Nominations"/>}}
+** [[Billy Bob Thornton]] – ''[[Landman (TV series)|Landman]]'' as Tommy Norris ([[Paramount+]])
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Drama Series|Best Actress in a Drama Series]]}}
+* '''[[Rhea Seehorn]] – ''[[Pluribus (TV series)|Pluribus]]'' as [[Carol Sturka]] (Apple TV)'''{{efn|Won [[Critics' Choice Super Award for Best Actress in a Science Fiction/Fantasy Series|Best Actress in a Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie]] at the 6th Critics' Choice Super Awards<ref name="2026 Super Winners"/>}}
+** [[Kathy Bates]] – ''[[Matlock (2024 TV series)|Matlock]]'' as Madeline "Matty" Matlock / Madeline Kingston ([[CBS]])
+** [[Carrie Coon]] – ''[[The Gilded Age (TV series)|The Gilded Age]]'' as Bertha Russell (HBO Max)
+** [[Britt Lower]] – ''[[Severance (TV series)|Severance]]'' as [[Helly R.|Helena Eagan / Helly R.]] (Apple TV){{efn|Won [[Critics' Choice Super Award for Best Actress in a Science Fiction/Fantasy Series|Best Actress in a Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="2025 Super Winners"/>}}
+** [[Bella Ramsey]] – ''[[The Last of Us (TV series)|The Last of Us]]'' as [[Ellie (The Last of Us)|Ellie]] (HBO Max){{efn|Nominated for [[Critics' Choice Super Award for Best Actress in a Horror Series|Best Actress in a Horror Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="2025 Super Nominations"/>}}{{efn|Nominated for [[Critics' Choice Super Award for Best Actress in a Superhero Series|Best Actress in a Superhero Series, Limited Series or Made-for-TV Movie]] at the 5th Critics' Choice Super Awards<ref name="2025 Super Nominations"/>}}
+** [[Keri Russell]] – ''[[The Diplomat (American TV series)|The Diplomat]]'' as Katherine "Kate" Wyler (Netflix)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Drama Series|Best Supporting Actor in a Drama Series]]}}
+* '''[[Tramell Tillman]] – ''[[Severance (TV series)|Severance]]'' as [[Seth Milchick]] (Apple TV)'''{{efn|name="Best Actor in a Science Fiction/Fantasy Series, Limited Series or Made-for-TV Movie"}}
+** [[Patrick Ball (actor)|Patrick Ball]] – ''[[The Pitt]]'' as Dr. Frank Langdon (HBO Max)
+** [[Billy Crudup]] – ''[[The Morning Show (American TV series)|The Morning Show]]'' as Cory Ellison (Apple TV)
+** [[Ato Essandoh]] – ''[[The Diplomat (American TV series)|The Diplomat]]'' as Stuart Hayford (Netflix)
+** [[Wood Harris]] – ''[[Forever (2025 TV series)|Forever]]'' as Eric (Netflix)
+** [[Tom Pelphrey]] – ''[[Task (TV series)|Task]]'' as Robbie Prendergrast (HBO Max)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Drama Series|Best Supporting Actress in a Drama Series]]}}
+* '''[[Katherine LaNasa]] – ''[[The Pitt]]'' as [[Dana Evans (The Pitt)|Dana Evans]] (HBO Max)'''
+** [[Nicole Beharie]] – ''[[The Morning Show (American TV series)|The Morning Show]]'' as Christine Hunter (Apple TV)
+** [[Denée Benton]] – ''[[The Gilded Age (TV series)|The Gilded Age]]'' as Peggy Scott (HBO Max)
+** [[Allison Janney]] – ''[[The Diplomat (American TV series)|The Diplomat]]'' as Grace Hagen Penn (Netflix)
+** [[Greta Lee]] – ''The Morning Show'' as Stella Bak (Apple TV)
+** [[Skye P. Marshall]] – ''[[Matlock (2024 TV series)|Matlock]]'' as Olympia Lawrence (CBS)
+|-
+| colspan="2" valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]}}
+* '''''[[The Studio (TV series)|The Studio]]'' (Apple TV)'''
+** ''[[Abbott Elementary]]'' ([[American Broadcasting Company|ABC]])
+** ''[[Elsbeth (TV series)|Elsbeth]]'' (CBS)
+** ''[[Ghosts (American TV series)|Ghosts]]'' (CBS){{efn|name="BestHorrorSeries"|Nominated for [[Critics' Choice Super Award for Best Horror Series|Best Horror Series, Limited Series or Made-for-TV Movie]] at the 6th Critics' Choice Super Awards<ref name="2026 Super Nominations"/>}}
+** ''[[Hacks (TV series)|Hacks]]'' (HBO Max)
+** ''[[Nobody Wants This]]'' (Netflix)
+** ''[[Only Murders in the Building]]'' (Hulu)
+** ''[[The Righteous Gemstones]]'' (HBO Max)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Comedy Series|Best Actor in a Comedy Series]]}}
+* '''[[Seth Rogen]] – ''[[The Studio (TV series)|The Studio]]'' as Matt Remick (Apple TV)'''
+** [[Adam Brody]] – ''[[Nobody Wants This]]'' as Noah Roklov (Netflix)
+** [[Ted Danson]] – ''[[A Man on the Inside]]'' as Charles Nieuwendyk (Netflix)
+** [[David Alan Grier]] – ''[[St. Denis Medical]]'' as Ron ([[NBC]])
+** [[Danny McBride]] – ''[[The Righteous Gemstones]]'' as Jesse Gemstone (HBO Max)
+** [[Alexander Skarsgård]] – ''[[Murderbot (TV series)|Murderbot]]'' as Murderbot (Apple TV)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Comedy Series|Best Actress in a Comedy Series]]}}
+* '''[[Jean Smart]] – ''[[Hacks (TV series)|Hacks]]'' as Deborah Vance (HBO Max)'''
+** [[Kristen Bell]] – ''[[Nobody Wants This]]'' as Joanne Williams (Netflix)
+** [[Natasha Lyonne]] – ''[[Poker Face (TV series)|Poker Face]]'' as Charlie Cale ([[Peacock (streaming service)|Peacock]])
+** [[Rose McIver]] – ''[[Ghosts (American TV series)|Ghosts]]'' as Samantha "Sam" Arondekar (CBS)
+** [[Edi Patterson]] – ''[[The Righteous Gemstones]]'' as Judy Gemstone (HBO Max)
+** [[Carrie Preston]] – ''[[Elsbeth (TV series)|Elsbeth]]'' as [[Elsbeth Tascioni]] (CBS)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Comedy Series|Best Supporting Actor in a Comedy Series]]}}
+* '''[[Ike Barinholtz]] – ''[[The Studio (TV series)|The Studio]]'' as Sal Saperstein (Apple TV)'''
+** [[Paul W. Downs]] – ''[[Hacks (TV series)|Hacks]]'' as Jimmy LuSaque Jr. (HBO Max)
+** [[Asher Grodman]] – ''[[Ghosts (American TV series)|Ghosts]]'' as Trevor Lefkowitz (CBS)
+** [[Oscar Nunez]] – ''[[The Paper (2025 TV series)|The Paper]]'' as [[Oscar Martinez (The Office)|Oscar Martinez]] (Peacock)
+** [[Chris Perfetti]] – ''[[Abbott Elementary]]'' as Jacob Hill (ABC)
+** [[Timothy Simons]] – ''[[Nobody Wants This]]'' as Sasha Roklov (Netflix)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Comedy Series|Best Supporting Actress in a Comedy Series]]}}
+* '''[[Janelle James]] – ''[[Abbott Elementary]]'' as Ava Coleman (ABC)'''
+** [[Danielle Brooks]] – ''[[Peacemaker (TV series)|Peacemaker]]'' as Leota Adebayo (HBO Max){{efn|Won [[Critics' Choice Super Award for Best Actress in a Superhero Series|Best Actress in a Superhero Series, Limited Series or Made-for-TV Movie]] at the 6th Critics' Choice Super Awards<ref name="2026 Super Winners"/>}}
+** [[Hannah Einbinder]] – ''[[Hacks (TV series)|Hacks]]'' as Ava Daniels (HBO Max)
+** [[Justine Lupe]] – ''[[Nobody Wants This]]'' as Morgan Williams (Netflix)
+** [[Ego Nwodim]] – ''[[Saturday Night Live]]'' as Various Characters (NBC)
+** [[Rebecca Wisocky]] – ''[[Ghosts (American TV series)|Ghosts]]'' as Henrietta "Hetty" Woodstone (CBS)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]}}
+* '''''[[Adolescence (TV series)|Adolescence]]'' (Netflix)'''
+** ''[[All Her Fault]]'' (Peacock)
+** ''[[Chief of War]]'' (Apple TV)
+** ''[[Death by Lightning]]'' (Netflix)
+** ''[[Devil in Disguise: John Wayne Gacy]]'' (Peacock){{efn|name="BestHorrorSeries"}}
+** ''[[Dope Thief]]'' (Apple TV)
+** ''[[Dying for Sex]]'' ([[FX Networks#FX on Hulu|FX on Hulu]])
+** ''[[The Girlfriend (TV series)|The Girlfriend]]'' ([[Amazon Prime Video|Prime Video]])
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Movie/Miniseries|Best Movie Made for Television]]}}
+* '''''[[Bridget Jones: Mad About the Boy]]'' (Peacock)'''
+** ''[[Deep Cover (2025 film)|Deep Cover]]'' (Prime Video)
+** ''[[The Gorge (film)|The Gorge]]'' (Apple TV)
+** ''[[Mountainhead]]'' (HBO Max)
+** ''[[Nonnas]]'' (Netflix)
+** ''[[Summer of 69 (film)|Summer of 69]]'' (Hulu)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Movie/Miniseries|Best Actor in a Limited Series or Movie Made for Television]]}}
+* '''[[Stephen Graham]] – ''[[Adolescence (TV series)|Adolescence]]'' as Eddie Miller (Netflix)'''
+** [[Michael Chernus]] – ''[[Devil in Disguise: John Wayne Gacy]]'' as [[John Wayne Gacy]] (Peacock){{efn|name="BestHorrorSeriesActor"|Nominated for [[Critics' Choice Super Award for Best Actor in a Horror Series|Best Actor in a Horror Series, Limited Series or Made-for-TV Movie]] at the 6th Critics' Choice Super Awards<ref name="2026 Super Nominations"/>}}
+** [[Brian Tyree Henry]] – ''[[Dope Thief]]'' as Ray Driscoll (Apple TV)
+** [[Charlie Hunnam]] – ''[[Monster: The Ed Gein Story]]'' as [[Ed Gein]] (Netflix){{efn|name="BestHorrorSeriesActor"}}
+** [[Matthew Rhys]] – ''[[The Beast in Me (TV series)|The Beast in Me]]'' as Nile Jarvis (Netflix)
+** [[Michael Shannon]] – ''[[Death by Lightning]]'' as [[James A. Garfield]] (Netflix)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Movie/Miniseries|Best Actress in a Limited Series or Movie Made for Television]]}}
+* '''[[Sarah Snook]] – ''[[All Her Fault]]'' as Marissa Irvine (Peacock)'''
+** [[Jessica Biel]] – ''[[The Better Sister]]'' as Chloe Taylor (Prime Video)
+** [[Meghann Fahy]] – ''[[Sirens (2025 TV series)|Sirens]]'' as Devon DeWitt (Netflix)
+** [[Michelle Williams (actress)|Michelle Williams]] – ''[[Dying for Sex]]'' as [[Molly Kochan]] (FX on Hulu)
+** [[Robin Wright]] – ''[[The Girlfriend (TV series)|The Girlfriend]]'' as Laura Sanderson (Prime Video)
+** [[Renée Zellweger]] – ''[[Bridget Jones: Mad About the Boy]]'' as [[Bridget Jones]] (Peacock)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Movie/Miniseries|Best Supporting Actor in a Limited Series or Movie Made for Television]]}}
+* '''[[Owen Cooper]] – ''[[Adolescence (TV series)|Adolescence]]'' as Jamie Miller (Netflix)'''
+** [[Wagner Moura]] – ''[[Dope Thief]]'' as Manny Carvalho (Apple TV)
+** [[Nick Offerman]] – ''[[Death by Lightning]]'' as [[Chester A. Arthur]] (Netflix)
+** [[Michael Peña]] – ''[[All Her Fault]]'' as Detective Jim Alcaras (Peacock)
+** [[Ashley Walters]] – ''Adolescence'' as DI Luke Bascombe (Netflix)
+** [[Ramy Youssef]] – ''[[Mountainhead]]'' as Jeffrey "Jeff" Abredazi (HBO Max)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Movie/Miniseries|Best Supporting Actress in a Limited Series or Movie Made for Television]]}}
+* '''[[Erin Doherty]] – ''[[Adolescence (TV series)|Adolescence]]'' as Briony Ariston (Netflix)'''
+** [[Betty Gilpin]] – ''[[Death by Lightning]]'' as [[Lucretia Garfield]] (Netflix)
+** [[Marin Ireland]] – ''[[Devil in Disguise: John Wayne Gacy]]'' as Elizabeth Piest (Peacock)
+** [[Sophia Lillis]] – ''[[All Her Fault]]'' as Carrie Finch (Peacock)
+** [[Julianne Moore]] – ''[[Sirens (2025 TV series)|Sirens]]'' as Michaela "Kiki" Kell (Netflix)
+** [[Christine Tremarco]] – ''Adolescence'' as Manda Miller (Netflix)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Animated Series|Best Animated Series]]}}
+* '''''[[South Park]]'' ([[Comedy Central]])'''
+** ''[[Bob's Burgers]]'' ([[Fox Broadcasting Company|Fox]])
+** ''[[Harley Quinn (TV series)|Harley Quinn]]'' (HBO Max)
+** ''[[Long Story Short (TV series)|Long Story Short]]'' (Netflix)
+** ''[[Marvel Zombies (TV series)|Marvel Zombies]]'' (Disney+)
+** ''[[Your Friendly Neighborhood Spider-Man]]'' (Disney+)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Foreign Language Series|Best Foreign Language Series]]}}
+* '''''[[Squid Game]]'' (Netflix) • South Korea'''
+** ''[[Acapulco (2021 TV series)|Acapulco]]'' (Apple TV) • United States
+** ''[[Last Samurai Standing (TV series)|Last Samurai Standing]]'' (Netflix) • Japan
+** ''[[Mussolini: Son of the Century]]'' ([[Mubi (streaming service)|MUBI]]) • France / Italy
+** ''[[Red Alert (TV series)|Red Alert]]'' (Paramount+) • Israel
+** ''[[When No One Sees Us]]'' (HBO Max) • Spain
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Talk Show|Best Talk Show]]}}
+* '''''[[Jimmy Kimmel Live!]]'' (ABC)'''
+** ''[[The Daily Show]]'' (Comedy Central)
+** ''[[Hot Ones]]'' ([[YouTube]])
+** ''[[Late Night with Seth Meyers]]'' (NBC)
+** ''[[The Late Show with Stephen Colbert]]'' (CBS)
+** ''[[Watch What Happens Live with Andy Cohen]]'' ([[Bravo (American TV network)|Bravo]])
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Comedy Special}}
+* '''''[[Saturday Night Live 50th Anniversary Special|SNL50: The Anniversary Special]]'' (NBC)'''
+** ''[[Brett Goldstein]]: The Second Best Night of Your Life'' (HBO Max)
+** ''[[Caleb Hearon]]: Model Comedian'' (HBO Max)
+** ''[[Leanne Morgan]]: Unspeakable Things'' (Netflix)
+** ''[[Marc Maron]]: Panicked'' (HBO Max)
+** ''[[Sarah Silverman]]: PostMortem'' (Netflix)
+|-
+| colspan="2" valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Variety Series|Best Variety Series]]}}
+* '''''[[Last Week Tonight with John Oliver]]'' (HBO Max)'''
+** ''[[Conan O'Brien Must Go]]'' (HBO Max)
+** ''[[Saturday Night Live]]'' (NBC)
+|}
+
+==Multiple nominations==
+
+===Films===
+The following twenty films received multiple nominations:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Film
+! scope="col" style="text-align:center;"| Distributor(s)
+! scope="col" style="width:55px"| Nominations
+|-
+| ''[[Sinners (2025 film)|Sinners]]''
+| rowspan="2"| [[Warner Bros. Pictures]]
+| 17
+|-
+| ''[[One Battle After Another]]''
+| 14
+|-
+| ''[[Frankenstein (2025 film)|Frankenstein]]''
+| [[Netflix]]
+| rowspan="2"| 11
+|-
+| ''[[Hamnet (film)|Hamnet]]''
+| [[Focus Features]]
+|-
+| ''[[Marty Supreme]]''
+| [[A24]]
+| 8
+|-
+| ''[[F1 (film)|F1]]''
+| [[Apple Studios|Apple Original Films]] / Warner Bros. Pictures
+| rowspan="3"| 7
+|-
+| ''[[Sentimental Value]]''
+| [[Neon (company)|Neon]]
+|-
+| ''[[Wicked: For Good]]''
+| [[Universal Pictures]]
+|-
+| ''[[Train Dreams (film)|Train Dreams]]''
+| rowspan="2"| Netflix
+| 5
+|-
+| ''[[Jay Kelly]]''
+| rowspan="2"| 4
+|-
+| ''[[Weapons (2025 film)|Weapons]]''
+| Warner Bros. Pictures
+|-
+| ''[[Bugonia (film)|Bugonia]]''
+| Focus Features
+| 3
+|-
+| ''[[KPop Demon Hunters]]''
+| rowspan="2"| Netflix
+| rowspan="8"| 2
+|-
+| ''[[Left-Handed Girl]]''
+|-
+| ''[[Mission: Impossible – The Final Reckoning]]''
+| [[Paramount Pictures]]
+|-
+| ''[[No Other Choice]]''
+| rowspan="3"| Neon
+|-
+| ''[[The Secret Agent (2025 film)|The Secret Agent]]''
+|-
+| ''[[Sirāt (film)|Sirāt]]''
+|-
+| ''[[The Testament of Ann Lee]]''
+| [[Searchlight Pictures]]
+|-
+| ''[[Warfare (film)|Warfare]]''
+| A24
+|}
+
+===Television===
+The following twenty-eight series received multiple nominations:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Series
+! scope="col" style="text-align:center;"| Network
+! scope="col" style="width:55px"| Nominations
+|-
+| ''[[Adolescence (TV series)|Adolescence]]''
+| rowspan="2"| [[Netflix]]
+| 6
+|-
+| ''[[Nobody Wants This]]''
+| 5
+|-
+| ''[[All Her Fault]]''
+| [[Peacock (streaming service)|Peacock]]
+| rowspan="7"| 4
+|-
+| ''[[Death by Lightning]]''
+| rowspan="2"| Netflix
+|-
+| ''[[The Diplomat (American TV series)|The Diplomat]]''
+|-
+| ''[[Ghosts (American TV series)|Ghosts]]''
+| [[CBS]]
+|-
+| ''[[Hacks (TV series)|Hacks]]''
+| rowspan="2"| [[HBO Max]]
+|-
+| ''[[The Pitt]]''
+|-
+| ''[[Severance (TV series)|Severance]]''
+| [[Apple TV (streaming service)|Apple TV]]
+|-
+| ''[[Abbott Elementary]]''
+| [[American Broadcasting Company|ABC]]
+| rowspan="7"| 3
+|-
+| ''[[Devil in Disguise: John Wayne Gacy]]''
+| Peacock
+|-
+| ''[[Dope Thief]]''
+| rowspan="2"| Apple TV
+|-
+| ''[[The Morning Show (American TV series)|The Morning Show]]''
+|-
+| ''[[The Righteous Gemstones]]''
+| HBO Max
+|-
+| ''[[The Studio (TV series)|The Studio]]''
+| Apple TV
+|-
+| ''[[Task (TV series)|Task]]''
+| HBO Max
+|-
+| ''[[Andor]]''
+| [[Disney+]]
+| rowspan="12"| 2
+|-
+| ''[[Bridget Jones: Mad About the Boy]]''
+| Peacock
+|-
+| ''[[Dying for Sex]]''
+| [[FX Networks#FX on Hulu|FX on Hulu]]
+|-
+| ''[[Elsbeth (TV series)|Elsbeth]]''
+| CBS
+|-
+| ''[[The Gilded Age (TV series)|The Gilded Age]]''
+| HBO Max
+|-
+| ''[[The Girlfriend (TV series)|The Girlfriend]]''
+| [[Amazon Prime Video|Prime Video]]
+|-
+| ''[[Matlock (2024 TV series)|Matlock]]''
+| CBS
+|-
+| ''[[Mountainhead]]''
+| HBO Max
+|-
+| ''[[Paradise (2025 TV series)|Paradise]]''
+| [[Hulu]]
+|-
+| ''[[Pluribus (TV series)|Pluribus]]''
+| Apple TV
+|-
+| ''[[Saturday Night Live]]''
+| [[NBC]]
+|-
+| ''[[Sirens (2025 TV series)|Sirens]]''
+| Netflix
+|}
+
+==Multiple wins==
+
+===Films===
+The following five films received multiple awards:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Film
+! scope="col" style="text-align:center;"| Distributor(s)
+! scope="col" style="width:55px"| Wins
+|-
+| ''[[Frankenstein (2025 film)|Frankenstein]]''
+| [[Netflix]]
+| rowspan="2"| 4
+|-
+| ''[[Sinners (2025 film)|Sinners]]''
+| rowspan="2"| [[Warner Bros. Pictures]]
+|-
+| ''[[One Battle After Another]]''
+| 3
+|-
+| ''[[F1 (film)|F1]]''
+| [[Apple Studios|Apple Original Films]] / Warner Bros. Pictures
+| rowspan="2"| 2
+|-
+| ''[[KPop Demon Hunters]]''
+| Netflix
+|}
+
+===Television===
+The following three series received multiple awards:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Series
+! scope="col" style="text-align:center;"| Network
+! scope="col" style="width:55px"| Wins
+|-
+| ''[[Adolescence (TV series)|Adolescence]]''
+| [[Netflix]]
+| 4
+|-
+| ''[[The Pitt]]''
+| [[HBO Max]]
+| rowspan="2"| 3
+|-
+| ''[[The Studio (TV series)|The Studio]]''
+| [[Apple TV (streaming service)|Apple TV]]
+|}
+
+==Presenters==
+{| class="wikitable"
+|-
+! Name(s)
+! Role
+|-
+| [[Noah Schnapp]]
+| Presented the award for [[Critics' Choice Movie Award for Best Young Performer|Best Young Actor/Actress]]
+|-
+| [[Ali Larter]]<br>[[Michelle Randolph]]
+| Presented the award for [[Critics' Choice Television Award for Best Supporting Actress in a Movie/Miniseries|Best Supporting Actress]] and [[Critics' Choice Television Award for Best Supporting Actor in a Movie/Miniseries|Best Supporting Actor in a Limited Series or Movie Made for Television]]
+|-
+| [[Hannah Einbinder]]
+| Presented the award for [[Critics' Choice Television Award for Best Actor in a Movie/Miniseries|Best Actor in a Limited Series or Movie Made for Television]]
+|-
+| [[François Arnaud (actor)|François Arnaud]]<br>[[Sherry Cola]]
+| Presented the award for [[Critics' Choice Television Award for Best Actress in a Movie/Miniseries|Best Actress in a Limited Series or Movie Made for Television]]
+|-
+| [[Quinta Brunson]]
+| Presented the award for [[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]
+|-
+| [[Justin Hartley]]
+| Presented the award for Best Casting and Ensemble
+|-
+| [[Marcello Hernández]]<br>[[Sebastian Maniscalco]]
+| Presented the award for [[Critics' Choice Television Award for Best Talk Show|Best Talk Show]]
+|-
+| [[Tramell Tillman]]<br>[[Jessica Williams (actress)|Jessica Williams]]
+| Presented the award for [[Critics' Choice Television Award for Best Supporting Actress in a Comedy Series|Best Supporting Actress]] and [[Critics' Choice Television Award for Best Supporting Actor in a Comedy Series|Best Supporting Actor in a Comedy Series]]
+|-
+| [[Rhea Seehorn]]
+| Presented the award for [[Critics' Choice Television Award for Best Actor in a Comedy Series|Best Actor in a Comedy Series]]
+|-
+| [[Diego Luna]]
+| Presented the award for [[Critics' Choice Television Award for Best Actress in a Comedy Series|Best Actress in a Comedy Series]]
+|-
+| [[Kaley Cuoco]]
+| Presented the award for [[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+|-
+| [[Jessica Biel]]
+| Presented the award for [[Critics' Choice Movie Award for Best Supporting Actor|Best Supporting Actor]]
+|-
+| [[Ethan Hawke]]
+| Presented the award for [[Critics' Choice Movie Award for Best Supporting Actress|Best Supporting Actress]]
+|-
+| [[Arden Cho]]<br>[[Ejae]]
+| Presented the award for [[Critics' Choice Television Award for Best Supporting Actress in a Drama Series|Best Supporting Actress]] and [[Critics' Choice Television Award for Best Supporting Actor in a Drama Series|Best Supporting Actor in a Drama Series]]
+|-
+| [[Jean Smart]]
+| Presented the award for [[Critics' Choice Television Award for Best Actor in a Drama Series|Best Actor in a Drama Series]]
+|-
+| [[William H. Macy]]
+| Presented the award for [[Critics' Choice Television Award for Best Actress in a Drama Series|Best Actress in a Drama Series]]
+|-
+| [[Alicia Silverstone]]<br>[[Bradley Whitford]]
+| Presented the award for [[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+|-
+| [[Owen Cooper]]<br>[[Mckenna Grace]]
+| Presented the award for [[Critics' Choice Movie Award for Best Song|Best Song]] and [[Critics' Choice Movie Award for Best Animated Feature|Best Animated Feature]]
+|-
+| [[Ava DuVernay]]
+| Presented the award for [[Critics' Choice Movie Award for Best Director|Best Director]]
+|-
+| [[Jeff Goldblum]]
+| Presented the award for [[Critics' Choice Movie Award for Best Actress|Best Actress]]
+|-
+| [[Kate Hudson]]
+| Presented the award for [[Critics' Choice Movie Award for Best Actor|Best Actor]]
+|-
+| [[Kleber Mendonça Filho]]<br>[[Wagner Moura]]
+| Presented the award for [[Critics' Choice Movie Award for Best Picture|Best Picture]]
+|}
+
+==See also==
+* [[98th Academy Awards]]
+* [[77th Primetime Emmy Awards]]
+* [[5th Critics' Choice Super Awards]]
+* [[6th Critics' Choice Super Awards]]
+* [[10th Critics' Choice Documentary Awards]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://www.criticschoice.com/one-battle-after-another-wins-best-picture-at-the-31st-annual-critics-choice-awards/ "One Battle After Another" Wins Best Picture at the 31st Annual Critics Choice Awards] at [[Critics Choice Association]]
+
+{{Critics' Choice Movie Awards}}
+{{Critics' Choice Television Awards}}
+
+{{DEFAULTSORT:Critics' Choice Awards, 31}}
+[[Category:Broadcast Film Critics Association Awards]]
+[[Category:2025 film awards]]
+[[Category:2026 in Los Angeles]]
+[[Category:2025 television awards]]
+[[Category:2026 awards in the United States]]
+[[Category:January 2026 in the United States]]

@@ -1,0 +1,130 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox award
+| name          = 27th Annual Gotham Independent Film Awards
+| date          = {{start date|2017|11|27}}
+| host          = [[John Cameron Mitchell]]
+| location      = 
+| country       = United States
+| presenter     = [[Independent Filmmaker Project]]
+| most_wins   = ''[[Get Out]]'' (3)
+| most_nominations  = ''Get Out'' (5)
+| award1_type   = Best Feature
+| award1_winner = ''[[Call Me by Your Name (film)|Call Me by Your Name]]''
+| award2_type   = Breakthrough Director
+| award2_winner = [[Jordan Peele]] – ''Get Out''
+| previous      = [[Gotham Independent Film Awards 2016|26th]]
+| main          = [[Gotham Awards]]
+| next          = [[Gotham Independent Film Awards 2018|28th]]
+}}
+
+The '''27th Annual Gotham Independent Film Awards''', presented by the [[Independent Filmmaker Project]], were held on November 27, 2017.<ref>{{cite web|last1=Erbland|first1=Kate|title=Gotham Awards 2017: Complete Winners List|url=https://www.indiewire.com/2017/11/gotham-awards-2017-complete-winners-list-1201901260/|website=IndieWire|access-date=November 28, 2017|date=November 27, 2017|archive-date=August 15, 2018|archive-url=https://web.archive.org/web/20180815201216/https://www.indiewire.com/2017/11/gotham-awards-2017-complete-winners-list-1201901260/|url-status=live}}</ref><ref>{{cite web |last1=Aiello |first1=McKenna |title=Gotham Awards 2017 Winners: The Complete List |url=https://www.eonline.com/news/896517/gotham-awards-2017-winners-the-complete-list |website=E! News |access-date=October 6, 2018 |date=November 27, 2017 |archive-date=October 15, 2022 |archive-url=https://web.archive.org/web/20221015100200/https://www.eonline.com/news/896517/gotham-awards-2017-winners-the-complete-list |url-status=live }}</ref> The nominees were announced on October 19, 2017.<ref>{{cite news|last1=Cox|first1=Gordon|title=''Get Out'' Leads 2017 Gotham Awards Nominations|url=https://variety.com/2017/film/awards/gotham-awards-nominations-2017-1202594047/|access-date=October 19, 2017|work=Variety|date=October 19, 2017|archive-date=January 16, 2018|archive-url=https://web.archive.org/web/20180116090201/http://variety.com/2017/film/awards/gotham-awards-nominations-2017-1202594047/|url-status=live}}</ref><ref>{{cite news|last1=Lewis|first1=Hilary|title=Gotham Awards: ''Get Out'' Leads with Four Nominations|url=https://www.hollywoodreporter.com/lists/gotham-award-nominations-2017-list-full-1048297|access-date=October 19, 2017|work=The Hollywood Reporter|date=October 19, 2017|archive-date=December 1, 2017|archive-url=https://web.archive.org/web/20171201030420/https://www.hollywoodreporter.com/lists/gotham-award-nominations-2017-list-full-1048297|url-status=live}}</ref> Actors [[Dustin Hoffman]] and [[Nicole Kidman]], director [[Sofia Coppola]], producer [[Jason Blum]], cinematographer [[Edward Lachman|Ed Lachman]] and politician/environmentalist [[Al Gore]] received tribute awards.<ref>{{cite web|last1=Hipes|first1=Patrick|title=Gotham Awards: Al Gore & Jason Blum on Tap for Tributes|url=https://deadline.com/2017/08/gotham-awards-al-gore-jason-blum-tributes-1202152906/|website=Deadline|access-date=October 19, 2017|date=August 21, 2017|archive-date=October 19, 2017|archive-url=https://web.archive.org/web/20171019220842/http://deadline.com/2017/08/gotham-awards-al-gore-jason-blum-tributes-1202152906/|url-status=live}}</ref><ref>{{cite web|last1=Evans|first1=Greg|title=Gotham Awards: Nicole Kidman & Ed Lachman Set for Tributes|url=https://deadline.com/2017/09/gotham-awards-nicole-kidman-ed-lachman-tributes-1202168727/|website=Deadline|access-date=October 19, 2017|date=September 13, 2017|archive-date=October 19, 2017|archive-url=https://web.archive.org/web/20171019220541/http://deadline.com/2017/09/gotham-awards-nicole-kidman-ed-lachman-tributes-1202168727/|url-status=live}}</ref><ref>{{cite web|last1=Cox|first1=Gordon|title=Dustin Hoffman, Sofia Coppola to Receive Tributes at 2017 Gotham Awards|url=https://variety.com/2017/film/news/gotham-awards-2017-dustin-hoffman-sofia-coppola-tributes-1202579707/|website=Variety|access-date=October 19, 2017|date=October 4, 2017|archive-date=October 19, 2017|archive-url=https://web.archive.org/web/20171019220722/http://variety.com/2017/film/news/gotham-awards-2017-dustin-hoffman-sofia-coppola-tributes-1202579707/|url-status=live}}</ref> The ceremony was hosted by [[John Cameron Mitchell]].<ref>{{cite web|last1=Evans|first1=Greg|title=IFP Gotham Awards Taps John Cameron Mitchell to Host|url=https://deadline.com/2017/10/ifp-gotham-awards-john-cameron-mitchell-host-1202186216/|website=Deadline|access-date=October 19, 2017|date=October 19, 2017|archive-date=October 19, 2017|archive-url=https://web.archive.org/web/20171019220735/http://deadline.com/2017/10/ifp-gotham-awards-john-cameron-mitchell-host-1202186216/|url-status=live}}</ref>
+
+==Winners and nominees==
+===Film===
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Feature|Best Feature]]}}
+* '''''[[Call Me by Your Name (film)|Call Me by Your Name]]'''''
+** ''[[The Florida Project]]''
+** ''[[Get Out]]''
+** ''[[Good Time (film)|Good Time]]''
+** ''[[I, Tonya]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Documentary|Best Documentary Feature]]}}
+* '''''[[Strong Island (film)|Strong Island]]'''''
+** ''[[Ex Libris: The New York Public Library]]''
+** ''Rat Film''
+** ''[[Whose Streets?]]''
+** ''[[The Work (film)|The Work]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Director|Breakthrough Director]]}}
+* '''[[Jordan Peele]] – ''[[Get Out]]'''''
+** [[Maggie Betts]] – ''[[Novitiate (film)|Novitiate]]''
+** [[Greta Gerwig]] – ''[[Lady Bird (film)|Lady Bird]]''
+** [[Kogonada]] – ''[[Columbus (2017 film)|Columbus]]''
+** Joshua Z. Weinstein – ''[[Menashe (film)|Menashe]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Performer|Breakthrough Actor]]}}
+* '''[[Timothée Chalamet]] – ''[[Call Me by Your Name (film)|Call Me by Your Name]]'' as Elio Perlman'''
+** [[Mary J. Blige]] – ''[[Mudbound (film)|Mudbound]]'' as Florence Jackson
+** [[Harris Dickinson]] – ''[[Beach Rats]]'' as Frankie
+** [[Kelvin Harrison Jr.]] – ''[[It Comes at Night]]'' as Travis
+** [[Brooklynn Prince]] – ''[[The Florida Project]]'' as Moonee
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actor|Best Actor]]}}
+* '''[[James Franco]] – ''[[The Disaster Artist (film)|The Disaster Artist]]'' as [[Tommy Wiseau]]'''
+** [[Willem Dafoe]] – ''[[The Florida Project]]'' as Bobby Hicks
+** [[Daniel Kaluuya]] – ''[[Get Out]]'' as Chris Washington
+** [[Robert Pattinson]] – ''Good Time'' as Constantine "Connie" Nikas
+** [[Adam Sandler]] – ''[[The Meyerowitz Stories]]'' as Danny Meyerowitz
+** [[Harry Dean Stanton]] as Lucky – ''[[Lucky (2017 American film)|Lucky]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actress|Best Actress]]}}
+* '''[[Saoirse Ronan]] – ''[[Lady Bird (film)|Lady Bird]]'' as Christine "Lady Bird" McPherson'''
+** [[Melanie Lynskey]] – ''[[I Don't Feel at Home in This World Anymore]]'' as Ruth Kimke
+** [[Haley Lu Richardson]] – ''[[Columbus (2017 film)|Columbus]]'' as Casey
+** [[Margot Robbie]] – ''[[I, Tonya]]'' as [[Tonya Harding]]
+** [[Lois Smith]] – ''[[Marjorie Prime]]'' as Marjorie Lancaster
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Screenplay|Best Screenplay]]}}
+* '''[[Jordan Peele]] – ''[[Get Out]]'''''
+** [[Emily V. Gordon]] and [[Kumail Nanjiani]] – ''[[The Big Sick]]''
+** [[Mike White (filmmaker)|Mike White]] – ''[[Brad's Status]]''
+** [[James Ivory]] – ''[[Call Me by Your Name (film)|Call Me by Your Name]]''
+** [[Kogonada]] – ''[[Columbus (2017 film)|Columbus]]''
+** [[Greta Gerwig]] – ''[[Lady Bird (film)|Lady Bird]]''
+| style="vertical-align:top; width:50%;"|  {{Award category|#ccccff|[[Gotham Independent Film Audience Award|Audience Award]]}}
+* '''''[[Get Out]]'''''
+** ''[[Call Me by Your Name (film)|Call Me by Your Name]]''
+** ''[[Columbus (2017 film)|Columbus]]''
+** ''[[Ex Libris: The New York Public Library]]''
+** ''[[The Florida Project]]''
+** ''[[Good Time (film)|Good Time]]''
+** ''[[I, Tonya]]''
+** ''[[Lady Bird (film)|Lady Bird]]''
+** ''[[Menashe (film)|Menashe]]''
+** ''[[Novitiate (film)|Novitiate]]''
+** ''Rat Film''
+** ''[[Strong Island (film)|Strong Island]]''
+** ''[[Whose Streets?]]''
+** ''[[The Work (film)|The Work]]''
+|}
+
+===Television===
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Series – Long Form|Breakthrough Series – Long Form]]}}
+* '''''[[Atlanta (TV series)|Atlanta]]'''''
+** ''[[Better Things (TV series)|Better Things]]''
+** ''[[Dear White People (TV series)|Dear White People]]''
+** ''[[Fleabag]]''
+** ''[[Search Party (2016 TV series)|Search Party]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Series – Short Form|Breakthrough Series – Short Form]]}}
+* '''''The Strange Eyes of Dr. Myes'''''
+** ''555''
+** ''Inconceivable''
+** ''Junior''
+** ''Let Me Die a Nun''
+|-
+|}
+
+==Special awards==
+===Special Jury Award – Ensemble Performance===
+* '''''Mudbound'' – [[Jonathan Banks]], [[Mary J. Blige]], [[Jason Clarke]], [[Garrett Hedlund]], [[Jason Mitchell (actor)|Jason Mitchell]], [[Rob Morgan (actor)|Rob Morgan]], and [[Carey Mulligan]]'''
+
+===Made in NY Award===
+* [[Michael Kenneth Williams]]
+
+===Gotham Tributes===
+* [[Jason Blum]]
+* [[Sofia Coppola]]
+* [[Al Gore]]
+* [[Dustin Hoffman]]
+* [[Nicole Kidman]]
+* [[Edward Lachman|Ed Lachman]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://gotham.ifp.org/}}
+
+{{Gotham Awards}}
+
+[[Category:2017 film awards]]
+[[Category:Gotham Awards|2017]]

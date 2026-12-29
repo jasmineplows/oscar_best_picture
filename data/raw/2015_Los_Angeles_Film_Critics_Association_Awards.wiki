@@ -1,0 +1,83 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox film award
+| name          = 41st LAFCA Awards
+| date          = December 6, 2015
+| award1_type   = Best Picture
+| award1_winner = ''[[Spotlight (film)|Spotlight]]''
+| previous      = [[2014 Los Angeles Film Critics Association Awards|40th]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2016 Los Angeles Film Critics Association Awards|42nd]]
+}}
+
+The '''41st Los Angeles Film Critics Association Awards''', given by the [[Los Angeles Film Critics Association]] (LAFCA), honored the best in film for [[2015 in film|2015]].<ref>{{cite news|title=Los Angeles Film Critics Name ‘Spotlight’ Best Film of the Year|last=Tapley|first=Kristopher|url=https://variety.com/2015/film/in-contention/los-angeles-film-critics-association-winners-in-progress-1201655037/|work=[[Variety (magazine)|Variety]]|accessdate=6 December 2015|date=6 December 2015|archive-date=8 November 2020|archive-url=https://web.archive.org/web/20201108135820/https://variety.com/2015/film/in-contention/los-angeles-film-critics-association-winners-in-progress-1201655037/|url-status=live}}</ref>
+
+==Winners==
+[[File:George Miller by Gage Skidmore.jpg|thumb|right|150px|[[George Miller (director)|George Miller]], Best Director winner]]
+[[File:Michael Fassbender by Gage Skidmore 2.jpg|thumb|right|150px|[[Michael Fassbender]], Best Actor winner]]
+[[File:Charlotte Rampling Cannes 2011.jpg|thumb|right|150px|[[Charlotte Rampling]], Best Actress winner]]
+[[File:Michael Shannon 16 (25072408285) (cropped).jpg|thumb|right|150px|[[Michael Shannon]], Best Supporting Actor winner]]
+[[File:Alicia Vikander (23772044212) (cropped).jpg|thumb|right|150px|[[Alicia Vikander]], Best Supporting Actress winner]]
+[[File:Tom McCarthy (cropped).jpg|thumb|right|150px|[[Tom McCarthy (director)|Tom McCarthy]], Best Screenplay co-winner]]
+
+*'''Best Picture:'''
+**'''''[[Spotlight (film)|Spotlight]]'''''
+***Runner-up: ''[[Mad Max: Fury Road]]''
+*'''Best Director:'''
+**'''[[George Miller (director)|George Miller]]''' – '''''[[Mad Max: Fury Road]]'''''
+***Runner-up: [[Todd Haynes]] – ''[[Carol (film)|Carol]]''
+*'''Best Actor:'''
+**'''[[Michael Fassbender]]''' – '''''[[Steve Jobs (film)|Steve Jobs]]'''''
+***Runner-up: [[Géza Röhrig]] – ''[[Son of Saul]]''
+*'''Best Actress:'''
+**'''[[Charlotte Rampling]]''' – '''''[[45 Years]]'''''
+***Runner-up: [[Saoirse Ronan]] – ''[[Brooklyn (film)|Brooklyn]]''
+*'''Best Supporting Actor:'''
+**'''[[Michael Shannon]]''' – '''''[[99 Homes]]'''''
+***Runner-up: [[Mark Rylance]] – ''[[Bridge of Spies (film)|Bridge of Spies]]''
+*'''Best Supporting Actress:'''
+**'''[[Alicia Vikander]]''' – '''''[[Ex Machina (film)|Ex Machina]]'''''
+***Runner-up: [[Kristen Stewart]] – ''[[Clouds of Sils Maria]]''
+*'''Best Screenplay:'''
+**'''[[Josh Singer]] and [[Tom McCarthy (director)|Tom McCarthy]]''' – '''''[[Spotlight (film)|Spotlight]]'''''
+***Runner-up: [[Charlie Kaufman]] – ''[[Anomalisa]]''
+*'''Best Cinematography:'''
+**'''[[John Seale]]''' – '''''[[Mad Max: Fury Road]]'''''
+***Runner-up: [[Edward Lachman]] – ''[[Carol (film)|Carol]]''
+*'''Best Editing:'''
+**'''[[Hank Corwin]]''' – '''''[[The Big Short (film)|The Big Short]]'''''
+***Runner-up: [[Margaret Sixel]] – ''[[Mad Max: Fury Road]]''
+*'''Best Production Design:'''
+**'''[[Colin Gibson (production designer)|Colin Gibson]]''' – '''''[[Mad Max: Fury Road]]'''''
+***Runner-up: [[Judy Becker]] – ''[[Carol (film)|Carol]]''
+*'''Best Music Score:'''
+**'''[[Carter Burwell]]''' – '''''[[Anomalisa#Soundtrack|Anomalisa]]'' and ''[[Carol (soundtrack)|Carol]]'''''
+***Runner-up: [[Ennio Morricone]] – ''[[The Hateful Eight (soundtrack)|The Hateful Eight]]''
+*'''Best Foreign Language Film:'''
+**'''''[[Son of Saul]]''''' • '''[[Hungary]]'''
+***Runner-up: ''[[The Tribe (2014 film)|The Tribe]]'' • [[Ukraine]]
+*'''Best Documentary/Non-Fiction Film:'''
+**'''''[[Amy (2015 film)|Amy]]'''''
+***Runner-up: ''[[The Look of Silence]]''
+*'''Best Animation:'''
+**'''''[[Anomalisa]]'''''
+***Runner-up: ''[[Inside Out]]''
+*'''New Generation Award:'''
+**[[Ryan Coogler]] – ''[[Creed (film)|Creed]]''
+*'''Career Achievement Award:'''
+**[[Anne V. Coates]]
+*'''Special Citation:'''
+**[[David Shepard (film preservationist)|David Shepard]]
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://web.archive.org/web/20151207221348/http://www.lafca.net/years/2015.html 41st Annual Los Angeles Film Critics Association Awards]
+
+{{LAFCA Awards Chron}}
+
+[[Category:Los Angeles Film Critics Association Awards|2015]]
+[[Category:2015 film awards|Los Angeles Film Critics Association Awards]]
+[[Category:2015 in American cinema|Los Angeles Film Critics Association Awards]]
+[[Category:2015 in Los Angeles|Los Angeles Film Critics Association Awards]]
+[[Category:December 2015 in the United States|Los Angeles Film Critics Association Awards]]

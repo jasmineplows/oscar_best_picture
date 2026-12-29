@@ -1,0 +1,347 @@
+{{Short description|2013 US film awards}}
+{{Infobox film awards
+| number           = 18
+| award            = Critics' Choice Awards
+| date             = January 10, 2013
+| host             = [[Sam Rubin]]
+| best_film        = '''''[[Argo (2012 film)|Argo]]'''''
+| most_wins        = ''[[Silver Linings Playbook]]'' (4)
+| most_nominations = ''[[Lincoln (film)|Lincoln]]'' (13)
+| website          = {{url|https://www.criticschoice.com}}
+| network          = [[The CW]]
+| last             = 17th
+| next             = 19th
+}}
+
+The '''18th Critics' Choice Awards''' were presented on January 10, 2013 at the Barker Hangar at the [[Santa Monica Airport]], honoring the finest achievements of [[2012 in film|2012 filmmaking]].<ref>{{cite magazine |url=https://ew.com/article/2013/01/10/critics-choice-awards-winners/ |title=Critics' Choice Awards: 'Argo', 'Silver Linings Playbook' big winners |last=Vary |first=Adam B. |date=January 10, 2013 |magazine=[[Entertainment Weekly]] |access-date=January 10, 2013}}</ref> The ceremony was broadcast on [[The CW]] and hosted by [[Sam Rubin]].<ref>{{cite web |url=https://deadline.com/2013/01/sam-rubin-critics-choice-movie-awards-host-cw-400197/ |title=Sam Rubin to Host Critics' Choice Movie Awards |author=The Deadline Team |date=January 9, 2013 |work=[[Deadline Hollywood]] |access-date=January 9, 2013}}</ref> The nominees were announced on December 11, 2012.<ref>{{cite web |url=https://www.indiewire.com/awards/industry/basically-every-movie-nominated-in-bfca-critics-choice-awards-lineup-lincoln-leads-field-103060/ |title=Basically Every Movie Nominated in BFCA Critics' Choice Awards Lineup; 'Lincoln' Leads Field |last=Lyttelton |first=Oliver |date=December 11, 2012 |publisher=[[IndieWire]] |access-date=December 11, 2012 |archive-date=June 18, 2023 |archive-url=https://web.archive.org/web/20230618222202/https://www.indiewire.com/awards/industry/basically-every-movie-nominated-in-bfca-critics-choice-awards-lineup-lincoln-leads-field-103060/ |url-status=dead }}</ref>
+
+==Winners and nominees==
+[[File:Ben Affleck by Gage Skidmore 3.jpg|thumb|right|150px|[[Ben Affleck]], Best Director winner]]
+[[File:Daniel Day-Lewis, Jaguar, Mille Miglia 2013 cropped.jpg|thumb|right|150px|[[Daniel Day-Lewis]], Best Actor winner]]
+[[File:SDCC 2015 - Jessica Chastain (19111308673) (cropped).jpg|thumb|right|150px|[[Jessica Chastain]], Best Actress winner]]
+[[File:Philip Seymour Hoffman 2011.jpg|thumb|right|150px|[[Philip Seymour Hoffman]], Best Supporting Actor winner]]
+[[File:Anne Hathaway at MIFF (cropped).jpg|thumb|right|150px|[[Anne Hathaway]], Best Supporting Actress winner]]
+[[File:Quentin Tarantino by Gage Skidmore.jpg|thumb|right|150px|[[Quentin Tarantino]], Best Original Screenplay winner]]
+[[File:Tony Kushner - Hollywood and Socialism - The Laura Flanders Show.png|thumb|right|150px|[[Tony Kushner]], Best Adapted Screenplay winner]]
+[[File:Daniel Craig - Film Premiere "Spectre" 007 - on the Red Carpet in Berlin (22387409720) (cropped).jpg|thumb|right|150px|[[Daniel Craig]], Best Actor in an Action Movie winner]]
+[[File:Jennifer Lawrence SDCC 2015 X-Men.jpg|thumb|right|150px|[[Jennifer Lawrence]], Best Actress in an Action Movie and Best Actress in a Comedy Movie winner]]
+[[File:Bradley Cooper (3699322472) (cropped).jpg|thumb|right|150px|[[Bradley Cooper]], Best Actor in a Comedy Movie winner]]
+
+{| class=wikitable
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Picture}}
+'''''[[Argo (2012 film)|Argo]]'''''
+* ''[[Beasts of the Southern Wild]]''
+* ''[[Django Unchained]]''
+* ''[[Les Misérables (2012 film)|Les Misérables]]''
+* ''[[Life of Pi (film)|Life of Pi]]''
+* ''[[Lincoln (film)|Lincoln]]''
+* ''[[The Master (2012 film)|The Master]]''
+* ''[[Moonrise Kingdom]]''
+* ''[[Silver Linings Playbook]]''
+* ''[[Zero Dark Thirty]]''
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Director}}
+'''[[Ben Affleck]] – ''[[Argo (2012 film)|Argo]]'''''
+* [[Kathryn Bigelow]] – ''[[Zero Dark Thirty]]''
+* [[Tom Hooper]] – ''[[Les Misérables (2012 film)|Les Misérables]]''
+* [[Ang Lee]] – ''[[Life of Pi (film)|Life of Pi]]''
+* [[David O. Russell]] – ''[[Silver Linings Playbook]]''
+* [[Steven Spielberg]] – ''[[Lincoln (film)|Lincoln]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Actor}}
+'''[[Daniel Day-Lewis]] – ''[[Lincoln (film)|Lincoln]]'' as [[Abraham Lincoln]]'''
+* [[Bradley Cooper]] – ''[[Silver Linings Playbook]]'' as Patrizio "Pat" Solitano Jr.
+* [[John Hawkes (actor)|John Hawkes]] – ''[[The Sessions (2012 film)|The Sessions]]'' as [[Mark O'Brien (poet)|Mark O'Brien]]
+* [[Hugh Jackman]] – ''[[Les Misérables (2012 film)|Les Misérables]]'' as [[Jean Valjean]]
+* [[Joaquin Phoenix]] – ''[[The Master (2012 film)|The Master]]'' as Freddie Quell
+* [[Denzel Washington]] – ''[[Flight (2012 film)|Flight]]'' as William "Whip" Whitaker Sr.
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Actress}}
+'''[[Jessica Chastain]] – ''[[Zero Dark Thirty]]'' as Maya Harris'''
+* [[Marion Cotillard]] – ''[[Rust and Bone]]'' as Stéphanie
+* [[Jennifer Lawrence]] – ''[[Silver Linings Playbook]]'' as Tiffany Maxwell
+* [[Emmanuelle Riva]] – ''[[Amour (2012 film)|Amour]]'' as Anne Laurent
+* [[Quvenzhané Wallis]] – ''[[Beasts of the Southern Wild]]'' as Hushpuppy
+* [[Naomi Watts]] – ''[[The Impossible (2012 film)|The Impossible]]'' as [[María Belón|Maria Bennett]]
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Supporting Actor}}
+'''[[Philip Seymour Hoffman]] – ''[[The Master (2012 film)|The Master]]'' as Lancaster Dodd'''
+* [[Alan Arkin]] – ''[[Argo (2012 film)|Argo]]'' as Lester Siegel
+* [[Javier Bardem]] – ''[[Skyfall]]'' as [[Raoul Silva]]
+* [[Robert De Niro]] – ''[[Silver Linings Playbook]]'' as Patrizio "Pat" Solitano Sr.
+* [[Tommy Lee Jones]] – ''[[Lincoln (film)|Lincoln]]'' as [[Thaddeus Stevens]]
+* [[Matthew McConaughey]] – ''[[Magic Mike]]'' as Dallas
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Supporting Actress}}
+'''[[Anne Hathaway]] – ''[[Les Misérables (2012 film)|Les Misérables]]'' as [[Fantine]]'''
+* [[Amy Adams]] – ''[[The Master (2012 film)|The Master]]'' as Peggy Dodd
+* [[Judi Dench]] – ''[[Skyfall]]'' as [[M (James Bond)|M]]
+* [[Ann Dowd]] – ''[[Compliance (film)|Compliance]]'' as Sandra Frum
+* [[Sally Field]] – ''[[Lincoln (film)|Lincoln]]'' as [[Mary Todd Lincoln]]
+* [[Helen Hunt]] – ''[[The Sessions (2012 film)|The Sessions]]'' as [[Cheryl Cohen-Greene]]
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Young Actor/Actress}}
+'''[[Quvenzhané Wallis]] – ''[[Beasts of the Southern Wild]]'' as Hushpuppy'''
+* [[Elle Fanning]] – ''[[Ginger & Rosa]]'' as Ginger
+* [[Kara Hayward]] – ''[[Moonrise Kingdom]]'' as Suzy Bishop
+* [[Tom Holland]] – ''[[The Impossible (2012 film)|The Impossible]]'' as Lucas Bennett
+* [[Logan Lerman]] – ''[[The Perks of Being a Wallflower (film)|The Perks of Being a Wallflower]]'' as Charlie Kelmeckis
+* [[Suraj Sharma]] – ''[[Life of Pi (film)|Life of Pi]]'' as Piscine "Pi" Patel
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Acting Ensemble}}
+'''''[[Silver Linings Playbook]]'''''
+* ''[[Argo (2012 film)|Argo]]''
+* ''[[The Best Exotic Marigold Hotel]]''
+* ''[[Les Misérables (2012 film)|Les Misérables]]''
+* ''[[Lincoln (film)|Lincoln]]''
+* ''[[Moonrise Kingdom]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Original Screenplay}}
+'''''[[Django Unchained]]'' – [[Quentin Tarantino]]'''
+* ''[[Flight (2012 film)|Flight]]'' – [[John Gatins]]
+* ''[[Looper (film)|Looper]]'' – [[Rian Johnson]]
+* ''[[The Master (2012 film)|The Master]]'' – [[Paul Thomas Anderson]]
+* ''[[Moonrise Kingdom]]'' – [[Wes Anderson]] and [[Roman Coppola]]
+* ''[[Zero Dark Thirty]]'' – [[Mark Boal]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Adapted Screenplay}}
+'''''[[Lincoln (film)|Lincoln]]'' – [[Tony Kushner]]'''
+* ''[[Argo (2012 film)|Argo]]'' – [[Chris Terrio]]
+* ''[[Life of Pi (film)|Life of Pi]]'' – [[David Magee]]
+* ''[[The Perks of Being a Wallflower (film)|The Perks of Being a Wallflower]]'' – [[Stephen Chbosky]]
+* ''[[Silver Linings Playbook]]'' – [[David O. Russell]]
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Animated Feature}}
+'''''[[Wreck-It Ralph]]'''''
+* ''[[Brave (2012 film)|Brave]]''
+* ''[[Frankenweenie (2012 film)|Frankenweenie]]''
+* ''[[Madagascar 3: Europe's Most Wanted]]''
+* ''[[ParaNorman]]''
+* ''[[Rise of the Guardians]]''
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Action Movie}}
+'''''[[Skyfall]]'''''
+* ''[[The Avengers (2012 film)|The Avengers]]''
+* ''[[The Dark Knight Rises]]''
+* ''[[Looper (film)|Looper]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Actor in an Action Movie}}
+'''[[Daniel Craig]] – ''[[Skyfall]]'' as [[Portrayal of James Bond in film|James Bond]]'''
+* [[Christian Bale]] – ''[[The Dark Knight Rises]]'' as [[Bruce Wayne (Dark Knight trilogy)|Bruce Wayne / Batman]]
+* [[Robert Downey Jr.]] – ''[[The Avengers (2012 film)|The Avengers]]'' as [[Tony Stark (Marvel Cinematic Universe)|Tony Stark / Iron Man]]
+* [[Joseph Gordon-Levitt]] – ''[[Looper (film)|Looper]]'' as Joe
+* [[Jake Gyllenhaal]] – ''[[End of Watch]]'' as Officer Brian Taylor
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Actress in an Action Movie}}
+'''[[Jennifer Lawrence]] – ''[[The Hunger Games (film)|The Hunger Games]]'' as [[Katniss Everdeen]]'''
+* [[Emily Blunt]] – ''[[Looper (film)|Looper]]'' as Sara
+* [[Gina Carano]] – ''[[Haywire (2011 film)|Haywire]]'' as Mallory Kane
+* [[Judi Dench]] – ''[[Skyfall]]'' as [[M (James Bond)|M]]
+* [[Anne Hathaway]] – ''[[The Dark Knight Rises]]'' as [[Catwoman in other media#The Dark Knight Rises (2012)|Selina Kyle / Catwoman]]
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Documentary Feature}}
+'''''[[Searching for Sugar Man]]'''''
+* ''[[Bully (2011 film)|Bully]]''
+* ''[[The Central Park Five (film)|The Central Park Five]]''
+* ''[[The Imposter (2012 film)|The Imposter]]''
+* ''[[The Queen of Versailles]]''
+* ''[[West of Memphis]]''
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Comedy Movie}}
+'''''[[Silver Linings Playbook]]'''''
+* ''[[21 Jump Street (film)|21 Jump Street]]''
+* ''[[Bernie (2011 film)|Bernie]]''
+* ''[[Ted (film)|Ted]]''
+* ''[[This Is 40]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Actor in a Comedy Movie}}
+'''[[Bradley Cooper]] – ''[[Silver Linings Playbook]]'' as Patrizio "Pat" Solitano Jr.'''
+* [[Jack Black]] – ''[[Bernie (2011 film)|Bernie]]'' as [[Bernie Tiede]]
+* [[Paul Rudd]] – ''[[This Is 40]]'' as Pete
+* [[Channing Tatum]] – ''[[21 Jump Street (film)|21 Jump Street]]'' as Greg Jenko
+* [[Mark Wahlberg]] – ''[[Ted (film)|Ted]]'' as John Bennett
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Actress in a Comedy Movie}}
+'''[[Jennifer Lawrence]] – ''[[Silver Linings Playbook]]'' as Tiffany Maxwell'''
+* [[Mila Kunis]] – ''[[Ted (film)|Ted]]'' as Lori Collins
+* [[Shirley MacLaine]] – ''[[Bernie (2011 film)|Bernie]]'' as Marjorie Nugent
+* [[Leslie Mann]] – ''[[This Is 40]]'' as Debbie
+* [[Rebel Wilson]] – ''[[Pitch Perfect]]'' as Patricia "Fat Amy" Hobart
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Sci-Fi/Horror Movie}}
+'''''[[Looper (film)|Looper]]'''''
+* ''[[The Cabin in the Woods]]''
+* ''[[Prometheus (2012 film)|Prometheus]]''
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Foreign Language Film}}
+'''''[[Amour (2012 film)|Amour]]'' • [[Austria]] / [[France]] / [[Germany]]'''
+* ''[[The Intouchables]]'' • [[France]]
+* ''[[A Royal Affair]]'' • [[Denmark]]
+* ''[[Rust and Bone]]'' • [[France]]
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Art Direction}}
+'''''[[Anna Karenina (2012 film)|Anna Karenina]]'' – [[Sarah Greenwood]] (Production Design) / [[Katie Spencer]] (Set Decoration)'''
+* ''[[The Hobbit: An Unexpected Journey]]'' – [[Dan Hennah]] (Production Design) / [[Simon Bright]] and [[Ra Vincent]] (Set Decoration)
+* ''[[Les Misérables (2012 film)|Les Misérables]]'' – [[Eve Stewart]] (Production Design) / [[Anna Lynch-Robinson]] (Set Decoration)
+* ''[[Life of Pi (film)|Life of Pi]]'' – [[David Gropman]] (Production Design) / [[Anna Pinnock]] (Set Decoration)
+* ''[[Lincoln (film)|Lincoln]]'' – [[Rick Carter]] (Production Design) / [[Jim Erickson]] (Set Decoration)
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Cinematography}}
+'''''[[Life of Pi (film)|Life of Pi]]'' – [[Claudio Miranda]]'''
+* ''[[Les Misérables (2012 film)|Les Misérables]]'' – [[Danny Cohen (cinematographer)|Danny Cohen]]
+* ''[[Lincoln (film)|Lincoln]]'' – [[Janusz Kamiński]]
+* ''[[The Master (2012 film)|The Master]]'' – [[Mihai Mălaimare Jr.]]
+* ''[[Skyfall]]'' – [[Roger Deakins]]
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Costume Design}}
+'''''[[Anna Karenina (2012 film)|Anna Karenina]]'' – [[Jacqueline Durran]]'''
+* ''[[Cloud Atlas (film)|Cloud Atlas]]'' – [[Kym Barrett]] and Pierre-Yves Gayraud
+* ''[[The Hobbit: An Unexpected Journey]]'' – Bob Buck, Ann Maskrey, and [[Richard Taylor (filmmaker)|Richard Taylor]]
+* ''[[Les Misérables (2012 film)|Les Misérables]]'' – [[Paco Delgado]]
+* ''[[Lincoln (film)|Lincoln]]'' – [[Joanna Johnston]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Editing}}
+'''''[[Zero Dark Thirty]]'' – [[William Goldenberg]] and [[Dylan Tichenor]]'''
+* ''[[Argo (2012 film)|Argo]]'' – [[William Goldenberg]]
+* ''[[Les Misérables (2012 film)|Les Misérables]]'' – [[Chris Dickens]] and [[Melanie Oliver]]
+* ''[[Life of Pi (film)|Life of Pi]]'' – [[Tim Squyres]]
+* ''[[Lincoln (film)|Lincoln]]'' – [[Michael Kahn (film editor)|Michael Kahn]]
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Score}}
+'''''[[Lincoln (film)|Lincoln]]'' – [[John Williams]]'''
+* ''[[Argo (2012 film)|Argo]]'' – [[Alexandre Desplat]]
+* ''[[Life of Pi (film)|Life of Pi]]'' – [[Mychael Danna]]
+* ''[[The Master (2012 film)|The Master]]'' – [[Jonny Greenwood]]
+* ''[[Moonrise Kingdom]]'' – [[Alexandre Desplat]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Song}}
+'''"[[Skyfall (song)|Skyfall]]" – ''[[Skyfall]]'''''
+* "[[For You (Keith Urban song)|For You]]" – ''[[Act of Valor]]''
+* "Learn Me Right" – ''[[Brave (2012 film)|Brave]]''
+* "Still Alive" – ''Paul Williams Still Alive''
+* "[[Suddenly (Les Misérables song)|Suddenly]]" – ''[[Les Misérables (2012 film)|Les Misérables]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Makeup}}
+'''''[[Cloud Atlas (film)|Cloud Atlas]]'''''
+* ''[[The Hobbit: An Unexpected Journey]]''
+* ''[[Les Misérables (2012 film)|Les Misérables]]''
+* ''[[Lincoln (film)|Lincoln]]''
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Visual Effects}}
+'''''[[Life of Pi (film)|Life of Pi]]'''''
+* ''[[The Avengers (2012 film)|The Avengers]]''
+* ''[[Cloud Atlas (film)|Cloud Atlas]]''
+* ''[[The Dark Knight Rises]]''
+* ''[[The Hobbit: An Unexpected Journey]]''
+|}
+
+===Favorite Film Franchise===
+(Public voting category)
+
+'''''[[The Twilight Saga (film series)|The Twilight Saga]]''''' <ref>{{cite web |url=https://www.inquisitr.com/477759/the-twilight-saga-triumphs-at-critics-choice-awards-for-favorite-film-franchise |title='The Twilight Saga' Triumphs at Critics' Choice Awards for Favorite Film Franchise |last=Mackinley |first=Page |date=January 11, 2013 |publisher=[[Inquisitr]] |access-date=January 11, 2013}}</ref>
+* ''[[Batman in film|Batman]]''
+* ''[[Harry Potter (film series)|Harry Potter]]''
+* ''[[Indiana Jones]]''
+* ''[[List of James Bond films|James Bond]]''
+* ''[[The Lord of the Rings (film series)|The Lord of the Rings]]''
+* ''[[Spider-Man in film|Spider-Man]]''
+* ''[[List of Star Trek films|Star Trek]]''
+* ''[[Star Wars]]''
+* ''[[Toy Story (franchise)|Toy Story]]''
+
+===Louis XIII Genius Award===
+'''[[Judd Apatow]]''' <ref>{{cite web |url=https://www.thewrap.com/critics-choice-movie-awards-say-judd-apatow-genius-70416/ |title=Judd Apatow is a Genius, Say Critics' Choice Movie Awards |last=Pond |first=Steve |date=December 20, 2012 |work=[[TheWrap]] |access-date=December 20, 2012}}</ref>
+
+==Statistics==
+{| class="wikitable" rowspan="2" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="width:55px;"| Nominations
+! scope="col" style="text-align:center;"| Film
+|-
+| 13
+| ''[[Lincoln (film)|Lincoln]]''
+|-
+| 11
+| ''[[Les Misérables (2012 film)|Les Misérables]]''
+|-
+| 10
+| ''[[Silver Linings Playbook]]''
+|-
+| 9
+| ''[[Life of Pi (film)|Life of Pi]]''
+|-
+| rowspan="3" | 7
+| ''[[Argo (2012 film)|Argo]]''
+|-
+| ''[[The Master (2012 film)|The Master]]''
+|-
+| ''[[Skyfall]]''
+|-
+| rowspan="3" | 5
+| ''[[Looper (film)|Looper]]''
+|-
+| ''[[Moonrise Kingdom]]''
+|-
+| ''[[Zero Dark Thirty]]''
+|-
+| rowspan="2" | 4
+| ''[[The Dark Knight Rises]]''
+|-
+| ''[[The Hobbit: An Unexpected Journey]]''
+|-
+| rowspan="6" | 3
+| ''[[The Avengers (2012 film)|The Avengers]]''
+|-
+| ''[[Beasts of the Southern Wild]]''
+|-
+| ''[[Bernie (2011 film)|Bernie]]''
+|-
+| ''[[Cloud Atlas (film)|Cloud Atlas]]''
+|-
+| ''[[Ted (film)|Ted]]''
+|-
+| ''[[This Is 40]]''
+|-
+| rowspan="10" | 2
+| ''[[21 Jump Street (film)|21 Jump Street]]''
+|-
+| ''[[Amour (2012 film)|Amour]]''
+|-
+| ''[[Anna Karenina (2012 film)|Anna Karenina]]''
+|-
+| ''[[Brave (2012 film)|Brave]]''
+|-
+| ''[[Django Unchained]]''
+|-
+| ''[[Flight (2012 film)|Flight]]''
+|-
+| ''[[The Impossible (2012 film)|The Impossible]]''
+|-
+| ''[[The Perks of Being a Wallflower (film)|The Perks of Being a Wallflower]]''
+|-
+| ''[[Rust and Bone]]''
+|-
+| ''[[The Sessions (2012 film)|The Sessions]]''
+|}
+
+{| class="wikitable" rowspan="2" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="width:55px;"| Wins
+! scope="col" style="text-align:center;"| Film
+|-
+| 4
+| ''[[Silver Linings Playbook]]''
+|-
+| rowspan="2" | 3
+| ''[[Lincoln (film)|Lincoln]]''
+|-
+| ''[[Skyfall]]''
+|-
+| rowspan="4" | 2
+| ''[[Anna Karenina (2012 film)|Anna Karenina]]''
+|-
+| ''[[Argo (2012 film)|Argo]]''
+|-
+| ''[[Life of Pi (film)|Life of Pi]]''
+|-
+| ''[[Zero Dark Thirty]]''
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://www.criticschoice.com/movie-awards/18th-annual-critics-choice-movie-awards-2013-best-picture-argo/ 18th Annual Critics' Choice Movie Awards (2013) – Best Picture: Argo] {{web archive |url=https://web.archive.org/web/20140119182458/http://www.criticschoice.com/movie-awards/18th-annual-critics-choice-movie-awards-2013-best-picture-argo/ |date=January 19, 2014}} at [[Critics Choice Association]]
+
+{{BFCA Awards Chron}}
+
+{{DEFAULTSORT:Critics' Choice Awards, 18}}
+[[Category:Broadcast Film Critics Association Awards]]
+[[Category:2012 film awards]]

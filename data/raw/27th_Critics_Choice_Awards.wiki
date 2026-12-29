@@ -1,0 +1,655 @@
+{{Short description|2022 US film and television awards}}
+{{Use American English|date=December 2025}}
+{{Use mdy dates|date=December 2025}}
+{{Infobox award
+| name             = 27th Critics' Choice Awards
+| date             = March 13, 2022
+| site             = {{Plainlist|
+* [[Fairmont Century Plaza]], [[Los Angeles]], [[California]], [[United States]]
+* [[Savoy Hotel]], [[London]], [[United Kingdom]]
+}}
+| host             = {{Plainlist|
+* [[Taye Diggs]]
+* [[Nicole Byer]]
+}}
+| most_wins        = Film:<br>''[[The Power of the Dog (film)|The Power of the Dog]]'' (4)<br>Television:<br>''[[Ted Lasso]]'' (4)
+| most_nominations = Film:<br>''[[Belfast (film)|Belfast]]'' / ''[[West Side Story (2021 film)|West Side Story]]'' (11)<br>Television:<br>''[[Succession (TV series)|Succession]]'' (8)
+| award1_type      = [[Critics' Choice Movie Award for Best Picture|Best Picture]]
+| award1_winner    = ''The Power of the Dog''
+| award2_type      = [[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+| award2_winner    = ''Ted Lasso''
+| award3_type      = [[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+| award3_winner    = ''Succession''
+| award4_type      = [[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]
+| award4_winner    = ''[[Mare of Easttown]]''
+| award5_type      = [[Critics' Choice Television Award for Best Movie/Miniseries|Best Movie Made for Television]]
+| award5_winner    = ''[[Oslo (film)|Oslo]]''
+| website          = {{url|https://www.criticschoice.com}}
+| network          = [[The CW]] / [[TBS (American TV channel)|TBS]]
+| previous         = [[26th Critics' Choice Awards|26th]]
+| next             = [[28th Critics' Choice Awards|28th]]
+}}
+
+The '''27th Critics' Choice Awards''' were presented on March 13, 2022, at the [[Fairmont Century Plaza]] in [[Los Angeles]], [[California]], and the [[Savoy Hotel]] in [[London]], honoring the finest achievements of filmmaking and television programming in 2021.<ref>{{cite web |url=https://variety.com/2022/awards/news/critics-choice-awards-2022-london-los-angeles-1235183293/ |title=Critics Choice Awards to Hold Simultaneous Ceremonies in London and Los Angeles |last=Murphy |first=J. Kim |date=February 16, 2022 |work=[[Variety (magazine)|Variety]] |access-date=February 16, 2022}}</ref><ref>{{cite web |url=https://deadline.com/2021/05/critics-choice-awards-2022-timeline-air-live-the-cw-1234755111/ |title=Critics Choice Awards Sets 2022 Timeline; Will Air Live on The CW |last=Petski |first=Denise |date=May 12, 2021 |work=[[Deadline Hollywood]] |access-date=May 12, 2021}}</ref><ref>{{cite web |url=https://deadline.com/2021/10/critics-choice-awards-vow-to-keep-january-9-date-and-cw-telecast-despite-embattled-golden-globes-hostile-move-to-exact-same-evening-1234857005/ |title=Critics Choice Awards Vow to Keep January 9 Date and CW Telecast Despite Embattled Golden Globes 'Hostile' Move to Exact Same Evening |last=Hammond |first=Pete |date=October 16, 2021 |work=[[Deadline Hollywood]] |access-date=October 16, 2021}}</ref><ref>{{cite web |url=https://deadline.com/2021/12/critics-choice-awards-going-ahead-with-televised-live-show-january-9-promises-safest-show-ever-1234900006/ |title=Critics Choice Awards Going Ahead with Televised Live Show January 9; Promises Safest Show Ever |last=Hammond |first=Pete |date=December 20, 2021 |work=[[Deadline Hollywood]] |access-date=December 20, 2021}}</ref><ref name="Ceremony">{{cite web |url=https://deadline.com/2022/01/critics-choice-awards-new-date-bafta-conflict-1234909736/ |title=Critics Choice Live Telecast Rescheduled for March 13, Same Date as BAFTA Film Awards; Might Be Major Conflict for Some Nominees |last=Hammond |first=Pete |date=January 13, 2022 |work=[[Deadline Hollywood]] |access-date=January 13, 2022}}</ref><ref>{{cite web |url=https://deadline.com/2022/03/critics-choice-awards-2022-winners-list-1234977395/ |title=Critics Choice Awards: 'The Power of the Dog' Wins Best Picture & Jane Campion is Best Director; 'Ted Lasso' & 'Succession' Top TV – Full List |last1=Pedersen |last2=Cordero |last3=Topel |first1=Erik |first2=Rosy |first3=Fred |date=March 13, 2022 |work=[[Deadline Hollywood]] |access-date=March 13, 2022}}</ref> The ceremony was simulcast on [[The CW]] and [[TBS (American TV channel)|TBS]],<ref>{{cite web |url=https://deadline.com/2021/10/tbs-joins-the-cw-to-simulcast-the-27th-annual-critics-choice-awards-sunday-january-9-1234862684/ |title=TBS & CW to Simulcast 2022 Critics Choice Awards on January 9 |last=Hammond |first=Pete |date=October 26, 2021 |work=[[Deadline Hollywood]] |access-date=October 26, 2021}}</ref> and hosted by [[Nicole Byer]] and [[Taye Diggs]]; this was Diggs' fourth consecutive time as host.<ref>{{cite web |url=https://deadline.com/2021/12/nicole-byer-taye-diggs-host-critics-choice-tv-awards-the-cw-1234888803/ |title=Nicole Byer & Taye Diggs to Host Critics Choice TV Awards on The CW & TBS |last=White |first=Peter |date=December 10, 2021 |work=[[Deadline Hollywood]] |access-date=December 10, 2021}}</ref> The television nominations were announced on December 6, 2021.<ref name="TV Nominations">{{cite web |url=https://deadline.com/2021/12/critics-choice-awards-tv-nominations-2021-succession-hbo-netflix-1234885460/ |title=Critics Choice TV Nominations: 'Succession' Leads Field as HBO edges Netflix |last=Pedersen |first=Erik |date=December 6, 2021 |work=[[Deadline Hollywood]] |access-date=December 6, 2021}}</ref> The film nominations were announced on December 13, 2021.<ref name="Film Nominations">{{cite web |url=https://deadline.com/2021/12/critics-choice-awards-film-nominations-2022-1234889884/ |title=Critics Choice Awards Film Nominations Led by 'Belfast' and 'West Side Story' |last=Hammond |first=Pete |date=December 13, 2021 |work=[[Deadline Hollywood]] |access-date=December 13, 2021}}</ref>
+
+''[[Belfast (film)|Belfast]]'' and ''[[West Side Story (2021 film)|West Side Story]]'' led the film nominations with 11 each, followed by ''[[Dune (2021 film)|Dune]]'' and ''[[The Power of the Dog (film)|The Power of the Dog]]'' with 10 apiece.<ref name="Film Nominations"/> ''[[Succession (TV series)|Succession]]'' led the television nominations with eight, followed by ''[[Evil (American TV series)|Evil]]'' and ''[[Mare of Easttown]]'' with five each.<ref name="TV Nominations"/> Overall, [[Netflix]] received a total of 42 nominations, 24 for film and 18 for television, the most for any studio or network for the fifth year in a row.
+
+On December 22, 2021, the ceremony, originally slated for January 9, 2022, was delayed due to [[COVID-19 pandemic]]-related concerns—involving the [[SARS-CoV-2 Omicron variant|Omicron variant]] widespread surge in the United States.<ref>{{cite web |url=https://deadline.com/2021/12/critics-choice-awards-postponed-due-to-covid-concerns-new-date-tba-1234900978/ |title=Critics Choice Awards Postponed Due to Covid Concerns; New Date TBA; Motion Picture Academy Postpones Theatre Re-Openings |last=Hammond |first=Pete |date=December 22, 2021 |work=[[Deadline Hollywood]] |access-date=December 22, 2021}}</ref> On January 13, 2022, it was announced that the ceremony would take place on March 13, 2022.<ref name="Ceremony"/>
+
+==Winners and nominees==
+
+===Film===
+[[File:Jane Campion DNZM (cropped).jpg|right|thumb|150px|[[Jane Campion]], Best Director and Best Adapted Screenplay winner]]
+[[File:TechCrunch Disrupt 2019 (48834434641) (cropped).jpg|right|thumb|150px|[[Will Smith]], Best Actor winner]]
+[[File:SDCC 2015 - Jessica Chastain (19111308673) (cropped).jpg|right|thumb|150px|[[Jessica Chastain]], Best Actress winner]]
+[[File:Troy kotsur 2022 1 (cropped).jpg|right|thumb|150px|[[Troy Kotsur]], Best Supporting Actor winner]]
+[[File:Ariana DeBose for Bibhu Mohapatra, September 2020.png|right|thumb|150px|[[Ariana DeBose]], Best Supporting Actress winner]]
+[[File:KennethBranaghApr2011.jpg|right|thumb|150px|[[Kenneth Branagh]], Best Original Screenplay winner]]
+[[File:Hans-Zimmer-profile (cropped).jpg|right|thumb|150px|[[Hans Zimmer]], Best Score winner]]
+
+{| class="wikitable"
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Picture|Best Picture]]}}
+* '''''[[The Power of the Dog (film)|The Power of the Dog]]'''''
+** ''[[Belfast (film)|Belfast]]''
+** ''[[CODA (2021 film)|CODA]]''
+** ''[[Don't Look Up]]''{{efn|name="ScienceFictionFantasyMovie"|Nominated for Best Science Fiction/Fantasy Movie at the [[2nd Critics' Choice Super Awards]]<ref name="Super Nominations">{{cite web |url=https://deadline.com/2022/02/shang-chi-spider-man-midnight-mass-evil-super-awards-1234957988/ |title=Critics Choice Super Awards Nominations include 'Shang-Chi', 'Spider-Man', 'Midnight Mass' & 'Evil' |last=Hammond |first=Pete |work=[[Deadline Hollywood]] |date=February 22, 2022 |access-date=February 27, 2023}}</ref>}}
+** ''[[Dune (2021 film)|Dune]]''{{efn|Won Best Science Fiction/Fantasy Movie at the [[2nd Critics' Choice Super Awards]]<ref name="Super Wins">{{cite web |url=https://deadline.com/2022/03/critics-choice-super-awards-2022-winners-listspider-man-no-way-home-squid-game-wandavision-1234981175/ |title=Critics Choice Super Awards: 'Spider-Man: No Way Home', 'Squid Game' & 'WandaVision' Lead Field |last=Pedersen |first=Erik |work=[[Deadline Hollywood]] |date=March 17, 2022 |access-date=February 27, 2023}}</ref>}}
+** ''[[King Richard (film)|King Richard]]''
+** ''[[Licorice Pizza]]''
+** ''[[Nightmare Alley (2021 film)|Nightmare Alley]]''
+** ''[[Tick, Tick... Boom! (film)|tick, tick... BOOM!]]''
+** ''[[West Side Story (2021 film)|West Side Story]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Director|Best Director]]}}
+* '''[[Jane Campion]] – ''[[The Power of the Dog (film)|The Power of the Dog]]'''''
+** [[Paul Thomas Anderson]] – ''[[Licorice Pizza]]''
+** [[Kenneth Branagh]] – ''[[Belfast (film)|Belfast]]''
+** [[Guillermo del Toro]] – ''[[Nightmare Alley (2021 film)|Nightmare Alley]]''
+** [[Steven Spielberg]] – ''[[West Side Story (2021 film)|West Side Story]]''
+** [[Denis Villeneuve]] – ''[[Dune (2021 film)|Dune]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Actor|Best Actor]]}}
+* '''[[Will Smith]] – ''[[King Richard (film)|King Richard]]'' as [[Richard Williams (tennis coach)|Richard Williams]]'''
+** [[Nicolas Cage]] – ''[[Pig (2021 film)|Pig]]'' as Rob Feld
+** [[Benedict Cumberbatch]] – ''[[The Power of the Dog (film)|The Power of the Dog]]'' as Phil Burbank
+** [[Peter Dinklage]] – ''[[Cyrano (film)|Cyrano]]'' as [[Cyrano de Bergerac]]
+** [[Andrew Garfield]] – ''[[Tick, Tick... Boom! (film)|tick, tick... BOOM!]]'' as [[Jonathan Larson]]
+** [[Denzel Washington]] – ''[[The Tragedy of Macbeth (2021 film)|The Tragedy of Macbeth]]'' as [[Macbeth (character)|Lord Macbeth]]
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Actress|Best Actress]]}}
+* '''[[Jessica Chastain]] – ''[[The Eyes of Tammy Faye (2021 film)|The Eyes of Tammy Faye]]'' as [[Tammy Faye Messner|Tammy Faye Bakker]]'''
+** [[Olivia Colman]] – ''[[The Lost Daughter (film)|The Lost Daughter]]'' as Leda Caruso
+** [[Lady Gaga]] – ''[[House of Gucci]]'' as [[Patrizia Reggiani]]
+** [[Alana Haim]] – ''[[Licorice Pizza]]'' as Alana Kane
+** [[Nicole Kidman]] – ''[[Being the Ricardos]]'' as [[Lucille Ball]]
+** [[Kristen Stewart]] – ''[[Spencer (film)|Spencer]]'' as [[Diana, Princess of Wales]]
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Supporting Actor|Best Supporting Actor]]}}
+* '''[[Troy Kotsur]] – ''[[CODA (2021 film)|CODA]]'' as Frank Rossi'''
+** [[Jamie Dornan]] – ''[[Belfast (film)|Belfast]]'' as Pa
+** [[Ciarán Hinds]] – ''Belfast'' as Pop
+** [[Jared Leto]] – ''[[House of Gucci]]'' as [[Paolo Gucci]]
+** [[J. K. Simmons]] – ''[[Being the Ricardos]]'' as [[William Frawley]]
+** [[Kodi Smit-McPhee]] – ''[[The Power of the Dog (film)|The Power of the Dog]]'' as Peter Gordon
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Supporting Actress|Best Supporting Actress]]}}
+* '''[[Ariana DeBose]] – ''[[West Side Story (2021 film)|West Side Story]]'' as Anita'''
+** [[Caitríona Balfe]] – ''[[Belfast (film)|Belfast]]'' as Ma
+** [[Ann Dowd]] – ''[[Mass (2021 film)|Mass]]'' as Linda
+** [[Kirsten Dunst]] – ''[[The Power of the Dog (film)|The Power of the Dog]]'' as Rose Gordon
+** [[Aunjanue Ellis-Taylor|Aunjanue Ellis]] – ''[[King Richard (film)|King Richard]]'' as [[Oracene Price|Oracene "Brandy" Price]]
+** [[Rita Moreno]] – ''West Side Story'' as Valentina
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Young Performer|Best Young Actor/Actress]]}}
+* '''[[Jude Hill]] – ''[[Belfast (film)|Belfast]]'' as Buddy'''
+** [[Cooper Hoffman]] – ''[[Licorice Pizza]]'' as Gary Valentine
+** [[Emilia Jones]] – ''[[CODA (2021 film)|CODA]]'' as Ruby Rossi
+** [[Woody Norman]] – ''[[C'mon C'mon (film)|C'mon C'mon]]'' as Jesse
+** [[Saniyya Sidney]] – ''[[King Richard (film)|King Richard]]'' as [[Venus Williams]]
+** [[Rachel Zegler]] – ''[[West Side Story (2021 film)|West Side Story]]'' as María Vasquez
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Acting Ensemble|Best Acting Ensemble]]}}
+* '''''[[Belfast (film)|Belfast]]'''''
+** ''[[Don't Look Up]]''{{efn|name="ScienceFictionFantasyMovie"}}
+** ''[[The Harder They Fall (2021 film)|The Harder They Fall]]''{{efn|Nominated for Best Action Movie at the [[2nd Critics' Choice Super Awards]]<ref name="Super Nominations"/>}}
+** ''[[Licorice Pizza]]''
+** ''[[The Power of the Dog (film)|The Power of the Dog]]''
+** ''[[West Side Story (2021 film)|West Side Story]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Original Screenplay|Best Original Screenplay]]}}
+* '''[[Kenneth Branagh]] – ''[[Belfast (film)|Belfast]]'''''
+** [[Paul Thomas Anderson]] – ''[[Licorice Pizza]]''
+** [[Zach Baylin]] – ''[[King Richard (film)|King Richard]]''
+** [[Adam McKay]] and [[David Sirota]] – ''[[Don't Look Up]]''
+** [[Aaron Sorkin]] – ''[[Being the Ricardos]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Adapted Screenplay|Best Adapted Screenplay]]}}
+* '''[[Jane Campion]] – ''[[The Power of the Dog (film)|The Power of the Dog]]'''''
+** [[Maggie Gyllenhaal]] – ''[[The Lost Daughter (film)|The Lost Daughter]]''
+** [[Sian Heder]] – ''[[CODA (2021 film)|CODA]]''
+** [[Tony Kushner]] – ''[[West Side Story (2021 film)|West Side Story]]''
+** [[Eric Roth]], [[Jon Spaihts]], and [[Denis Villeneuve]] – ''[[Dune (2021 film)|Dune]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Cinematography|Best Cinematography]]}}
+* '''[[Ari Wegner]] – ''[[The Power of the Dog (film)|The Power of the Dog]]'''''
+** [[Bruno Delbonnel]] – ''[[The Tragedy of Macbeth (2021 film)|The Tragedy of Macbeth]]''
+** [[Greig Fraser]] – ''[[Dune (2021 film)|Dune]]''
+** [[Janusz Kamiński]] – ''[[West Side Story (2021 film)|West Side Story]]''
+** [[Dan Laustsen]] – ''[[Nightmare Alley (2021 film)|Nightmare Alley]]''
+** [[Haris Zambarloukos]] – ''[[Belfast (film)|Belfast]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Editing|Best Editing]]}}
+* '''[[Sarah Broshar]] and [[Michael Kahn (film editor)|Michael Kahn]] – ''[[West Side Story (2021 film)|West Side Story]]'''''
+** [[Úna Ní Dhonghaíle]] – ''[[Belfast (film)|Belfast]]''
+** Andy Jurgensen – ''[[Licorice Pizza]]''
+** [[Peter Sciberras]] – ''[[The Power of the Dog (film)|The Power of the Dog]]''
+** [[Joe Walker (film editor)|Joe Walker]] – ''[[Dune (2021 film)|Dune]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Costume Design|Best Costume Design]]}}
+* '''[[Jenny Beavan]] – ''[[Cruella (film)|Cruella]]'''''
+** [[Bob Morgan (costume designer)|Robert Morgan]] and [[Jacqueline West]] – ''[[Dune (2021 film)|Dune]]''
+** [[Luis Sequeira]] – ''[[Nightmare Alley (2021 film)|Nightmare Alley]]''
+** [[Paul Tazewell]] – ''[[West Side Story (2021 film)|West Side Story]]''
+** [[Janty Yates]] – ''[[House of Gucci]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Production Design|Best Production Design]]}}
+* '''[[Zsuzsanna Sipos]] and [[Patrice Vermette]] – ''[[Dune (2021 film)|Dune]]'''''
+** Jim Clay and Claire Nia Richards – ''[[Belfast (film)|Belfast]]''
+** [[Rena DeAngelo]] and [[Adam Stockhausen]] – ''[[The French Dispatch]]''
+** Rena DeAngelo and Adam Stockhausen – ''[[West Side Story (2021 film)|West Side Story]]''
+** [[Tamara Deverell]] and [[Shane Vieau]] – ''[[Nightmare Alley (2021 film)|Nightmare Alley]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Score|Best Score]]}}
+* '''[[Hans Zimmer]] – ''[[Dune (2021 film)|Dune]]'''''
+** [[Nicholas Britell]] – ''[[Don't Look Up]]''
+** [[Jonny Greenwood]] – ''[[The Power of the Dog (film)|The Power of the Dog]]''
+** Jonny Greenwood – ''[[Spencer (film)|Spencer]]''
+** [[Nathan Johnson (musician)|Nathan Johnson]] – ''[[Nightmare Alley (2021 film)|Nightmare Alley]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Song|Best Song]]}}
+* '''"[[No Time to Die (song)|No Time to Die]]" – ''[[No Time to Die]]'''''
+** "[[Be Alive]]" – ''[[King Richard (film)|King Richard]]''
+** "[[Dos Oruguitas]]" – ''[[Encanto]]''
+** "Guns Go Bang" – ''[[The Harder They Fall (2021 film)|The Harder They Fall]]''
+** "[[Just Look Up]]" – ''[[Don't Look Up]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Makeup|Best Hair and Makeup]]}}
+* '''''[[The Eyes of Tammy Faye (2021 film)|The Eyes of Tammy Faye]]'''''
+** ''[[Cruella (film)|Cruella]]''
+** ''[[Dune (2021 film)|Dune]]''
+** ''[[House of Gucci]]''
+** ''[[Nightmare Alley (2021 film)|Nightmare Alley]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Visual Effects|Best Visual Effects]]}}
+* '''''[[Dune (2021 film)|Dune]]'''''
+** ''[[The Matrix Resurrections]]''
+** ''[[Nightmare Alley (2021 film)|Nightmare Alley]]''
+** ''[[No Time to Die]]''{{efn|Won Best Action Movie at the [[2nd Critics' Choice Super Awards]]<ref name="Super Wins"/>}}
+** ''[[Shang-Chi and the Legend of the Ten Rings]]''{{efn|Nominated for Best Superhero Movie at the [[2nd Critics' Choice Super Awards]]<ref name="Super Nominations"/>}}
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Animated Feature|Best Animated Feature]]}}
+* '''''[[The Mitchells vs. the Machines]]''{{efn|name="ScienceFictionFantasyMovie"}}'''
+** ''[[Encanto]]''
+** ''[[Flee (film)|Flee]]''
+** ''[[Luca (2021 film)|Luca]]''
+** ''[[Raya and the Last Dragon]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Comedy|Best Comedy]]}}
+* '''''[[Licorice Pizza]]'''''
+** ''[[Barb and Star Go to Vista Del Mar]]''
+** ''[[Don't Look Up]]''{{efn|name="ScienceFictionFantasyMovie"}}
+** ''[[Free Guy]]''{{efn|name="ScienceFictionFantasyMovie"}}
+** ''[[The French Dispatch]]''
+|-
+| colspan="2" valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Foreign Language Film|Best Foreign Language Film]]}}
+* '''''[[Drive My Car (film)|Drive My Car]]'' • [[Japan]]'''
+** ''[[Flee (film)|Flee]]'' • [[Denmark]]
+** ''[[The Hand of God (film)|The Hand of God]]'' • [[Italy]]
+** ''[[A Hero]]'' • [[France]] / [[Iran]]
+** ''[[The Worst Person in the World]]'' • [[Norway]]
+|}
+
+{{notelist}}
+
+====#SeeHer Award====
+* '''[[Halle Berry]]'''<ref>{{cite web |url=https://deadline.com/2021/12/halle-berry-critics-choice-seeher-award-2022-bruised-1234892259/ |title=Halle Berry Set for SeeHer Award from Critics Choice Association |last=Pedersen |first=Erik |date=December 16, 2021 |work=[[Deadline Hollywood]] |access-date=December 16, 2021}}</ref>
+
+====Lifetime Achievement Award====
+* '''[[Billy Crystal]]'''<ref>{{cite web |url=https://deadline.com/2022/02/billy-crystal-lifetime-achievement-award-critics-choice-1234924151/ |title=Billy Crystal Set for Lifetime Achievement Honor at Critics Choice Awards |last=Hammond |first=Pete |date=February 1, 2022 |work=[[Deadline Hollywood]] |access-date=February 1, 2022}}</ref>
+
+===Television===
+[[File:210305 이정재 (cropped).jpg|right|thumb|150px|[[Lee Jung-jae]], Best Actor in a Drama Series winner]]
+[[File:Melanie Lynskey 2025.jpg|thumb|187x187px|[[Melanie Lynskey]], Best Actress in a Drama Series winner]]
+[[File:Kieran Culkin by Gage Skidmore.jpg|right|thumb|150px|[[Kieran Culkin]], Best Supporting Actor in a Drama Series winner]]
+[[File:Sarah Snook Saphires (cropped).jpg|right|thumb|150px|[[Sarah Snook]], Best Supporting Actress in a Drama Series winner]]
+[[File:Jason Sudeikis on March 20, 2023 in the Oval Office of the White House - P20230320AS-2571 (cropped).jpg|right|thumb|150px|[[Jason Sudeikis]], Best Actor in a Comedy Series winner]]
+[[File:Jean Smart by Gage Skidmore.jpg|right|thumb|150px|[[Jean Smart]], Best Actress in a Comedy Series winner]]
+[[File:Brett Goldstein at PaleyLive Shrinking 2024-2.jpg|thumb|187x187px|[[Brett Goldstein]], Best Supporting Actor in a Comedy Series winner]]
+[[File:Hannah Waddingham on March 20, 2023 in the Oval Office of the White House - P20230320AS-2571 (cropped).jpg|right|thumb|150px|[[Hannah Waddingham]], Best Supporting Actress in a Comedy Series winner]]
+[[File:Michael Keaton Face.jpg|right|thumb|150px|[[Michael Keaton]], Best Actor in a Limited Series or Movie Made for Television winner]]
+[[File:Kate Winslet at the 2017 Toronto International Film Festival (cropped).jpg|right|thumb|150px|[[Kate Winslet]], Best Actress in a Limited Series or Movie Made for Television winner]]
+[[File:Murray Bartlett (slightly further cropped).jpg|right|thumb|150px|[[Murray Bartlett]], Best Supporting Actor in a Limited Series or Movie Made for Television winner]]
+[[File:Jennifer Coolidge - Cropped.jpg|right|thumb|150px|[[Jennifer Coolidge]], Best Supporting Actress in a Limited Series or Movie Made for Television winner]]
+
+{| class="wikitable"
+|-
+| colspan="2" valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]}}
+* '''''[[Succession (TV series)|Succession]]'' ([[HBO]])'''
+** ''[[Evil (American TV series)|Evil]]'' ([[Paramount+]]){{efn|name="HorrorSeries"|Nominated for [[Critics' Choice Super Award for Best Horror Series|Best Horror Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Nominations"/>}}
+** ''[[For All Mankind (TV series)|For All Mankind]]'' ([[Apple TV (streaming service)|Apple TV+]])
+** ''[[The Good Fight]]'' (Paramount+)
+** ''[[Pose (TV series)|Pose]]'' ([[FX (TV channel)|FX]])
+** ''[[Squid Game]]'' ([[Netflix]]){{efn|Won [[Critics' Choice Super Award for Best Action Series|Best Action Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Wins"/>}}
+** ''[[This Is Us]]'' ([[NBC]])
+** ''[[Yellowjackets (TV series)|Yellowjackets]]'' ([[Showtime (TV network)|Showtime]]){{efn|Won [[Critics' Choice Super Award for Best Horror Series|Best Horror Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Wins"/>}}
+|-
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Drama Series|Best Actor in a Drama Series]]}}
+* '''[[Lee Jung-jae]] – ''[[Squid Game]]'' as Seong Gi-hun (Netflix)'''{{efn|Won [[Critics' Choice Super Award for Best Actor in an Action Series|Best Actor in an Action Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Wins"/>}}
+** [[Sterling K. Brown]] – ''[[This Is Us]]'' as Randall Pearson (NBC)
+** [[Mike Colter]] – ''[[Evil (American TV series)|Evil]]'' as David Acosta (Paramount+){{efn|name="HorrorSeriesActor"|Nominated for [[Critics' Choice Super Award for Best Actor in a Horror Series|Best Actor in a Horror Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Nominations"/>}}
+** [[Brian Cox (actor)|Brian Cox]] – ''[[Succession (TV series)|Succession]]'' as [[Logan Roy]] (HBO)
+** [[Billy Porter]] – ''[[Pose (TV series)|Pose]]'' as Pray Tell (FX)
+** [[Jeremy Strong]] – ''Succession'' as [[Kendall Roy]] (HBO)
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Drama Series|Best Actress in a Drama Series]]}}
+* '''[[Melanie Lynskey]] – ''[[Yellowjackets (TV series)|Yellowjackets]]'' as Shauna (Showtime)'''{{efn|Won [[Critics' Choice Super Award for Best Actress in a Horror Series|Best Actress in a Horror Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Wins"/>}}
+** [[Uzo Aduba]] – ''[[In Treatment]]'' as Dr. Brooke Taylor (HBO)
+** [[Chiara Aurelia]] – ''[[Cruel Summer (TV series)|Cruel Summer]]'' as Jeanette Turner ([[Freeform (TV channel)|Freeform]])
+** [[Christine Baranski]] – ''[[The Good Fight]]'' as [[Diane Lockhart]] (Paramount+)
+** [[Katja Herbers]] – ''[[Evil (American TV series)|Evil]]'' as Dr. Kristen Bouchard (Paramount+){{efn|name="HorrorSeriesActress"|Nominated for [[Critics' Choice Super Award for Best Actress in a Horror Series|Best Actress in a Horror Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Nominations"/>}}
+** [[Michaela Jaé Rodriguez]] – ''[[Pose (TV series)|Pose]]'' as Blanca Rodriguez-Evangelista (FX)
+|-
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Drama Series|Best Supporting Actor in a Drama Series]]}}
+* '''[[Kieran Culkin]] – ''[[Succession (TV series)|Succession]]'' as Roman Roy (HBO)'''
+** [[Nicholas Braun]] – ''Succession'' as Greg Hirsch (HBO)
+** [[Billy Crudup]] – ''[[The Morning Show (American TV series)|The Morning Show]]'' as Cory Ellison (Apple TV+)
+** [[Justin Hartley]] – ''[[This Is Us]]'' as Kevin Pearson (NBC)
+** [[Matthew Macfadyen]] – ''Succession'' as Tom Wambsgans (HBO)
+** [[Mandy Patinkin]] – ''[[The Good Fight]]'' as Hal Wackner (Paramount+)
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Drama Series|Best Supporting Actress in a Drama Series]]}}
+* '''[[Sarah Snook]] – ''[[Succession (TV series)|Succession]]'' as [[Shiv Roy|Siobhan "Shiv" Roy]] (HBO)'''
+** [[Christine Lahti]] – ''[[Evil (American TV series)|Evil]]'' as Sheryl Luria (Paramount+){{efn|name="HorrorSeriesActress"}}
+** [[Andrea Martin]] – ''Evil'' as Sister Andrea (Paramount+)
+** [[Audra McDonald]] – ''[[The Good Fight]]'' as Liz Reddick (Paramount+)
+** [[J. Smith-Cameron]] – ''Succession'' as Gerri Kellman (HBO)
+** [[Susan Kelechi Watson]] – ''[[This Is Us]]'' as Beth Pearson (NBC)
+|-
+| colspan="2" valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]}}
+* '''''[[Ted Lasso]]'' (Apple TV+)'''
+** ''[[The Great (TV series)|The Great]]'' ([[Hulu]])
+** ''[[Hacks (TV series)|Hacks]]'' ([[HBO Max]])
+** ''[[Insecure (TV series)|Insecure]]'' (HBO)
+** ''[[Only Murders in the Building]]'' (Hulu)
+** ''[[The Other Two]]'' (HBO Max)
+** ''[[Reservation Dogs]]'' ([[FX Networks#FX on Hulu|FX on Hulu]])
+** ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]'' (FX)
+|-
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Comedy Series|Best Actor in a Comedy Series]]}}
+* '''[[Jason Sudeikis]] – ''[[Ted Lasso]]'' as Ted Lasso (Apple TV+)'''
+** [[Iain Armitage]] – ''[[Young Sheldon]]'' as [[Sheldon Cooper]] ([[CBS]])
+** [[Nicholas Hoult]] – ''[[The Great (TV series)|The Great]]'' as [[Peter III of Russia|Peter III]] (Hulu)
+** [[Steve Martin]] – ''[[Only Murders in the Building]]'' as Charles-Haden Savage (Hulu)
+** [[Kayvan Novak]] – ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]'' as Nandor (FX)
+** [[Martin Short]] – ''Only Murders in the Building'' as Oliver Putnam (Hulu)
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Comedy Series|Best Actress in a Comedy Series]]}}
+* '''[[Jean Smart]] – ''[[Hacks (TV series)|Hacks]]'' as Deborah Vance (HBO Max)'''
+** [[Elle Fanning]] – ''[[The Great (TV series)|The Great]]'' as [[Catherine the Great]] (Hulu)
+** [[Renée Elise Goldsberry]] – ''[[Girls5eva]]'' as Wickie ([[Peacock (streaming service)|Peacock]])
+** [[Selena Gomez]] – ''[[Only Murders in the Building]]'' as Mabel Mora (Hulu)
+** [[Sandra Oh]] – ''[[The Chair (2021 TV series)|The Chair]]'' as Ji-Yoon Kim (Netflix)
+** [[Issa Rae]] – ''[[Insecure (TV series)|Insecure]]'' as Issa Dee (HBO)
+|-
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Comedy Series|Best Supporting Actor in a Comedy Series]]}}
+* '''[[Brett Goldstein]] – ''[[Ted Lasso]]'' as Roy Kent (Apple TV+)'''
+** [[Ncuti Gatwa]] – ''[[Sex Education (TV series)|Sex Education]]'' as Eric Effiong (Netflix)
+** [[Harvey Guillén]] – ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]'' as Guillermo de la Cruz (FX)
+** [[Brandon Scott Jones]] – ''[[Ghosts (American TV series)|Ghosts]]'' as Isaac Higgintoot (CBS)
+** [[Ray Romano]] – ''[[Made for Love (TV series)|Made for Love]]'' as Herbert Green (HBO Max)
+** [[Bowen Yang]] – ''[[Saturday Night Live]]'' as Various Characters (NBC)
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Comedy Series|Best Supporting Actress in a Comedy Series]]}}
+* '''[[Hannah Waddingham]] – ''[[Ted Lasso]]'' as Rebecca Welton (Apple TV+)'''
+** [[Kristin Chenoweth]] – ''[[Schmigadoon!]]'' as Mildred Layton (Apple TV+)
+** [[Hannah Einbinder]] – ''[[Hacks (TV series)|Hacks]]'' as Ava Daniels (HBO Max)
+** [[Molly Shannon]] – ''[[The Other Two]]'' as Pat Dubek (HBO Max)
+** [[Cecily Strong]] – ''[[Saturday Night Live]]'' as Various Characters (NBC)
+** [[Josie Totah]] – ''[[Saved by the Bell (2020 TV series)|Saved by the Bell]]'' as Lexi Haddad-DeFabrizio (Peacock)
+|-
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]}}
+* '''''[[Mare of Easttown]]'' (HBO)'''
+** ''[[Dopesick (miniseries)|Dopesick]]'' (Hulu)
+** ''[[Dr. Death (2021 TV series)|Dr. Death]]'' (Peacock){{efn|name="HorrorSeries"}}
+** ''[[It's a Sin (TV series)|It's a Sin]]'' (HBO Max)
+** ''[[Maid (miniseries)|Maid]]'' (Netflix)
+** ''[[Midnight Mass (miniseries)|Midnight Mass]]'' (Netflix){{efn|name="HorrorSeries"}}
+** ''[[The Underground Railroad (miniseries)|The Underground Railroad]]'' ([[Amazon Prime Video|Prime Video]])
+** ''[[WandaVision]]'' ([[Disney+]]){{efn|Won [[Critics' Choice Super Award for Best Superhero Series|Best Superhero Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Wins"/>}}
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Movie/Miniseries|Best Movie Made for Television]]}}
+* '''''[[Oslo (film)|Oslo]]'' (HBO)'''
+** ''[[Come from Away (film)|Come from Away]]'' (Apple TV+)
+** ''[[List of a Lifetime]]'' ([[Lifetime (TV channel)|Lifetime]])
+** ''[[The Map of Tiny Perfect Things]]'' (Prime Video)
+** ''[[Robin Roberts Presents: Mahalia]]'' (Lifetime)
+** ''[[Zoey's Extraordinary Playlist#Film (2021)|Zoey's Extraordinary Christmas]]'' ([[The Roku Channel]])
+|-
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Movie/Miniseries|Best Actor in a Limited Series or Movie Made for Television]]}}
+* '''[[Michael Keaton]] – ''[[Dopesick (miniseries)|Dopesick]]'' as Dr. Samuel Finnix (Hulu)'''
+** [[Olly Alexander]] – ''[[It's a Sin (TV series)|It's a Sin]]'' as Ritchie Tozer (HBO Max)
+** [[Paul Bettany]] – ''[[WandaVision]]'' as [[Vision (Marvel Cinematic Universe)|Vision]] (Disney+){{efn|Nominated for [[Critics' Choice Super Award for Best Actor in a Superhero Series|Best Actor in a Superhero Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Nominations"/>}}
+** [[William Jackson Harper]] – ''[[Love Life (American TV series)|Love Life]]'' as Marcus Watkins (HBO Max)
+** [[Joshua Jackson]] – ''[[Dr. Death (2021 TV series)|Dr. Death]]'' as Dr. [[Christopher Duntsch]] (Peacock){{efn|Nominated for [[Critics' Choice Super Award for Best Villain in a Series|Best Villain in a Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Nominations"/>}}
+** [[Hamish Linklater]] – ''[[Midnight Mass (miniseries)|Midnight Mass]]'' as Father Paul Hill (Netflix){{efn|Won [[Critics' Choice Super Award for Best Actor in a Horror Series|Best Actor in a Horror Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Wins"/>}}
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Movie/Miniseries|Best Actress in a Limited Series or Movie Made for Television]]}}
+* '''[[Kate Winslet]] – ''[[Mare of Easttown]]'' as Marianne "Mare" Sheehan (HBO)'''
+** [[Danielle Brooks]] – ''[[Robin Roberts Presents: Mahalia]]'' as [[Mahalia Jackson]] (Showtime)
+** [[Cynthia Erivo]] – ''[[Genius (American TV series)|Genius: Aretha]]'' as [[Aretha Franklin]] ([[National Geographic (American TV channel)|Nat Geo]])
+** [[Thuso Mbedu]] – ''[[The Underground Railroad (miniseries)|The Underground Railroad]]'' as Cora Randall (Prime Video)
+** [[Elizabeth Olsen]] – ''[[WandaVision]]'' as [[Wanda Maximoff (Marvel Cinematic Universe)|Wanda Maximoff / Scarlet Witch]] (Disney+){{efn|Won [[Critics' Choice Super Award for Best Actress in a Superhero Series|Best Actress in a Superhero Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Wins"/>}}
+** [[Margaret Qualley]] – ''[[Maid (miniseries)|Maid]]'' as Alexandra "Alex" Russell (Netflix)
+|-
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Movie/Miniseries|Best Supporting Actor in a Limited Series or Movie Made for Television]]}}
+* '''[[Murray Bartlett]] – ''[[The White Lotus]]'' as Armond (HBO)'''
+** [[Zach Gilford]] – ''[[Midnight Mass (miniseries)|Midnight Mass]]'' as Riley Flynn (Netflix){{efn|name="HorrorSeriesActor"}}
+** [[William Jackson Harper]] – ''[[The Underground Railroad (miniseries)|The Underground Railroad]]'' as Royal (Prime Video)
+** [[Evan Peters]] – ''[[Mare of Easttown]]'' as Detective Colin Zabel (HBO)
+** [[Christian Slater]] – ''[[Dr. Death (2021 TV series)|Dr. Death]]'' as Dr. Randall Kirby (Peacock)
+** [[Courtney B. Vance]] – ''[[Genius (American TV series)|Genius: Aretha]]'' as [[C. L. Franklin]] (Nat Geo)
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Movie/Miniseries|Best Supporting Actress in a Limited Series or Movie Made for Television]]}}
+* '''[[Jennifer Coolidge]] – ''[[The White Lotus]]'' as Tanya McQuoid (HBO)'''
+** [[Kaitlyn Dever]] – ''[[Dopesick (miniseries)|Dopesick]]'' as Betsy Mallum (Hulu)
+** [[Kathryn Hahn]] – ''[[WandaVision]]'' as [[Agatha Harkness (Marvel Cinematic Universe)|Agatha Harkness]] (Disney+){{efn|Nominated for [[Critics' Choice Super Award for Best Actress in a Superhero Series|Best Actress in a Superhero Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Nominations"/>}}{{efn|Won [[Critics' Choice Super Award for Best Villain in a Series|Best Villain in a Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Wins"/>}}
+** [[Melissa McCarthy]] – ''[[Nine Perfect Strangers (TV series)|Nine Perfect Strangers]]'' as Frances Welty (Hulu)
+** [[Julianne Nicholson]] – ''[[Mare of Easttown]]'' as Lori Ross (HBO)
+** [[Jean Smart]] – ''Mare of Easttown'' as Helen Fahey (HBO)
+|-
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Animated Series|Best Animated Series]]}}
+* '''''[[What If...? (TV series)|What If...?]]'' (Disney+)'''
+** ''[[Big Mouth (American TV series)|Big Mouth]]'' (Netflix)
+** ''[[Bluey (TV series)|Bluey]]'' ([[Disney Jr.]])
+** ''[[Bob's Burgers]]'' (Fox)
+** ''[[The Great North]]'' (Fox)
+** ''[[Q-Force]]'' (Netflix)
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Foreign Language Series|Best Foreign Language Series]]}}
+* '''''[[Squid Game]]'' (Netflix) • [[South Korea]]'''
+** ''[[Acapulco (2021 TV series)|Acapulco]]'' (Apple TV+) • [[United States]]
+** ''[[Call My Agent!]]'' (Netflix) • [[France]]
+** ''[[Lupin (French TV series)|Lupin]]'' (Netflix){{efn|Nominated for [[Critics' Choice Super Award for Best Action Series|Best Action Series]] at the [[2nd Critics' Choice Super Awards]]<ref name="Super Nominations"/>}} • [[France]]
+** ''[[Money Heist]]'' (Netflix) • [[Spain]]
+** ''[[Narcos: Mexico]]'' (Netflix) • [[United States]]
+|-
+| valign="top" width="50%"|{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Talk Show|Best Talk Show]]}}
+* '''''[[Last Week Tonight with John Oliver]]'' (HBO)'''
+** ''[[The Amber Ruffin Show]]'' (Peacock)
+** ''[[Desus & Mero (2019 TV series)|Desus & Mero]]'' (Showtime)
+** ''[[The Kelly Clarkson Show]]'' (NBC / [[Broadcast syndication|Syndicated]])
+** ''[[Late Night with Seth Meyers]]'' (NBC)
+** ''[[Watch What Happens Live with Andy Cohen]]'' ([[Bravo (American TV network)|Bravo]])
+| valign="top" width="50%"|{{Award category|#EEDD82|Best Comedy Special}}
+* '''''[[Bo Burnham: Inside]]'' (Netflix)'''
+** ''Good Timing with [[Jo Firestone]]'' (Peacock)
+** ''[[Cold Lasagne Hate Myself 1999|James Acaster: Cold Lasagne Hate Myself 1999]]'' ([[Vimeo]])
+** ''[[Joyelle Nicole Johnson]]: Love Joy'' (Peacock)
+** ''[[Nate Bargatze]]: The Greatest Average American'' (Netflix)
+** ''[[Trixie Mattel]]: One Night Only'' ([[YouTube]])
+|}
+
+{{notelist}}
+
+==Films with multiple nominations and wins==
+The following twenty-two films received multiple nominations:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center"| Film
+! scope="col" style="width:55px"| Nominations
+|-
+| ''[[Belfast (film)|Belfast]]''
+| rowspan=2 style="text-align:center"| 11
+|-
+| ''[[West Side Story (2021 film)|West Side Story]]''
+|-
+| ''[[Dune (2021 film)|Dune]]''
+| rowspan=2 style="text-align:center"| 10
+|-
+| ''[[The Power of the Dog (film)|The Power of the Dog]]''
+|-
+| ''[[Licorice Pizza]]''
+| rowspan=2 style="text-align:center"| 8
+|-
+| ''[[Nightmare Alley (2021 film)|Nightmare Alley]]''
+|-
+| ''[[Don't Look Up]]''
+| rowspan=2 style="text-align:center"| 6
+|-
+| ''[[King Richard (film)|King Richard]]''
+|-
+| ''[[CODA (2021 film)|CODA]]''
+| rowspan=2 style="text-align:center"| 4
+|-
+| ''[[House of Gucci]]''
+|-
+| ''[[Being the Ricardos]]''
+| style="text-align:center"| 3
+|-
+| ''[[Cruella (film)|Cruella]]''
+| rowspan=11 style="text-align:center"| 2
+|-
+| ''[[Encanto]]''
+|-
+| ''[[The Eyes of Tammy Faye (2021 film)|The Eyes of Tammy Faye]]''
+|-
+| ''[[Flee (film)|Flee]]''
+|-
+| ''[[The French Dispatch]]''
+|-
+| ''[[The Harder They Fall (2021 film)|The Harder They Fall]]''
+|-
+| ''[[The Lost Daughter (film)|The Lost Daughter]]''
+|-
+| ''[[No Time to Die]]''
+|-
+| ''[[Spencer (film)|Spencer]]''
+|-
+| ''[[Tick, Tick... Boom! (film)|tick, tick... BOOM!]]''
+|-
+| ''[[The Tragedy of Macbeth (2021 film)|The Tragedy of Macbeth]]''
+|}
+
+The following five films received multiple awards:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center"| Film
+! scope="col" style="width:55px"| Awards
+|-
+| ''[[The Power of the Dog (film)|The Power of the Dog]]''
+| style="text-align:center"| 4
+|-
+| ''[[Belfast (film)|Belfast]]''
+| rowspan="2" style="text-align:center"| 3
+|-
+| ''[[Dune (2021 film)|Dune]]''
+|-
+| ''[[The Eyes of Tammy Faye (2021 film)|The Eyes of Tammy Faye]]''
+| rowspan="2" style="text-align:center"| 2
+|-
+| ''[[West Side Story (2021 film)|West Side Story]]''
+|}
+
+==Television programs with multiple nominations and wins==
+The following programs received multiple nominations:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Program
+! scope="col" style="text-align:center;"| Network
+! scope="col" style="text-align:center;"| Category
+! scope="col" style="width:55px"| Nominations
+|-
+| ''[[Succession (TV series)|Succession]]''
+| [[HBO]]
+| rowspan="2"| Drama
+| style="text-align:center"| 8
+|-
+| ''[[Evil (American TV series)|Evil]]''
+| [[Paramount+]]
+| rowspan="2" style="text-align:center"| 5
+|-
+| ''[[Mare of Easttown]]''
+| HBO
+| Limited
+|-
+| ''[[The Good Fight]]''
+| Paramount+
+| Drama
+| rowspan="5" style="text-align:center"| 4
+|-
+| ''[[Only Murders in the Building]]''
+| [[Hulu]]
+| rowspan="2"| Comedy
+|-
+| ''[[Ted Lasso]]''
+| [[Apple TV (streaming service)|Apple TV+]]
+|-
+| ''[[This Is Us]]''
+| [[NBC]]
+| Drama
+|-
+| ''[[WandaVision]]''
+| [[Disney+]]
+| rowspan="3"| Limited
+|-
+| ''[[Dopesick (miniseries)|Dopesick]]''
+| Hulu
+| rowspan="9" style="text-align:center"| 3
+|-
+| ''[[Dr. Death (2021 TV series)|Dr. Death]]''
+| [[Peacock (streaming service)|Peacock]]
+|-
+| ''[[The Great (TV series)|The Great]]''
+| Hulu
+| rowspan="2"| Comedy
+|-
+| ''[[Hacks (TV series)|Hacks]]''
+| [[HBO Max]]
+|-
+| ''[[Midnight Mass (miniseries)|Midnight Mass]]''
+| [[Netflix]]
+| Limited
+|-
+| ''[[Pose (TV series)|Pose]]''
+| [[FX (TV channel)|FX]]
+| rowspan="2"| Drama
+|-
+| ''[[Squid Game]]''
+| Netflix
+|-
+| ''[[The Underground Railroad (miniseries)|The Underground Railroad]]''
+| [[Amazon Prime Video|Prime Video]]
+| Limited
+|-
+| ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]''
+| FX
+| Comedy
+|-
+| ''[[Genius (American TV series)|Genius: Aretha]]''
+| [[National Geographic (American TV channel)|Nat Geo]]
+| Limited
+| rowspan="10" style="text-align:center"| 2
+|-
+| ''[[Insecure (TV series)|Insecure]]''
+| HBO
+| Comedy
+|-
+| ''[[It's a Sin (TV series)|It's a Sin]]''
+| HBO Max
+| rowspan="2"| Limited
+|-
+| ''[[Maid (miniseries)|Maid]]''
+| Netflix
+|-
+| ''[[The Other Two]]''
+| HBO Max
+| Comedy
+|-
+| ''[[Robin Roberts Presents: Mahalia]]''
+| [[Lifetime (TV channel)|Lifetime]]
+| Movie
+|-
+| ''[[Saturday Night Live]]''
+| NBC
+| Comedy
+|-
+| ''[[The White Lotus]]''
+| HBO
+| Limited
+|-
+| ''[[Yellowjackets (TV series)|Yellowjackets]]''
+| [[Showtime (TV network)|Showtime]]
+| Drama
+|}
+
+The following programs received multiple awards:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Program
+! scope="col" style="text-align:center;"| Network
+! scope="col" style="text-align:center;"| Category
+! scope="col" style="width:55px"| Awards
+|-
+| ''[[Ted Lasso]]''
+| [[Apple TV (streaming service)|Apple TV+]]
+| Comedy
+| style="text-align:center"| 4
+|-
+| ''[[Succession (TV series)|Succession]]''
+| rowspan="2"| [[HBO]]
+| Drama
+| style="text-align:center"| 3
+|-
+| ''[[Mare of Easttown]]''
+| Limited
+| rowspan="3" style="text-align:center"| 2
+|-
+| ''[[Squid Game]]''
+| [[Netflix]]
+| Drama
+|-
+| ''[[The White Lotus]]''
+| HBO
+| Limited
+|}
+
+==See also==
+* [[2nd Critics' Choice Super Awards]]
+* [[6th Critics' Choice Documentary Awards]]
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://www.criticschoice.com/2022/03/12/the-power-of-the-dog-and-ted-lasso-lead-winners-at-the-27th-annual-critics-choice-awards/ 'The Power of the Dog' and 'Ted Lasso' lead winners at the 27th Annual Critics Choice Awards] at [[Critics Choice Association]]
+
+{{Critics' Choice Movie Awards}}
+{{Critics' Choice Television Awards}}
+
+{{DEFAULTSORT:Critics' Choice Awards, 27}}
+[[Category:Broadcast Film Critics Association Awards]]
+[[Category:2022 in London]]
+[[Category:2021 film awards]]
+[[Category:2022 in Los Angeles]]
+[[Category:March 2022 in the United States]]
+[[Category:March 2022 in the United Kingdom]]
+[[Category:Impact of the COVID-19 pandemic on cinema|C]]
+[[Category:Events postponed due to the COVID-19 pandemic]]

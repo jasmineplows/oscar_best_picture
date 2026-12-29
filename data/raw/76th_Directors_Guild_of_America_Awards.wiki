@@ -1,0 +1,158 @@
+{{Use mdy dates|date=February 2025}}
+{{DGA awards short description|works-year=2023}}
+{{Infobox award
+| name          = 76th Directors Guild of America Awards
+| date          = {{start date|2024|02|10}}
+| location      = [[The Beverly Hilton]], [[Beverly Hills, California]]
+| country       = United States
+| presenter     = [[Directors Guild of America]]
+| host          = [[Judd Apatow]]
+| award1_type   = Best Director Feature Film:
+| award1_winner = ''[[Oppenheimer (film)|Oppenheimer]]'' – [[Christopher Nolan]]
+| award2_type   = Best Director Documentary:
+| award2_winner = ''[[20 Days in Mariupol]]'' – [[Mstyslav Chernov]]
+| award3_type   = Best Director First-Time Feature Film:
+| award3_winner = ''[[Past Lives (film)|Past Lives]]'' – [[Celine Song]]
+| previous      = [[75th Directors Guild of America Awards|75th]]
+| main          = [[Directors Guild of America Awards|DGA Awards]]
+| next          = [[77th Directors Guild of America Awards|77th]]
+}}
+
+The '''76th Directors Guild of America Awards''', honoring the outstanding directorial achievement in feature [[Film director|films]], [[Documentary film|documentary]], [[Television director|television]] and [[Television advertisement|commercials]] of 2023, were presented on February 10, 2024, at [[the Beverly Hilton]] in [[Beverly Hills, California]].<ref>{{cite news |last1=Murphy |first1=J. Kim |title=Christopher Nolan Wins at Directors Guild for ''Oppenheimer'', ''The Bear'' and ''The Last of Us'' Take TV Prizes: Full DGA Winners List |url=https://variety.com/2024/film/awards/directors-guild-awards-winners-2024-list-1235901440/ |access-date=February 11, 2024 |work=Variety |date=February 10, 2024}}</ref><ref>{{cite news |last1=Lewis |first1=Hilary |last2=Coates |first2=Tyler |last3=Chuba |first3=Kirsten |title=DGA Awards: Christopher Nolan Takes Top Honor for ''Oppenheimer'' |url=https://www.hollywoodreporter.com/movies/movie-news/2024-dga-awards-winners-list-1235821741/ |access-date=February 11, 2024 |work=The Hollywood Reporter |date=February 10, 2024}}</ref><ref>{{cite web |title=76th Annual Awards Winners |url=https://www.dga.org/News/PressReleases/2024/240210_76thAnnualDGAAwardsWinners.aspx |publisher=Directors Guild of America |date=February 10, 2024 |access-date=February 11, 2024}}</ref> The ceremony was hosted by [[Judd Apatow]], who previously hosted the [[70th Directors Guild of America Awards|ceremonies in 2018]], [[72nd Directors Guild of America Awards|2020]], [[74th Directors Guild of America Awards|2022]], and [[75th Directors Guild of America Awards|2023]].<ref>{{cite web |last1=Clark |first1=Jason |title=Judd Apatow to Return as Host for Directors Guild Awards |url=https://www.thewrap.com/judd-apatow-hosting-dga-awards-fifth-time/ |website=TheWrap |access-date=January 19, 2024 |date=January 19, 2024}}</ref> The nominations for the television and documentary categories were announced on January 9, 2024,<ref>{{cite news |last1=Verhoeven |first1=Beatrice |title=''Succession'' Leads Directors Guild TV Nominations |url=https://www.hollywoodreporter.com/tv/tv-news/dga-awards-tv-documentary-nominations-nominees-list-1235782461/ |access-date=January 10, 2024 |work=The Hollywood Reporter |date=January 9, 2024}}</ref><ref>{{cite web |title=DGA Announces Nominees for Outstanding Directorial Achievement in Television, Commercials and Documentary for 2023 |url=https://www.dga.org/News/PressReleases/2024/240109_76thAnnualDGAAwardsTelevisionNomineesAnnounced.aspx |publisher=Directors Guild of America |date=January 9, 2024 |access-date=January 10, 2024}}</ref> while the nominations for the feature film categories were announced on January 10, 2024.<ref>{{cite web |last1=Pedersen |first1=Erik |title=DGA Awards Film Nominations: Gerwig, Nolan, Scorsese, Lanthimos & Payne |url=https://deadline.com/2024/01/dga-awards-film-nominations-2024-list-1235701972/ |website=Deadline |access-date=January 10, 2024 |date=January 10, 2024}}</ref><ref>{{cite web |title= DGA Announces Nominees for Outstanding Directorial Achievement in Theatrical Feature Film for 2023  |url=https://www.dga.org/News/PressReleases/2024/240110_76thAnnualDGAAwardsFeatureFilmNoms.aspx |publisher=Directors Guild of America |date=January 10, 2024 |access-date=January 10, 2024}}</ref>
+
+==Winners and nominees==
+===Film===
+{| class=wikitable style="width="100%"
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Feature Film|Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Christopher Nolan]] – ''[[Oppenheimer (film)|Oppenheimer]]'''''
+* [[Greta Gerwig]] – ''[[Barbie (film)|Barbie]]''
+* [[Yorgos Lanthimos]] – ''[[Poor Things (film)|Poor Things]]''
+* [[Alexander Payne]] – ''[[The Holdovers]]''
+* [[Martin Scorsese]] – ''[[Killers of the Flower Moon]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Documentaries|Documentaries]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Mstyslav Chernov]] – ''[[20 Days in Mariupol]]'''''
+* Moses Bwayo and Christopher Sharp – ''[[Bobi Wine: The People's President]]''
+* Madeleine Gavin – ''[[Beyond Utopia]]''
+* [[Davis Guggenheim]] – ''[[Still: A Michael J. Fox Movie]]''
+* [[D. Smith]] – ''[[Kokomo City]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – First-Time Feature Film|First-Time Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Celine Song]] – ''[[Past Lives (film)|Past Lives]]'''''
+* [[Cord Jefferson]] – ''[[American Fiction (film)|American Fiction]]''
+* [[Manuela Martelli]] – ''[[1976 (film)|Chile '76]]''
+* [[Noora Niasari]] – ''[[Shayda (film)|Shayda]]''
+* [[A. V. Rockwell]] – ''[[A Thousand and One]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Drama Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Peter Hoar]] – ''[[The Last of Us (TV series)|The Last of Us]]'' for "[[Long, Long Time (The Last of Us)|Long, Long Time]]" ([[HBO]])'''
+* [[Becky Martin]] – ''[[Succession (TV series)|Succession]]'' for "[[Rehearsal (Succession)|Rehearsal]]" (HBO)
+* [[Mark Mylod]] – ''Succession'' for "[[Connor's Wedding]]" (HBO)
+* [[Andrij Parekh]] – ''Succession'' for "[[America Decides]]" (HBO)
+* [[Shari Springer Berman and Robert Pulcini|Robert Pulcini and Shari Springer Berman]] – ''Succession'' for "[[Tailgate Party (Succession)|Tailgate Party]]" (HBO)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Christopher Storer]] – ''[[The Bear (TV series)|The Bear]]'' for "[[Fishes (The Bear)|Fishes]]" ([[FX Networks|FX]] / [[Hulu]])'''
+* [[Erica Dunton]] – ''[[Ted Lasso]]'' for "[[La Locker Room Aux Folles]]" ([[Apple TV+]])
+* [[Bill Hader]] – ''[[Barry (TV series)|Barry]]'' for "[[wow (Barry)|wow]]" (HBO)
+* [[Declan Lowney]] – ''Ted Lasso'' for "[[So Long, Farewell (Ted Lasso)|So Long, Farewell]]" (Apple TV+)
+* [[Ramy Youssef]] – ''The Bear'' for "[[Honeydew (The Bear)|Honeydew]]" (FX / Hulu)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Miniseries or TV Film|Movies for Television and Limited Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Sarah Adina Smith]] – ''[[Lessons in Chemistry (TV series)|Lessons in Chemistry]]'' for "Her and Him" (Apple TV+)'''
+* [[Shawn Levy]] – ''[[All the Light We Cannot See (miniseries)|All the Light We Cannot See]]'' ([[Netflix]])
+* Tara Miele – ''Lessons in Chemistry'' for "Introduction to Chemistry" (Apple TV+)
+* [[Millicent Shelton]] – ''Lessons in Chemistry'' for "Poirot" (Apple TV+)
+* [[Nzingha Stewart]] – ''[[Daisy Jones & the Six]]'' for "Track 10: Rock 'n' Roll Suicide" ([[Amazon Prime Video|Prime Video]])
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Series|Variety/Talk/News/Sports – Regularly Scheduled Programming]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Michael Mancini and Liz Patrick – ''[[Saturday Night Live]]'' for "Pedro Pascal / Coldplay" ([[NBC]])'''
+* Paul G. Casey – ''[[Real Time with Bill Maher]]'' for "Episode 2117" (HBO)
+* [[Jim Hoskinson]] – ''[[The Late Show with Stephen Colbert]]'' for "Jan. 19, 2023: Rep. Adam Kinzinger; Meet Me at the Altar; Special appearance by Harvey Guillén" ([[CBS]])
+* David Paul Meyer – ''[[The Daily Show|The Daily Show with Trevor Noah]]'' for "Singer Charley Crockett Performs "Name on a Billboard" and Discusses New Album with Jordan Klepper" ([[Comedy Central]])
+* Paul Pennolino – ''[[Last Week Tonight with John Oliver]]'' for "Dollar Stores" (HBO)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Specials|Variety/Talk/News/Sports – Specials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Paul Miller (TV director)|Paul Miller]] – ''[[Carol Burnett: 90 Years of Laughter + Love]]'' (NBC)'''
+* [[Joel Gallen]] – ''Chris Rock: Selective Outrage'' (Netflix)
+* [[Stan Lathan]] – ''[[Dave Chappelle: The Dreamer]]'' (Netflix)
+* [[Linda Mendoza]] – ''Wanda Sykes: I'm an Entertainer'' (Netflix)
+* [[Glenn Weiss]] – ''[[95th Academy Awards|The 95th Annual Academy Awards]]'' ([[American Broadcasting Company|ABC]])
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Reality Programs|Reality Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Niharika Desai]] – ''[[Rainn Wilson and the Geography of Bliss]]'' for "Happiness is a Bottle of Cod Liver Oil" ([[Peacock (streaming service)|Peacock]])'''
+* Ken Fuchs – ''[[The Golden Bachelor]]'' for "Premiere" (ABC)
+* Joseph Guidry and Alexandra Lipsitz – ''[[Project Greenlight|Project Greenlight: A New Generation]]'' for "PGL vs. Gray Matter Problem" (HBO)
+* Rich Kim – ''[[Lego Masters (American TV series)|Lego Masters]]'' for "Is It Brick?" ([[Fox Broadcasting Company|Fox]])
+* Patrick McManus – ''[[American Ninja Warrior]]'' for "Season 15 Finale" (NBC)
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Children's Programs|Children's Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Amy Schatz]] – ''Stand Up & Shout: Songs from a Philly High School'' (HBO)'''
+* [[James Bobin]] – ''[[Percy Jackson and the Olympians (TV series)|Percy Jackson and the Olympians]]'' for "[[I Accidentally Vaporize My Pre-Algebra Teacher]]" ([[Disney+]])
+* [[Destin Daniel Cretton]] – ''[[American Born Chinese (TV series)|American Born Chinese]]'' for "What Guy Are You" (Disney+)
+* [[Rob Letterman]] – ''[[Goosebumps (2023 TV series)|Goosebumps]]'' for "Say Cheese and Die" (Disney+ / Hulu)
+* Dinh Thai – ''American Born Chinese'' for "A Monkey on a  Quest" (Disney+)
+|}
+
+===Commercials===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Commercials|Commercials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Kim Gehrig]] – Apple's "Run This Town" and [[Expedia Group|Expedia]]'s "The Travelers"'''
+* [[Martin de Thurah]] – [[Levi Strauss & Co.|Levi's]]' "Fair Exchange" and "Legends Never Die"
+* Seb Edwards – [[Tyson Fury vs. Francis Ngannou|Battle of the Baddest]]'s "Rumble" 
+* [[Craig Gillespie]] – Apple's "Waiting Room"
+* [[Andreas Nilsson (film director)|Andreas Nilsson]] – Apple's "R.I.P. Leon" and "Action Mode", [[Les Mills International|Les Mills]]' "Choose Happy" and [[Snapchat]]'s "Wait'll You See This"
+|}
+
+===Lifetime Achievement in Television===
+* [[David Nutter]]<ref>{{cite news |last1=Schneider |first1=Michael |title=''Game of Thrones'' Director David Nutter to Receive Lifetime Achievement Honor at the 2024 DGA Awards |url=https://variety.com/2023/tv/awards/game-of-thrones-director-david-nutter-lifetime-achievement-2024-dga-awards-1235838903/ |access-date=December 25, 2023 |work=Variety |date=December 14, 2023}}</ref>
+
+===Frank Capra Achievement Award===
+* Janet Knutsen<ref name="DGASpecialAwards">{{cite web |title=DGA Announces Special Award Winners for 76th Annual DGA Awards
+|url=https://www.dga.org/News/PressReleases/2023/231215_DGAAnnouncesSpecialAwardWinnersFor76thAnnualDGAAwards.aspx |publisher=Directors Guild of America |access-date=December 25, 2023 |date=December 15, 2023}}</ref>
+
+===Franklin J. Schaffner Achievement Award===
+* Gary Natoli<ref name="DGASpecialAwards" />
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://www.dga.org/Awards/Annual.aspx}}
+
+{{DGA Awards Chron}}
+
+{{DEFAULTSORT:Directors Guild Of America Awards, 76}}
+[[Category:Directors Guild of America Awards]]
+[[Category:2023 film awards]]
+[[Category:2023 television awards]]
+[[Category:2023 in American cinema]]
+[[Category:2023 in American television]]
+[[Category:2024 awards in the United States]]

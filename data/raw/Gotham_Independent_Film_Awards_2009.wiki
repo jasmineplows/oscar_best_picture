@@ -1,0 +1,79 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox award
+| name          = 19th Annual Gotham Independent Film Awards
+| date          = {{start date|2009|11|30}}
+| host          = [[Kumail Nanjiani]]
+| location      = 
+| country       = United States
+| presenter     = [[Independent Filmmaker Project]]
+| most_wins     = ''[[The Hurt Locker]]'' (2)
+| most_nominations = ''[[Big Fan]]'' and ''[[The Hurt Locker]]'' (3)
+| award1_type   = Best Feature
+| award1_winner = ''The Hurt Locker''
+| award2_type   = Breakthrough Director
+| award2_winner = [[Robert D. Siegel]] – ''[[Big Fan]]''
+| previous      = [[Gotham Independent Film Awards 2008|18th]]
+| main          = [[Gotham Awards]]
+| next          = [[Gotham Independent Film Awards 2010|20th]]
+}}
+
+The '''19th Annual Gotham Independent Film Awards''', presented by the [[Independent Filmmaker Project]], were held on November 30, 2009.<ref>{{cite web|last1=King|first1=Susan|title=''The Hurt Locker'' wins Gotham's best feature award|url=http://latimesblogs.latimes.com/awards/2009/11/the-hurt-locker-wins-gothams-best-feature-award.html|website=Los Angeles Times|access-date=February 18, 2017|date=November 30, 2009|archive-date=October 29, 2021|archive-url=https://web.archive.org/web/20211029051612/https://latimesblogs.latimes.com/awards/2009/11/the-hurt-locker-wins-gothams-best-feature-award.html|url-status=dead}}</ref><ref>{{cite web |last1=Kay |first1=Jeremy |title=''Hurt Locker'', ''The Maid'' among IFP New York Gotham winners |url=https://www.screendaily.com/hurt-locker-the-maid-among-ifp-new-york-gotham-winners/5008653.article |website=ScreenDaily |accessdate=October 5, 2018 |date=December 2, 2009 |archive-date=August 14, 2022 |archive-url=https://web.archive.org/web/20220814184625/https://www.screendaily.com/hurt-locker-the-maid-among-ifp-new-york-gotham-winners/5008653.article |url-status=live }}</ref> The nominees were announced on October 19, 2009.<ref>{{cite news |last1=Swart |first1=Sharon |title=''Locker'', ''Fan'' top Gotham noms |url=https://variety.com/2009/scene/awards/locker-fan-top-gotham-noms-1118010118/ |accessdate=October 5, 2018 |work=Variety |date=October 19, 2009 |archive-date=October 6, 2018 |archive-url=https://web.archive.org/web/20181006000455/https://variety.com/2009/scene/awards/locker-fan-top-gotham-noms-1118010118/ |url-status=live }}</ref><ref>{{cite web|last1=Gaita|first1=Paul|title=IFP to honor Natalie Portman, Stanley Tucci, Kathryn Bigelow at Gotham Awards|url=http://latimesblogs.latimes.com/awards/2009/09/ifp-to-honor-portman-tucci-bigelow-at-gotham-awards.html|website=Los Angeles Times|access-date=February 18, 2017|date=September 24, 2009|archive-date=September 26, 2020|archive-url=https://web.archive.org/web/20200926075320/https://latimesblogs.latimes.com/awards/2009/09/ifp-to-honor-portman-tucci-bigelow-at-gotham-awards.html|url-status=dead}}</ref><ref>{{cite web|title=2009 Winners and nominees|url=http://gotham.ifp.org/flash/Timeline/2009.html|publisher=Gotham Independent Film Awards|accessdate=November 9, 2017|archiveurl=https://web.archive.org/web/20160505004648/http://gotham.ifp.org/flash/Timeline/2009.html|archivedate=May 5, 2016|url-status=dead}}</ref> The ceremony was hosted by [[Kumail Nanjiani]].<ref>{{cite news |last1=Swart |first1=Sharon |title=Nanjiani to host Gothams |url=https://variety.com/2009/film/awards/nanjiani-to-host-gothams-1118011430/ |accessdate=October 5, 2018 |work=Variety |date=November 16, 2009 |archive-date=October 6, 2018 |archive-url=https://web.archive.org/web/20181006000415/https://variety.com/2009/film/awards/nanjiani-to-host-gothams-1118011430/ |url-status=live }}</ref>
+
+==Winners and nominees==
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Feature|Best Feature]]}}
+* '''''[[The Hurt Locker]]'''''
+** ''[[Amreeka]]''
+** ''[[Big Fan]]''
+** ''[[The Maid (2009 film)|The Maid]]''
+** ''[[A Serious Man]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Documentary|Best Documentary Feature]]}}
+* '''''[[Food, Inc.]]'''''
+** ''[[Good Hair (film)|Good Hair]]''
+** ''[[My Neighbor, My Killer]]''
+** ''[[Michael Almereyda#Partial director filmography|Paradise]]''
+** ''[[Tyson (2008 film)|Tyson]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Director|Breakthrough Director]]}}
+* '''[[Robert D. Siegel]] – ''[[Big Fan]]'''''
+** Cruz Angeles – ''Don't Let Me Drown''
+** Frazer Bradshaw – ''[[Everything Strange and New]]''
+** [[Noah Buschel]] – ''[[The Missing Person (film)|The Missing Person]]''
+** [[Derick Martini]] – ''[[Lymelife]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Performer|Breakthrough Actor]]}}
+* '''[[Catalina Saavedra]] – ''[[The Maid (2009 film)|The Maid]]'' as Raquel'''
+** [[Ben Foster (actor)|Ben Foster]] – ''[[The Messenger (2009 film)|The Messenger]]'' as SSG Will Montgomery
+** [[Patton Oswalt]] – ''[[Big Fan]]'' as Paul Aufiero
+** [[Jeremy Renner]] – ''[[The Hurt Locker]]'' as Sergeant First Class William James
+** [[Souléymane Sy Savané]] – ''[[Goodbye Solo (film)|Goodbye Solo]]'' as Solo
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Ensemble Cast|Best Ensemble Performance]]}}
+* '''''[[The Hurt Locker]]'' – [[Ralph Fiennes]], [[Brian Geraghty]], [[Evangeline Lilly]], [[Anthony Mackie]], [[David Morse (actor)|David Morse]], [[Guy Pearce]], and [[Jeremy Renner]]'''
+** ''[[Adventureland (film)|Adventureland]]'' – [[Jesse Eisenberg]], [[Bill Hader]], [[Margarita Levieva]], [[Ryan Reynolds]], [[Martin Starr]], [[Kristen Stewart]], and [[Kristen Wiig]]
+** ''[[Cold Souls]]'' – [[Paul Giamatti]], [[Dina Korzun]], [[David Strathairn]], [[Emily Watson]], and [[Katheryn Winnick]]
+** ''[[A Serious Man]]'' – [[Richard Kind]], [[Sari Lennick]], [[Fred Melamed]], and [[Michael Stuhlbarg]]
+** ''[[Sugar (2008 film)|Sugar]]'' – [[Richard Bull (actor)|Richard Bull]], [[Michael Gaston]], [[Andre Holland]], Ellary Porterfield, Rayniel Rufino, [[Algenis Perez Soto]], Jaime Tirelli, and Ann Whitney
+| style="vertical-align:top; width:50%;"|{{Award category|#ccccff|Best Film Not Playing at a Theater Near You}}
+* '''''You Won't Miss Me'''''
+** ''[[Everything Strange and New]]''
+** ''[[Guy and Madeline on a Park Bench]]''
+** ''[[October Country]]''
+** ''Zero Bridge''
+|}
+
+===Gotham Tributes===
+* [[Tim Bevan]] and [[Eric Fellner]]
+* [[Kathryn Bigelow]]
+* [[Natalie Portman]]
+* [[Stanley Tucci]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://gotham.ifp.org/}}
+
+{{Gotham Awards}}
+
+[[Category:2009 film awards]]
+[[Category:Gotham Awards|2009]]

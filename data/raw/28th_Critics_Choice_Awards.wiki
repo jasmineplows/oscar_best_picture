@@ -1,0 +1,767 @@
+{{Short description|2023 US film and television awards}}
+{{Use American English|date=January 2023}}
+{{Use mdy dates|date=January 2023}}
+{{Infobox award
+| name             = 28th Critics' Choice Awards
+| image            = 28th Critics' Choice Awards Poster.jpg
+| caption          = Official poster
+| date             = January 15, 2023
+| site             = [[The Century Plaza Hotel|Fairmont Century Plaza Hotel]], [[Los Angeles]], [[California]], [[United States]]
+| host             = [[Chelsea Handler]]
+| most_wins        = Film:<br>''[[Everything Everywhere All at Once]]'' (5)<br>Television:<br>''[[Better Call Saul]]'' (3)
+| most_nominations = Film:<br>''Everything Everywhere All at Once'' (14)<br>Television:<br>''[[Abbott Elementary]]'' (6)
+| award1_type      = [[Critics' Choice Movie Award for Best Picture|Best Picture]]
+| award1_winner    = ''Everything Everywhere All at Once''
+| award2_type      = [[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+| award2_winner    = ''Abbott Elementary''
+| award3_type      = [[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+| award3_winner    = ''Better Call Saul''
+| award4_type      = [[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]
+| award4_winner    = ''[[The Dropout]]''
+| award5_type      = [[Critics' Choice Television Award for Best Movie/Miniseries|Best Movie Made for Television]]
+| award5_winner    = ''[[Weird: The Al Yankovic Story]]''
+| website          = {{url|https://www.criticschoice.com}}
+| network          = [[The CW]]
+| previous         = [[27th Critics' Choice Awards|27th]]
+| next             = [[29th Critics' Choice Awards|29th]]
+}}
+
+The '''28th Critics' Choice Awards''' were presented on January 15, 2023, at the [[The Century Plaza Hotel|Fairmont Century Plaza Hotel]] in [[Los Angeles]], [[California]], honoring the finest achievements of filmmaking and television programming in 2022.<ref>{{cite web |url=https://deadline.com/2022/07/critics-choice-dates-28th-film-tv-ceremony-1235072378/ |title=Critics Choice Sets Dates for 28th Annual Ceremony, Documentary Awards, Plus Celebrations of Black, Latino, & Asian Pacific Cinema/TV |last=Hammond |first=Pete |work=[[Deadline Hollywood]] |date=July 19, 2022 |access-date=December 5, 2022}}</ref><ref>{{cite web |url=https://variety.com/2022/awards/news/critics-choice-awards-2023-date-1235319440/ |title=Critics Choice Awards Set 2023 Date |last=Murphy |first=J. Kim |work=[[Variety (magazine)|Variety]] |date=July 19, 2022 |access-date=December 5, 2022}}</ref><ref>{{cite web |url=https://variety.com/2022/awards/actors/critics-choice-awards-2023-1235452100/ |title=The Critics' Choice Awards Continues to Grow, Promises Magical Moments |last=Howard |first=Courtney |work=[[Variety (magazine)|Variety]] |date=December 8, 2022 |access-date=December 8, 2022}}</ref><ref>{{cite web |url=https://variety.com/2023/shopping/news/how-to-watch-critics-choice-awards-online-streaming-1235489236/ |title=How to Watch the 2023 Critics' Choice Awards |last=Tingley |first=Anna |work=[[Variety (magazine)|Variety]] |date=January 15, 2023 |access-date=January 15, 2023}}</ref><ref>{{cite web |url=https://deadline.com/2023/01/2023-critics-choices-awards-winners-list-1235221917/ |title='Everything Everywhere All at Once' Takes Best Picture at Critics Choice Awards – Complete Winners List |last=Pedersen |first=Erik |work=[[Deadline Hollywood]] |date=January 15, 2023 |access-date=January 15, 2023}}</ref> The ceremony was broadcast on [[The CW]] and hosted by [[Chelsea Handler]], taking over the reins from [[Taye Diggs]] who had hosted the show consecutively in the previous four years.<ref>{{cite web |url=https://variety.com/2022/tv/news/chelsea-handler-critics-choice-awards-host-2023-1235409678/ |title=Chelsea Handler to Host 2023 Critics Choice Awards on Jan. 15, Ending Taye Diggs' Run |last=Schneider |first=Michael |work=[[Variety (magazine)|Variety]] |date=October 20, 2022 |access-date=December 5, 2022}}</ref><ref>{{cite web |url=https://www.hollywoodreporter.com/movies/movie-features/chelsea-handler-interview-hosting-critics-choice-awards-1235294669/ |title=Chelsea Handler Talks Pressure of Hosting Upcoming Critics Choice Awards: "Everybody's Expecting Me to Make People Feel Uncomfortable" |last=Verhoeven |first=Beatrice |work=[[The Hollywood Reporter]] |date=January 13, 2023 |access-date=January 13, 2023}}</ref><ref>{{cite web |url=https://deadline.com/2023/01/chelsea-handler-prince-harry-james-corden-congress-opening-monologue-critics-choice-awards-1235223300/ |title=Chelsea Handler Takes Shots at Prince Harry, James Corden, Congress, & More in Opening Monologue at Critics Choice Awards |last=Andreeva |first=Nellie |work=[[Deadline Hollywood]] |date=January 15, 2023 |access-date=January 15, 2023}}</ref><ref>{{cite web |url=https://bust.com/tv/199113-chelsea-handler-announces-tour-following-awards-show-gig.html |title=Chelsea Handler Slayed at the Critics' Choice Awards; Announces Upcoming Tour |last=Lourey-Christianson |first=Zoë |work=[[Bust (magazine)|Bust]] |date=January 16, 2023 |access-date=January 16, 2023}}</ref><ref>{{cite web |url=https://www.sportskeeda.com/pop-culture/news-chelsea-killing-it-fans-applaud-critics-choice-awards-2023-host-chelsea-handler-monologue |title="Chelsea is killing it" : Fans applaud Critics Choice Awards 2023 host Chelsea Handler for her monologue |last=Narayanan |first=Varsha |work=Sportskeeda |date=January 16, 2023 |access-date=January 16, 2023}}</ref>
+
+Like in the previous two years, film and television nominations were announced separately.<ref>{{cite web |url=https://variety.com/feature/awards-season-calendar-2022-2023-oscars-sag-bafta-timeline-1235425056/ |title=Awards Season Calendar (2022–2023): Eligibility, Key Dates, and Voting Schedule |last=Davis |first=Clayton |work=[[Variety (magazine)|Variety]] |date=November 7, 2022 |access-date=December 5, 2022}}</ref> The television nominations were announced on December 6, 2022.<ref name="TV Nominations">{{cite web |url=https://deadline.com/2022/12/critics-choice-tv-nominations-abbott-elementary-better-call-saul-lead-field-full-list-1235190912/ |title=Critics Choice TV Nominations: 'Abbott Elementary' leads field with 6, followed by 'Better Call Saul' with 5 |last=Petski |first=Denise |work=[[Deadline Hollywood]] |date=December 6, 2022 |access-date=December 6, 2022}}</ref> The film nominations were announced on December 14, 2022.<ref name="Film Nominations">{{cite web |url=https://deadline.com/2022/12/critics-choice-awards-nominations-fabelmans-tom-cruise-babylon-1235198638/ |title='Everything Everywhere', 'Fabelmans', 'Babylon' lead Critics Choice Award Nominees for Film |last=Hammond |first=Pete |work=[[Deadline Hollywood]] |date=December 14, 2022 |access-date=December 14, 2022 |archive-date=December 14, 2022 |archive-url=https://web.archive.org/web/20221214235535/https://deadline.com/2022/12/critics-choice-awards-nominations-fabelmans-tom-cruise-babylon-1235198638/ |url-status=live}}</ref>
+
+''[[Everything Everywhere All at Once]]'' led the film nominations with 14—a then-record shared with ''[[The Shape of Water]]'' ([[23rd Critics' Choice Awards|2017]]), ''[[The Favourite (2018 film)|The Favourite]]'' ([[24th Critics' Choice Awards|2018]]), and ''[[The Irishman]]'' ([[25th Critics' Choice Awards|2019]])—followed by ''[[The Fabelmans]]'' with 11.<ref name="Film Nominations"/> [[American Broadcasting Company|ABC]]'s first-year [[mockumentary]] comedy ''[[Abbott Elementary]]'' led the television nominations with six, followed by ''[[Better Call Saul]]''{{'}}s [[Better Call Saul (season 6)|sixth and final season]] with five.<ref name="TV Nominations"/> Overall, [[Netflix]] received a total of 28 nominations, 13 for film and 15 for television, the most for any studio or network (for the sixth year in a row).
+
+==Winners and nominees==
+[[File:Daniels 2016.jpg|right|thumb|150px|[[Daniels (directors)|Daniel Kwan and Daniel Scheinert]], Best Director and Best Original Screenplay winners]]
+[[File:Brendan Fraser October 2022.jpg|right|thumb|150px|[[Brendan Fraser]], Best Actor winner]]
+[[File:Cate Blanchett Berlinale 2023 (cropped).jpg|right|thumb|150px|[[Cate Blanchett]], Best Actress winner]]
+[[File:Ke Huy Quan (43865682592).jpg|right|thumb|150px|[[Ke Huy Quan]], Best Supporting Actor winner]]
+[[File:Angela Bassett by Gage Skidmoe.jpg|right|thumb|150px|[[Angela Bassett]], Best Supporting Actress winner]]
+[[File:Gabriel LaBelle at the 2022 TIFF Premiere of The Fabelmans (52359190764) (cropped).jpg|right|thumb|150px|[[Gabriel LaBelle]], Best Young Actor/Actress winner]]
+[[File:Sarah Polley cropped 2009.jpg|right|thumb|150px|[[Sarah Polley]], Best Adapted Screenplay winner]]
+[[File:Hildur Guðnadóttir (cropped).jpg|right|thumb|150px|[[Hildur Guðnadóttir]], Best Score winner]]
+
+===Film===
+{| class=wikitable
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Picture|Best Picture]]}}
+* '''''[[Everything Everywhere All at Once]]'''''{{efn|name="EEAAO"|Won for Best Science Fiction/Fantasy Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Winners">{{cite web |url=https://deadline.com/2023/03/2023-critics-choice-super-awards-winners-list-movies-tv-1235301769/ |title='Everything Everywhere All at Once', 'The Boys' Top Critics Choice Super Awards |last=Hipes |first=Patrick |work=[[Deadline Hollywood]] |date=March 16, 2023 |access-date=March 16, 2023}}</ref>}}
+** ''[[Avatar: The Way of Water]]''{{efn|Nominated for Best Science Fiction/Fantasy Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Nominees">{{cite web |url=https://deadline.com/2023/02/2023-critics-choice-super-awards-nominations-list-1235267565/ |title='The Batman' leads Nominations for the Critics Choice Super Awards |last=Hipes |first=Patrick |work=[[Deadline Hollywood]] |date=February 22, 2023 |access-date=February 22, 2023}}</ref>}}
+** ''[[Babylon (2022 film)|Babylon]]''
+** ''[[The Banshees of Inisherin]]''
+** ''[[Elvis (2022 film)|Elvis]]''
+** ''[[The Fabelmans]]''
+** ''[[Glass Onion: A Knives Out Mystery]]''
+** ''[[RRR]]''{{efn|name="ActionMovie"|Nominated for Best Action Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Nominees"/>}}
+** ''[[Tár]]''
+** ''[[Top Gun: Maverick]]''{{efn|Won for Best Action Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Winners"/>}}
+** ''[[Women Talking (film)|Women Talking]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Director|Best Director]]}}
+* '''[[Daniels (directors)|Daniel Kwan and Daniel Scheinert]] – ''[[Everything Everywhere All at Once]]'''''
+** [[James Cameron]] – ''[[Avatar: The Way of Water]]''
+** [[Damien Chazelle]] – ''[[Babylon (2022 film)|Babylon]]''
+** [[Todd Field]] – ''[[Tár]]''
+** [[Baz Luhrmann]] – ''[[Elvis (2022 film)|Elvis]]''
+** [[Martin McDonagh]] – ''[[The Banshees of Inisherin]]''
+** [[Sarah Polley]] – ''[[Women Talking (film)|Women Talking]]''
+** [[Gina Prince-Bythewood]] – ''[[The Woman King]]''
+** [[S. S. Rajamouli]] – ''[[RRR]]''
+** [[Steven Spielberg]] – ''[[The Fabelmans]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Actor|Best Actor]]}}
+* '''[[Brendan Fraser]] – ''[[The Whale (2022 film)|The Whale]]'' as Charlie'''
+** [[Austin Butler]] – ''[[Elvis (2022 film)|Elvis]]'' as [[Elvis Presley]]
+** [[Tom Cruise]] – ''[[Top Gun: Maverick]]'' as Captain [[Pete "Maverick" Mitchell]]{{efn|Won for Best Actor in an Action Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Winners"/>}}
+** [[Colin Farrell]] – ''[[The Banshees of Inisherin]]'' as Pádraic Súilleabháin
+** [[Paul Mescal]] – ''[[Aftersun]]'' as Calum Paterson
+** [[Bill Nighy]] – ''[[Living (2022 film)|Living]]'' as Mr. Williams
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Actress|Best Actress]]}}
+* '''[[Cate Blanchett]] – ''[[Tár]]'' as Lydia Tár'''
+** [[Viola Davis]] – ''[[The Woman King]]'' as General Nanisca{{efn|Won for Best Actress in an Action Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Winners"/>}}
+** [[Danielle Deadwyler]] – ''[[Till (film)|Till]]'' as [[Mamie Till|Mamie Till-Mobley]]
+** [[Margot Robbie]] – ''[[Babylon (2022 film)|Babylon]]'' as Nellie LaRoy
+** [[Michelle Williams (actress)|Michelle Williams]] – ''[[The Fabelmans]]'' as Mitzi Fabelman
+** [[Michelle Yeoh]] – ''[[Everything Everywhere All at Once]]'' as [[Evelyn Quan Wang]]{{efn|Won for Best Actress in a Science Fiction/Fantasy Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Winners"/>}}
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Supporting Actor|Best Supporting Actor]]}}
+* '''[[Ke Huy Quan]] – ''[[Everything Everywhere All at Once]]'' as Waymond Wang'''{{efn|Won for Best Actor in a Science Fiction/Fantasy Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Winners"/>}}
+** [[Paul Dano]] – ''[[The Fabelmans]]'' as Burt Fabelman
+** [[Brendan Gleeson]] – ''[[The Banshees of Inisherin]]'' as Colm Doherty
+** [[Brian Tyree Henry]] – ''[[Causeway (film)|Causeway]]'' as James
+** [[Judd Hirsch]] – ''The Fabelmans'' as Uncle Boris
+** [[Barry Keoghan]] – ''The Banshees of Inisherin'' as Dominic Kearney
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Supporting Actress|Best Supporting Actress]]}}
+* '''[[Angela Bassett]] – ''[[Black Panther: Wakanda Forever]]'' as [[Ramonda (Marvel Cinematic Universe)|Queen Ramonda]]'''{{efn|Won for Best Actress in a Superhero Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Winners"/>}}
+** [[Jessie Buckley]] – ''[[Women Talking (film)|Women Talking]]'' as Mariche
+** [[Kerry Condon]] – ''[[The Banshees of Inisherin]]'' as Siobhán Súilleabháin
+** [[Jamie Lee Curtis]] – ''[[Everything Everywhere All at Once]]'' as Deirdre Beaubeirdre
+** [[Stephanie Hsu]] – ''Everything Everywhere All at Once'' as Joy Wang / Jobu Tupaki{{efn|Nominated for Best Actress in a Science Fiction/Fantasy Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Nominees"/>}}
+** [[Janelle Monáe]] – ''[[Glass Onion: A Knives Out Mystery]]'' as Helen Brand / Cassandra "Andi" Brand
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Young Performer|Best Young Actor/Actress]]}}
+* '''[[Gabriel LaBelle]] – ''[[The Fabelmans]]'' as [[Sammy Fabelman]]'''
+** [[Frankie Corio]] – ''[[Aftersun]]'' as Sophie Paterson
+** [[Jalyn Hall]] – ''[[Till (film)|Till]]'' as [[Emmett Till]]
+** [[Bella Ramsey]] – ''[[Catherine Called Birdy (film)|Catherine Called Birdy]]'' as Lady Catherine / Birdy
+** Banks Repeta – ''[[Armageddon Time]]'' as Paul Graff
+** [[Sadie Sink]] – ''[[The Whale (2022 film)|The Whale]]'' as Ellie
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Acting Ensemble|Best Acting Ensemble]]}}
+* '''''[[Glass Onion: A Knives Out Mystery]]'''''
+** ''[[The Banshees of Inisherin]]''
+** ''[[Everything Everywhere All at Once]]''{{efn|name="EEAAO"}}
+** ''[[The Fabelmans]]''
+** ''[[The Woman King]]''{{efn|name="ActionMovie"}}
+** ''[[Women Talking (film)|Women Talking]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Original Screenplay|Best Original Screenplay]]}}
+* '''[[Daniels (directors)|Daniel Kwan and Daniel Scheinert]] – ''[[Everything Everywhere All at Once]]'''''
+** [[Todd Field]] – ''[[Tár]]''
+** [[Tony Kushner]] and [[Steven Spielberg]] – ''[[The Fabelmans]]''
+** [[Martin McDonagh]] – ''[[The Banshees of Inisherin]]''
+** [[Charlotte Wells]] – ''[[Aftersun]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Adapted Screenplay|Best Adapted Screenplay]]}}
+* '''[[Sarah Polley]] – ''[[Women Talking (film)|Women Talking]]'''''
+** [[Samuel D. Hunter]] – ''[[The Whale (2022 film)|The Whale]]''
+** [[Kazuo Ishiguro]] – ''[[Living (2022 film)|Living]]''
+** [[Rian Johnson]] – ''[[Glass Onion: A Knives Out Mystery]]''
+** [[Rebecca Lenkiewicz]] – ''[[She Said (film)|She Said]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Cinematography|Best Cinematography]]}}
+* '''[[Claudio Miranda]] – ''[[Top Gun: Maverick]]'''''
+** [[Russell Carpenter]] – ''[[Avatar: The Way of Water]]''
+** [[Roger Deakins]] – ''[[Empire of Light]]''
+** [[Florian Hoffmeister]] – ''[[Tár]]''
+** [[Janusz Kamiński]] – ''[[The Fabelmans]]''
+** [[Linus Sandgren]] – ''[[Babylon (2022 film)|Babylon]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Editing|Best Editing]]}}
+* '''[[Paul Rogers (film editor)|Paul Rogers]] – ''[[Everything Everywhere All at Once]]'''''
+** [[Tom Cross (film editor)|Tom Cross]] – ''[[Babylon (2022 film)|Babylon]]''
+** [[Eddie Hamilton]] – ''[[Top Gun: Maverick]]''
+** [[Stephen E. Rivkin|Stephen Rivkin]], [[David Brenner (film editor)|David Brenner]], [[John Refoua]], and [[James Cameron]] – ''[[Avatar: The Way of Water]]''
+** [[Matt Villa]] and Jonathan Redmond – ''[[Elvis (2022 film)|Elvis]]''
+** [[Monika Willi]] – ''[[Tár]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Costume Design|Best Costume Design]]}}
+* '''[[Ruth E. Carter]] – ''[[Black Panther: Wakanda Forever]]'''''
+** Jenny Eagan – ''[[Glass Onion: A Knives Out Mystery]]''
+** [[Shirley Kurata]] – ''[[Everything Everywhere All at Once]]''
+** [[Catherine Martin (designer)|Catherine Martin]] – ''[[Elvis (2022 film)|Elvis]]''
+** Gersha Phillips – ''[[The Woman King]]''
+** [[Mary Zophres]] – ''[[Babylon (2022 film)|Babylon]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Production Design|Best Production Design]]}}
+* '''Florencia Martin and Anthony Carlino – ''[[Babylon (2022 film)|Babylon]]'''''
+** [[Hannah Beachler]] and Lisa K. Sessions – ''[[Black Panther: Wakanda Forever]]''
+** [[Rick Carter]] and [[Karen O'Hara]] – ''[[The Fabelmans]]''
+** [[Dylan Cole]], Ben Procter, and Vanessa Cole – ''[[Avatar: The Way of Water]]''
+** Jason Kisvarday and Kelsi Ephraim – ''[[Everything Everywhere All at Once]]''
+** [[Catherine Martin (designer)|Catherine Martin]], Karen Murphy, and [[Beverley Dunn (set decorator)|Bev Dunn]] – ''[[Elvis (2022 film)|Elvis]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Score|Best Score]]}}
+* '''[[Hildur Guðnadóttir]] – ''[[Tár]]'''''
+** [[Alexandre Desplat]] – ''[[Guillermo del Toro's Pinocchio]]''
+** [[Michael Giacchino]] – ''[[The Batman (film)|The Batman]]''
+** Hildur Guðnadóttir – ''[[Women Talking (film)|Women Talking]]''
+** [[Justin Hurwitz]] – ''[[Babylon (2022 film)|Babylon]]''
+** [[John Williams]] – ''[[The Fabelmans]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Song|Best Song]]}}
+* '''"[[Naatu Naatu]]" – ''[[RRR]]'''''
+** "[[Carolina (Taylor Swift song)|Carolina]]" – ''[[Where the Crawdads Sing (film)|Where the Crawdads Sing]]''
+** "Ciao Papa" – ''[[Guillermo del Toro's Pinocchio]]''
+** "[[Hold My Hand (Lady Gaga song)|Hold My Hand]]" – ''[[Top Gun: Maverick]]''
+** "[[Lift Me Up (Rihanna song)|Lift Me Up]]" – ''[[Black Panther: Wakanda Forever]]''
+** "[[New Body Rhumba]]" – ''[[White Noise (2022 film)|White Noise]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Makeup|Best Hair and Makeup]]}}
+* '''''[[Elvis (2022 film)|Elvis]]'''''
+** ''[[Babylon (2022 film)|Babylon]]''
+** ''[[The Batman (film)|The Batman]]''
+** ''[[Black Panther: Wakanda Forever]]''
+** ''[[Everything Everywhere All at Once]]''
+** ''[[The Whale (2022 film)|The Whale]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Visual Effects|Best Visual Effects]]}}
+* '''''[[Avatar: The Way of Water]]'''''
+** ''[[The Batman (film)|The Batman]]''
+** ''[[Black Panther: Wakanda Forever]]''
+** ''[[Everything Everywhere All at Once]]''
+** ''[[RRR]]''
+** ''[[Top Gun: Maverick]]''
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Animated Feature|Best Animated Feature]]}}
+* '''''[[Guillermo del Toro's Pinocchio]]'''''
+** ''[[Marcel the Shell with Shoes On (2021 film)|Marcel the Shell with Shoes On]]''
+** ''[[Puss in Boots: The Last Wish]]''
+** ''[[Turning Red]]''
+** ''[[Wendell & Wild]]''
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Comedy|Best Comedy]]}}
+* '''''[[Glass Onion: A Knives Out Mystery]]'''''
+** ''[[The Banshees of Inisherin]]''
+** ''[[Bros (2022 film)|Bros]]''
+** ''[[Everything Everywhere All at Once]]''{{efn|name="EEAAO"}}
+** ''[[Triangle of Sadness]]''
+** ''[[The Unbearable Weight of Massive Talent]]''{{efn|name="ActionMovie"}}
+|-
+| colspan="2" valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Movie Award for Best Foreign Language Film|Best Foreign Language Film]]}}
+* '''''[[RRR]]'' • [[India]]'''
+** ''[[All Quiet on the Western Front (2022 film)|All Quiet on the Western Front]]'' • [[Germany]]
+** ''[[Argentina, 1985]]'' • [[Argentina]]
+** ''[[Bardo, False Chronicle of a Handful of Truths]]'' • [[Mexico]]
+** ''[[Close (2022 film)|Close]]'' • [[Belgium]]
+** ''[[Decision to Leave]]'' • [[South Korea]]
+|}
+
+{{notelist}}
+
+====#SeeHer Award====
+* '''[[Janelle Monáe]]'''<ref>{{cite web |url=https://deadline.com/2023/01/janelle-monae-critics-choice-awards-speech-1235221334/ |title=Janelle Monáe Reflects on "Deeply Personal" Roles that "Shed Light on a Human Experience" in Critics Choice Awards Speech |last1=Campione |first1=Katie |last2=Jackson |first2=Destiny |work=[[Deadline Hollywood]] |date=January 15, 2023 |access-date=January 15, 2023}}</ref>
+
+====Lifetime Achievement Award====
+* '''[[Jeff Bridges]]'''<ref>{{cite web |url=https://deadline.com/2023/01/jeff-bridges-critics-choice-awards-lifetime-achivement-1235223158/ |title=Jeff Bridges Pays Tribute to His Family, Peter Bogdanovich, and Beautiful "Lifetime" of "Telling Stories" |last=Jackson |first=Destiny |work=[[Deadline Hollywood]] |date=January 15, 2023 |access-date=January 15, 2023}}</ref>
+
+===Television===
+[[File:Bob Odenkirk by Gage Skidmore 2.jpg|right|thumb|150px|[[Bob Odenkirk]], Best Actor in a Drama Series winner]]
+[[File:Zendaya - 2019 by Glenn Francis.jpg|right|thumb|150px|[[Zendaya]], Best Actress in a Drama Series winner]]
+[[File:Giancarlo Esposito Photo Op GalaxyCon Raleigh 2022.jpg|right|thumb|150px|[[Giancarlo Esposito]], Best Supporting Actor in a Drama Series winner]]
+[[File:Jennifer Coolidge - Cropped.jpg|right|thumb|150px|[[Jennifer Coolidge]], Best Supporting Actress in a Drama Series winner]]
+[[File:Jeremy Allen White Springsteen-33 (cropped).jpg|right|thumb|150px|[[Jeremy Allen White]], Best Actor in a Comedy Series winner]]
+[[File:Jean Smart by Gage Skidmore.jpg|right|thumb|150px|[[Jean Smart]], Best Actress in a Comedy Series winner]]
+[[File:Henry Winkler (8530353007) (cropped).jpg|right|thumb|150px|[[Henry Winkler]], Best Supporting Actor in a Comedy Series winner]]
+[[File:Sheryl Lee Ralph - Philadelphia BME Leadership Awards (cropped).jpg|right|thumb|150px|[[Sheryl Lee Ralph]], Best Supporting Actress in a Comedy Series winner]]
+[[File:DanielRadcliffe.jpg|right|thumb|150px|[[Daniel Radcliffe]], Best Actor in a Limited Series or Movie Made for Television winner]]
+[[File:Amanda Seyfried 2019 by Glenn Francis.jpg|right|thumb|150px|[[Amanda Seyfried]], Best Actress in a Limited Series or Movie Made for Television winner]]
+[[File:PaulWalterHauser-byPhilipRomano.jpg|thumb|225x225px|[[Paul Walter Hauser]], Best Supporting Actor in a Limited Series or Movie Made for Television winner]]
+[[File:Niecy Nash 2010.jpg|right|thumb|150px|[[Niecy Nash|Niecy Nash-Betts]], Best Supporting Actress in a Limited Series or Movie Made for Television winner]]
+
+{| class=wikitable
+|-
+| colspan="2" valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]}}
+* '''''[[Better Call Saul]]'' ([[AMC (TV channel)|AMC]])'''
+** ''[[Andor (TV series)|Andor]]'' ([[Disney+]]){{efn|Won for [[Critics' Choice Super Award for Best Science Fiction/Fantasy Series|Best Science Fiction/Fantasy Series, Limited Series, or Made-for-TV Movie]] at the [[3rd Critics' Choice Super Awards]] <small>(Tied with ''[[Stranger Things]]'')</small><ref name="Super Winners"/>}}
+** ''[[Bad Sisters]]'' ([[Apple TV+]])
+** ''[[The Crown (TV series)|The Crown]]'' ([[Netflix]])
+** ''[[Euphoria (American TV series)|Euphoria]]'' ([[HBO]])
+** ''[[The Good Fight]]'' ([[Paramount+]])
+** ''[[House of the Dragon]]'' (HBO){{efn|Nominated for [[Critics' Choice Super Award for Best Science Fiction/Fantasy Series|Best Science Fiction/Fantasy Series, Limited Series, or Made-for-TV Movie]] at the [[3rd Critics' Choice Super Awards]]<ref name="Super Nominees"/>}}
+** ''[[Severance (TV series)|Severance]]'' (Apple TV+)
+** ''[[Yellowstone (American TV series)|Yellowstone]]'' ([[Paramount Network]])
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Drama Series|Best Actor in a Drama Series]]}}
+* '''[[Bob Odenkirk]] – ''[[Better Call Saul]]'' as [[Saul Goodman|Jimmy McGill / Saul Goodman / Gene Takavic]] (AMC)'''
+** [[Jeff Bridges]] – ''[[The Old Man (TV series)|The Old Man]]'' as Dan Chase / Henry Dixon / Johnny Kohler ([[FX Networks|FX]])
+** [[Sterling K. Brown]] – ''[[This Is Us]]'' as Randall Pearson ([[NBC]])
+** [[Diego Luna]] – ''[[Andor (TV series)|Andor]]'' as [[Cassian Andor]] (Disney+){{efn|name="Sci-FiSeriesActor"|Nominated for Best Actor in a Science Fiction/Fantasy Series, Limited Series, or Made-for-TV Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Nominees"/>}}
+** [[Adam Scott]] – ''[[Severance (TV series)|Severance]]'' as [[Mark Scout]] (Apple TV+){{efn|Won for Best Actor in a Science Fiction/Fantasy Series, Limited Series, or Made-for-TV Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Winners"/>}}
+** [[Antony Starr]] – ''[[The Boys (TV series)|The Boys]]'' as [[Homelander]] ([[Amazon Prime Video|Prime Video]]){{efn|Won for Best Actor in a Superhero Series, Limited Series, or Made-for-TV Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Winners"/>}}{{efn|Won for Best Villain in a Series, Limited Series, or Made-for-TV Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Winners"/>}}
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Drama Series|Best Actress in a Drama Series]]}}
+* '''[[Zendaya]] – ''[[Euphoria (American TV series)|Euphoria]]'' as [[Rue Bennett]] (HBO)'''
+** [[Christine Baranski]] – ''[[The Good Fight]]'' as [[Diane Lockhart]] (Paramount+)
+** [[Sharon Horgan]] – ''[[Bad Sisters]]'' as Eva Garvey (Apple TV+)
+** [[Laura Linney]] – ''[[Ozark (TV series)|Ozark]]'' as Wendy Byrde (Netflix)
+** [[Mandy Moore]] – ''[[This Is Us]]'' as Rebecca Pearson (NBC)
+** [[Kelly Reilly]] – ''[[Yellowstone (American TV series)|Yellowstone]]'' as Beth Dutton (Paramount Network){{efn|Nominated for [[Critics' Choice Super Award for Best Actress in an Action Series|Best Actress in an Action Series, Limited Series, or Made-for-TV Movie]] at the [[3rd Critics' Choice Super Awards]]<ref name="Super Nominees"/>}}
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Drama Series|Best Supporting Actor in a Drama Series]]}}
+* '''[[Giancarlo Esposito]] – ''[[Better Call Saul]]'' as [[Gus Fring]] (AMC)'''
+** [[Andre Braugher]] – ''[[The Good Fight]]'' as Ri'Chard Lane (Paramount+)
+** [[Ismael Cruz Córdova]] – ''[[The Lord of the Rings: The Rings of Power]]'' as Arondir (Prime Video)
+** [[Michael Emerson]] – ''[[Evil (American TV series)|Evil]]'' as Dr. Leland Townsend (Paramount+){{efn|Nominated for Best Villain in a Series at the [[2nd Critics' Choice Super Awards]]<ref>{{cite web |url=https://deadline.com/2022/02/shang-chi-spider-man-midnight-mass-evil-super-awards-1234957988/ |title=Critics Choice Super Awards Nominations include 'Shang-Chi', 'Spider-Man', 'Midnight Mass', & 'Evil' |last=Hammond |first=Pete |work=[[Deadline Hollywood]] |date=February 22, 2022 |access-date=December 14, 2022 |archive-date=February 22, 2022 |archive-url=https://web.archive.org/web/20220222175504/https://deadline.com/2022/02/shang-chi-spider-man-midnight-mass-evil-super-awards-1234957988/ |url-status=live}}</ref>}}{{efn|name="SeriesVillain"|Nominated for Best Villain in a Series, Limited Series, or Made-for-TV Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Nominees"/>}}
+** [[John Lithgow]] – ''[[The Old Man (TV series)|The Old Man]]'' as Harold Harper (FX)
+** [[Matt Smith]] – ''[[House of the Dragon]]'' as Prince Daemon Targaryen (HBO){{efn|name="Sci-FiSeriesActor"}}{{efn|name="SeriesVillain"}}
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Drama Series|Best Supporting Actress in a Drama Series]]}}
+* '''[[Jennifer Coolidge]] – ''[[The White Lotus]]'' as Tanya McQuoid-Hunt (HBO)'''
+** [[Milly Alcock]] – ''[[House of the Dragon]]'' as Young Princess Rhaenyra Targaryen (HBO){{efn|Nominated for Best Actress in a Science Fiction/Fantasy Series, Limited Series, or Made-for-TV Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Nominees"/>}}
+** [[Carol Burnett]] – ''[[Better Call Saul]]'' as Marion (AMC)
+** [[Julia Garner]] – ''[[Ozark (TV series)|Ozark]]'' as Ruth Langmore (Netflix)
+** [[Audra McDonald]] – ''[[The Good Fight]]'' as Liz Reddick (Paramount+)
+** [[Rhea Seehorn]] – ''Better Call Saul'' as [[Kim Wexler]] (AMC)
+|-
+| colspan="2" valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]}}
+* '''''[[Abbott Elementary]]'' ([[American Broadcasting Company|ABC]])'''
+** ''[[Barry (TV series)|Barry]]'' (HBO)
+** ''[[The Bear (TV series)|The Bear]]'' (FX)
+** ''[[Better Things (TV series)|Better Things]]'' (FX)
+** ''[[Ghosts (American TV series)|Ghosts]]'' ([[CBS]])
+** ''[[Hacks (TV series)|Hacks]]'' ([[Max (streaming service)|HBO Max]])
+** ''[[Reboot (2022 TV series)|Reboot]]'' ([[Hulu]])
+** ''[[Reservation Dogs]]'' (FX)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Comedy Series|Best Actor in a Comedy Series]]}}
+* '''[[Jeremy Allen White]] – ''[[The Bear (TV series)|The Bear]]'' as Carmen "Carmy" Berzatto (FX)'''
+** [[Matt Berry]] – ''[[What We Do in the Shadows (TV series)|What We Do in the Shadows]]'' as Leslie "Laszlo" Cravensworth (FX){{efn|Nominated for Best Actor in a Horror Series, Limited Series, or Made-for-TV Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Nominees"/>}}
+** [[Bill Hader]] – ''[[Barry (TV series)|Barry]]'' as Barry Berkman / Barry Block (HBO)
+** [[Keegan-Michael Key]] – ''[[Reboot (2022 TV series)|Reboot]]'' as Reed Sterling (Hulu)
+** [[Steve Martin]] – ''[[Only Murders in the Building]]'' as Charles-Haden Savage (Hulu)
+** [[D'Pharaoh Woon-A-Tai]] – ''[[Reservation Dogs]]'' as Bear Smallhill (FX)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Comedy Series|Best Actress in a Comedy Series]]}}
+* '''[[Jean Smart]] – ''[[Hacks (TV series)|Hacks]]'' as Deborah Vance (HBO Max)'''
+** [[Christina Applegate]] – ''[[Dead to Me (TV series)|Dead to Me]]'' as Jen Harding (Netflix)
+** [[Quinta Brunson]] – ''[[Abbott Elementary]]'' as Janine Teagues (ABC)
+** [[Kaley Cuoco]] – ''[[The Flight Attendant]]'' as Cassandra "Cassie" Bowden (HBO Max)
+** [[Renée Elise Goldsberry]] – ''[[Girls5eva]]'' as Wickie ([[Peacock (streaming service)|Peacock]])
+** [[Devery Jacobs]] – ''[[Reservation Dogs]]'' as Elora Danan Postoak (FX)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Comedy Series|Best Supporting Actor in a Comedy Series]]}}
+* '''[[Henry Winkler]] – ''[[Barry (TV series)|Barry]]'' as Gene Cousineau (HBO)'''
+** [[Brandon Scott Jones]] – ''[[Ghosts (American TV series)|Ghosts]]'' as Captain Isaac Higgintoot (CBS)
+** [[Leslie Jordan]] – ''[[Call Me Kat]]'' as Phil ([[Fox Broadcasting Company|Fox]]) <small>(posthumous)</small>
+** [[James Marsden]] – ''[[Dead to Me (TV series)|Dead to Me]]'' as Ben Wood / Steve Wood (Netflix)
+** [[Chris Perfetti]] – ''[[Abbott Elementary]]'' as Jacob Hill (ABC)
+** [[Tyler James Williams]] – ''Abbott Elementary'' as Gregory Eddie (ABC)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Comedy Series|Best Supporting Actress in a Comedy Series]]}}
+* '''[[Sheryl Lee Ralph]] – ''[[Abbott Elementary]]'' as Barbara Howard (ABC)'''
+** [[Paulina Alexis]] – ''[[Reservation Dogs]]'' as Willie Jack (FX)
+** [[Ayo Edebiri]] – ''[[The Bear (TV series)|The Bear]]'' as Sydney Adamu (FX)
+** [[Marcia Gay Harden]] – ''[[Uncoupled]]'' as Claire Lewis (Netflix)
+** [[Janelle James]] – ''Abbott Elementary'' as Ava Coleman (ABC)
+** [[Annie Potts]] – ''[[Young Sheldon]]'' as Constance "Connie" Tucker (CBS)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]}}
+* '''''[[The Dropout]]'' (Hulu)'''
+** ''[[Gaslit (TV series)|Gaslit]]'' ([[Starz]])
+** ''[[The Girl from Plainville]]'' (Hulu)
+** ''[[The Offer]]'' (Paramount+)
+** ''[[Pam & Tommy]]'' (Hulu)
+** ''[[Station Eleven (miniseries)|Station Eleven]]'' (HBO Max){{efn|Won for [[Critics' Choice Super Award for Best Science Fiction/Fantasy Series|Best Science Fiction/Fantasy Series]] at the [[2nd Critics' Choice Super Awards]]<ref>{{cite web |url=https://deadline.com/2022/03/critics-choice-super-awards-2022-winners-listspider-man-no-way-home-squid-game-wandavision-1234981175/ |title=Critics Choice Super Awards: 'Spider-Man: No Way Home', 'Squid Game', & 'WandaVision' lead field |last=Pedersen |first=Erik |work=[[Deadline Hollywood]] |date=March 17, 2022 |access-date=December 14, 2022 |archive-date=March 18, 2022 |archive-url=https://web.archive.org/web/20220318160228/https://deadline.com/2022/03/critics-choice-super-awards-2022-winners-listspider-man-no-way-home-squid-game-wandavision-1234981175/ |url-status=live}}</ref>}}
+** ''[[This Is Going to Hurt (TV series)|This Is Going to Hurt]]'' ([[AMC+]])
+** ''[[Under the Banner of Heaven (miniseries)|Under the Banner of Heaven]]'' (FX)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Movie/Miniseries|Best Movie Made for Television]]}}
+* '''''[[Weird: The Al Yankovic Story]]'' ([[The Roku Channel]])'''
+** ''[[Fresh (2022 film)|Fresh]]'' (Hulu)
+** ''[[Prey (2022 film)|Prey]]'' (Hulu){{efn|Nominated for Best Science Fiction/Fantasy Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Nominees"/>}}
+** ''[[Ray Donovan: The Movie]]'' ([[Showtime (TV network)|Showtime]])
+** ''[[The Survivor (2021 film)|The Survivor]]'' (HBO)
+** ''[[Three Months]]'' (Paramount+)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actor in a Movie/Miniseries|Best Actor in a Limited Series or Movie Made for Television]]}}
+* '''[[Daniel Radcliffe]] – ''[[Weird: The Al Yankovic Story]]'' as [["Weird Al" Yankovic]] (The Roku Channel)'''
+** [[Ben Foster (actor)|Ben Foster]] – ''[[The Survivor (2021 film)|The Survivor]]'' as [[Harry Haft]] (HBO)
+** [[Andrew Garfield]] – ''[[Under the Banner of Heaven (miniseries)|Under the Banner of Heaven]]'' as Detective Jeb Pyre (FX)
+** [[Samuel L. Jackson]] – ''[[The Last Days of Ptolemy Grey]]'' as Ptolemy Grey (Apple TV+){{efn|name="Sci-FiSeriesActor"}}
+** [[Sebastian Stan]] – ''[[Pam & Tommy]]'' as [[Tommy Lee]] (Hulu)
+** [[Ben Whishaw]] – ''[[This Is Going to Hurt (TV series)|This Is Going to Hurt]]'' as [[Adam Kay (writer)|Adam Kay]] (AMC+)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Actress in a Movie/Miniseries|Best Actress in a Limited Series or Movie Made for Television]]}}
+* '''[[Amanda Seyfried]] – ''[[The Dropout]]'' as [[Elizabeth Holmes]] (Hulu)'''
+** [[Julia Garner]] – ''[[Inventing Anna]]'' as [[Anna Sorokin|Anna Sorokin / Anna Delvey]] (Netflix)
+** [[Lily James]] – ''[[Pam & Tommy]]'' as [[Pamela Anderson]] (Hulu)
+** [[Amber Midthunder]] – ''[[Prey (2022 film)|Prey]]'' as Naru (Hulu){{efn|Nominated for Best Actress in a Science Fiction/Fantasy Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Nominees"/>}}
+** [[Julia Roberts]] – ''[[Gaslit (TV series)|Gaslit]]'' as [[Martha Mitchell]] (Starz)
+** [[Michelle Pfeiffer]] – ''[[The First Lady (American TV series)|The First Lady]]'' as [[Betty Ford]] (Showtime)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actor in a Movie/Miniseries|Best Supporting Actor in a Limited Series or Movie Made for Television]]}}
+* '''[[Paul Walter Hauser]] – ''[[Black Bird (miniseries)|Black Bird]]'' as [[Larry Hall (suspected serial killer)|Larry Hall]] (Apple TV+)'''
+** [[Murray Bartlett]] – ''[[Welcome to Chippendales]]'' as [[Nick De Noia]] (Hulu)
+** [[Domhnall Gleeson]] – ''[[The Patient]]'' as Sam Fortner (FX)
+** [[Matthew Goode]] – ''[[The Offer]]'' as [[Robert Evans]] (Paramount+)
+** [[Ray Liotta]] – ''Black Bird'' as James "Big Jim" Keene (Apple TV+) <small>(posthumous)</small>
+** [[Shea Whigham]] – ''[[Gaslit (TV series)|Gaslit]]'' as [[G. Gordon Liddy]] (Starz)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Supporting Actress in a Movie/Miniseries|Best Supporting Actress in a Limited Series or Movie Made for Television]]}}
+* '''[[Niecy Nash|Niecy Nash-Betts]] – ''[[Dahmer – Monster: The Jeffrey Dahmer Story]]'' as Glenda Cleveland (Netflix)'''{{efn|Nominated for Best Actress in a Horror Series, Limited Series, or Made-for-TV Movie at the [[3rd Critics' Choice Super Awards]]<ref name="Super Nominees"/>}}
+** [[Claire Danes]] – ''[[Fleishman Is in Trouble (miniseries)|Fleishman Is in Trouble]]'' as Rachel Fleishman (FX)
+** [[Dominique Fishback]] – ''[[The Last Days of Ptolemy Grey]]'' as Robyn (Apple TV+)
+** [[Betty Gilpin]] – ''[[Gaslit (TV series)|Gaslit]]'' as Mo Dean (Starz)
+** [[Melanie Lynskey]] – ''[[Candy (miniseries)|Candy]]'' as Betty Gore (Hulu)
+** [[Juno Temple]] – ''[[The Offer]]'' as Bettye McCartt (Paramount+)
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Animated Series|Best Animated Series]]}}
+* '''''[[Harley Quinn (TV series)|Harley Quinn]]'' (HBO Max)'''
+** ''[[Bluey (TV series)|Bluey]]'' (Disney+)
+** ''[[Bob's Burgers]]'' (Fox)
+** ''[[Primal (TV series)|Genndy Tartakovsky's Primal]]'' ([[Adult Swim]])
+** ''[[Star Trek: Lower Decks]]'' (Paramount+)
+** ''[[Undone (TV series)|Undone]]'' (Prime Video)
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Foreign Language Series|Best Foreign Language Series]]}}
+* '''''[[Pachinko (TV series)|Pachinko]]'' (Apple TV+) • [[United States]]'''
+** ''[[1899 (TV series)|1899]]'' (Netflix) • [[Germany]]
+** ''[[Borgen (TV series)|Borgen]]'' (Netflix) • [[Denmark]]
+** ''[[Extraordinary Attorney Woo]]'' (Netflix) • [[South Korea]]
+** ''[[¡García!]]'' (HBO Max) • [[Spain]]
+** ''[[The Kingdom (miniseries)|The Kingdom Exodus]]'' ([[Mubi (streaming service)|MUBI]]) • Denmark
+** ''[[Kleo]]'' (Netflix) • Germany
+** ''[[My Brilliant Friend (TV series)|My Brilliant Friend]]'' (HBO) • [[Italy]] / United States
+** ''[[Tehran (TV series)|Tehran]]'' (Apple TV+) • [[Israel]]
+|-
+| valign="top" width="50%"|
+{{Award category|#EEDD82|[[Critics' Choice Television Award for Best Talk Show|Best Talk Show]]}}
+* '''''[[Last Week Tonight with John Oliver]]'' (HBO)'''
+** ''[[The Amber Ruffin Show]]'' (Peacock)
+** ''[[Full Frontal with Samantha Bee]]'' ([[TBS (American TV channel)|TBS]])
+** ''[[The Kelly Clarkson Show]]'' (NBC)
+** ''[[Late Night with Seth Meyers]]'' (NBC)
+** ''[[Watch What Happens Live with Andy Cohen]]'' ([[Bravo (American TV network)|Bravo]])
+| valign="top" width="50%"|
+{{Award category|#EEDD82|Best Comedy Special}}
+* '''''[[Norm Macdonald: Nothing Special]]'' (Netflix)''' <small>(posthumous)</small>
+** ''[[Fortune Feimster]]: Good Fortune'' (Netflix)
+** ''[[Jerrod Carmichael]]: Rothaniel'' (HBO)
+** ''[[Joel Kim Booster]]: Psychosexual'' (Netflix)
+** ''[[Nikki Glaser]]: Good Clean Filth'' (HBO)
+** ''[[Would It Kill You to Laugh?]] Starring [[Kate Berlant]] & [[John Early (comedian)|John Early]]'' (Peacock)
+|}
+
+{{notelist}}
+
+==Films with multiple nominations and wins==
+The following nineteen films received multiple nominations:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center"| Film
+! scope="col" style="width:55px"| Nominations
+|-
+| ''[[Everything Everywhere All at Once]]''
+| style="text-align:center"| 14
+|-
+| ''[[The Fabelmans]]''
+| style="text-align:center"| 11
+|-
+| ''[[Babylon (2022 film)|Babylon]]''
+| rowspan="2" style="text-align:center"| 9
+|-
+| ''[[The Banshees of Inisherin]]''
+|-
+| ''[[Elvis (2022 film)|Elvis]]''
+| rowspan="2" style="text-align:center"| 7
+|-
+| ''[[Tár]]''
+|-
+| ''[[Avatar: The Way of Water]]''
+| rowspan="5" style="text-align:center"| 6
+|-
+| ''[[Black Panther: Wakanda Forever]]''
+|-
+| ''[[Glass Onion: A Knives Out Mystery]]''
+|-
+| ''[[Top Gun: Maverick]]''
+|-
+| ''[[Women Talking (film)|Women Talking]]''
+|-
+| ''[[RRR]]''
+| style="text-align:center"| 5
+|-
+| ''[[The Whale (2022 film)|The Whale]]''
+| rowspan="2" style="text-align:center"| 4
+|-
+| ''[[The Woman King]]''
+|-
+| ''[[Aftersun]]''
+| rowspan="3" style="text-align:center"| 3
+|-
+| ''[[The Batman (film)|The Batman]]''
+|-
+| ''[[Guillermo del Toro's Pinocchio]]''
+|-
+| ''[[Living (2022 film)|Living]]''
+| rowspan="2" style="text-align:center"| 2
+|-
+| ''[[Till (film)|Till]]''
+|}
+
+The following five films received multiple awards:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center"| Film
+! scope="col" style="width:55px"| Awards
+|-
+| ''[[Everything Everywhere All at Once]]''
+| style="text-align:center"| 5
+|-
+| ''[[Black Panther: Wakanda Forever]]''
+| rowspan="4" style="text-align:center"| 2
+|-
+| ''[[Glass Onion: A Knives Out Mystery]]''
+|-
+| ''[[RRR]]''
+|-
+| ''[[Tár]]''
+|}
+
+==Television programs with multiple nominations and wins==
+The following thirty programs received multiple nominations:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Program
+! scope="col" style="text-align:center;"| Network
+! scope="col" style="text-align:center;"| Category
+! scope="col" style="width:55px"| Nominations
+|-
+| ''[[Abbott Elementary]]''
+| [[American Broadcasting Company|ABC]]
+| Comedy
+| style="text-align:center"| 6
+|-
+| ''[[Better Call Saul]]''
+| [[AMC (TV channel)|AMC]]
+| Drama
+| style="text-align:center"| 5
+|-
+| ''[[Gaslit (TV series)|Gaslit]]''
+| [[Starz]]
+| Limited
+| rowspan="3" style="text-align:center"| 4
+|-
+| ''[[The Good Fight]]''
+| [[Paramount+]]
+| Drama
+|-
+| ''[[Reservation Dogs]]''
+| [[FX Networks|FX]]
+| rowspan="3"| Comedy
+|-
+| ''[[Barry (TV series)|Barry]]''
+| [[HBO]]
+| rowspan="5" style="text-align:center"| 3
+|-
+| ''[[The Bear (TV series)|The Bear]]''
+| FX
+|-
+| ''[[House of the Dragon]]''
+| HBO
+| Drama
+|-
+| ''[[The Offer]]''
+| Paramount+
+| rowspan="2"| Limited
+|-
+| ''[[Pam & Tommy]]''
+| [[Hulu]]
+|-
+| ''[[Andor (TV series)|Andor]]''
+| [[Disney+]]
+| rowspan="2"| Drama
+| rowspan="20" style="text-align:center"| 2
+|-
+| ''[[Bad Sisters]]''
+| rowspan="2"| [[Apple TV+]]
+|-
+| ''[[Black Bird (miniseries)|Black Bird]]''
+| Limited
+|-
+| ''[[Dead to Me (TV series)|Dead to Me]]''
+| [[Netflix]]
+| Comedy
+|-
+| ''[[The Dropout]]''
+| Hulu
+| Limited
+|-
+| ''[[Euphoria (American TV series)|Euphoria]]''
+| HBO
+| Drama
+|-
+| ''[[Ghosts (American TV series)|Ghosts]]''
+| [[CBS]]
+| rowspan="2"| Comedy
+|-
+| ''[[Hacks (TV series)|Hacks]]''
+| [[Max (streaming service)|HBO Max]]
+|-
+| ''[[The Last Days of Ptolemy Grey]]''
+| Apple TV+
+| Limited
+|-
+| ''[[The Old Man (TV series)|The Old Man]]''
+| FX
+| rowspan="2"| Drama
+|-
+| ''[[Ozark (TV series)|Ozark]]''
+| Netflix
+|-
+| ''[[Prey (2022 film)|Prey]]''
+| rowspan="2"| Hulu
+| Movie
+|-
+| ''[[Reboot (2022 TV series)|Reboot]]''
+| Comedy
+|-
+| ''[[Severance (TV series)|Severance]]''
+| Apple TV+
+| Drama
+|-
+| ''[[The Survivor (2021 film)|The Survivor]]''
+| HBO
+| Movie
+|-
+| ''[[This Is Going to Hurt (TV series)|This Is Going to Hurt]]''
+| [[AMC+]]
+| Limited
+|-
+| ''[[This Is Us]]''
+| [[NBC]]
+| Drama
+|-
+| ''[[Under the Banner of Heaven (miniseries)|Under the Banner of Heaven]]''
+| FX
+| Limited
+|-
+| ''[[Weird: The Al Yankovic Story]]''
+| [[The Roku Channel]]
+| Movie
+|-
+| ''[[Yellowstone (American TV series)|Yellowstone]]''
+| [[Paramount Network]]
+| Drama
+|}
+
+The following four programs received multiple awards:
+
+{| class="wikitable" rowspan="2" style="text-align:center" background: #f6e39c;
+|-
+! scope="col" style="text-align:center;"| Program
+! scope="col" style="text-align:center;"| Network
+! scope="col" style="text-align:center;"| Category
+! scope="col" style="width:55px"| Awards
+|-
+| ''[[Better Call Saul]]''
+| [[AMC (TV channel)|AMC]]
+| Drama
+| style="text-align:center"| 3
+|-
+| ''[[Abbott Elementary]]''
+| [[American Broadcasting Company|ABC]]
+| Comedy
+| rowspan="3" style="text-align:center"| 2
+|-
+| ''[[The Dropout]]''
+| [[Hulu]]
+| Limited
+|-
+| ''[[Weird: The Al Yankovic Story]]''
+| [[The Roku Channel]]
+| Movie
+|}
+
+==Presenters==
+{| class="wikitable"
+|+
+! Name(s)<ref>{{cite press release |url=https://www.criticschoice.com/2023/01/06/presenters-announced-for-the-28th-annual-critics-choice-awards/ |title=Presenters Announced for the 28th Annual Critics Choice Awards |publisher=[[Critics Choice Association]] |date=January 6, 2023 |access-date=January 6, 2023}}</ref>
+! Role
+|-
+| [[Anya Taylor-Joy]]<br>[[Miles Teller]]
+| Presented the award for [[Critics' Choice Television Award for Best Actress in a Movie/Miniseries|Best Actress in a Limited Series or Movie Made for Television]]
+|-
+| [[Henry Golding]]
+| Presented the award for [[Critics' Choice Movie Award for Best Foreign Language Film|Best Foreign Language Film]]
+|-
+| [[Quinta Brunson]]<br>[[Sarah Hyland]]
+| Presented the awards for [[Critics' Choice Television Award for Best Supporting Actor in a Drama Series|Best Supporting Actor in a Drama Series]] and [[Critics' Choice Television Award for Best Supporting Actress in a Drama Series|Best Supporting Actress in a Drama Series]]
+|-
+| [[Ayo Edebiri]]<br>[[Ebon Moss-Bachrach]]<br>[[Jeremy Allen White]]
+| Presented the awards for [[Critics' Choice Television Award for Best Supporting Actor in a Movie/Miniseries|Best Supporting Actor in a Limited Series or Movie Made for Television]] and [[Critics' Choice Television Award for Best Supporting Actress in a Movie/Miniseries|Best Supporting Actress in a Limited Series or Movie Made for Television]]
+|-
+| [[Eve Hewson]]<br>[[Sharon Horgan]]
+| Presented the awards for [[Critics' Choice Television Award for Best Supporting Actor in a Comedy Series|Best Supporting Actor in a Comedy Series]] and [[Critics' Choice Television Award for Best Supporting Actress in a Comedy Series|Best Supporting Actress in a Comedy Series]]
+|-
+| [[Kate Hudson]]
+| Presented the #SeeHer Award to honoree [[Janelle Monáe]]
+|-
+| [[Aubrey Plaza]]
+| Presented the award for [[Critics' Choice Movie Award for Best Supporting Actor|Best Supporting Actor]]
+|-
+| [[Troy Kotsur]]
+| Presented the award for [[Critics' Choice Movie Award for Best Supporting Actress|Best Supporting Actress]]
+|-
+| [[Courtney B. Vance]]
+| Presented the award for [[Critics' Choice Television Award for Best Actor in a Movie/Miniseries|Best Actor in a Limited Series or Movie Made for Television]]
+|-
+| [[Jude Hill]]
+| Presented the award for [[Critics' Choice Movie Award for Best Animated Feature|Best Animated Feature]]
+|-
+| [[John Goodman]]
+| Presented the Lifetime Achievement Award to honoree [[Jeff Bridges]]
+|-
+| [[Benjamin Bratt]]<br>[[Natasha Lyonne]]
+| Presented the award for [[Critics' Choice Television Award for Best Actor in a Comedy Series|Best Actor in a Comedy Series]]
+|-
+| [[Cedric the Entertainer]]
+| Presented the award for [[Critics' Choice Television Award for Best Actress in a Comedy Series|Best Actress in a Comedy Series]]
+|-
+| [[Seth Rogen]]
+| Presented the award for [[Critics' Choice Television Award for Best Comedy Series|Best Comedy Series]]
+|-
+| [[Phoebe Dynevor]]
+| Presented the award for [[Critics' Choice Television Award for Best Actor in a Drama Series|Best Actor in a Drama Series]]
+|-
+| [[Daisy Edgar-Jones]]<br>[[Elle Fanning]]
+| Presented the award for [[Critics' Choice Television Award for Best Actress in a Drama Series|Best Actress in a Drama Series]]
+|-
+| [[Kerry Washington]]
+| Presented the award for [[Critics' Choice Television Award for Best Drama Series|Best Drama Series]]
+|-
+| [[Misha Collins]]<br>[[Tyler Hoechlin]]<br>[[Elizabeth Tulloch]]
+| Presented the award for [[Critics' Choice Television Award for Best Movie/Miniseries|Best Limited Series]]
+|-
+| [[Diego Luna]]
+| Presented the award for [[Critics' Choice Movie Award for Best Director|Best Director]]
+|-
+| [[Angela Bassett]]
+| Presented the award for [[Critics' Choice Movie Award for Best Actor|Best Actor]]
+|-
+| [[Ben Stiller]]
+| Presented the award for [[Critics' Choice Movie Award for Best Actress|Best Actress]]
+|-
+| [[Chelsea Handler]]
+| Presented the award for [[Critics' Choice Movie Award for Best Picture|Best Picture]]
+|}
+
+==See also==
+* [[2nd Critics' Choice Super Awards]]
+* [[3rd Critics' Choice Super Awards]]
+* [[7th Critics' Choice Documentary Awards]]
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://www.criticschoice.com/2023/01/15/the-winners-of-the-28th-annual-critics-choice-awards/ The Winners of the 28th Annual Critics Choice Awards] at [[Critics Choice Association]]
+
+{{Critics' Choice Movie Awards}}
+{{Critics' Choice Television Awards}}
+
+{{DEFAULTSORT:Critics' Choice Awards, 28}}
+[[Category:Broadcast Film Critics Association Awards]]
+[[Category:2022 film awards]]
+[[Category:2023 in Los Angeles]]
+[[Category:2022 television awards]]
+[[Category:2023 awards in the United States]]
+[[Category:January 2023 in the United States]]

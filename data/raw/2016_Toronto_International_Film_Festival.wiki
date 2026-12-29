@@ -1,0 +1,593 @@
+{{Short description|Annual Canadian film festival}}
+{{Use dmy dates|date=April 2020}}
+{{Infobox Film festival
+| name           = 2016 Toronto International Film Festival
+| image          = 2016 Toronto International Film Festival poster.jpg
+| caption        = Festival poster
+| opening        = ''[[The Magnificent Seven (2016 film)|The Magnificent Seven]]''
+| closing        = ''[[The Edge of Seventeen]]''
+| awards         = ''[[La La Land]]'' ([[Toronto International Film Festival People's Choice Award|People's Choice Award]])
+| location       = [[Toronto]], Canada
+| founded        = 1976
+| host           = 
+| number         = 
+| date           = 8–18 September 2016
+| website        = {{url|http://tiff.net/festivals/thefestival}}
+| chronology     = TIFF
+| previous       = [[2015 Toronto International Film Festival|2015]]
+| next           = [[2017 Toronto International Film Festival|2017]]
+}}
+
+The 41st annual [[Toronto International Film Festival]] was held from 8 to 18 September 2016.<ref name="TIFF2016">{{cite web|url=http://www.tiff.net/press/festival-media-accreditation |title=Toronto International Film Festival |access-date=11 February 2016 |work=Toronto |url-status=dead |archive-url=https://web.archive.org/web/20160214061649/http://www.tiff.net//press/festival-media-accreditation |archive-date=14 February 2016 }}</ref> The first announcement of films to be screened at the festival took place on 26 July.<ref name="first">{{cite web |url=https://www.theglobeandmail.com/arts/film/after-a-dry-summer-movie-season-will-tiff-deliver-salvation/article31055335/ |title=After a dry summer movie season, will TIFF deliver salvation? |date=21 July 2016 |access-date=24 July 2016 |work=[[The Globe and Mail]] |archive-date=24 July 2016 |archive-url=https://web.archive.org/web/20160724052000/http://www.theglobeandmail.com/arts/film/after-a-dry-summer-movie-season-will-tiff-deliver-salvation/article31055335/ |url-status=dead }}</ref> Almost 400 films were shown.<ref name="BBC400">{{cite web |url=https://www.bbc.co.uk/news/entertainment-arts-37177052 |title=Toronto film festival spotlights diversity |date=8 September 2016 |access-date=8 September 2016 |work=BBC News}}</ref><ref name="BBC">{{cite web |url=https://www.bbc.co.uk/news/entertainment-arts-37327122 |title=Birth of a Nation gets standing ovation in Toronto |date=10 September 2016 |access-date=10 September 2016 |work=BBC News}}</ref>
+
+==Awards==
+The festival's final awards were announced on 18 September.<ref name="TIFF awards">{{cite web |url=https://www.ew.com/article/2016/09/18/2016-TIFF-Peoples-Choice-winner |title=TIFF People's Choice Award cements La La Land's place in Oscar race |work=[[Entertainment Weekly]] |date=18 September 2016 |access-date=17 April 2020 |archive-date=13 October 2016 |archive-url=https://web.archive.org/web/20161013104415/http://www.ew.com/article/2016/09/18/2016-TIFF-Peoples-Choice-winner |url-status=dead }}</ref>
+
+{| class="wikitable"
+|-
+! Award
+! Film
+! Director
+|-
+| [[Toronto International Film Festival People's Choice Award|People's Choice Award]]
+| ''[[La La Land]]''
+| [[Damien Chazelle]]
+|-
+| People's Choice Award First Runner Up
+| ''[[Lion (2016 film)|Lion]]''
+| [[Garth Davis]]
+|-
+| People's Choice Award Second Runner Up
+| ''[[Queen of Katwe]]''
+| [[Mira Nair]]
+|-
+| [[Toronto International Film Festival People's Choice Award: Documentaries|People's Choice Award: Documentaries]]
+| ''[[I Am Not Your Negro]]''
+| [[Raoul Peck]]
+|-
+| People's Choice Award, Documentary First Runner Up
+| ''[[Abacus: Small Enough to Jail]]''
+| [[Steve James (producer)|Steve James]]
+|-
+| People's Choice Award, Documentary Second Runner Up
+| ''[[Before the Flood (film)|Before the Flood]]''
+| [[Fisher Stevens]]
+|-
+| [[Toronto International Film Festival People's Choice Award: Midnight Madness|People's Choice Award: Midnight Madness]]
+| ''[[Free Fire (film)|Free Fire]]''
+| [[Ben Wheatley]]
+|-
+| People's Choice Award, Midnight Madness First Runner Up
+| ''[[The Autopsy of Jane Doe]]''
+| [[André Øvredal]]
+|-
+| People's Choice Award, Midnight Madness Second Runner Up
+| ''[[Raw (film)|Raw]]''
+| [[Julia Ducournau]]
+|-
+| [[Platform Prize]]
+| ''[[Jackie (2016 film)|Jackie]]''
+| [[Pablo Larraín]]
+|-
+| Platform Prize, Honourable Mention
+| ''[[Hema Hema: Sing Me a Song While I Wait]]''
+| [[Dzongsar Jamyang Khyentse Rinpoche|Khyentse Norbu]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian Film|Best Canadian Feature Film]]
+| ''[[Those Who Make Revolution Halfway Only Dig Their Own Graves]]''
+| [[Mathieu Denis]] and [[Simon Lavoie]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian Short Film|Best Canadian Short Film]]
+| ''[[Mutants (2016 film)|Mutants]]''
+| [[Alexandre Dostie]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian First Feature Film|Best Canadian First Feature Film]]
+| ''[[Old Stone]]''
+| [[Johnny Ma]]
+|-
+| Dropbox Discovery Program Filmmakers Award
+| ''[[Jeffrey (2016 film)|Jeffrey]]''
+| [[Yanillys Perez]]
+|-
+| [[Toronto International Film Festival International Critics' Prizes|FIPRESCI Discovery Prize]]
+| ''[[Kati Kati]]''
+| [[Mbithi Masya]]
+|-
+| [[Toronto International Film Festival International Critics' Prizes|FIPRESCI Special Presentations]]
+| ''[[I Am Not Madame Bovary]]''
+| [[Feng Xiaogang]]
+|-
+| Best International Short Film
+| ''[[Imago (2016 film)|Imago]]''
+| [[Raymund Ribay Gutierrez]]
+|-
+| Netpac Award for World or International Asian Film Premiere
+| ''[[In Between (2016 film)|In Between]]''
+| [[Maysaloun Hamoud]]
+|}
+
+===Jury members===
+<!-- The Festival has several different juries for different categories of awards. The Platform jury is particularly notable. The names of jury members are listed in this press release: http://assets.contentful.com/22n7d68fswlw/4KCfS381iU8AeQQAmWMKYK/c6e257276c13bb2ccdf207a60e712556/Festival_Awards_2016.pdf -->
+
+====Platform Jury====
+The jury for the [[#Platform|Platform section]] (in its second year) comprised [[Brian de Palma]] (American director), [[Mahamat-Saleh Haroun]] (Chadian director), and [[Zhang Ziyi]] (Chinese actress).<ref>{{cite web |work=The Hollywood Reporter |author=Etan Vlessing |date=25 August 2016 |url=https://www.hollywoodreporter.com/news/toronto-brian-de-palma-zhang-922835 |title=Toronto: Brian De Palma, Zhang Ziyi, Mahamat-Saleh Haroun Join Competition Jury}}</ref><ref>{{cite press release |quote=This is the sophomore year for Platform, the Festival's juried programme that champion's director's cinema from around the world. |url=http://assets.contentful.com/22n7d68fswlw/4KCfS381iU8AeQQAmWMKYK/c6e257276c13bb2ccdf207a60e712556/Festival_Awards_2016.pdf |title=Toronto International Film Festival Announces 2016 Award Winners |date=18 September 2016 |publisher=TIFF}}</ref> The Platform section (named for Jia Zhangke's film ''[[Platform (2000 film)|Platform]]'') consists of "12 films of high artistic merit that demonstrate a strong directorial vision".<ref>{{cite press release |url=http://assets.contentful.com/22n7d68fswlw/yaNva79yKGcOC4gaeIoMO/f94f05d8aabcad754e902a40be121405/TIFF_PLATFORM_JURY_2016.pdf |title=The Toronto International Film Festival names its esteemed Platform Jury |publisher=TIFF |date=25 August 2016}}</ref> The jury awarded the $25,000 prize to ''[[Jackie (2016 film)|Jackie]]''.
+
+==Programme==
+The following films were selected:<ref name="deadline">{{cite web |url=https://deadline.com/2016/07/toronto-to-open-with-the-magnificent-seven-as-fest-unveils-galas-and-special-presentations-1201792733/ |title=Toronto To Open With 'The Magnificent Seven'; 'La La Land', 'Deepwater Horizon' Among Galas & Presentations |date=26 July 2016 |access-date=26 July 2016 |work=Deadline}}</ref><ref>[https://deadline.com/2016/08/toronto-film-festival-completes-dance-card-terry-georges-the-promise-liev-schreiber-chuck-wepner-pic-the-bleeder-among-them-1201804129/ Toronto Fest Rounds Dance Card: Terry George’s ‘The Promise,’ Liev Schreiber In ‘The Bleeder,’ Terrence Malick Docu Among Pics]. ''Deadline'', 16 August 2016.</ref><ref name="SD">{{cite web |url=http://www.screendaily.com/festivals/toronto/toronto-unveils-city-to-city-world-cinema-masters-line-ups/5108484.article |title=Toronto unveils City To City, World Cinema, Masters line-ups |access-date=22 August 2016 |work=ScreenDaily}}</ref>
+
+===Gala presentations===
+* ''[[A Monster Calls (film)|A Monster Calls]]'' by [[Juan Antonio Bayona|J. A. Bayona]]
+* ''[[Arrival (film)|Arrival]]'' by [[Denis Villeneuve]]
+* ''[[Deepwater Horizon (film)|Deepwater Horizon]]'' by [[Peter Berg]]
+* ''[[The Edge of Seventeen]]'' by [[Kelly Fremon Craig]]
+* ''[[A Family Man|The Headhunter's Calling]]'' by [[Mark Williams (director)|Mark Williams]]
+* ''The Journey Is the Destination'' by [[Bronwen Hughes]]
+* ''[[Justin Timberlake + The Tennessee Kids]]'' by [[Jonathan Demme]]
+* ''[[LBJ (2016 film)|LBJ]]'' by [[Rob Reiner]]
+* ''[[Loving (2016 film)|Loving]]'' by [[Jeff Nichols]]
+* ''[[The Magnificent Seven (2016 film)|The Magnificent Seven]]'' by [[Antoine Fuqua]]
+* ''[[Norman (2016 film)|Norman]]'' by [[Joseph Cedar]]
+* ''[[Planetarium (film)|Planetarium]]'' by [[Rebecca Zlotowski]]
+* ''[[The Promise (2016 American film)|The Promise]]'' by [[Terry George]]
+* ''[[Queen of Katwe]]'' by [[Mira Nair]]
+* ''[[Olé Olé Olé!: A Trip Across Latin America|The Rolling Stones Olé Olé Olé!: A Trip Across Latin America]]'' by [[Paul Dugdale]]
+* ''[[The Secret Scripture (film)|The Secret Scripture]]'' by [[Jim Sheridan]]
+* ''[[Snowden (film)|Snowden]]'' by [[Oliver Stone]]
+* ''[[Strange Weather (film)|Strange Weather]]'' by [[Katherine Dieckmann]]
+* ''[[Their Finest]]'' by [[Lone Scherfig]]
+* ''[[A United Kingdom]]'' by [[Amma Asante]]
+
+===Special presentations===
+* ''[[150 Milligrams]]'' by [[Emmanuelle Bercot]]
+* ''[[The Age of Shadows]]'' by [[Kim Jee-woon]]
+* ''[[All I See Is You]]'' by [[Marc Forster]]
+* ''[[American Honey (film)|American Honey]]'' by [[Andrea Arnold]]
+* ''[[American Pastoral (film)|American Pastoral]]'' by [[Ewan McGregor]]
+* ''[[Asura: The City of Madness]]'' by [[Kim Sung-su (director)|Kim Sung-soo]]
+* ''[[Barakah Meets Barakah]]'' by [[Mahmoud Sabbagh]]
+* ''[[Barry (2016 film)|Barry]]'' by [[Vikram Gandhi]]
+* ''[[Below Her Mouth]]'' by [[April Mullen]]
+* ''[[The Birth of a Nation (2016 film)|The Birth of a Nation]]'' by [[Nate Parker]]
+* ''[[Birth of the Dragon]]'' by [[George Nolfi]]
+* ''[[Bleed for This]]'' by [[Ben Younger]]
+* ''[[Chuck (film)|The Bleeder]]'' by [[Philippe Falardeau]]
+* ''[[Blue Jay (film)|Blue Jay]]'' by [[Alex Lehmann]]
+* ''[[Brain on Fire (film)|Brain on Fire]]'' by [[Gerard Barrett (director)|Gerard Barrett]]
+* ''[[Brimstone (2016 film)|Brimstone]]'' by [[Martin Koolhoven]]
+* ''[[Brotherhood (2016 film)|Brotherhood]]'' by [[Noel Clarke]]
+* ''[[Burn Your Maps]]'' by [[Jordan Roberts (writer)|Jordan Roberts]]
+* ''[[Carrie Pilby (film)|Carrie Pilby]]'' by [[Susan Johnson (producer)|Susan Johnson]]
+* ''[[Catfight (film)|Catfight]]'' by [[Onur Tukel]]
+* ''[[Christine (2016 film)|Christine]]'' by [[Antonio Campos (director)|Antonio Campos]]
+* ''[[City of Tiny Lights]]'' by [[Pete Travis]]
+* ''[[The Commune]]'' by [[Thomas Vinterberg]]
+* ''[[A Death in the Gunj]]'' by [[Konkona Sen Sharma]]
+* ''[[Denial (2016 film)|Denial]]'' by [[Mick Jackson (director)|Mick Jackson]]
+* ''[[The Duelist (2016 film)|The Duelist]]'' by [[Aleksey Mizgirev]]
+* ''[[Elle (film)|Elle]]'' by [[Paul Verhoeven]]
+* ''[[The Exception]]'' by [[David Leveaux]]
+* ''[[Foreign Body (2016 film)|Foreign Body]]'' by [[Raja Amari]]
+* ''[[Frantz (film)|Frantz]]'' by [[François Ozon]]
+* ''[[The Handmaiden]]'' by [[Park Chan-wook]]
+* ''[[Harmonium (film)|Harmonium]]'' by [[Kōji Fukada]]
+* ''[[I Am Not Madame Bovary]]'' by [[Feng Xiaogang]]
+* ''[[I, Daniel Blake]]'' by [[Ken Loach]]
+* ''[[In Dubious Battle (film)|In Dubious Battle]]'' by [[James Franco]]
+* ''[[It's Only the End of the World]]'' by [[Xavier Dolan]]
+* ''[[The Journey (2016 film)|The Journey]]'' by [[Nick Hamm]]
+* ''[[King of the Dancehall (film)|King of the Dancehall]]'' by [[Nick Cannon]]
+* ''[[La La Land]]'' by [[Damien Chazelle]]
+* ''[[Leehom Wang's Open Fire Concert Film]]'' by [[Homeboy Music and Inc.]]
+* ''[[The Limehouse Golem]]'' by [[Juan Carlos Medina]]
+* ''[[Lion (2016 film)|Lion]]'' by [[Garth Davis]]
+* ''[[The Long Excuse]]'' by [[Miwa Nishikawa]]
+* ''[[Manchester by the Sea (film)|Manchester by the Sea]]'' by [[Kenneth Lonergan]]
+* ''[[Mascots (2016 film)|Mascots]]'' by [[Christopher Guest]]
+* ''[[Maudie (film)|Maudie]]'' by [[Aisling Walsh]]
+* ''[[Mean Dreams]]'' by [[Nathan Morlando]]
+* ''[[Neruda (film)|Neruda]]'' by [[Pablo Larraín]]
+* ''[[Nocturnal Animals]]'' by [[Tom Ford]]
+* ''[[The Oath (2016 film)|The Oath]]'' by [[Baltasar Kormákur]]
+* ''[[Orphan (2016 film)|Orphan]]'' by [[Arnaud des Pallières]]
+* ''[[Paris Can Wait]]'' by [[Eleanor Coppola]]
+* ''[[Paterson (film)|Paterson]]'' by [[Jim Jarmusch]]
+* ''[[Rage (2016 film)|Rage]]'' by [[Lee Sang-il (film director)|Lee Sang-il]]
+* ''[[(Re) Assignment]]'' by [[Walter Hill (director)|Walter Hill]]
+* ''[[The Salesman (2016 film)|The Salesman]]'' by [[Asghar Farhadi]]
+* ''[[Salt and Fire]]'' by [[Werner Herzog]]
+* ''[[Sing (2016 American film)|Sing]]'' by [[Garth Jennings]]
+* ''[[Souvenir (2016 film)|Souvenir]]'' by [[Bavo Defurne]]
+* ''[[Things to Come (2016 film)|Things to Come]]'' by [[Mia Hansen-Løve]]
+* ''[[Toni Erdmann]]'' by [[Maren Ade]]
+* ''[[Trespass Against Us]]'' by [[Adam Smith (director)|Adam Smith]]
+* ''[[Two Lovers and a Bear]]'' by [[Kim Nguyen]]
+* ''[[Una (film)|Una]]'' by [[Benedict Andrews]]
+* ''[[Unless (film)|Unless]]'' by [[Alan Gilsenan]]
+* ''[[Voyage of Time]]'' by [[Terrence Malick]]
+* ''[[Wakefield (film)|Wakefield]]'' by [[Robin Swicord]]
+* ''[[Weirdos (film)|Weirdos]]'' by [[Bruce McDonald (director)|Bruce McDonald]]
+* ''[[Window Horses]]'' by [[Ann Marie Fleming]]
+
+===Midnight Madness===
+* ''[[The Autopsy of Jane Doe]]'' by [[André Øvredal]]
+* ''[[The Belko Experiment]]'' by [[Greg McLean (filmmaker)|Greg McLean]]
+* ''[[Blair Witch (film)|Blair Witch]]'' by [[Adam Wingard]]
+* ''[[Dog Eat Dog (2016 film)|Dog Eat Dog]]'' by [[Paul Schrader]]
+* ''[[Free Fire (film)|Free Fire]]'' by [[Ben Wheatley]]
+* ''[[The Girl with All the Gifts (film)|The Girl with All the Gifts]]'' by [[Colm McCarthy (director)|Colm McCarthy]]
+* ''[[Headshot (2016 film)|Headshot]]'' by [[Kimo Stamboel]] and [[Timo Tjahjanto]]
+* ''[[Rats NYC|Rats]]'' by [[Morgan Spurlock]]
+* ''[[Raw (film)|Raw]]'' by [[Julia Ducournau]]
+* ''[[Sadako vs. Kayako]]'' by [[Kōji Shiraishi]]
+
+===Masters===
+* ''[[After the Storm (2016 film)|After the Storm]]'' by [[Hirokazu Kore-eda]]
+* ''[[Afterimage (film)|Afterimage]]'' by [[Andrzej Wajda]]
+* ''[[Anatomy of Violence]]'' by [[Deepa Mehta]]
+* ''[[The Bait (2016 film)|The Bait]]'' by [[Buddhadeb Dasgupta]]
+* ''[[The Beautiful Days of Aranjuez]]'' by [[Wim Wenders]]
+* ''[[Certain Women (film)|Certain Women]]'' by [[Kelly Reichardt]]
+* ''[[Fire at Sea]]'' by [[Gianfranco Rosi]]
+* ''[[Graduation (2016 film)|Graduation]]'' by [[Cristian Mungiu]]
+* ''[[Hissein Habré, A Chadian Tragedy]]'' by [[Mahamat-Saleh Haroun]]
+* ''[[J: Beyond Flamenco]]'' by [[Carlos Saura]]
+* ''[[Julieta (film)|Julieta]]'' by [[Pedro Almodóvar]]
+* ''[[Land of the Gods (film)|Land of the Gods]]'' by [[Goran Paskaljević]]
+* ''[[Ma' Rosa]]'' by [[Brillante Mendoza]]
+* ''[[The Net (2016 film)|The Net]]'' by [[Kim Ki-duk]]
+* ''[[Never Ever (2016 film)|Never Ever]]'' by [[Benoît Jacquot]]
+* ''[[Personal Shopper]]'' by [[Olivier Assayas]]
+* ''[[Pinneyum]]'' by [[Adoor Gopalakrishnan]]
+* ''[[A Quiet Passion]]'' by [[Terence Davies]]
+* ''[[Safari (2016 film)|Safari]]'' by [[Ulrich Seidl]]
+* ''[[Sieranevada]]'' by [[Cristi Puiu]]
+* ''[[Sweet Dreams (2016 film)|Sweet Dreams]]'' by [[Marco Bellocchio]]
+* ''[[The Unknown Girl]]'' by [[Dardenne brothers]]
+* ''[[We Can't Make the Same Mistake Twice]]'' by [[Alanis Obomsawin]]
+* ''[[Yourself and Yours]]'' by [[Hong Sang-soo]]
+
+===Next Wave===
+* ''[[Divines (film)|Divines]]'' by [[Houda Benyamina]]
+* ''[[The Edge of Seventeen]]'' by [[Kelly Fremon Craig]]
+* ''[[Handsome Devil (film)|Handsome Devil]]'' by [[John Butler (director)|John Butler]]
+* ''[[India in a Day]]'' by [[Richie Mehta]]
+* ''[[Layla M.]]'' by [[Mijke de Jong]]
+* ''[[Moonlight (2016 film)|Moonlight]]'' by [[Barry Jenkins]]
+* ''[[A Wedding (2016 film)|A Wedding]]'' by [[Stephan Streker]]
+* ''[[The Wedding Ring (2016 film)|The Wedding Ring]]'' by [[Rahmatou Keïta]]
+* ''[[Window Horses]]'' by [[Ann Marie Fleming]]
+
+===Documentaries===
+* ''[[Abacus: Small Enough to Jail]]'' by [[Steve James (producer)|Steve James]]
+* ''[[All Governments Lie: Truth, Deception and the Spirit of I. F. Stone]]'' by [[Fred Peabody]]
+* ''[[Amanda Knox (film)|Amanda Knox]]'' by [[Brian McGinn]] and [[Rod Blackhurst]]
+* ''[[The B-Side: Elsa Dorfman's Portrait Photography]]'' by [[Errol Morris]]
+* ''[[Beauties of the Night (2016 film)|Beauties of the Night]]'' by [[María José Cuevas]]
+* ''[[Before the Flood (film)|Before the Flood]]'' by [[Fisher Stevens]]
+* ''[[Bezness as Usual]]'' by [[Alex Pitstra]]
+* ''[[Black Code (film)|Black Code]]'' by [[Nicholas de Pencier]]
+* ''[[Breaking Occupation]]'' by [[Brett Smith (director)|Brett Smith]]
+* ''[[Chasing Trane: The John Coltrane Documentary]]'' by [[John Scheinfeld]]
+* ''[[The Cinema Travellers]]'' by [[Shirley Abraham]] and [[Amit Madheshiya]]
+* ''[[Citizen Jane: Battle for the City]]'' by [[Matt Tyrnauer]]
+* ''[[Forever Pure]]'' by [[Maya Zinshtein]]
+* ''[[Gaza Surf Club]]'' by [[Philip Gnadt]] and [[Mickey Yamine]]
+* ''[[Giants of Africa]]'' by [[Hubert Davis (filmmaker)|Hubert Davis]]
+* ''[[Gimme Danger]]'' by [[Jim Jarmusch]]
+* ''[[Girl Unbound]]'' by [[Erin Heidenreich]]
+* ''[[Gringo: The Dangerous Life of John McAfee]]'' by [[Nanette Burstein]]
+* ''[[I Am Not Your Negro]]'' by [[Raoul Peck]]
+* ''[[I Called Him Morgan]]'' by [[Kasper Collin]]
+* ''[[In Exile (film)|In Exile]]'' by [[Tin Win Naing]]
+* ''[[India in a Day]]'' by [[Richie Mehta]]
+* ''[[An Insignificant Man]]'' by [[Khushboo Ranka]] and [[Vinay Shukla (documentary filmmaker)|Vinay Shukla]]
+* ''[[Into the Inferno (film)|Into the Inferno]]'' by [[Werner Herzog]] and [[Clive Oppenheimer]]
+* ''[[The Ivory Game]]'' by [[Kief Davidson]] and [[Richard Ladkani]]
+* ''[[Karl Marx City (film)|Karl Marx City]]'' by [[Petra Epperlein]] and [[Michael Tucker (director)|Michael Tucker]]
+* ''[[Mali Blues (film)|Mali Blues]]'' by [[Lutz Gregor]]
+* ''[[Mostly Sunny]]'' by [[Dilip Mehta]]
+* ''[[Off Frame AKA Revolution Until Victory]]'' by [[Mohanad Yaqubi]]
+* ''[[Politics, Instructions Manual]]'' by [[Fernando León de Aranoa]]
+* ''[[The River of My Dreams|The River of My Dreams: A Portrait of Gordon Pinsent]]'' by [[Brigitte Berman]]
+* ''[[Rodnye]]'' by [[Vitaly Mansky]]
+* ''[[The Sixth Beatle]]'' by [[Tony Guma]] and [[John Rose (director)|John Rose]]
+* ''[[The Skyjacker's Tale]]'' by [[Jamie Kastner]]
+* ''[[The Stairs (2016 film)|The Stairs]]'' by [[Hugh Gibson (director)|Hugh Gibson]]
+* ''[[The Terry Kath Experience]]'' by [[Michelle Sinclair (director)|Michelle Sinclair]]
+* ''[[The War Show]]'' by [[Andreas Dalsgaard]] and [[Obaidah Zytoon]]
+* ''[[Water and Sugar: Carlo Di Palma, the Colours of Life]]'' by [[Fariborz Kamkari]]
+
+===Contemporary World Cinema===
+* ''[[A Decent Woman]]'' by [[Lukas Valenta Rinner]]
+* ''[[After Love (2016 film)|After Love]]'' by [[Joachim Lafosse]]
+* ''[[The Animal's Wife]]'' by [[Víctor Gaviria]]
+* ''[[Apprentice (film)|Apprentice]]'' by [[Boo Junfeng]]
+* ''[[Aquarius (film)|Aquarius]]'' by [[Kleber Mendonça Filho]]
+* ''[[Ayiti Mon Amour]]'' by Guetty Felin
+* ''[[Blindness (2016 film)|Blindness]]'' by [[Ryszard Bugajski]]
+* ''[[Boundaries (2016 film)|Boundaries]]'' by [[Chloé Robichaud]]
+* ''[[Brooks, Meadows and Lovely Faces]]'' by [[Yousry Nasrallah]]
+* ''[[Death in Sarajevo]]'' by [[Danis Tanović]]
+* ''[[Ember (film)|Ember]]'' by [[Zeki Demirkubuz]]
+* ''[[The Fixer (2016 film)|The Fixer]]'' by [[Adrian Sitaru]]
+* ''[[Handsome Devil (film)|Handsome Devil]]'' by [[John Butler (director)|John Butler]]
+* ''[[Heaven Will Wait]]'' by [[Marie-Castille Mention-Schaar]]
+* ''[[In Between (2016 film)|In Between]]'' by [[Maysaloun Hamoud]]
+* ''[[Indivisible (2016 film)|Indivisible]]'' by [[Edoardo De Angelis]]
+* ''[[Mahana (film)|Mahana]]'' by [[Lee Tamahori]]
+* ''[[Marie Curie: The Courage of Knowledge]]'' by [[Marie Noëlle]]
+* ''[[Mister Universo]]'' by [[Tizza Covi]] and [[Rainer Frimmel]]
+* ''[[Past Life (film)|Past Life]]'' by [[Avi Nesher]]
+* ''[[Pyromaniac (film)|Pyromaniac]]'' by [[Erik Skjoldbjærg]]
+* ''[[The Rehearsal (2016 film)|The Rehearsal]]'' by [[Alison Maclean]]
+* ''[[The Road to Mandalay (2016 film)|The Road to Mandalay]]'' by [[Midi Z]]
+* ''[[Santa & Andres]]'' by [[Carlos Lechuga]]
+* ''[[Soul on a String]]'' by [[Zhang Yang (director)|Zhang Yang]]
+* ''[[Tamara and the Ladybug]]'' by [[Lucía Carreras]]
+* ''[[Clair Obscur (2016 film)|Clair Obscur]]'' by [[Yeşim Ustaoğlu]]
+* ''[[Tramps (2016 film)|Tramps]]'' by [[Adam Leon]]
+* ''[[Vaya (film)|Vaya]]'' by [[Akin Omotoso]]
+* ''[[We Are Never Alone]]'' by [[Petr Vaclav]]
+* ''[[The Wedding Ring (2016 film)|The Wedding Ring]]'' by [[Rahmatou Keïta]]
+* ''[[White Sun (film)|White Sun]]'' by [[Deepak Rauniyar]]
+* ''[[The Women's Balcony]]'' by [[Emil Ben Shimon]]
+* ''[[X500 (film)|X500]]'' by [[Juan Andrés Arango]]
+* ''[[Zoology (2016 film)|Zoology]]'' by [[Ivan I. Tverdovsky]]
+
+===Contemporary World Speakers===
+* ''[[The Animal's Wife]]'' by [[Víctor Gaviria]]
+* ''[[Blindness (2016 film)|Blindness]]'' by [[Ryszard Bugajski]]
+* ''[[In Between (2016 film)|In Between]]'' by [[Maysaloun Hamoud]]
+* ''[[Mahana (film)|Mahana]]'' by [[Lee Tamahori]]
+* ''[[Past Life (film)|Past Life]]'' by [[Avi Nesher]]
+
+===Vanguard===
+* ''[[The Bad Batch (film)|The Bad Batch]]'' by [[Ana Lily Amirpour]]
+* ''[[Blind Sun]]'' by [[Joyce A. Nashawati]]
+* ''[[Buster's Mal Heart]]'' by [[Sarah Adina Smith]]
+* ''[[Colossal (film)|Colossal]]'' by [[Nacho Vigalondo]]
+* ''[[Godspeed (film)|Godspeed]]'' by [[Chung Mong-hong]]
+* ''[[I Am the Pretty Thing That Lives in the House]]'' by [[Oz Perkins]]
+* ''[[Interchange (film)|Interchange]]'' by [[Dain Iskandar Said]]
+* ''[[Message from the King (film)|Message from the King]]'' by [[Fabrice Du Welz]]
+* ''[[My Entire High School Sinking into the Sea]]'' by [[Dash Shaw]]
+* ''[[Nelly (2016 film)|Nelly]]'' by [[Anne Émond]]
+* ''[[Prevenge]]'' by [[Alice Lowe]]
+* ''[[The Untamed (2016 film)|The Untamed]]'' by [[Amat Escalante]]
+* ''[[Without Name (2016 film)|Without Name]]'' by [[Lorcan Finnegan]]
+
+===Discovery===
+* ''[[ARQ (film)|ARQ]]'' by [[Tony Elliott (director)|Tony Elliott]]
+* ''[[Blessed Benefit]]'' by [[Mahmoud al Massad]]
+* ''[[Boys in the Trees (film)|Boys in the Trees]]'' by [[Nicholas Verso]]
+* ''[[Divines (film)|Divines]]'' by [[Houda Benyamina]]
+* ''[[The Empty Box]]'' by [[Claudia Sainte-Luce]]
+* ''[[Flemish Heaven]]'' by [[Peter Monsaert]]
+* ''[[The Fury of a Patient Man]]'' by [[Raúl Arévalo]]
+* ''[[Godless (film)|Godless]]'' by [[Ralitza Petrova]]
+* ''[[The Giant (2016 film)|The Giant]]'' by [[Johannes Nyholm]]
+* ''[[Guilty Men (film)|Guilty Men]]'' by [[Iván D. Gaona]]
+* ''[[The Happiest Day in the Life of Olli Mäki]]'' by [[Juho Kuosmanen]]
+* ''[[Heartstone (film)|Heartstone]]'' by [[Guðmundur Arnar Guðmundsson]]
+* ''[[Hello Destroyer]]'' by [[Kevan Funk]]
+* ''[[Hunting Flies (2016 film)|Hunting Flies]]'' by [[Izer Aliu (director)|Izer Aliu]]
+* ''[[In the Blood (2016 film)|In the Blood]]'' by [[Rasmus Heisterberg]]
+* ''[[In the Radiant City]]'' by [[Rachel Lambert]]
+* ''[[Jean of the Joneses]]'' by [[Stella Meghie]]
+* ''[[Jeffrey (2016 film)|Jeffrey]]'' by [[Yanillys Perez]]
+* ''[[Jesús (2016 film)|Jesús]]'' by [[Fernando Guzzoni]]
+* ''[[Joe Cinque's Consolation (film)|Joe Cinque's Consolation]]'' by [[Sotiris Dounoukos]]
+* ''[[Kati Kati]]'' by [[Mbithi Masya]]
+* ''[[Katie Says Goodbye]]'' by [[Wayne Roberts (director)|Wayne Roberts]]
+* ''[[The Levelling]]'' by [[Hope Dickson Leach]]
+* ''[[Little Wing (2016 film)|Little Wing]]'' by [[Selma Vilhunen]]
+* ''[[Mad World (film)|Mad World]]'' by [[Wong Chun (director)|Wong Chun]]
+* ''[[Marija (film)|Marija]]'' by [[Michael Koch (film director)|Michael Koch]]
+* ''[[A Wedding (2016 film)|A Wedding]]'' by [[Stephan Streker]]
+* ''[[Old Stone]]'' by [[Johnny Ma]]
+* ''[[Park (2016 film)|Park]]'' by [[Sofia Exarchou]]
+* ''[[Prank (film)|Prank]]'' by [[Vincent Biron]]
+* ''[[The Red Turtle]]'' by [[Michaël Dudok de Wit]]
+* ''[[Sami Blood]]'' by [[Amanda Kernell]]
+* ''[[Sand Storm (2016 film)|Sand Storm]]'' by [[Elite Zexer]]
+* ''[[Werewolf (2016 film)|Werewolf]]'' by [[Ashley McKenzie (director)|Ashley McKenzie]]
+* ''[[Wùlu]]'' by [[Daouda Coulibaly]]
+
+===Platform===
+* ''[[Daguerrotype (film)|Daguerrotype]]'' by [[Kiyoshi Kurosawa]]
+* ''[[Goldstone (film)|Goldstone]]'' by [[Ivan Sen]]
+* ''[[Heal the Living]]'' by [[Katell Quillévéré]]
+* ''[[Hema Hema: Sing Me a Song While I Wait]]'' by [[Dzongsar Jamyang Khyentse Rinpoche|Khyentse Norbu]]
+* ''[[Home (2016 Belgian film)|Home]]'' by [[Fien Troch]]
+* ''[[Jackie (2016 film)|Jackie]]'' by [[Pablo Larraín]]
+* ''[[Lady Macbeth (film)|Lady Macbeth]]'' by [[William Oldroyd]]
+* ''[[Layla M.]]'' by [[Mijke de Jong]]
+* ''[[Searchers (film)|Searchers]]'' by [[Zacharias Kunuk]] and [[Natar Ungalaaq]]
+* ''[[Moonlight (2016 film)|Moonlight]]'' by [[Barry Jenkins]]
+* ''[[Nocturama (film)|Nocturama]]'' by [[Bertrand Bonello]]
+* ''[[Those Who Make Revolution Halfway Only Dig Their Own Graves]]'' by [[Mathieu Denis]] and [[Simon Lavoie]]
+
+===TIFF Kids===
+*''[[The Day My Father Became a Bush]]'', by [[Nicole van Kilsdonk]]
+*''[[The Eagle Huntress]]'' by [[Otto Bell]]
+*''[[My Life as a Zucchini]]'' by [[Claude Barras]]
+*''[[Miss Impossible]]'' by [[Emilie Deleuze]]
+
+===Short Cuts===
+* ''3-Way (Not Calling)'' by [[Molly McGlynn]]<ref name="Wilner">{{cite news|last1=Wilner|first1=Norman|title=TIFF shorts 2016: what to check out at this year's fest|url=https://nowtoronto.com/movies/tiff-2016/short-cuts-2016-tiff/|access-date=23 September 2016|date=9 September 2016}}</ref>
+* ''5 Films About Technology'' by Peter Huang<ref name="Wilner"/>
+* ''Andy Goes In'' by Josh Polon<ref name="Wilner"/>
+* ''Ape Sodom'' by [[Maxwell McCabe-Lokos]]<ref name="Wilner"/>
+* ''Because The World Never Stops'' by [[Axel Danielson (director)|Axel Danielson]] and [[Maximilien Van Aertryck]]<ref name="Wilner"/>
+* ''Black Head Cow'' by Elizabeth Nichols<ref name="Wilner"/>
+* ''[[Blind Vaysha]]'' by [[Theodore Ushev]]<ref name="Milligan">{{cite news|last1=Milligan|first1=Mercedes|title=NFB Animations Head to TIFF|url=http://www.animationmagazine.net/events/nfb-animations-head-to-tiff/|access-date=24 September 2016|work=[[Animation Magazine]]|date=4 August 2016}}</ref>
+* ''Cleo'' by [[Sanja Živković]]
+* ''Cul-de-Sac'' by [[Damon Russell]]
+* ''CYCLES'' by [[Joe Cobden]]
+* ''DataMine'' by Timothy Barron Tracey
+* ''[[Emma (2016 film)|Emma]]'' by [[Martin Edralin]]
+* ''Four Faces of the Moon'' by [[Amanda Strong]]
+* ''[[A Funeral for Lightning]]'' by [[Emily Kai Bock]]
+* ''Gods Acre'' by [[Kelton Stepanowich]]
+* ''Half a Man'' by [[Kristina Kumric]]<ref name="Wilner"/>
+* ''Hand. Line. Cod.'' by [[Justin Simms]]<ref name="Wilner"/>
+* ''The Hedonists'' by [[Jia Zhangke|Jian Zhang-ke]]<ref name="Wilner"/>
+* ''Imitations'' by Markus Henkel, Milos Mitrovic, [[Ian Bawa]] and Fabian Velasco<ref name="King">{{cite news|last1=King|first1=Randall|title=A big short: Ten-minute TIFF debut a calling card for four local filmmakers|url=http://www.winnipegfreepress.com/arts-and-life/entertainment/movies/a-big-short-392795311.html|access-date=28 September 2016|work=Winnipeg Free Press|date=9 September 2016}}</ref>
+* ''Import'' by [[Ena Sendijarević]]<ref name="Wilner"/>
+* ''[[Inner Workings (film)|Inner Workings]]'' by [[Leo Matsuda]]<ref name="Wilner"/>
+* ''Late Night Drama'' by [[Patrice Laliberté]]<ref name="Wilner"/>
+* ''[[Mariner (film)|Mariner]]'' by [[Thyrone Tommy]]<ref name="Wilner"/>
+* ''[[Mutants (2016 film)|Mutants]]'' by [[Alexandre Dostie]]<ref name="Wilner"/>
+* ''A New Home'' by Ziga Virc<ref name="Wilner"/>
+* ''Next'' by [[Elena Brodach]]<ref name="Wilner"/>
+* ''Nothing About Moccasins'' by Eden Mallina Awashish<ref name="Wilner"/>
+* ''Nutag–Homeland'' by [[Alisi Telengut]]
+* ''[[Oh What a Wonderful Feeling]]'' by [[François Jaros]]<ref name="Wilner"/>
+* ''On the Origin of Fear'' by Bayu Prihantoro Filemon<ref name="Wilner"/>
+* ''[[Plain and Simple (film)|Plain and Simple]]'' by [[Raphaël Ouellet]]<ref name="Wilner"/>
+* ''[[Red of the Yew Tree]]'' by [[Marie-Hélène Turcotte]]<ref name="Wilner"/>
+* ''[[The Road to Webequie]]'' by Ryan Noth and Tess Girard<ref name="Wilner"/>
+* ''Romantik'' by [[Mateusz Rakowicz]]<ref name="Wilner"/>
+* ''Shahzad'' by Haya Waseem
+* ''Small Fry'' by Eva Michon
+* ''The Smoke'' by [[Rebecca Addelman]]<ref name="Wilner"/>
+* ''[[Snip (film)|Snip]]'' by [[Terril Calder]]<ref name="Wilner"/>
+* ''Standby'' by Charlotte Regan<ref name="Wilner"/>
+* ''Summer Camp Island'' by [[Julia Pott]]<ref name="Wilner"/>
+* ''The Taste of Vietnam'' by [[Pier-Luc Latulippe]]
+* ''TMG_103 (rough cut)'' by [[Walter Woodman]]
+* ''Transition'' by Milica Tomovic<ref name="Wilner"/>
+* ''[[Tshiuetin]]'' by [[Caroline Monnet]]<ref name="Wilner"/>
+* ''Twisted'' by Jay Cheel
+* ''Whispering Breeze'' by Jonathan Tremblay
+* ''[[Wild Skin]]'' by [[Ariane Louis-Seize]]<ref name="Wilner"/>
+* ''Your Mother and I'' by Anna Maguire<ref name="Wilner"/>
+
+===Festival Street===
+* ''[[Ferris Bueller's Day Off]]'' by [[John Hughes (filmmaker)|John Hughes]]
+* ''[[Labyrinth (1986 film)|Labyrinth]]'' by [[Jim Henson]]
+* ''[[The Man Trap]]'' by [[Marc Daniels]]
+
+===Primetime===
+* ''[[Black Mirror]]'' by [[Charlie Brooker]]
+* ''[[Nirvanna the Band the Show]]'' by [[Matt Johnson (director)|Matt Johnson]] and [[Jay McCarrol]]
+* ''[[Transparent (TV series)|Transparent]]'' by [[Joey Soloway]]
+* ''[[Tuko Macho]]'' by [[The Nest Collective]] and [[Jim Chuchu]]
+* ''[[Wasteland (Czech TV series)|Wasteland]]'' by [[Štěpán Hulík]]
+
+===Public Programme===
+* ''[[Ferris Bueller's Day Off]]'' by [[John Hughes (filmmaker)|John Hughes]]
+
+===Cinematheque===
+* ''[[The Battle of Algiers]]'' by [[Gillo Pontecorvo]]
+* ''[[A Cool Sound from Hell]]'' by [[Sidney J. Furie]]
+* ''[[Daughters of the Dust]]'' by [[Julie Dash]]
+* ''[[General Report on Certain Matters of Interest For a Public Screening]]'' by [[Pere Portabella]]
+* ''[[The Horse Thief]]'' by [[Tian Zhuangzhuang]]
+* ''[[Lumière!]]'' by [[Auguste and Louis Lumière]] and [[Thierry Frémaux]]
+* ''[[One Sings, the Other Doesn't]]'' by [[Agnès Varda]]
+* ''[[One-Eyed Jacks]]'' by [[Marlon Brando]]
+* ''[[Pan's Labyrinth]]'' by [[Guillermo del Toro]]
+* ''[[Something Wild (1986 film)|Something Wild]]'' by [[Jonathan Demme]]
+
+===City to City: Lagos===
+* ''[['76 (film)|'76]]'' by [[Izu Ojukwu]]
+* ''[[93 Days]]'' by [[Steve Gukas]]
+* ''[[The Arbitration]]'' by [[Niyi Akinmolayan]]
+* ''[[Green White Green]]'' by [[Abba Makama]]
+* ''[[Just Not Married]]'' by [[Uduak-Obong Patrick]]
+* ''[[Okafor's Law]]'' by [[Omoni Oboli]]
+* ''[[Taxi Driver: Oko Ashewo|Taxi Driver]]'' by [[Daniel Emeke Oriahi]]
+* ''[[The Wedding Party (Nigerian film)|The Wedding Party]]'' by [[Kemi Adetiba]]
+
+===Wavelengths===
+* ''[[025 Sunset Red]]'' by [[Laida Lertxundi]]
+* ''[[350 MYA]]'' by [[Terra Long]]
+* ''[[As Without So Within]]'' by [[Manuela de Laborde]]
+* ''[[Austerlitz (2016 film)|Austerlitz]]'' by [[Sergei Loznitsa]]
+* ''[[An Aviation Field]]'' by [[Joana Pimenta]]
+* ''[[Ayhan and Me]]'' by [[Belit Sag]]
+* ''[[Burning Mountains that Spew Flame]]'' by [[Helena Girón]] and [[Samuel M. Delgado]]
+* ''[[By the Time It Gets Dark]]'' by [[Anocha Suwichakornpong]]
+* ''[[Children of Lir (film)|Children of Lir]]'' by [[Katherin McInnis]]
+* ''[[Cilaos (film)|Cilaos]]'' by [[Camilo Restrepo]]
+* ''[[Dark Adaptation]]'' by [[Chris Gehman]]
+* ''[[The Death of Louis XIV]]'' by [[Albert Serra]]
+* ''[[The Dreamed Ones]]'' by [[Ruth Beckermann]]
+* ''[[The Dreamed Path]]'' by [[Angela Schanelec]]
+* ''[[Ears, Nose and Throat (film)|Ears, Nose and Throat]]'' by [[Kevin Jerome Everson]]
+* ''[[Flowers of the Sky (2016 film)|Flowers of the Sky]]'' by [[Janie Geiser]]
+* ''[[Foyer (film)|Foyer]]'' by [[Ismaïl Bahri]]
+* ''[[General Report II: The New Abduction of Europe]]'' by [[Pere Portabella]]
+* ''[[Hermia & Helena]]'' by [[Matías Piñeiro]]
+* ''[[The Human Surge]]'' by [[Eduardo Williams]]
+* ''[[Há Terra!]]'' by [[Ana Vaz]]
+* ''[[I Had to Nowhere to Go]]'' by [[Douglas Gordon]]
+* ''[[I'll Remember You As You Were, Not As What You'll Become]]'' by [[Sky Hopinka]]
+* ''[[Incantati]]'' by [[Danièle Huillet]] and [[Jean-Marie Straub]]
+* ''[[Indefinite Pitch]]'' by [[James N. Kienitz Wilkins]]
+* ''[[Kékszakállú]]'' by [[Gastón Solnicki]]
+* ''[[Luna e Santur]]'' by [[Joshua Gen Solondz]]
+* ''[[Mimosas (film)|Mimosas]]'' by [[Oliver Laxe]]
+* ''[[Nightlife (film)|Nightlife]]'' by [[Cyprien Gaillard]]
+* ''[[The Ornithologist (film)|The Ornithologist]]'' by [[João Pedro Rodrigues]]
+* ''[[Rudzienko (film)|Rudzienko]]'' by [[Sharon Lockhart]]
+* ''[[Singularity (2015 film)|Singularity]]'' by [[Albert Serra]]
+* ''[[Strange Vision of Seeing Things]]'' by [[Ryan Ferko]]
+* ''[[Ta'ang (film)|Ta'ang]]'' by [[Wang Bing (director)|Wang Bing]]
+* ''[[Ten Mornings Ten Evenings and One Horizon]]'' by [[Tomonari Nishikawa]]
+* ''[[Untitled (2016 film)|Untitled]]'' by [[Björn Kämmerer]]
+* ''[[Untitled, 1925]]'' by [[Madi Piller]]
+* ''[[Venus Delta]]'' by [[Antoinette Zwirchmayr]]
+* ''[[The Watershow Extravaganza]]'' by [[Sophie Michael]]
+* ''[[What's New (film)|What's New]]'' by [[Nina Könnemann]]
+* ''[[The Woman Who Left]]'' by [[Lav Diaz]]
+
+==Canada's Top Ten==
+In December, TIFF programmers released their annual [[Canada's Top Ten]] list of the films selected as the ten best Canadian films of 2016.<ref name=topten>[http://www.cbc.ca/news/entertainment/tiff-canada-top-10-films-2016-1.3884421 "TIFF announces lineup for Canada's Top 10 Film Festival"]. [[CBC News]], 7 December 2016.</ref> The selected films received a follow-up screening at the [[TIFF Bell Lightbox]] as a "Canada's Top Ten" minifestival in January 2017, as well as in selected other cities including [[Vancouver]], [[Calgary]], [[Edmonton]], [[Regina, Saskatchewan|Regina]], [[Saskatoon]], [[Winnipeg]], [[Ottawa]], [[Montreal]] and [[Halifax Regional Municipality|Halifax]].<ref name=topten/>
+
+===Features===
+{{columns-list|colwidth=30em|
+* ''[[Angry Inuk]]'' by [[Alethea Arnaquq-Baril]]
+* ''[[Hello Destroyer]]'' by [[Kevan Funk]]
+* ''[[It's Only the End of the World]] (Juste la fin du monde)'' by [[Xavier Dolan]]
+* ''[[Mean Dreams]]'' by [[Nathan Morlando]]
+* ''[[Nelly (2016 film)|Nelly]]'' by [[Anne Émond]]
+* ''[[Old Stone]]'' by [[Johnny Ma]]
+* ''[[Searchers (film)|Searchers]] (Maliglutit)'' by [[Zacharias Kunuk]] and [[Natar Ungalaaq]]
+* ''[[Those Who Make Revolution Halfway Only Dig Their Own Graves]] (Ceux qui font les révolutions à moitié n'ont fait que se creuser un tombeau)'' by [[Mathieu Denis]] and [[Simon Lavoie]]
+* ''[[Werewolf (2016 film)|Werewolf]]'' by [[Ashley McKenzie (director)|Ashley McKenzie]]
+* ''[[Window Horses]]'' by [[Ann Marie Fleming]]
+}}
+
+===Short films===
+{{columns-list|colwidth=30em|
+*''[[Blind Vaysha]]'' by [[Theodore Ushev]]
+*''[[Emma (2016 film)|Emma]]'' by [[Martin Edralin]]
+*''[[Fish (2016 film)|Fish]]'' by [[Heather Young (filmmaker)|Heather Young]]
+*''[[Fluffy (2016 film)|Fluffy]]'' by [[Lee Filipovski]]
+*''[[Frame 394]]'' by [[Rich Williamson (filmmaker)|Rich Williamson]]
+*''[[A Funeral for Lightning]]'' by [[Emily Kai Bock]]
+*''[[Her Friend Adam]]'' by [[Ben Petrie]]
+*''[[Mariner (film)|Mariner]]'' by [[Thyrone Tommy]]
+*''[[Mutants (2016 film)|Mutants]]'' by [[Alexandre Dostie]]
+*''[[Snip (film)|Snip]]'' by [[Terril Calder]]
+}}
+
+==References==
+{{reflist|30em}}
+
+==External links==
+{{Commons category}}
+* [http://www.tiff.net Official site]
+* [https://www.imdb.com/event/ev0000659/2016 2016 Toronto International Film Festival] at [[IMDb]]
+
+{{TIFF |state=collapsed}}
+
+{{DEFAULTSORT:Toronto International Film Festival 2016}}
+[[Category:Toronto International Film Festival by year|2016]]
+[[Category:2016 film festivals]]
+[[Category:2016 in Toronto]]
+[[Category:2016 in Canadian cinema]]
+[[Category:2016 festivals in North America]]
+[[Category:September 2016 in Canada]]

@@ -1,0 +1,507 @@
+{{Use mdy dates|date=February 2025}}
+{{WGA awards short description|works-year=2009}}
+{{Infobox film awards|number=62|award=WGA Awards|date=February 20, 2010|organizer=[[Writers Guild of America, East]] and the [[Writers Guild of America, West]]|last=[[61st Writers Guild of America Awards|61st]]|next=[[63rd Writers Guild of America Awards|63rd]]}}
+
+The '''62nd [[Writers Guild of America Award]]s''' honored the best [[film writer|film]], [[television writer|television]], and [[Television writer#Video game writing|videogame writers]] of 2009. Winners were announced on February 20, 2010.<ref>{{cite web |url=https://awards.wga.org/awards/nominees-winners/2012-2006 |title=Writers Guild Awards Winners: 2012-2006 |work=wga.org |publisher=Writers Guild of America |archive-url=https://web.archive.org/web/20251228141617/https://awards.wga.org/awards/nominees-winners/2012-2006 |archive-date=2025-12-28 |access-date=2026-02-20 |url-status=live }}</ref>
+
+
+==Nominees==
+Names in '''bold''' denote the winners.<ref>{{Cite web|url=http://www.imdb.com/event/ev0000710/2010/1/|title=Writers Guild of America, USA (2010)|website=IMDb|access-date=2026-02-20}}</ref>
+
+===Film===
+====Best Adapted Screenplay====
+* ''[[Crazy Heart]]''
+* ''[[Julie & Julia]]''
+* ''[[Precious (film)|Precious: Based on the novel "Push" by Sapphire]]'' †
+* ''[[Star Trek (2009 film)|Star Trek]]''
+* '''''[[Up in the Air (2009 film)|Up in the Air]]'''''
+
+====Best Original Screenplay====
+* ''[[500 Days of Summer|(500) Days of Summer]]''
+* ''[[Avatar (2009 film)|Avatar]]''
+* ''[[The Hangover]]''
+* '''''[[The Hurt Locker]]''''' †
+* ''[[A Serious Man]]''
+
+====Best Documentary Feature Screenplay====
+* ''Against the Tide'' – Richard Trank; based on original material written by Richard Trank and Rabbi [[Marvin Hier]]
+* ''[[Capitalism: A Love Story]]'' – [[Michael Moore]]
+* '''''[[The Cove (film)|The Cove]]''''' – Mark Monroe
+* ''[[Earth Days]]'' – [[Robert Stone (director)|Robert Stone]]
+* ''[[Good Hair (film)|Good Hair]]'' – [[Chris Rock]], [[Jeff Stilson]], [[Lance Crouther]], and [[Chuck Sklar]]
+* ''[[Soundtrack for a Revolution]]'' – Bill Guttentag and Dan Sturman
+
+===Television===
+====Dramatic Series====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:120px;"|Title !! Writers !! style="width:80px;"|Network
+|-
+|''[[Breaking Bad]]''
+|[[Sam Catlin]], [[Vince Gilligan]], [[Peter Gould]], [[George Mastras]], [[J. Roberts]], [[John Shiban]], and [[Moira Walley-Beckett]]
+|[[AMC (TV channel)|AMC]]
+|-
+|''[[Dexter (TV series)|Dexter]]''
+|[[Scott Buck]], [[Charles H. Eglee]], [[Lauren Gussis]], [[Clyde Phillips (screenwriter)|Clyde Phillips]], [[Scott Reynolds (writer)|Scott Reynolds]], [[Melissa Rosenberg]], [[Timothy Schlattman]], and [[Wendy West]]
+|[[Showtime (TV network)|Showtime]]
+|-
+|''[[Friday Night Lights (TV series)|Friday Night Lights]]''
+|[[Bridget Carpenter]], [[Kerry Ehrin]], [[Ron Fitzgerald]], [[Brent Fletcher]], [[Etan Frankel]], [[Jason Gavin (writer)|Jason Gavin]], [[Elizabeth Heldens]], [[David Hudgins]], [[Rolin Jones]], [[Jason Katims]], [[Patrick Massett]], [[Derek Santos Olson]], and [[John Zinman]]
+|[[NBC]]
+|-
+|''[[Lost (2004 TV series)|Lost]]''
+|[[Carlton Cuse]], [[Adam Horowitz (screenwriter)|Adam Horowitz]], [[Melinda Hsu Taylor]], [[Edward Kitsis]], [[Damon Lindelof]], [[Greggory Nations]], [[Kyle Pennington]], [[Elizabeth Sarnoff]], [[Brian K. Vaughan]], and [[Paul Zbyszewski]]
+|[[American Broadcasting Company|ABC]]
+|-
+|'''''[[Mad Men]]'''''
+|'''[[Lisa Albert]], [[Andrew Colville (writer)|Andrew Colville]], [[Kater Gordon]], [[Cathryn Humphris]], [[Andre Jacquemetton]], [[Maria Jacquemetton]], [[Brett Johnson (writer)|Brett Johnson]], [[Erin Levy]], [[Marti Noxon]], [[Frank Pierson]], [[Robin Veith]], [[Dahvi Waller]], and [[Matthew Weiner]]'''
+|[[AMC (TV channel)|AMC]]
+|}
+
+====Comedy Series====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:120px;"|Title !! Writers !! style="width:80px;"|Network
+|-
+|'''''[[30 Rock]]'''''
+|'''[[Jack Burditt]], [[Kay Cannon]], [[Robert Carlock]], [[Tom Ceraulo]], [[Vali Chandrasekaran]], [[Tina Fey]], [[Donald Glover]], [[Steve Hely]], [[Matt Hubbard]], [[Dylan Morgan (screenwriter)|Dylan Morgan]], [[Paula Pell]], Jon Pollack, [[John Riggi]], [[Tami Sagher]], [[Josh Siegal]], [[Ron Weiner]], and [[Tracey Wigfield]]'''
+|[[NBC]]
+|-
+|''[[Curb Your Enthusiasm]]''
+|[[Larry David]]
+|[[HBO]]
+|-
+|''[[Glee (TV series)|Glee]]''
+|[[Ian Brennan (writer)|Ian Brennan]], [[Brad Falchuk]], and [[Ryan Murphy (writer)|Ryan Murphy]]
+|[[Fox Broadcasting Company|Fox]]
+|-
+|''[[Modern Family]]''
+|[[Paul Corrigan (writer)|Paul Corrigan]], [[Sameer Gardezi]], [[Joe Lawson (writer)|Joe Lawson]], [[Steven Levitan]], [[Christopher Lloyd (screenwriter)|Christopher Lloyd]], [[Dan O'Shannon]], [[Brad Walsh]], [[Caroline Williams (writer)|Caroline Williams]], [[Bill Wrubel]], and [[Danny Zuker]]
+|[[American Broadcasting Company|ABC]]
+|-
+|''[[The Office (US TV series)|The Office]]''
+|[[Jennifer Celotta]], [[Danny Chun]], [[Greg Daniels]], [[Lee Eisenberg]], [[Anthony Q. Farrell]], [[Brent Forrester]], [[Dan Goor]], [[Charlie Grandy]], [[Mindy Kaling]], [[Ryan Koh]], [[Lester Lewis]], [[Paul Lieberstein]], [[Warren Lieberstein]], [[B. J. Novak]], [[Michael Schur]], [[Aaron Shure]], [[Justin Spitzer]], [[Gene Stupnitsky]], and [[Halsted Sullivan]]
+|NBC
+|}
+
+====New Series====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:120px;"|Title !! Writers !! style="width:80px;"|Network
+|-
+|''[[Glee (TV series)|Glee]]''
+|[[Ian Brennan (writer)|Ian Brennan]], [[Brad Falchuk]], and [[Ryan Murphy (writer)|Ryan Murphy]]
+|[[Fox Broadcasting Company|Fox]]
+|-
+|''[[The Good Wife]]''
+|[[Angela Amato Velez]], [[Corinne Brinkerhoff]], [[Ted Humphrey]], [[Dee Johnson (TV producer)|Dee Johnson]], [[Todd E. Kessler]], [[Michelle King]], and [[Robert King (writer)|Robert King]]
+|[[CBS]]
+|-
+|''[[Hung (TV series)|Hung]]''
+|[[Colette Burson]], [[Ellie Herman]], [[Emily Kapnek]], [[Brett C. Leonard]], Dmitry Lipkin, and [[Angela Robinson (director)|Angela Robinson]]
+|[[HBO]]
+|-
+|'''''[[Modern Family]]'''''
+|'''[[Paul Corrigan (writer)|Paul Corrigan]], [[Sameer Gardezi]], [[Joe Lawson (writer)|Joe Lawson]], [[Steven Levitan]], [[Christopher Lloyd (screenwriter)|Christopher Lloyd]], [[Dan O'Shannon]], [[Brad Walsh]], [[Caroline Williams (writer)|Caroline Williams]], [[Bill Wrubel]], and [[Danny Zuker]]'''
+|[[American Broadcasting Company|ABC]]
+|-
+|''[[Nurse Jackie]]''
+|[[Taii K. Austin]], [[Liz Brixius]], [[Rick Cleveland]], [[Evan Dunsky]], [[Nancy Fichman]], [[Liz Flahive]], [[Jennifer Hoppe]], [[Mark Hudis]], [[John Hilary Shepherd]], [[Linda Wallem]], and [[Christine Zander]]
+|[[Showtime (TV network)|Showtime]]
+|}
+
+====Episodic Drama====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:120px;"|Title !! style="width:120px;"|Series !! Writers !! style="width:80px;"|Network
+|-
+|'''"[[Broken (House)|Broken]]"'''
+|'''''[[House (TV series)|House]]'''''
+|'''[[David Foster (writer)|David Foster]], [[Russel Friend]], [[Garrett Lerner]], and [[David Shore]]'''
+|[[Fox Broadcasting Company|Fox]]
+|-
+|"Come, Ye Saints"
+|''[[Big Love]]''
+|[[Melanie Marnich]]
+|[[HBO]]
+|-
+|"The Grown-Ups"
+|rowspan=2 | ''[[Mad Men]]''
+|[[Brett Johnson (writer)|Brett Johnson]] and [[Matthew Weiner]]
+|rowspan=2 | [[AMC (TV channel)|AMC]]
+|-
+|"[[Guy Walks Into an Advertising Agency]]"
+|[[Robin Veith]] and Matthew Weiner
+|-
+|"I Will Rise Up"
+|''[[True Blood]]''
+|[[Nancy Oliver]]
+|HBO
+|-
+|"[[Phoenix (Breaking Bad)|Phoenix]]"
+|''[[Breaking Bad]]''
+|[[John Shiban]]
+|AMC
+|}
+
+====Episodic Comedy====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:120px;"|Title !! style="width:120px;"|Series !! Writers !! style="width:80px;"|Network
+|-
+|'''"[[Apollo, Apollo]]"'''
+|'''''[[30 Rock]]'''''
+|'''[[Robert Carlock]]'''
+|rowspan=2 | [[NBC]]
+|-
+|"[[Broke (The Office)|Broke]]"
+|''[[The Office (U.S. TV series)|The Office]]''
+|[[Charlie Grandy]]
+|-
+|"Chapter 1"
+|''[[Eastbound & Down]]''
+|[[Jody Hill]], [[Ben Best (actor)|Ben Best]], and [[Danny R. McBride]]
+|[[HBO]]
+|-
+|"[[Gossip (The Office)|Gossip]]"
+|''The Office''
+|[[Paul Lieberstein]]
+|NBC
+|-
+|'''"[[Pilot (Modern Family)|Pilot]]"'''
+|'''''[[Modern Family]]'''''
+|'''[[Steven Levitan]] and [[Christopher Lloyd (screenwriter)|Christopher Lloyd]]'''
+|[[American Broadcasting Company|ABC]]
+|-
+|"[[Reunion (30 Rock)|Reunion]]"
+|''30 Rock''
+|[[Matt Hubbard]]
+|NBC
+|}
+
+====Long Form – Original====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:120px;"|Title !! Writers !! style="width:80px;"|Network
+|-
+|'''''[[Georgia O'Keeffe (2009 film)|Georgia O'Keeffe]]'''''
+|'''Michael Cristofer'''
+|[[Lifetime (TV network)|Lifetime]]
+|-
+|''[[Grey Gardens (2009 film)|Grey Gardens]]''
+|Teleplay by [[Michael Sucsy]] and [[Patricia Rozema]]; Story by [[Michael Sucsy]]
+|[[HBO]]
+|-
+|''[[Pedro (2008 film)|Pedro]]''
+|Screenplay by [[Dustin Lance Black]]; Story by [[Paris Barclay]] and [[Dustin Lance Black]]
+|[[MTV]]
+|}
+
+====Long Form – Adaptation====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:200px;"|Title !! Writers !! style="width:80px;"|Network
+|-
+|''[[America (2009 film)|America]]''
+|Teleplay by [[Joyce Eliason]] and [[Rosie O'Donnell]], Based upon the [[America (2002 novel)|novel]] by [[E.R. Frank]]
+|[[Lifetime (TV network)|Lifetime]]
+|-
+|'''''[[Taking Chance]]'''''
+|'''Teleplay by Lieutenant Colonel [[Michael Strobl|Michael R. Strobl]], USMC (Ret.) and [[Ross Katz]], Based on the short story by Lieutenant Colonel Michael R. Strobl, USMC (Ret.)'''
+|[[HBO]]
+|}
+
+====Animation====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:120px;"|Title !! style="width:120px;"|Series !! Writers !! style="width:80px;"|Network
+|-
+|"[[The Burns and the Bees]]"
+|rowspan=4 | ''[[The Simpsons]]''
+|[[Stephanie Gillis]]
+|rowspan=5 | [[Fox Broadcasting Company|Fox]]
+|-
+|"[[Eeny Teeny Maya Moe]]"
+|[[John Frink]]
+|-
+|"[[Gone Maggie Gone]]"
+|[[Billy Kimball]] and [[Ian Maxtone-Graham]]
+|-
+|"[[Take My Life, Please]]"
+|[[Don Payne (writer)|Don Payne]]
+|-
+|'''"[[Wedding for Disaster]]"'''
+|'''''The Simpsons'''''
+|'''[[Joel H. Cohen]]'''
+|}
+
+====Comedy/Variety (Including Talk) Series====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:200px;"|Title !! Writers !! style="width:80px;"|Network
+|-
+|''[[The Colbert Report]]''
+|Head Writers [[Barry Julien]], [[Tom Purcell|Thomas Purcell]], Writers [[Michael Brumm]], [[Stephen Colbert]], [[Richard Dahm]], [[Rob Dubbin]], [[Glenn Eichler]], [[Peter Grosz]], [[Peter Gwinn]], [[Jay Katsir]], [[Frank Lesser]], [[Opus Moreschi]], [[Meredith Scardino]], [[Allison Silverman]], and [[Max Werner]]
+|rowspan=2 | [[Comedy Central]]
+|-
+|'''''[[The Daily Show|The Daily Show with Jon Stewart]]'''''
+|'''Head Writer [[Steve Bodow]], Writers [[Rory Albanese]], [[Rachel Axler]], [[Kevin Bleyer]], [[Rich Blomquist]], [[Tim Carvell]], [[Wyatt Cenac]], [[Hallie Haglund]], [[J.R. Havlan]], [[DJ Javerbaum]], [[J. R. Havlan]], [[David Javerbaum]], [[Elliott Kalan]], Josh Lieb, [[Sam Means (writer)|Sam Means]], [[Jo Miller]], [[John Oliver]], [[Daniel Radosh]], [[Jason Ross (writer)|Jason Ross]], and [[Jon Stewart]]'''
+|-
+|''[[Real Time with Bill Maher]]''
+|Head writer: [[Billy Martin]], Writers: [[Scott Carter (writer)|Scott Carter]], [[Adam Felber]], [[Matt Gunn]], [[Brian Jacobsmeyer]], [[Jay Jaroch]], [[Chris Kelly (writer)|Chris Kelly]], [[Bill Maher]], [[Jonathan Schmock]], and [[Danny Vermont]]
+|[[HBO]]
+|-
+|'''''[[Saturday Night Live]]'''''
+|'''Head Writer: [[Seth Meyers]], Writers: [[Doug Abeles]], [[James Anderson (American writer)|James Anderson]], [[Alex Baze]], [[Jessica Conrad]], [[Jim Downey (comedian)|James Downey]], [[Steve Higgins]], [[Colin Jost]], [[Erik Kenward]], [[Rob Klein]], [[John Lutz]], [[Lorne Michaels]], [[John Mulaney]], [[Paula Pell]], [[Simon Rich]], [[Marika Sawyer]], [[Akiva Schaffer]], [[John Solomon (writer)|John Solomon]], [[Emily Spivey]], [[Kent Sublette]], [[Jorma Taccone]], and [[Bryan Tucker]]; Additional Sketches by [[Adam McKay]] and [[Andrew Steele (writer)|Andrew Steele]]'''
+|rowspan=2 | [[NBC]]
+|-
+|''[[The Tonight Show with Conan O'Brien]]''
+|Head Writer: [[Mike Sweeney (writer)|Mike Sweeney]], Writers [[Chris Albers]], [[Jose Arroyo (writer)|Jose Arroyo]], [[Josh Comers]], [[Dan Cronin (writer)|Dan Cronin]], [[Kevin Dorff]], [[Andres du Bouchet]], [[Michael Gordon (writer)|Michael Gordon]], [[Berkley Johnson]], [[Brian Kiley]], [[Rob Kutner]], [[Todd Levin]], [[Brian McCann (actor)|Brian McCann]], [[Guy Nicolucci]], [[Conan O'Brien]], Matt O'Brien, [[Andy Richter]], [[Brian Stack (comedian)|Brian Stack]], and [[Andrew Weinberg]]
+|}
+
+====Comedy/Variety – Music, Awards, Tributes – Specials====
+
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:200px;"|Title !! Writers !! style="width:80px;"|Network
+|-
+|'''[[25th Independent Spirit Awards]]'''
+|'''[[Billy Kimball]] and [[Neal MacLennan]]'''
+|[[AMC (TV channel)|AMC]] / [[IFC (U.S. TV network)|IFC]]
+|-
+|''[[We Are One: The Obama Inaugural Celebration at the Lincoln Memorial]]''
+|[[George Stevens Jr.]], [[Michael Stevens (producer)|Michael Stevens]], and [[Sara Lukinson]]
+|[[HBO]]
+|}
+
+====Daytime Serials====
+
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:120px;"|Title !! Writers !! style="width:80px;"|Network
+|-
+|''[[All My Children]]''
+|[[Jeff Beldner]], [[Joanna Cohen]], [[Kate Hall (soap opera writer)|Kate Hall]], [[Chip Hayes]], [[Michelle Patrick]], [[Charles Pratt Jr.]], [[Rebecca Taylor (writer)|Rebecca Taylor]], [[Tracey Thomson]], and [[Addie Walsh]]
+|[[American Broadcasting Company|ABC]]
+|-
+|''[[As the World Turns]]''
+|[[Peter Brash]], [[Lisa Connor]], [[Susan Dansby]], [[Cheryl L. Davis]], [[Leah Laiman]], [[David A. Levinson]], [[Leslie Nipkow]], [[Jean Passanante]], [[Gordon Rayfield]], and [[Courtney Simon]]
+|[[CBS]]
+|-
+|''[[One Life to Live]]''
+|[[Shelly Altman]], [[Ron Carlivati]], [[Anna Theresa Cascio]], [[Aida Croal]], [[Carolyn Culliton]], [[Janet Iacobuzio]], [[Frederick Johnson (writer)|Frederick Johnson]], [[Sharon Lennon]], [[Elizabeth Page (screenwriter)|Elizabeth Page]], [[Melissa Salmons]], [[Katherine Schock]], [[Scott Sickles]], and [[Chris Van Etten]]
+|ABC
+|-
+|'''''[[The Young and the Restless]]'''''
+|'''[[Amanda L. Beall]], [[Tom Casiello]], [[Lisa Connor]], [[Janice Ferri Esser]], [[Eric Freiwald]], [[Jay Gibson]], [[Scott Hamner]], [[Marla Kanelos]], [[Beth Milstein]], [[Natalie Minardi Slater]], [[Melissa Salmons]], [[Linda Schreiber]], [[James Stanley (writer)|James Stanley]], [[Sandra Weintraub]], and [[Teresa Zimmerman]]'''
+|CBS
+|}
+
+====Children's====
+=====Episodic and Specials=====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:120px;"|Title !! style="width:120px;"|Series !! Writers !! style="width:80px;"|Network
+|-
+|"A Monster Problem"
+|''[[Imagination Movers (TV series)|Imagination Movers]]''
+|[[Randi Barnes]], [[Rick Gitelson]], and [[Scott Gray (writer)|Scott Gray]]
+|[[Disney Channel]]
+|-
+|"Frankly, It's Becoming a Habitat"
+|''[[Sesame Street]]''
+|[[Joseph Mazzarino]]
+|[[Public Broadcasting Service|PBS]]
+|-
+|"Mouse and Home"
+|''Imagination Movers''
+|[[Michael G. Stern]], [[Randi Barnes]], [[Rick Gitelson]], and [[Scott Gray (writer)|Scott Gray]]
+|Disney Channel
+|-
+|"The Rival"
+|''[[True Jackson, VP]]''
+|[[Dan Kopelman]]
+|rowspan=2 | [[Nickelodeon]]
+|-
+|'''"Welcome to the Jungle"'''
+|'''''[[The Troop]]'''''
+|'''[[Max Burnett]]'''
+|-
+|"Wild Nature Survivor Guy"
+|''Sesame Street''
+|[[Christine Ferraro]]
+|PBS
+|}
+
+=====Long Form or Special=====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:160px;"|Title !! Writers !! style="width:80px;"|Network
+|-
+|'''''[[Another Cinderella Story]]'''''
+|'''Written by [[Erik Patterson]] and [[Jessica Scott]]'''
+|[[Freeform (TV channel)|ABC Family]]
+|}
+
+====Documentary====
+=====Current events=====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:120px;"|Title !! style="width:120px;"|Series !! Writers !! style="width:80px;"|Network
+|-
+|"Black Money"
+|rowspan=4 | ''[[Frontline (U.S. TV series)|Frontline]]''
+|[[Lowell Bergman]] and [[Oriana Zill de Granados]]
+|rowspan=6 | [[Public Broadcasting Service|PBS]]
+|-
+|"Heat"
+|[[Martin Smith (documentarian)|Martin Smith]]
+|-
+|"The Hugo Chávez Show"
+|[[Ofra Bikel]]
+|-
+|"Inside the Meltdown"
+|[[Michael Kirk]]
+|-
+|'''"The Madoff Affair"'''
+|'''''Frontline'''''
+|'''[[Marcela Gaviria]] and Martin Smith'''
+|-
+|"Poisoned Waters"
+|''Frontline''
+|[[Hedrick Smith]] and [[Rick Young]]
+|}
+
+=====Other than Current Events=====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:180px;"|Title !! style="width:120px;"|Series !! Writers !! style="width:80px;"|Network
+|-
+|"The Assassination of Abraham Lincoln"
+|''[[American Experience]]''
+|Written by [[Barak Goodman]]
+|rowspan=3 | [[Public Broadcasting Service|PBS]]
+|-
+|"Episode Two: 1890–1915: The Last Refuge"
+|''[[The National Parks: America's Best Idea]]''
+|Written by [[Dayton Duncan]]
+|-
+|'''"The Trials of J. Robert Oppenheimer"'''
+|'''''American Experience'''''
+|'''Written by [[David Grubin]]'''
+|-
+|''[[Soul of a People: Writing America's Story]]''
+|
+|Written by [[David A. Taylor]], [[Olive Emma Bucklin]], and [[Andrea Kalin]]
+|[[Smithsonian Channel]]
+|-
+|"We Shall Remain: Episode Three: Trail of Tears"
+|rowspan=2 | ''American Experience''
+|Written by [[Mark Zwonitzer]]
+|rowspan=2 | PBS
+|-
+|"We Shall Remain: Episode Two: Tecumseh's Vision"
+|Written by [[Ric Burns]]
+|}
+
+====News====
+=====Regularly scheduled, bulletin, or breaking report=====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:120px;"|Title !! style="width:120px;"|Series !! Writers !! style="width:80px;"|Network
+|-
+|''[[CBS Evening News]]''
+|
+|[[Joe Clines]], [[Jerry Cipriano]], and [[Jared Crawford]]
+|rowspan=2 | [[CBS]]
+|-
+|''Recession Candy''
+|
+|[[R. Polly Leider]]
+|-
+|'''''[[ABC World News|World News with Charles Gibson]]'''''
+|
+|'''[[Lee Kamlet]], [[Julia Kathan]], and [[Joel Siegel]]'''
+|[[American Broadcasting Company|ABC]]
+|}
+
+=====Analysis, Feature, or Commentary=====
+{| class="wikitable" style="width:100%;"
+|-
+! style="width:180px;"|Title !! style="width:120px;"|Series !! Writers !! style="width:80px;"|Network
+|-
+|"All Night Long"
+|''[[Good Morning America]]''
+|[[Mary Pflum]]
+|[[American Broadcasting Company|ABC]]
+|-
+|'''"A Private War: Expose: America's Investigative Reports"'''
+|'''''[[Bill Moyers Journal]]'''''
+|'''[[Thomas M. Jennings]]'''
+|rowspan=2 | [[Public Broadcasting Service|PBS]]
+|-
+|"Election Day"
+|''Bill Moyers Journal''
+|[[Bill Moyers]] and [[Michael Winship]]
+|-
+|"Financial Fingers"
+|''[[CBS News]]''
+|[[R. Polly Leider]]
+|[[CBS]]
+|-
+|"The Words That Won the White House"
+|''Good Morning America''
+|[[Lisa Ferri]]
+|ABC
+|}
+
+===Radio===
+====Documentary====
+* '''''2008 Year in Review'' – Written by [[Gail Lee]]'''; [[CBS]]
+
+====News – Regularly Scheduled or Breaking====
+* ''So Many Goodbyes'' – Written by [[Gail Lee]]; [[CBS Radio]]
+* ''WCBS News Radio'' – Written by [[Robert Hawley]]; CBS Radio
+* '''''World News This Week − July 11, 2009'' – Written by [[Darren Reynolds]]'''; [[Citadel Media|ABC Radio]]
+
+====News – Analysis, Feature or Commentary====
+* ''Black History Month'' – Written by [[Arleen Lebe]]; [[CBS Radio]]
+* ''End of Summer'' – Written by [[Duane Tollison]]; CBS Radio
+* ''Farewells'' – Written by [[Gail Lee]]; CBS Radio
+* '''''Paul Harvey: An American Life'' – Written by [[Stu Chamberlain]]'''; [[Citadel Media|ABC Radio]]
+
+===Promotional Writing and Graphic Animation===
+====On-Air Promotion (Radio or Television)====
+* ''How I Learned To Stop Worrying and Love the Promo Process'' – Written by [[Michelle Straebler]]; [[WNBC]]
+* '''"Vegas" (Dateline), "The Wanted" Promo, NBC Nightly News Promo, "Iran" (Dateline), "Cheat" (Dateline) – Written by [[Barry Fitzsimmons]]'''; [[NBC]]
+
+====Television Graphic Animation====
+* '''"Hudson Splashdown" (CBS Evening News with Katie Couric) – Written by [[David M. Rosen]] and [[Shannon L. Toma]]'''; [[CBS]]
+
+===Video games===
+====Videogame Writing====
+* ''[[Assassin's Creed II]]'' – Story by [[Corey May]], Script Writers Corey May, [[Joshua Rubin]], [[Jeffrey Yohalem]]; [[Ubisoft]]
+* ''[[Call of Duty: Modern Warfare 2]]'' – Written by [[Jesse Stern]]; Additional Writing [[Steve Fukuda]]; Story by [[Todd Alderman]], Steve Fukuda, [[Mackey McCandlish]], [[Zied Rieke]], Jesse Stern, Jason West, [[Battlechatter Dialogue]], and [[Sean Slayback]]; [[Activision]]
+* '''''[[Uncharted 2: Among Thieves]]'' – Written by [[Amy Hennig]]; [[Sony Computer Entertainment]]'''
+* ''[[Wet (video game)|Wet]]'' – Written by [[Duppy Demetrius]] and [[Bethesda Softworks]]
+* ''[[X-Men Origins: Wolverine (video game)|X-Men Origins: Wolverine]]'' – Written by [[Marc Guggenheim]]; Activision
+
+==References==
+{{reflist}}
+
+3. † indicates the winners of the Academy Awards for Best Original Screenplay and Best Adapted Screenplay.
+
+==External links==
+* [https://web.archive.org/web/20131019053744/http://www.wga.org/content/default.aspx?id=3888 WGA.org]
+
+{{WGA Awards Chron}}
+
+[[Category:Writers Guild of America Awards|2009]]
+[[Category:2009 film awards|W]]
+[[Category:2009 guild awards|Writers Guild of America]]
+[[Category:2009 television awards|W]]
+[[Category:2009 awards|Writers Guild of America Awards]]
+[[Category:2009 awards in the United States|Writers Guild of America Awards]]
+[[Category:2009 in American cinema]]
+[[Category:2009 in American television]]
+[[Category:February 2010 in the United States|Writers Guild of America Awards]]

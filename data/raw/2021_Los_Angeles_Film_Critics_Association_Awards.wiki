@@ -1,0 +1,84 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox film award
+| name          = 47th LAFCA Awards
+| date          = December 18, 2021
+| award1_type   = Best Picture
+| award1_winner = ''[[Drive My Car (film)|Drive My Car]]''
+| previous      = [[2020 Los Angeles Film Critics Association Awards|46th]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2022 Los Angeles Film Critics Association Awards|48th]]
+}}
+
+The '''47th Los Angeles Film Critics Association Awards''', given by the [[Los Angeles Film Critics Association]] (LAFCA), honored the best in film for [[2021 in film|2021]].<ref>{{cite web |url=https://variety.com/2021/film/news/lafca-winners-list-2021-1235137273/ |title='Drive My Car' and 'The Power of the Dog' Win Top Prizes at L.A. Film Critics Association Awards 2021 (Full List) |last1=Shanfeld |first1=Ethan |last2=Murphy |first2=J. Kim |date=December 18, 2021 |work=[[Variety (magazine)|Variety]] |access-date=December 18, 2021}}</ref>
+
+==Winners==
+[[File:Jane Campion DNZM (cropped).jpg|thumb|right|150px|[[Jane Campion]], Best Director winner]]
+[[File:Simon Rex during an interview, March 2022 (2) (cropped).jpg|thumb|right|150px|[[Simon Rex]], Best Actor winner]]
+[[File:Premios Goya 2018 - Penélope Cruz.jpg|thumb|right|150px|[[Penélope Cruz]], Best Actress winner]]
+[[File:Vincent Lindon Cannes 2018.jpg|thumb|right|150px|[[Vincent Lindon]], Best Supporting Actor co-winner]]
+[[File:Kodi Smit-McPhee by Gage Skidmore.jpg|thumb|right|150px|[[Kodi Smit-McPhee]], Best Supporting Actor co-winner]]
+[[File:Ariana DeBose for Bibhu Mohapatra, September 2020.png|thumb|right|150px|[[Ariana DeBose]], Best Supporting Actress winner]]
+[[File:Ryusuke Hamaguchi (HKAFF2018) (cropped).png|thumb|right|150px|[[Ryusuke Hamaguchi]], Best Screenplay co-winner]]
+
+*'''Best Film:'''
+**'''''[[Drive My Car (film)|Drive My Car]]'''''
+***Runner-up: ''[[The Power of the Dog (film)|The Power of the Dog]]''
+*'''Best Director:'''
+**'''[[Jane Campion]]''' – '''''[[The Power of the Dog (film)|The Power of the Dog]]'''''
+***Runner-up: [[Ryusuke Hamaguchi]] – ''[[Drive My Car (film)|Drive My Car]]''
+*'''Best Actor:'''
+**'''[[Simon Rex]]''' – '''''[[Red Rocket (film)|Red Rocket]]'''''
+***Runner-up: [[Benedict Cumberbatch]] – ''[[The Power of the Dog (film)|The Power of the Dog]]''
+*'''Best Actress:'''
+**'''[[Penélope Cruz]]''' – '''''[[Parallel Mothers]]'''''
+***Runner-up: [[Renate Reinsve]] – ''[[The Worst Person in the World]]''
+*'''Best Supporting Actor (TIE):'''
+**'''[[Vincent Lindon]]''' – '''''[[Titane]]'''''
+**'''[[Kodi Smit-McPhee]]''' – '''''[[The Power of the Dog (film)|The Power of the Dog]]'''''
+*'''Best Supporting Actress:'''
+**'''[[Ariana DeBose]]''' – '''''[[West Side Story (2021 film)|West Side Story]]'''''
+***Runner-up: [[Aunjanue Ellis-Taylor|Aunjanue Ellis]] – ''[[King Richard (film)|King Richard]]''
+*'''Best Screenplay:'''
+**'''[[Ryusuke Hamaguchi]] and [[Takamasa Oe]]''' – '''''[[Drive My Car (film)|Drive My Car]]'''''
+***Runner-up: [[Paul Thomas Anderson]] – ''[[Licorice Pizza]]''
+*'''Best Cinematography:'''
+**'''[[Ari Wegner]]''' – '''''[[The Power of the Dog (film)|The Power of the Dog]]'''''
+***Runner-up: [[Greig Fraser]] – ''[[Dune (2021 film)|Dune]]''
+*'''Best Editing:'''
+**'''Joshua L. Pearson''' – '''''[[Summer of Soul|Summer of Soul (...Or, When the Revolution Could Not Be Televised)]]'''''
+***Runner-up: Andy Jurgensen – ''[[Licorice Pizza]]''
+*'''Best Music Score:'''
+**'''[[Alberto Iglesias]]''' – '''''[[Parallel Mothers]]'''''
+***Runner-up: [[Jonny Greenwood]] – ''[[The Power of the Dog (film)|The Power of the Dog]]'' and ''[[Spencer (film)|Spencer]]''
+*'''Best Production Design:'''
+**'''Steve Saklad''' – '''''[[Barb and Star Go to Vista Del Mar]]'''''
+***Runner-up: [[Tamara Deverell]] – ''[[Nightmare Alley (2021 film)|Nightmare Alley]]''
+*'''Best Foreign Language Film:'''
+**'''''[[Petite Maman]]'''''
+***Runner-up: ''[[Quo Vadis, Aida?]]''
+*'''Best Documentary/Non-Fiction Film:'''
+**'''''[[Summer of Soul|Summer of Soul (...Or, When the Revolution Could Not Be Televised)]]'''''
+***Runner-up: ''[[Procession (film)|Procession]]''
+*'''Best Animation:'''
+**'''''[[Flee (film)|Flee]]'''''
+***Runner-up: ''[[Belle (2021 film)|Belle]]''
+*'''New Generation Award (TIE):'''
+**[[Shatara Michelle Ford]] – ''[[Test Pattern (film)|Test Pattern]]''
+**[[Tatiana Huezo]] – ''[[Prayers for the Stolen]]''
+*'''Career Achievement Award:'''
+**[[Mel Brooks]]
+*'''The Douglas Edwards Experimental/Independent Film/Video Award:'''
+**''[[The Works and Days (of Tayoko Shiojiri in the Shiotani Basin)]]''
+*'''Special Citation:'''
+**[[L.A. Rebellion]]
+
+==References==
+{{reflist}}
+
+{{LAFCA Awards Chron}}
+
+[[Category:Los Angeles Film Critics Association Awards|2021]]
+[[Category:2021 film awards|Los Angeles Film Critics Association Awards]]
+[[Category:2021 in Los Angeles|Los Angeles Film Critics Association Awards]]
+[[Category:2021 in American cinema|Los Angeles Film Critics Association Awards]]
+[[Category:December 2021 in the United States|Los Angeles Film Critics Association Awards]]

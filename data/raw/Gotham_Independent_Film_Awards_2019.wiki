@@ -1,0 +1,125 @@
+{{Short description|Entertainment accolade}}
+{{Infobox award
+| name          = 29th Annual Gotham Independent Film Awards
+| date          = {{start date|2019|12|02}}
+| host          = 
+| location      = 
+| country       = United States
+| presenter     = [[Independent Filmmaker Project]]
+| most_wins = ''[[Marriage Story]]'' (4)
+| most_nominations = ''[[The Farewell (2019 film)|The Farewell]]'', ''Marriage Story'', ''[[The Last Black Man in San Francisco]]'', and ''[[Uncut Gems]]'' (4)
+| award1_type   = Best Feature
+| award1_winner = ''Marriage Story''
+| award2_type   = Breakthrough Director
+| award2_winner = Laure de Clermont-Tonnerre – ''[[The Mustang]]''
+| previous      = [[Gotham Independent Film Awards 2018|28th]]
+| main          = [[Gotham Awards]]
+| next          = [[Gotham Independent Film Awards 2020|30th]]
+}}
+
+The '''29th Annual Gotham Independent Film Awards''', presented by the [[Independent Filmmaker Project]], were held on December 2, 2019.<ref>{{cite news |title=''Marriage Story'' Sweeps Gotham Awards; Full Winners List |url=https://www.hollywoodreporter.com/lists/gotham-award-winners-2019-list-full-1258785 |accessdate=December 3, 2019 |work=The Hollywood Reporter |date=December 2, 2019 |archive-date=December 3, 2019 |archive-url=https://web.archive.org/web/20191203091732/https://www.hollywoodreporter.com/lists/gotham-award-winners-2019-list-full-1258785 |url-status=live }}</ref><ref>{{cite web |last1=Sharf |first1=Zach |title=Gotham Awards 2019 Winners: ''Marriage Story'' Dominates with Four Wins, Including Best Feature |url=https://www.indiewire.com/2019/12/gotham-awards-2019-winners-list-1202193545/ |website=IndieWire |accessdate=December 3, 2019 |date=December 2, 2019 |archive-date=November 30, 2020 |archive-url=https://web.archive.org/web/20201130043507/https://www.indiewire.com/2019/12/gotham-awards-2019-winners-list-1202193545/ |url-status=live }}</ref> The nominees were announced on October 24, 2019.<ref>{{cite news |last1=Lewis |first1=Hilary |title=Gotham Awards: ''Marriage Story'', ''The Farewell'', ''Uncut Gems'' Lead Nominations |url=https://www.hollywoodreporter.com/lists/gotham-awards-nominations-2019-list-full-1247779 |accessdate=October 25, 2019 |work=The Hollywood Reporter |date=October 24, 2019 |archive-date=October 28, 2019 |archive-url=https://web.archive.org/web/20191028211931/https://www.hollywoodreporter.com/lists/gotham-awards-nominations-2019-list-full-1247779 |url-status=live }}</ref><ref>{{cite news |last1=Setoodeh |first1=Ramin |title=''Marriage Story'', ''The Farewell'', ''Uncut Gems'' Lead Gotham Awards Nominations |url=https://variety.com/2019/film/news/gotham-award-nominations-2020-marriage-story-farewell-1203381937/ |accessdate=October 25, 2019 |work=Variety |date=October 24, 2019 |archive-date=October 7, 2022 |archive-url=https://web.archive.org/web/20221007164154/https://variety.com/2019/film/news/gotham-award-nominations-2020-marriage-story-farewell-1203381937/ |url-status=live }}</ref><ref>{{cite web |title=Nominees Announced for 29th Annual IFP Gotham Awards |url=https://www.ifp.org/press/nominees-announced-for-29th-annual-ifp-gotham-awards/ |publisher=Independent Filmmaker Project |accessdate=October 25, 2019 |date=October 24, 2019 |archive-date=March 16, 2020 |archive-url=https://web.archive.org/web/20200316171445/https://www.ifp.org/press/nominees-announced-for-29th-annual-ifp-gotham-awards/ |url-status=live }}</ref> Actors [[Sam Rockwell]] and [[Laura Dern]], director [[Ava DuVernay]] and producer Glen Basner received tribute awards.<ref>{{cite news |last1=McNary |first1=Dave |title=Ava DuVernay, Sam Rockwell to Receive Gotham Awards Honors |url=https://variety.com/2019/film/news/ava-duvermay-sam-rockwell-gotham-awards-tributes-1203333262/ |accessdate=September 27, 2019 |work=Variety |date=September 12, 2019 |archive-date=September 27, 2019 |archive-url=https://web.archive.org/web/20190927123456/https://variety.com/2019/film/news/ava-duvermay-sam-rockwell-gotham-awards-tributes-1203333262/ |url-status=live }}</ref><ref>{{cite news |last1=Lewis |first1=Hilary |title=Gotham Awards: Laura Dern, FilmNation CEO to Be Honored at 2019 Ceremony |url=https://www.hollywoodreporter.com/news/laura-dern-glen-basner-receive-gotham-awards-2019-tributes-1243614 |accessdate=September 27, 2019 |work=The Hollywood Reporter |date=September 26, 2019 |archive-date=September 27, 2019 |archive-url=https://web.archive.org/web/20190927123459/https://www.hollywoodreporter.com/news/laura-dern-glen-basner-receive-gotham-awards-2019-tributes-1243614 |url-status=live }}</ref>
+
+==Winners and nominees==
+===Film===
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Feature|Best Feature]]}}
+* '''''[[Marriage Story]]'''''
+** ''[[The Farewell (2019 film)|The Farewell]]''
+** ''[[Hustlers (film)|Hustlers]]''
+** ''[[Uncut Gems]]''
+** ''[[Waves (2019 film)|Waves]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Documentary|Best Documentary Feature]]}}
+* '''''[[American Factory]]'''''
+** ''[[Apollo 11 (2019 film)|Apollo 11]]''
+** ''[[The Edge of Democracy]]''
+** ''[[Midnight Traveler]]''
+** ''[[One Child Nation]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Director|Breakthrough Director]]}}
+* '''[[Laure de Clermont-Tonnerre]] – ''[[The Mustang]]'''''
+** [[Kent Jones (critic)|Kent Jones]] – ''Diane''
+** [[Joe Talbot (filmmaker)|Joe Talbot]] – ''The Last Black Man in San Francisco''
+** [[Olivia Wilde]] – ''[[Booksmart]]''
+** [[Phillip Youmans]] – ''Burning Cane''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Performer|Breakthrough Actor]]}}
+* '''[[Taylor Russell]] – ''Waves'' as Emily Williams'''
+** [[Julia Fox]] – ''[[Uncut Gems]]'' as Julia Holmes
+** [[Aisling Franciosi]] – ''[[The Nightingale (2018 film)|The Nightingale]]'' as Clare Carroll
+** Chris Galust – ''[[Give Me Liberty (2019 film)|Give Me Liberty]]'' as Vic
+** [[Noah Jupe]] – ''[[Honey Boy (film)|Honey Boy]]'' as Young Otis Lort
+** [[Jonathan Majors]] – ''The Last Black Man in San Francisco'' as Montgomery "Mont" Allen
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actor|Best Actor]]}}
+* '''[[Adam Driver]] – ''Marriage Story'' as Charlie Barber'''
+** [[Willem Dafoe]] – ''[[The Lighthouse (2019 film)|The Lighthouse]]'' as Thomas Wake
+** [[Aldis Hodge]] – ''[[Clemency (film)|Clemency]]'' as Anthony Woods
+** [[André Holland]] – ''[[High Flying Bird]]'' as Ray Burke
+** [[Adam Sandler]] – ''Uncut Gems'' as Howard Ratner
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actress|Best Actress]]}}
+* '''[[Awkwafina]] – ''The Farewell'' as Billi Wang'''
+** [[Elisabeth Moss]] – ''[[Her Smell]]'' as Becky Something
+** [[Mary Kay Place]] – ''[[Diane (2018 film)|Diane]]'' as Diane
+** [[Florence Pugh]] – ''[[Midsommar (film)|Midsommar]]'' as Dani Ardor
+** [[Alfre Woodard]] – ''Clemency'' as Warden Bernadine Williams
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Screenplay|Best Screenplay]]}}
+* '''[[Noah Baumbach]] – ''Marriage Story'''''
+** [[Lulu Wang (filmmaker)|Lulu Wang]] – ''The Farewell''
+** [[Tarell Alvin McCraney]] – ''High Flying Bird''
+** [[Jimmie Fails]], [[Joe Talbot (filmmaker)|Joe Talbot]], and Rob Richert – ''[[The Last Black Man in San Francisco]]''
+** [[Ari Aster]] – ''Midsommar''
+| style="vertical-align:top; width:50%;"|  {{Award category|#ccccff|[[Gotham Independent Film Audience Award|Audience Award]]}}
+* '''''[[Marriage Story]]'''''
+** ''[[American Factory]]''
+** ''[[Apollo 11 (2019 film)|Apollo 11]]''
+** ''[[Booksmart]]''
+** ''[[Burning Cane]]''
+** ''[[Diane (2018 film)|Diane]]''
+** ''[[The Edge of Democracy]]''
+** ''[[The Farewell (2019 film)|The Farewell]]''
+** ''[[Hustlers (film)|Hustlers]]''
+** ''[[The Last Black Man in San Francisco]]''
+** ''[[Midnight Traveler]]''
+** ''[[The Mustang]]''
+** ''[[One Child Nation]]''
+** ''[[Uncut Gems]]''
+** ''[[Waves (2019 film)|Waves]]''
+|}
+
+===Television===
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Series – Long Form|Breakthrough Series – Long Form]]}}
+* '''''[[When They See Us]]'''''
+** ''[[Chernobyl (miniseries)|Chernobyl]]''
+** ''[[David Makes Man]]''
+** ''[[My Brilliant Friend (TV series)|My Brilliant Friend]]''
+** ''[[Unbelievable (miniseries)|Unbelievable]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Series – Short Form|Breakthrough Series – Short Form]]}}
+* '''''[[PEN15]]'''''
+** ''[[Ramy (TV series)|Ramy]]''
+** ''[[Russian Doll (TV series)|Russian Doll]]''
+** ''[[Tuca & Bertie]]''
+** ''[[Undone (TV series)|Undone]]''
+|-
+|}
+
+==Special awards==
+===Made in NY Award===
+* [[Jason DaSilva]]
+
+===Gotham Tributes===
+* Glen Basner
+* [[Laura Dern]]
+* [[Ava DuVernay]]
+* [[Sam Rockwell]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://gotham.ifp.org/}}
+
+{{Gotham Awards}}
+
+[[Category:2019 film awards]]
+[[Category:Gotham Awards|2019]]

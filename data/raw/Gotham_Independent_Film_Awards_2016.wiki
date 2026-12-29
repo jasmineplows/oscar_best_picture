@@ -1,0 +1,136 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox award
+| name          = 26th Annual Gotham Independent Film Awards
+| date          = {{start date|2016|11|28}}
+| host          = [[Keegan-Michael Key]]
+| location      = 
+| country       = United States
+| presenter     = [[Independent Filmmaker Project]]
+| most_wins     = ''[[Moonlight (2016 film)|Moonlight]]'' (3)
+| most_nominations = ''[[Manchester by the Sea (film)|Manchester by the Sea]]'' (5)
+| award1_type   = Best Feature
+| award1_winner = ''Moonlight''
+| award2_type   = Breakthrough Director
+| award2_winner = [[Trey Edward Shults]] – ''[[Krisha]]''
+| previous      = [[Gotham Independent Film Awards 2015|25th]]
+| main          = [[Gotham Awards]]
+| next          = [[Gotham Independent Film Awards 2017|27th]]
+}}
+
+The '''26th Annual Gotham Independent Film Awards''', presented by the [[Independent Filmmaker Project]], were held on November 28, 2016.<ref>{{cite news |last1=Setoodeh |first1=Ramin |title=''Moonlight'' Sweeps the Gotham Awards, Winning Best Film |url=https://variety.com/2016/film/news/gotham-awards-winners-2016-full-list-1201928168/ |access-date=October 6, 2018 |work=Variety |date=November 28, 2016 |archive-date=October 10, 2021 |archive-url=https://web.archive.org/web/20211010021846/https://variety.com/2016/film/news/gotham-awards-winners-2016-full-list-1201928168/ |url-status=live }}</ref><ref>{{cite web |last1=Erbland |first1=Kate |title=Gotham Awards 2016: Complete Winners List |url=https://www.indiewire.com/2016/11/gotham-awards-2016-complete-winners-list-1201750221/ |website=IndieWire |access-date=October 6, 2018 |date=November 28, 2016 |archive-date=November 30, 2016 |archive-url=https://web.archive.org/web/20161130153549/https://www.indiewire.com/2016/11/gotham-awards-2016-complete-winners-list-1201750221/ |url-status=live }}</ref><ref>{{cite press release |title=26th Annual IFP Gotham Awards Winners Announced |url=https://thegotham.org/press/26th-annual-ifp-gotham-awards-winners-announced/ |publisher=Independent Filmmaker Project |access-date=October 27, 2022 |date=November 28, 2016 |archive-date=October 27, 2022 |archive-url=https://web.archive.org/web/20221027050745/https://thegotham.org/press/26th-annual-ifp-gotham-awards-winners-announced/ |url-status=live }}</ref> The nominees were announced on October 20, 2016.<ref>{{cite web|url=https://variety.com/2016/film/news/gotham-awards-nominations-2016-list-nominees-1201895205/|title=Gotham Awards Nominations 2016: ''Manchester By The Sea'' Leads with Four|last=Cox|first=Gordon|work=[[Variety (magazine)|Variety]]|date=October 20, 2016|access-date=October 20, 2016|archive-date=October 21, 2016|archive-url=https://web.archive.org/web/20161021002232/http://variety.com/2016/film/news/gotham-awards-nominations-2016-list-nominees-1201895205/|url-status=live}}</ref><ref>{{cite press release |title=Nominees Announced for 26th Annual IFP Gotham Awards |url=https://thegotham.org/press/nominees-announced-for-26th-annual-ifp-gotham-awards/ |publisher=Independent Filmmaker Project |access-date=October 27, 2022 |date=October 20, 2016 |archive-date=October 27, 2022 |archive-url=https://web.archive.org/web/20221027050741/https://thegotham.org/press/nominees-announced-for-26th-annual-ifp-gotham-awards/ |url-status=live }}</ref> Actors [[Ethan Hawke]] and [[Amy Adams]], director [[Oliver Stone]] and producer [[Arnon Milchan]] received tribute awards.<ref>{{cite web|first1=Vikram|last1=Murthi|url=https://www.indiewire.com/2016/09/gotham-awards-2016-amy-adams-ethan-hawke-actor-tribute-oliver-stone-director-ifp-1201723919/|title=Amy Adams and Ethan Hawke to Receive Actor Tributes|website=IndieWire|date=September 7, 2016|access-date=October 20, 2016|archive-date=October 21, 2016|archive-url=https://web.archive.org/web/20161021063859/http://www.indiewire.com/2016/09/gotham-awards-2016-amy-adams-ethan-hawke-actor-tribute-oliver-stone-director-ifp-1201723919/|url-status=live}}</ref><ref>{{cite web|url=https://filmmakermagazine.com/99942-arnon-milchan-to-receive-industry-tribute-at-2016-gotham-independent-film-awards/|title=Arnon Milchan to Receive Industry Tribute at 2016 Gotham Independent Film Awards|publisher=Filmmaker Magazine|date=September 22, 2016|access-date=October 20, 2016|archive-date=September 25, 2016|archive-url=https://web.archive.org/web/20160925214122/http://filmmakermagazine.com/99942-arnon-milchan-to-receive-industry-tribute-at-2016-gotham-independent-film-awards/|url-status=live}}</ref><ref>{{cite web|last1=Roshanian|first1=Arya|title=NYC Mayor's Office, Aziz Ansari, Judith Light to Be Honored at 2016 Gotham Awards|url=https://variety.com/2016/film/news/gotham-awards-2016-aziz-ansari-judith-light-mome-1201901644/|website=Variety|access-date=February 19, 2017|date=October 27, 2016|archive-date=February 20, 2017|archive-url=https://web.archive.org/web/20170220011642/http://variety.com/2016/film/news/gotham-awards-2016-aziz-ansari-judith-light-mome-1201901644/|url-status=live}}</ref> The ceremony was hosted by [[Keegan-Michael Key]].<ref>{{cite web|last1=Cox|first1=Gordon|title=Keegan-Michael Key to Host 2016 Gotham Awards|url=https://variety.com/2016/film/news/gotham-awards-2016-host-keegan-michael-key-host-1201906905/|website=Variety|access-date=February 19, 2017|date=November 2, 2016|archive-date=December 21, 2016|archive-url=https://web.archive.org/web/20161221175411/http://variety.com/2016/film/news/gotham-awards-2016-host-keegan-michael-key-host-1201906905/|url-status=live}}</ref>
+
+==Winners and nominees==
+===Film===
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Feature|Best Feature]]}}
+* '''''[[Moonlight (2016 film)|Moonlight]]'''''
+** ''[[Certain Women (film)|Certain Women]]''
+** ''[[Everybody Wants Some!! (film)|Everybody Wants Some!!]]''
+** ''[[Manchester by the Sea (film)|Manchester by the Sea]]''
+** ''[[Paterson (film)|Paterson]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Documentary|Best Documentary Feature]]}}
+* '''''[[O.J.: Made in America]]'''''
+** ''[[Cameraperson]]''
+** ''[[I Am Not Your Negro]]''
+** ''[[Tower (2016 film)|Tower]]''
+** ''[[Weiner (film)|Weiner]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Director|Breakthrough Director]]}}
+* '''[[Trey Edward Shults]] – ''[[Krisha]]'''''
+** [[Robert Eggers]] – ''[[The Witch (2015 film)|The Witch]]''
+** [[Anna Rose Holmer]] – ''[[The Fits (film)|The Fits]]''
+** [[Daniels (directors)|Daniel Kwan and Daniel Scheinert]] – ''[[Swiss Army Man]]''
+** [[Richard Tanne]] – ''[[Southside with You]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Performer|Breakthrough Actor]]}}
+* '''[[Anya Taylor-Joy]] – ''[[The Witch (2015 film)|The Witch]]'' as Thomasin'''
+** [[Lily Gladstone]] – ''[[Certain Women (film)|Certain Women]]'' as Jamie
+** [[Lucas Hedges]] – ''[[Manchester by the Sea (film)|Manchester by the Sea]]'' as Patrick Chandler
+** [[Royalty Hightower]] – ''[[The Fits (film)|The Fits]]'' as Toni
+** [[Sasha Lane]] – ''[[American Honey (film)|American Honey]]'' as Star
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actor|Best Actor]]}}
+* '''[[Casey Affleck]] – ''[[Manchester by the Sea (film)|Manchester by the Sea]]'' as Lee Chandler'''
+** [[Jeff Bridges]] – ''[[Hell or High Water (2016 film)|Hell or High Water]]'' as Marcus Hamilton
+** [[Adam Driver]] – ''[[Paterson (film)|Paterson]]'' as Paterson
+** [[Joel Edgerton]] – ''[[Loving (2016 film)|Loving]]'' as Richard Loving
+** [[Craig Robinson (actor)|Craig Robinson]] – ''[[Morris from America]]'' as Curtis Gentry
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actress|Best Actress]]}}
+* '''[[Isabelle Huppert]] – ''[[Elle (film)|Elle]]'' as Michèle Leblanc'''
+** [[Kate Beckinsale]] – ''[[Love & Friendship]]'' as Lady Susan Vernon
+** [[Annette Bening]] – ''[[20th Century Women]]'' as Dorothea Field
+** [[Ruth Negga]] – ''[[Loving (2016 film)|Loving]]'' as Mildred Loving
+** [[Natalie Portman]] – ''[[Jackie (2016 film)|Jackie]]'' as [[Jacqueline Kennedy Onassis]]
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Screenplay|Best Screenplay]]}}
+* '''[[Barry Jenkins]] and [[Tarell Alvin McCraney]] – ''[[Moonlight (2016 film)|Moonlight]]'''''
+** [[Taylor Sheridan]] – ''[[Hell or High Water (2016 film)|Hell or High Water]]''
+** [[Whit Stillman]] – ''[[Love & Friendship]]''
+** [[Kenneth Lonergan]] – ''[[Manchester by the Sea (film)|Manchester by the Sea]]''
+** [[Jim Jarmusch]] – ''[[Paterson (film)|Paterson]]''
+| style="vertical-align:top; width:50%;"|  {{Award category|#ccccff|[[Gotham Independent Film Audience Award|Audience Award]]}}
+* '''''[[Moonlight (2016 film)|Moonlight]]'''''
+** ''[[Cameraperson]]''
+** ''[[Certain Women (film)|Certain Women]]''
+** ''[[Everybody Wants Some!! (film)|Everybody Wants Some!!]]''
+** ''[[The Fits (film)|The Fits]]''
+** ''[[I Am Not Your Negro]]''
+** ''[[Krisha]]''
+** ''[[Manchester by the Sea (film)|Manchester by the Sea]]''
+** ''[[O.J.: Made in America]]''
+** ''[[Paterson (film)|Paterson]]''
+** ''[[Southside with You]]''
+** ''[[Swiss Army Man]]''
+** ''[[Tower (2016 film)|Tower]]''
+** ''[[Weiner (film)|Weiner]]''
+** ''[[The Witch (2015 film)|The Witch]]''
+|}
+
+===Television===
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Series – Long Form|Breakthrough Series – Long Form]]}}
+* '''''[[Crazy Ex-Girlfriend (TV series)|Crazy Ex-Girlfriend]]'''''
+** ''[[The Girlfriend Experience (TV series)|The Girlfriend Experience]]''
+** ''[[Horace and Pete]]''
+** ''[[Jessica Jones (TV series)|Marvel's Jessica Jones]]''
+** ''[[Master of None]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Series – Short Form|Breakthrough Series – Short Form]]}}
+* '''''[[Her Story (web series)|Her Story]]'''''
+** ''[[The Gay and Wondrous Life of Caleb Gallo]]''
+** ''The Movement''
+** ''Sitting in Bathrooms with Trans People''
+** ''Surviving''
+|-
+|}
+
+==Special awards==
+===Special Jury Award – Ensemble Performance===
+* '''''[[Moonlight (2016 film)|Moonlight]]'' – [[Mahershala Ali]], [[Naomie Harris]], [[Alex R. Hibbert|Alex Hibbert]], [[André Holland]], Jharrel Jerome, [[Janelle Monáe]], Jaden Piner, [[Trevante Rhodes]], and [[Ashton Sanders]]'''
+
+===Spotlight on Women Filmmakers "Live the Dream" Grant===
+* '''Roxy Toporowych – ''Julia Blue'''''
+** [[Shaz Bennett]] – ''Alaska is a Drag''
+** Katie Orr – ''Poor Jane''
+
+===Made in NY Award===
+* [[Aziz Ansari]]
+* [[Judith Light]]
+
+===Gotham Appreciation Award===
+* Mayor's Office of Media and Entertainment (MOME)
+
+===Gotham Tributes===
+* [[Amy Adams]]
+* [[Ethan Hawke]]
+* [[Arnon Milchan]]
+* [[Oliver Stone]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://gotham.ifp.org/}}
+
+{{Gotham Awards}}
+
+[[Category:2016 film awards]]
+[[Category:Gotham Awards|2016]]

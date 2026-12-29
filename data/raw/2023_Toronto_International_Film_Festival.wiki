@@ -1,0 +1,912 @@
+{{Short description|48th edition of Canadian film festival}}
+{{Use Canadian English|date=May 2023}}
+{{Use mdy dates|date=May 2023}}
+{{Infobox Film festival
+| name           = 2023 Toronto International Film Festival
+| image          = TIFF 2023 poster.png
+| caption        = Festival poster
+| opening        = ''[[The Boy and the Heron]]'' by [[Hayao Miyazaki]]
+| closing        = ''[[Sly (film)|Sly]]'' by [[Thom Zimny]]
+| location       = [[Toronto]], [[Ontario]], Canada
+| founded        = 1976
+| awards         = ''[[American Fiction (film)|American Fiction]]'' ([[Toronto International Film Festival People's Choice Award|People's Choice Award]]) 
+| host           = 
+| number         = 
+| date           = September 7–17, 2023
+| website        = {{URL|tiff.net/tiff}}
+| chronology     = TIFF
+| main           = [[Toronto International Film Festival]]
+| previous       = [[2022 Toronto International Film Festival|2022]]
+| next           = [[2024 Toronto International Film Festival|2024]]
+}}
+The '''48th annual [[Toronto International Film Festival]]''' was held from September 7 to 17, 2023.<ref name=ahearn>Victoria Ahearn, [https://playbackonline.ca/2023/04/20/tiff-reveals-new-programmers-and-other-2023-festival-details/ "TIFF reveals new programmers and other 2023 festival details"]. ''[[Playback (magazine)|Playback]]'', April 20, 2023.</ref>
+
+The festival announced several changes to its programming team for the 2023 festival, following the retirement of [[Steve Gravestock]] at the end of 2022<ref>Tom Tapp, [https://deadline.com/2022/06/steve-gravestock-toronto-film-festival-1235039312/ "Steve Gravestock Stepping Down As Toronto International Film Festival Senior Programmer After 25 Years"]. ''[[Deadline Hollywood]]'', June 6, 2022.</ref> and the death of Ravi Srinivasan in early 2023.<ref>Naman Ramachandran, [https://variety.com/2023/film/global/ravi-srinivasan-dead-toronto-film-festival-programmer-1235490639/ "Ravi Srinivasan, Toronto Film Festival Programmer, Dies at 37"]. ''[[Variety (magazine)|Variety]]'', January 16, 2023.</ref> Noted changes included [[Norman Wilner]] taking over Gravestock's role as programmer of Canadian films, and June Kim succeeding Srinivasan as programmer for South Asian films.<ref name=ahearn/> The Contemporary World Cinema program was renamed Centrepiece.<ref>Jeremy Kay, [https://www.screendaily.com/news/tiff-renames-contemporary-world-cinema-as-centrepiece-ahead-of-2023-edition/5181223.article "TIFF renames Contemporary World Cinema as Centrepiece ahead of 2023 edition"]. ''[[Screen Daily]]'', April 20, 2023.</ref> 
+
+The festival indicated that with the [[2022 Toronto International Film Festival]] having returned to "normal" attendance figures following the [[COVID-19 pandemic in Canada]], the event would take place exclusively in-person, ending the online platform that had been offered since the [[2020 Toronto International Film Festival]].<ref name=kay>Jeremy Kay, [https://www.screendaily.com/news/taika-waititis-next-goal-wins-to-world-premiere-at-toronto-2023/5183547.article "Taika Waititi’s ‘Next Goal Wins’ to world premiere at Toronto 2023"]. ''[[Screen Daily]]'', June 28, 2023.</ref> An additional change from past years was that the film market screenings for industry professionals began on September 6, one day earlier than the festival's official opening to the public.<ref>Etan Vlessing, [https://www.hollywoodreporter.com/movies/movie-news/2023-toronto-film-festival-industry-programming-1235539560/ "Toronto Film Festival Unveils Industry Programming Amid Hollywood Strikes"]. ''[[The Hollywood Reporter]]'', July 19, 2023.</ref>
+
+Festival organizers acknowledged that the [[2023 SAG-AFTRA strike]] was likely to impact the festival if not resolved in time, in particular because the strike prevented actors from taking part in promotional appearances to support their films, but indicated that the festival would still proceed even if fewer celebrities than usual were in attendance.<ref>{{cite news |last=Ransome |first=Noel |title=A starless red carpet? TIFF attendees say festival enthusiasm waning due to strikes |date=July 18, 2023 |work=[[Toronto Star]] |archive-date=2023-07-18 |archive-url=https://web.archive.org/web/20230718171932/https://www.thestar.com/entertainment/2023/07/18/a-starless-red-carpet-tiff-attendees-say-festival-enthusiasm-waning-due-to-strikes.html |url-access=subscription |url-status=live |url=https://www.thestar.com/entertainment/a-starless-red-carpet-tiff-attendees-say-festival-enthusiasm-waning-due-to-strikes/article_34fc202f-b5cf-57fc-84bc-ce9b276208f6.html}}</ref> The rule did not necessarily bar all American actors from attending the event, however; for instance, as [[Atom Egoyan]]'s ''[[Seven Veils (film)|Seven Veils]]'' was a Canadian production shot under [[ACTRA]] rather than SAG-AFTRA contracts, lead actress [[Amanda Seyfried]] remained able to attend the premiere,<ref>Etan Vlessing, [https://www.hollywoodreporter.com/movies/movie-news/amanda-seyfried-seven-veils-world-premiere-toronto-2023-1235539220/ "Amanda Seyfried’s ‘Seven Veils’ to World Premiere at Toronto Film Festival"]. ''[[The Hollywood Reporter]]'', July 19, 2023.</ref> though she ultimately chose not to attend.<ref>{{Cite web |last=Thomas |first=Carly |date=2023-09-02 |title=Amanda Seyfried Says She Will Not Attend ‘Seven Veils’ Premiere at Toronto Film Fest: “It Doesn’t Feel Right” |url=https://www.hollywoodreporter.com/movies/movie-news/amanda-seyfried-not-attending-seven-veils-tiff-premiere-strikes-1235580900/ |access-date=2023-09-05 |website=The Hollywood Reporter |language=en-US}}</ref> As well, several films in the 2023 program were directed by notable movie stars, who were able to attend the premieres in their capacity as directors.<ref>Jenna Benchetrit, [https://www.cbc.ca/news/entertainment/tiff-canadian-movies-1.6939165 "Canadian films to take the spotlight during 2023 Toronto International Film Festival"]. [[CBC News]], August 17, 2023.</ref> The festival indicated that overall, 70 per cent of its planned program for 2023 came from independent and/or international producers, and would not be affected by the strike.<ref>Jeremy Kay, [https://www.screendaily.com/news/tiff-continuing-to-plan-upcoming-edition-amid-double-strike/5184189.article "TIFF “continuing to plan” upcoming edition amid double strike"]. ''[[Screen Daily]]'', July 19, 2023.</ref>
+
+In 2024, chief executive officer Anita Lee confirmed that despite the ongoing strike, attendance at the 2023 festival was up compared to 2022, although still short of the pre-pandemic highs of the [[2019 Toronto International Film Festival]].<ref>{{cite news |last=Howell |first=Peter |title=TIFF 2024: First six movies announced, including Oscar-tipped dark comedy starring Amy Adams as a mother turning into a dog |date=June 18, 2024 |work=[[Toronto Star]] |archive-date=2024-06-18 |archive-url=https://web.archive.org/web/20240618140816/https://www.thestar.com/entertainment/movies/tiff-2024-first-six-movies-announced-including-oscar-tipped-dark-comedy-starring-amy-adams-as/article_08c5921a-2d76-11ef-aba3-cf1523c05ff2.html |url-access=subscription |url-status=live |url=https://www.thestar.com/entertainment/tiff/tiff-2024-first-six-movies-announced-including-oscar-tipped-dark-comedy-starring-amy-adams-as/article_08c5921a-2d76-11ef-aba3-cf1523c05ff2.html}}</ref>
+
+==Key programming announcements==
+The first film in the festival's 2023 program, [[Taika Waititi]]'s ''[[Next Goal Wins (2023 film)|Next Goal Wins]]'', was announced on June 28.<ref>[https://globalnews.ca/news/9798699/tiffs-first-2023-lineup-announcement/ "TIFF’s first 2023 lineup announcement: Taika Waititi’s soccer romp ‘Next Goal Wins’"]. [[Global News]], June 28, 2023.</ref> [[Ladj Ly]]'s ''[[Les Indésirables]]''<ref>Michael Rosser, [https://www.screendaily.com/news/ladj-lys-les-indesirables-to-world-premiere-at-toronto-2023/5183793.article "Ladj Ly’s ‘Les Indésirables’ to world premiere at Toronto 2023"]. ''[[Screen Daily]]'', July 5, 2023.</ref> and [[Atom Egoyan]]'s ''[[Seven Veils (film)|Seven Veils]]''<ref>Jeremy Kay, [https://www.screendaily.com/news/atom-egoyans-seven-veils-to-world-premiere-at-tiff/5184143.article "Atom Egoyan’s ‘Seven Veils’ to world premiere at TIFF"]. ''[[Screen Daily]]'', July 19, 2023.</ref> were announced in July, prior to the announcement of the full Gala and Special Presentations programs on July 24.<ref>Anthony D'Alessandro, [https://deadline.com/2023/07/2023-toronto-film-festival-lineup-movies-list-1235446040/ "TIFF Lineup Unveiled Amid Strikes: Awards Contenders ‘Dumb Money’, ‘The Holdovers’, ‘Rustin’; Starry Pics For Sale With Scarlett Johansson, Kate Winslet, Michael Keaton, Viggo Mortensen & More"]. ''[[Deadline Hollywood]]'', July 24, 2023.</ref> The TIFF Docs lineup followed on July 26.<ref>Leonard Pearce, [https://thefilmstage.com/tiff-2023-adds-documentaries-by-frederick-wiseman-errol-morris-raoul-peck-roger-ross-williams-more/ "TIFF 2023 Adds Documentaries by Frederick Wiseman, Errol Morris, Raoul Peck, Roger Ross Williams & More"]. ''The Film Stage'', July 26, 2023.</ref> 
+
+The festival's opener was the Japanese animated film ''[[The Boy and the Heron]]'' by [[Hayao Miyazaki]], which marked the first time in history that an animated film opened the festival.<ref>{{cite news |author=The Canadian Press |title=Animation master Hayao Miyazaki’s ‘The Boy and the Heron’ to open TIFF this year |date=July 27, 2023 |work=[[Toronto Star]] |url-access=subscription |url=https://www.thestar.com/entertainment/animation-master-hayao-miyazaki-s-the-boy-and-the-heron-to-open-tiff-this-year/article_88ffd818-f2b0-531c-a4a9-4ae3cdb45828.html|archive-url=https://web.archive.org/web/20230727143940/https://www.thestar.com/entertainment/animation-master-hayao-miyazaki-s-the-boy-and-the-heron-to-open-tiff-this-year/article_88ffd818-f2b0-531c-a4a9-4ae3cdb45828.html|url-status=live|archive-date=July 27, 2023}}</ref><ref>Rebecca Ford, [https://www.vanityfair.com/hollywood/2023/07/hayao-miyazaki-the-boy-and-the-heron-open-the-toronto-film-festival-awards-insider "Hayao Miyazaki’s The Boy and the Heron Will Open the Toronto Film Festival"]. ''[[Vanity Fair (magazine)|Vanity Fair]]'', July 27, 2023.</ref> It concluded with ''[[Sly (film)|Sly]]'', [[Thom Zimny]]'s documentary film about actor [[Sylvester Stallone]];<ref>[https://www.theglobeandmail.com/arts/film/tiff/article-netflixs-sylvester-stallone-documentary-sly-to-close-tiff/ "Netflix’s Sylvester Stallone documentary Sly to close TIFF"]. ''[[The Globe and Mail]]'', August 8, 2023.</ref> Stallone also participated in an ''In Conversation'' event in conjunction with the film.<ref>Melanie Goodfellow, [https://deadline.com/2023/08/sylvester-stallone-career-at-toronto-in-conversation-with-2023-1235523832/ "Sylvester Stallone To Talk Career At Toronto ‘In Conversation With...’ Event"]. ''[[Deadline Hollywood]]'', August 21, 2023.</ref>
+
+''In Conversation'' events were held with film director [[Pedro Almodóvar]] and actors [[Lee Byung-hun]], [[Park Seo-jun]] and [[Andy Lau]]. Lee and Park costarred in the TIFF premiere ''[[Concrete Utopia]]'', Lau starred in the TIFF premiere ''The Movie Emperor'', and Almodóvar's talk was paired with the North American premiere of his short film ''[[Strange Way of Life]] (Extraña forma de vida)''.<ref>Jeremy Kay, [https://www.screendaily.com/news/tiff-books-pedro-almodovar-lee-byung-hun-park-seo-jun-andy-lau-for-in-conversation-with-series/5184871.article "TIFF books Pedro Almodóvar, Lee Byung-hun, Park Seo-jun, Andy Lau for In Conversation With... series"]. ''[[Screen Daily]]'', August 11, 2023.</ref>
+
+''Punjab '95'', by Indian director Honey Trahan, was originally announced in the "Gala Presentations" section, but was pulled out from the festival.<ref>[https://www.screendaily.com/news/indian-activist-drama-punjab-95-pulled-from-toronto-film-festival/5184869.article "Indian activist drama ‘Punjab ’95’ pulled from Toronto film festival"]. ''[[Screen Daily]]'', August 11, 2023.</ref> TIFF clarified that the film was pulled by its Indian distributor,<ref>{{cite news |last=Howell |first=Peter |title=‘Potentially incendiary’ Punjab ‘95 withdrawn from TIFF gala |date=August 14, 2023 |work=[[Toronto Star]] |url-access=subscription |url=https://www.thestar.com/entertainment/movies/potentially-incendiary-punjab-95-withdrawn-from-tiff-gala/article_a8b1ef64-3d46-5336-aec0-3837a39e8080.html|archive-url=https://web.archive.org/web/20230814212031/https://www.thestar.com/entertainment/movies/potentially-incendiary-punjab-95-withdrawn-from-tiff-gala/article_a8b1ef64-3d46-5336-aec0-3837a39e8080.html|url-status=live|archive-date=August 14, 2023}}</ref> with sources telling ''[[Variety (magazine)|Variety]]'' that political pressure was being applied to the distributor due to the film's "potentially incendiary" content.<ref>Naman Ramachandran, [https://variety.com/2023/film/asia/punjab-95-toronto-jaswant-singh-khalra-1235694523/ "‘Punjab ’95’ Based on Indian Human Rights Activist Jaswant Singh Khalra Removed From Toronto Lineup"]. ''[[Variety (magazine)|Variety]]'', August 11, 2023.</ref>
+
+The festival also staged a special 40th anniversary screening of a new [[4K resolution|4K]] restoration of the classic concert film ''[[Stop Making Sense]]''.<ref>Jeremy Kay, [https://www.screendaily.com/news/tiff-spike-lee-talking-heads-unite-for-40th-anniversary-screening-of-stop-making-sense/5184974.article "TIFF, Spike Lee, Talking Heads unite for 40th anniversary screening of ‘Stop Making Sense’"]. ''[[Screen Daily]]'', August 16, 2023.</ref>
+
+The festival's annual "Rising Stars" program, a networking and development program for emerging actors in festival films, spotlighted Adwa Bader (''NAGA''), Almudena González (''The Ravaging Wind''), [[Amrit Kaur (actress)|Amrit Kaur]] (''The Queen of My Dreams''), [[Aria Mia Loberti]] (''All the Light We Cannot See''), [[Cody Lightning]] (''Hey, Viktor!''), [[Kudakwashe Rutendo]] (''Backspot''), Léah Aubert (''Sisterhood''), [[Mark Clennon]] (''I Don't Know Who You Are'') and [[Tioreore Ngatai-Melbourne]] (''The Convert'').<ref>Taimur Sikander Mirza, [https://playbackonline.ca/2023/08/31/tiff-announces-filmmaker-lab-series-accelerator-participants/ "TIFF announces Filmmaker Lab, Series Accelerator participants"]. ''[[Playback (magazine)|Playback]]'', August 31, 2023.</ref>
+
+==Awards==
+===TIFF Tribute Awards===
+The [[TIFF Tribute Awards]], the festival's program of honouring film personnel for their overall achievements in cinema, were presented early during the festival run.
+
+[[Spike Lee]] was announced as the recipient of the Ebert Director Award, and [[Pedro Almodóvar]] was announced as the recipient of the Jeffrey Skoll Award in Impact Media.<ref>{{cite news |last=The Canadian Press |title=Spike Lee and Pedro Almodóvar to receive TIFF Tribute Awards, while ‘Dicks: The Musical’ to open Midnight Madness |date=August 3, 2023 |work=[[Toronto Star]] |url-access=subscription |url=https://www.thestar.com/entertainment/spike-lee-and-pedro-almod-var-to-receive-tiff-tribute-awards-while-dicks-the-musical/article_d99c652e-a900-5b50-bf5b-4c37f4d5c14f.html|archive-url=https://web.archive.org/web/20230803185054/https://www.thestar.com/entertainment/spike-lee-and-pedro-almod-var-to-receive-tiff-tribute-awards-while-dicks-the-musical/article_d99c652e-a900-5b50-bf5b-4c37f4d5c14f.html|url-status=live|archive-date=August 3, 2023}}</ref> [[Shawn Levy]] was announced as the recipient of the inaugural [[Norman Jewison]] Award for career achievement.<ref>Jeremy Kay, [https://www.screendaily.com/news/shawn-levy-to-receive-inaugural-tiff-norman-jewison-career-achievement-award/5184935.article "Shawn Levy to receive inaugural TIFF Norman Jewison Career Achievement Award"]. ''[[Screen Daily]]'', August 16, 2023.</ref> Performer awards were presented to [[Colman Domingo]]<ref name=colmandomingo>Jeremy Kay, [https://www.screendaily.com/news/tiff-to-present-sing-sing-star-colman-domingo-with-tribute-performer-award/5185293.article "TIFF to present ‘Sing Sing’ star Colman Domingo with Tribute Performer Award"]. ''[[Screen Daily]]'', August 28, 2023.</ref> and [[Vicky Krieps]];<ref>Jeremy Kay, [https://www.screendaily.com/news/vicky-krieps-to-receive-tiff-tribute-performer-award/5185593.article "Vicky Krieps to receive TIFF Tribute Performer Award"]. ''[[Screen Daily]]'', September 5, 2023.</ref> [[Patricia Arquette]] was the recipient of the Share Her Journey Groundbreaker Award.<ref>Jeremy Kay, [https://www.screendaily.com/news/patricia-arquette-to-receive-tiff-share-her-journey-groundbreaker-award/5185645.article "Patricia Arquette to receive TIFF Share Her Journey Groundbreaker Award"]. ''[[Screen Daily]]'', September 6, 2023.</ref>
+
+Polish cinematographer [[Łukasz Żal]] was the recipient of the ''Variety'' Artisan Award, Brazilian film director [[Carolina Markowicz]] was presented with the Emerging Talent Award, and Hong Kong actor and singer [[Andy Lau]] received a Special Tribute award.<ref>Jeremy Kay, [https://www.screendaily.com/news/tiff-adds-carolina-markowicz-lukasz-zal-andy-lau-to-tribute-line-up/5185121.article "TIFF adds Carolina Markowicz, Lukasz Zal, Andy Lau to tribute line-up"]. ''[[Screen Daily]]'', August 22, 2023.</ref>
+
+===Regular awards===
+
+{| class="wikitable"
+|-
+! Award
+! Film
+! Director
+|-
+| [[Toronto International Film Festival People's Choice Award|People's Choice Award]]
+| ''[[American Fiction (film)|American Fiction]]'' 
+| [[Cord Jefferson]] 
+|-
+| People's Choice Award, First Runner Up
+| ''[[The Holdovers]]''
+| [[Alexander Payne]]  
+|-
+| People's Choice Award, Second Runner Up
+| ''[[The Boy and the Heron]]''
+| [[Hayao Miyazaki]] 
+|-
+| [[Toronto International Film Festival People's Choice Award: Documentaries|People's Choice Award: Documentaries]]
+| ''[[Mr. Dressup: The Magic of Make-Believe]]'' 
+| [[Robert McCallum (director)|Robert McCallum]]
+|-
+| Documentary, First Runner Up
+| ''[[Summer Qamp]]'' 
+| [[Jen Markowitz]]  
+|-
+| Documentary, Second Runner Up
+| ''[[Mountain Queen: The Summits of Lhakpa Sherpa]]'' 
+| [[Lucy Walker (director)|Lucy Walker]] 
+|-
+| [[Toronto International Film Festival People's Choice Award: Midnight Madness|People's Choice Award: Midnight Madness]]
+| ''[[Dicks: The Musical]]''
+| [[Larry Charles]]
+|-
+| Midnight Madness, First Runner Up
+| ''[[Kill (film)|KILL]]''
+| [[Nikhil Nagesh Bhat]]
+|-
+| Midnight Madness, Second Runner Up
+| ''[[Hell of a Summer]]'' 
+| [[Finn Wolfhard]], [[Billy Bryk]]
+|-
+| [[Platform Prize]]
+| ''[[Dear Jassi]]''
+| [[Tarsem Singh]] 
+|-
+| [[Toronto International Film Festival Award for Best Canadian Film|Best Canadian Feature Film]]
+| ''[[Solo (2023 film)|Solo]]''
+| [[Sophie Dupuis]]
+|-
+| Best Canadian Feature Film, Honorable Mention
+| ''[[Kanaval (film)|Kanaval]]''
+| [[Henri Pardo]]
+|-
+| [[Toronto International Film Festival Award for Best Canadian Short Film|Best Canadian Short Film]]
+| ''[[Motherland (2023 Canadian film)|Motherland]]''
+| [[Jasmin Mozaffari]]  
+|-
+| [[Toronto International Film Festival Award for Best International Short Film|Best International Short Film]]
+| ''[[Electra (2023 film)|Electra]]''
+| [[Daria Kashcheeva]]
+|-
+| [[Toronto International Film Festival International Critics' Prizes|FIPRESCI Award]]
+| ''[[Seagrass (film)|Seagrass]]'' 
+| [[Meredith Hama-Brown]] 
+|-
+| [[Toronto International Film Festival NETPAC Prize|NETPAC Award]]
+| ''[[Sthal|A Match (Sthal)]]''
+| Jayant Digambar Somalkar 
+|-
+| NETPAC Award, Honorable Mention
+| ''Mimang''
+| Kim Taeyang 
+|-
+| [[Toronto International Film Festival Amplify Voices Award|Amplify Voices]], Best Film
+| ''[[Kanaval (film)|Kanaval]]''
+| [[Henri Pardo]]
+|-
+| Amplify Voices, Best First Film
+| ''[[Tautuktavuk (What We See)]]''
+| [[Carol Kunnuk]], [[Lucy Tulugarjuk]] 
+|-
+| Amplify Voices, Trailblazer
+| colspan=2| [[Damon D'Oliveira]]
+|-
+| [[Toronto International Film Festival Changemaker Award|Changemaker Award]]
+| ''[[We Grown Now]]'' 
+| [[Minhal Baig]] 
+|-
+| [[Share Her Journey]]
+| ''[[Shé (Snake)]]''
+| Renee Zhan
+|-
+| Share Her Journey, Honorable Mention
+| ''[[Gaby's Hills]] (Gaby les collines)''
+| [[Zoé Pelchat]] 
+|}
+
+==Programme==
+
+===Gala Presentations===
+The following films were selected to the ''Gala Presentations'' section:
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| ''[[The Boy and the Heron]]'' <small>(opening film)</small>|| 君たちはどう生きるか || [[Hayao Miyazaki]] || Japan
+|-
+| ''[[Concrete Utopia]]'' || 콘크리트 유토피아 || [[Um Tae-hwa]] || South Korea
+|-
+| colspan="2" | ''[[Dumb Money]]'' || [[Craig Gillespie]] || United States
+|-
+| colspan="2" | ''[[The End We Start From]]'' || [[Mahalia Belo]] || United Kingdom
+|-
+| colspan="2" | ''[[Fair Play (2023 film)|Fair Play]]'' || Chloe Domont || United States
+|-
+| colspan="2" | ''[[Finestkind]]'' || [[Brian Helgeland]] || United States
+|-
+| colspan="2" | ''[[Flora and Son]]'' || [[John Carney (director)|John Carney]] || Ireland, United States
+|-
+| colspan="2" | ''[[Hate to Love: Nickelback]]'' || Leigh Brooks || Canada
+|-
+| colspan="2" | ''[[Lee (2023 film)|Lee]]'' || [[Ellen Kuras]] || United Kingdom, United States
+|-
+| colspan="2" | ''[[Lil Nas X: Long Live Montero]]'' || [[Carlos López Estrada]], Zac Manuel || United States
+|-
+| ''[[The Movie Emperor]]'' || 红毯先生 || [[Ning Hao]] || China
+|-
+| colspan="2" | ''[[The New Boy]]'' || [[Warwick Thornton]] || Australia
+|-
+| ''[[A Normal Family]]'' || 보통의 가족 || [[Hur Jin-ho]] || South Korea
+|-
+| colspan="2" | ''[[Nyad (film)|Nyad]]'' || [[Elizabeth Chai Vasarhelyi]], [[Jimmy Chin]] || United States
+|-
+| colspan="2" | ''[[Origin (film)|Origin]]'' || [[Ava DuVernay]] || United States
+|-
+| colspan="2" | ''[[The Royal Hotel (film)|The Royal Hotel]]'' || [[Kitty Green]] || Australia, United Kingdom
+|-
+| colspan="2" | ''[[Sly (film)|Sly]]'' || [[Thom Zimny]] || United States
+|-
+| ''[[Smugglers (2023 film)|Smugglers]]'' || 밀수 || [[Ryoo Seung-wan]] || South Korea
+|-
+| colspan="2" | ''[[Solo (2023 film)|Solo]]'' || [[Sophie Dupuis]] || Canada
+|-
+| colspan="2" | ''[[Swan Song (2023 film)|Swan Song]]'' || [[Chelsea McMullan]] || Canada
+|-
+| colspan="2" | ''[[Thank You for Coming]]'' || Karan Boolani || India
+|}
+
+===Special Presentations===
+The following films were selected to the ''Special Presentations'' section:
+{| class="sortable wikitable" width="100%"
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+|-style="background:#FAEB86;"
+| colspan=2| '''''[[American Fiction (film)|American Fiction]]''''' || '''[[Cord Jefferson]]''' || '''United States'''
+|-
+| ''[[Anatomy of a Fall]]'' || ''Anatomie d'une chute'' || [[Justine Triet]] || France
+|-
+| ''[[The Beast (2023 film)|The Beast]]'' || ''La Bête'' || [[Bertrand Bonello]] || France, Canada
+|-
+| colspan="2" | ''[[The Burial (film)|The Burial]]'' || [[Maggie Betts]] || United States
+|-
+| colspan="2" | ''[[La chimera]]'' || [[Alice Rohrwacher]] || Italy, France, Switzerland
+|-
+| colspan="2" | ''[[Close to You (2023 film)|Close to You]]'' || [[Dominic Savage]] || Canada, United Kingdom
+|-
+| colspan="2" | ''[[The Convert]]'' || [[Lee Tamahori]] || Australia, New Zealand
+|-
+| colspan="2" | ''[[The Critic (2023 film)|The Critic]]'' || [[Anand Tucker]] || United Kingdom
+|-
+| colspan="2" | ''[[Daddio (film)|Daddio]]'' || [[Christy Hall]] || United States
+|-
+| ''[[Days of Happiness]]'' || ''Les Jours heureux'' || [[Chloé Robichaud]] || Canada
+|-
+| colspan="2" | ''[[The Dead Don't Hurt]]'' || [[Viggo Mortensen]] || Canada, Mexico, Denmark
+|-
+| ''[[A Difficult Year]]'' || ''Une année difficile'' || [[Éric Toledano and Olivier Nakache]] || France
+|-
+| ''[[Evil Does Not Exist]]'' || 悪は存在しない || [[Ryûsuke Hamaguchi]] || Japan
+|-
+| colspan="2" | ''[[Ezra (2023 film)|Ezra]]'' || [[Tony Goldwyn]] || rowspan="2" | United States
+|-
+| colspan="2" | ''[[Fingernails (film)|Fingernails]]'' || Christos Nikou 
+|-
+| ''[[Four Daughters (2023 film)|Four Daughters]]'' || بنات ألفة || [[Kaouther Ben Hania]] || France, Tunisia, Germany, Saudi Arabia
+|-
+| colspan="2" | ''[[His Three Daughters]]'' || [[Azazel Jacobs]] || rowspan="4" | United States
+|-
+| colspan="2" | ''[[Hit Man (2023 film)|Hit Man]]'' || [[Richard Linklater]]  
+|-
+| colspan="2" | ''[[The Holdovers]]'' || [[Alexander Payne]] 
+|-
+| colspan="2" | ''[[In Restless Dreams: The Music of Paul Simon]]'' || [[Alex Gibney]] 
+|-
+| colspan="2" | ''[[Les Indésirables]]'' || [[Ladj Ly]] || France
+|-
+| ''[[Kidnapped (2023 film)|Kidnapped]] ''|| ''Rapito'' || [[Marco Bellocchio]] || Italy, France, Germany
+|-
+| colspan="2" | ''[[Knox Goes Away]]'' || [[Michael Keaton]] || United States
+|-
+| ''[[Last Summer (2023 film)|Last Summer]]'' || ''L'Été dernier'' || [[Catherine Breillat]] || France
+|-
+| colspan="2" | ''[[Memory (2023 film)|Memory]]'' || [[Michel Franco]] || United States, Mexico
+|-
+| ''[[Monster (2023 Japanese film)|Monster]]'' || 怪物 || [[Hirokazu Kore-eda]] || Japan
+|-
+| colspan="2" | ''[[Mother, Couch]]'' || Niclas Larsson || United States
+|-
+| ''[[The Movie Teller]]'' || ''La contadora de películas'' || [[Lone Scherfig]] || Spain, France, Chile
+|-
+| colspan="2" | ''[[Next Goal Wins (2023 film)|Next Goal Wins]]'' || [[Taika Waititi]] || United Kingdom, United States
+|-
+| colspan="2" | ''[[North Star (2023 film)|North Star]]'' || [[Kristin Scott Thomas]] || rowspan="2" | United Kingdom
+|-
+| colspan="2" | ''[[One Life (2023 film)|One Life]]'' || [[James Hawes]] 
+|-
+| colspan="2" | ''[[Pain Hustlers]]'' || [[David Yates]] || United States
+|-
+| colspan="2" | ''[[The Peasants (2023 film)|The Peasants]]'' || [[Dorota Kobiela|DK Welchman]], [[Hugh Welchman]] || Poland, Serbia, Lithuania
+|-
+| colspan="2" | ''[[Poolman (film)|Poolman]]'' || [[Chris Pine]] || United States
+|-
+| ''[[The Promised Land (2023 film)|The Promised Land]]'' || ''Bastarden'' || [[Nikolaj Arcel]] || Denmark, Germany, Sweden
+|-
+| colspan="2" | ''[[Quiz Lady]]'' || [[Jessica Yu]] || United States
+|-
+| colspan="2" | ''[[Reptile (film)|Reptile]]'' || [[Grant Singer]] || United States
+|-
+| ''[[The Rescue: The Weight of the World]]'' || ''El Rapto'' || Daniela Goggi || Argentina
+|-
+| colspan="2" | ''[[Ru (film)|Ru]]'' || [[Charles-Olivier Michaud]] || Canada
+|-
+| colspan="2" | ''[[Rustin (film)|Rustin]]'' || [[George C. Wolfe]] || United States
+|-
+| colspan="2" | ''[[Seven Veils (film)|Seven Veils]]'' || [[Atom Egoyan]] || Canada
+|-
+| colspan="2" | ''[[Shoshana (film)|Shoshana]]'' || [[Michael Winterbottom]] || United Kingdom, Italy
+|-
+| colspan="2" | ''[[Sing Sing (2023 film)|Sing Sing]]'' || Greg Kwedar || United States
+|-
+| colspan="2" | ''[[Stop Making Sense]]'' || [[Jonathan Demme]] || United States
+|-
+| ''The Taste of Christmas'' || ''El Sabor de la Navidad'' || Alejandro Lozano || Mexico
+|-
+| ''[[Together 99]]'' || ''Tillsammans 99''|| [[Lukas Moodysson]] || Sweden, Denmark
+|-
+| colspan="2" | ''[[Unicorns (2023 British film)|Unicorns]]'' || [[Sally El Hosaini]], [[James Floyd (actor)|James Krishna Floyd]] || United Kingdom, United States, Sweden
+|-
+| colspan="2" | ''[[Uproar (film)|Uproar]]'' || Paul Middleditch, [[Hamish Bennett (director)|Hamish Bennett]] || New Zealand
+|-
+| colspan="2" | ''[[Wicked Little Letters]]'' || [[Thea Sharrock]] || United Kingdom
+|-
+| colspan="2" | ''[[Wildcat (2023 film)|Wildcat]]'' || [[Ethan Hawke]] || rowspan="2" | United States
+|-
+| colspan="2" | ''[[Woman of the Hour]]'' || [[Anna Kendrick]] 
+|-
+| colspan="2" | ''[[The Zone of Interest (film)|The Zone of Interest]]'' || [[Jonathan Glazer]] || United Kingdom, Poland, United States
+|}
+
+===Centrepiece===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''100 Yards'' || Xu Haofeng, Xu Junfeng || China
+|-
+| ''[[About Dry Grasses]]'' || ''Kuru Otlar Üstüne'' || [[Nuri Bilge Ceylan]] || Turkey, France, Germany, Sweden
+|-
+| ''[[Banel & Adama]]'' || ''Banel et Adama'' || [[Ramata-Toulaye Sy]] || France, Senegal, Mali
+|-
+| colspan=2| ''The Breaking Ice'' || [[Anthony Chen]] || China
+|-
+| colspan=2| ''[[Chuck Chuck Baby]]'' || Janis Pugh || United Kingdom
+|-
+| ''[[City of Wind]]'' || ''сэр сэр салхи'' || [[Lkhagvadulam Purev-Ochir]] || France, Mongolia, Portugal, Netherlands, Qatar, Germany
+|-
+| ''[[Close Your Eyes (2023 film)|Close Your Eyes]]'' || ''Cerrar los ojos'' || [[Víctor Erice]] || Spain, Argentina
+|-
+| colspan=2| ''Death of a Whistleblower'' || [[Ian Gabriel]] || South Africa
+|-
+| ''[[The Delinquents (2023 film)|The Delinquents]]'' || ''Los delincuentes'' || [[Rodrigo Moreno]] || Argentina, Brazil, Luxembourg, Chile
+|-
+| ''[[Fallen Leaves (film)|Fallen Leaves]]'' || ''Kuolleet lehdet'' || [[Aki Kaurismäki]] || Finland, Germany
+|-
+| colspan=2| ''[[The Feeling That the Time for Doing Something Has Passed]]'' || [[Joanna Arnow]]|| United States
+|-
+| colspan=2| ''[[Fitting In]]'' || [[Molly McGlynn]] || Canada
+|-
+| ''[[Green Border]]'' || ''Zielona granica'' || [[Agnieszka Holland]] || Poland, Czech Republic, France, Belgium
+|-
+| colspan=2| ''A Happy Day'' || [[Hisham Zaman]] || Norway, Denmark
+|-
+| colspan=2| ''[[Hey, Viktor!]]'' || [[Cody Lightning]] || Canada
+|-
+| colspan=2| ''[[Holiday (2023 film)|Holiday]]'' || [[Edoardo Gabbriellini]] || Italy
+|-
+| ''[[Humanist Vampire Seeking Consenting Suicidal Person]]'' || ''Vampire humaniste cherche suicidaire consentant'' || [[Ariane Louis-Seize]] || Canada
+|-
+| colspan=2| ''I Do Not Come To You By Chance'' || [[Ishaya Bako]] || Nigeria
+|-
+| colspan=2| ''[[In Flames (film)|In Flames]]'' || [[Zarrar Kahn]] || Canada, Pakistan
+|-
+| ''[[Inshallah a Boy]]'' || ''Inshallah Walad'' || Amjad Al Rasheed || Jordan, France, Saudi Arabia, Qatar, Egypt
+|-
+| colspan=2| ''[[Irena's Vow (film)|Irena's Vow]]'' || [[Louise Archambault]] || Canada, Poland
+|-
+| colspan=2| ''[[Je’vida]]'' || [[Katja Gauriloff]] || Finland
+|-
+| colspan=2| ''[[Kanaval (film)|Kanaval]]'' || [[Henri Pardo]] || Canada, Luxembourg
+|-
+| colspan=2| ''[[Limbo (2023 film)|Limbo]]'' || [[Ivan Sen]] || Australia
+|-
+| ''[[Laapataa Ladies|Lost Ladies]]'' || ''Laapata Ladies'' || [[Kiran Rao]] || India
+|-
+| colspan=2| ''[[The Monk and the Gun]]'' || [[Pawo Choyning Dorji]] || Bhutan, France, United States, Taiwan
+|-
+| colspan=2| ''[[Mountains (2023 film)|Mountains]]'' || [[Monica Sorelle]] || United States
+|-
+| colspan=2| ''[[National Anthem (2023 film)|National Anthem]]'' || [[Luke Gilford]] || United States
+|-
+| ''[[The Nature of Love]]'' || ''Simple comme Sylvain'' || [[Monia Chokri]] || Canada, France
+|-
+| colspan=2| ''[[Perfect Days]]'' || [[Wim Wenders]] || Japan
+|-
+| ''A Ravaging Wind'' || ''El Viento Que Arrasa'' || [[Paula Hernández]] || Argentina, Uruguay
+|-
+| ''The Reeds'' || ''Son Hasat'' || [[Cemil Ağacıkoğlu]] || Turkey, Bulgaria
+|-
+| ''[[A Road to a Village]]'' || ''गाउ आएको बाटो'' || [[Nabin Subba]] || Nepal
+|-
+| colspan=2| ''[[Robot Dreams (film)|Robot Dreams]]'' || [[Pablo Berger]] || Spain, France
+|-
+| ''[[The Settlers (2023 film)|The Settlers]]'' || ''Los Colonos'' || Felipe Gálvez Haberle || Chile, Argentina, France, Denmark, United Kingdom, Taiwan, Sweden, Germany
+|-
+| ''[[Shadow of Fire]]'' || ''Hokage'' || [[Shinya Tsukamoto]] || Japan
+|-
+| colspan=2| ''[[Shayda (film)|Shayda]]'' || Noora Niasari || Australia
+|-
+| colspan=2| ''[[Sira (film)|Sira]]'' || [[Apolline Traoré]] || Burkina Faso, Senegal, France, Germany
+|-
+| ''[[Snow Leopard (film)|Snow Leopard]]'' || ''Xue Bao'' || [[Pema Tseden]] || China
+|-
+| colspan=2| ''[[Sweet Dreams (2023 film)|Sweet Dreams]]'' || [[Ena Sendijarević]] || Netherlands, Sweden, Indonesia, France
+|-
+| ''[[The Teachers' Lounge]]'' || ''Das Lehrerzimmer'' || Ilker Çatak || Germany
+|-
+| ''[[They Shot the Piano Player]]'' || ''Dispararon al pianista'' || [[Fernando Trueba]], [[Javier Mariscal]] || Spain, France, Netherlands
+|-
+| ''[[Toll (film)|Toll]]'' || ''Pedágio'' || [[Carolina Markowicz]] || Brazil, Portugal
+|-
+| ''[[Upon Open Sky]]'' || ''A Cielo Abierto'' || Mariana Arriaga, Santiago Arriaga || Mexico, Spain
+|-
+| colspan=2| ''[[We Grown Now]]'' || [[Minhal Baig]] || United States
+|-
+| ''Woodland'' || ''Wald'' || [[Elisabeth Scharang]]|| Austria
+|-
+| ''Your Mother's Son'' || ''Anak Ka Ng Ina Mo'' || [[Jun Lana]] || Philippines
+|}
+
+===TIFF Docs===
+The following films were selected to the ''TIFF Docs'' section:
+{| class="wikitable sortable" width="100%"
+|-
+! scope="col" width="32%" | English title
+! scope="col" width="28%" | Original title
+! scope="col" width="20%" | Director(s)
+! scope="col" width="20%" | Production country
+|-
+| colspan="2" | ''[[Boil Alert]]'' || Stevie Salas, James Burns || Canada
+|-
+| ''[[Bye Bye Tiberias]]'' || ''Bye Bye Tibériade''|| [[Lina Soualem]] || France, Belgium, Qatar, Palestine
+|-
+| colspan="2" | ''[[The Contestant (2023 film)|The Contestant]]'' || Clair Titley || rowspan="2" | United Kingdom
+|-
+| colspan="2" | ''[[Copa 71]]'' || Rachel Ramsay, [[James Erskine (filmmaker)|James Erskine]] 
+|-
+| colspan="2" | ''[[Defiant (2023 film)|Defiant]]'' || [[Karim Amer]] || Ukraine, United Kingdom, United States 
+|-
+| colspan="2" | ''Flipside'' || Chris Wilcha || United States
+|-
+|  ''[[God Is a Woman (film)|God Is a Woman]]'' || ''Dieu est une femme''|| Andrés Peyrot || France, Switzerland, Panama
+|-
+| ''Homecoming'' || ''Máhccan''|| [[Suvi West]], Anssi Kömi || Finland, Norway
+|-
+| colspan="2" | ''[[I Am Sirat]]'' || [[Deepa Mehta]], Sirat Taneja || Canada
+|-
+| ''[[In the Rearview]]'' || ''Skąd dokąd''|| Maciek Hamela || Poland, France, Ukraine
+|-
+| colspan="2" | ''[[Menus-Plaisirs – Les Troisgros]]'' || [[Frederick Wiseman]] || France, United States
+|-
+| ''[[The Mother of All Lies]]'' || ''Kadib Abyad''|| [[Asmae El Moudir]] || Morocco, Egypt, Saudi Arabia, Qatar
+|-
+| colspan="2" | ''[[Mountain Queen: The Summits of Lhakpa Sherpa]]'' || [[Lucy Walker (director)|Lucy Walker]] || United States
+|-
+| colspan="2" | ''[[Mr. Dressup: The Magic of Make-Believe]]'' || [[Robert McCallum (director)|Robert McCallum]] || Canada
+|-
+| colspan="2" | ''[[The Pigeon Tunnel]]'' || [[Errol Morris]] || United Kingdom, United States, Hungary
+|-
+| colspan="2" | ''[[Silver Dollar Road]]'' || [[Raoul Peck]] || United States
+|-
+| ''[[Songs of Earth]]'' || ''Fedrelandet''|| [[Margreth Olin]] || Norway
+|-
+| colspan="2" | ''[[Sorry/Not Sorry (film)|Sorry/Not Sorry]]'' || [[Caroline Suh]], Cara Mones || rowspan="2" | United States
+|-
+| colspan="2" | ''[[Stamped from the Beginning (film)|Stamped from the Beginning]]'' || [[Roger Ross Williams]] 
+|-
+| colspan="2" | ''[[Summer Qamp]]'' || [[Jen Markowitz]] || Canada
+|-
+| colspan="2" | ''Viva Varda!'' || Pierre-Henri Gibert || France
+|-
+| ''The World Is Family'' || वसुधैव कूटुम्बकम|| [[Anand Patwardhan]] || India
+|-
+| ''Walls'' || ''Mur''|| [[Kasia Smutniak]] || Italy
+|}
+
+===Discovery===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| ''Achilles'' ||آشیل || Farhad Delaram || Iran, Germany, France  
+|-
+| ''After the Fire'' || ''Avant que les flammes ne s'éteignent''|| Mehdi Fikri || France
+|-
+| ''[[Andragogy (film)|Andragogy]]'' || ''Budi Pekerti''|| [[Wregas Bhanuteja]] || Indonesia, Singapore
+|-
+| colspan="2"| ''Arthur & Diana'' || Sara Summa || Germany
+|-
+| colspan="2"| ''[[Backspot]]'' || [[D. W. Waterson]] || Canada 
+|-
+| ''[[An Endless Sunday]]'' || ''Una Sterminata Domenica''|| Alain Parroni || Italy, Germany, Ireland
+|-
+| colspan="2"| ''[[Frybread Face and Me]]'' || [[Billy Luther]] || United States
+|-
+| colspan="2"| ''[[Gonzo Girl]]'' || [[Patricia Arquette]] || United States
+|-
+| ''Hajjan'' ||هجان || [[Abu Bakr Shawky]] || Saudi Arabia, Egypt, Jordan 
+|-
+| colspan="2"| ''[[How to Have Sex]]'' || [[Molly Manning Walker]] || United Kingdom  
+|-
+| colspan="2"| ''[[I Don't Know Who You Are]]'' || [[M. H. Murray]] || Canada  
+|-
+| colspan="2"| ''La Suprema'' || Felipe Holguín Caro || Colombia
+|-
+| ''[[Night Courier|Mandoob]]'' ||مندوب الليل || Ali Kalthami || Saudi Arabia
+|-
+| ''A Match'' || ''Sthal'' || Jayant Digambar Somalkar || India
+|-
+| ''Mimang'' || 미망 || Kim Taeyang || South Korea
+|-
+| colspan=2| ''[[The Queen of My Dreams]]'' || [[Fawzia Mirza]] || Canada  
+|-
+| colspan="2" | ''[[Seagrass (film)|Seagrass]]'' || [[Meredith Hama-Brown]] || Canada  
+|-
+| ''Solitude'' || ''Einvera'' || [[Ninna Pálmadóttir]] || Iceland, Slovakia, France 
+|-
+| colspan="2" | ''[[Tautuktavuk (What We See)]]'' || [[Carol Kunnuk]], [[Lucy Tulugarjuk]] || Canada
+|-
+| colspan="2" | ''[[The Teacher (2023 film)|The Teacher]]'' || [[Farah Nabulsi]] || United Kingdom, Palestine, Qatar 
+|-
+| ''The Tundra Within Me'' || ''Eallogierdu'' || [[Sara Margrethe Oskal]] || Norway
+|-
+| ''[[Valentina or the Serenity]]'' || ''Valentina o la serenidad'' || [[Ángeles Cruz]] || Mexico 
+|-
+| colspan=2| ''[[Widow Clicquot]]'' || Thomas Napper || France, United Kingdom  
+|-
+| ''Wild Woman'' || ''La Mujer Salvaje''|| Alán González || Cuba
+|-
+| ''Without Air'' || ''Elfogy a levegő''|| Katalin Moldovai || Hungary
+|-
+| colspan=2| ''Yellow Bus'' || Wendy Bednarz || United Arab Emirates
+|}
+
+===Platform===
+The [[Platform Prize]] jury consisted of [[Barry Jenkins]], [[Nadine Labaki]] and [[Anthony Shim]].<ref>John Hazelton, [https://www.screendaily.com/news/toronto-unveils-2023-platform-line-up-dream-scenario-with-nicolas-cage-to-open/5184596.article "Toronto unveils 2023 Platform line-up; ‘Dream Scenario’ with Nicolas Cage to open"]. ''[[Screen Daily]]'', August 2, 2023.</ref>
+
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Dear Jassi]]'' || [[Tarsem Singh]] || India
+|-
+| colspan=2| ''[[Dream Scenario]]'' || [[Kristoffer Borgli]] || United States  
+|-
+| colspan=2| ''Great Absence'' || Kei Chika-ura || Japan
+|-
+| ''[[I Told You So (2023 film)|I Told You So]]'' || ''Te l’avevo detto'' || [[Ginevra Elkann]] || Italy
+|-
+| colspan=2| ''[[The King Tide]]'' || [[Christian Sparkes]] || Canada 
+|-
+| ''Not a Word'' || ''Kein Wort'' || [[Hanna Slak]] || Germany, Slovenia, France
+|-
+| ''[[The Rye Horn]]'' || ''O Corno'' || [[Jaione Camborda]] || Spain, Belgium, Portugal
+|-
+| ''Sisterhood'' || ''HLM Pussy'' || Nora El Hourch || France 
+|-
+| ''[[Shame on Dry Land]]'' || ''Syndabocken'' || Axel Petersén || Sweden, Malta
+|-
+| ''Spirit of Ecstasy'' || ''La Vénus d’argent'' || Héléna Klotz || France
+|}
+
+===Midnight Madness===
+
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Aggro Dr1ft]]'' || [[Harmony Korine]] || United States
+|-
+| colspan=2| ''[[Boy Kills World]]'' || Moritz Mohr || Germany, South Africa, United States
+|-
+| colspan=2| ''[[Dicks: The Musical]]'' <small>(opening film)</small>|| [[Larry Charles]] || United States
+|-
+| colspan=2| ''[[Hell of a Summer]]'' || [[Finn Wolfhard]], [[Billy Bryk]] || United States, Canada
+|-
+| colspan=2| ''[[Kill (film)|KILL]]'' || [[Nikhil Nagesh Bhat]]|| India
+|-
+| ''NAGA'' || ناقة || [[Meshal Aljaser]] || Saudi Arabia
+|-
+| colspan=2| ''[[Riddle of Fire]]'' <small>(closing film)</small>|| Weston Razooli || United States
+|-
+| ''[[Sleep (2023 film)|Sleep]]'' || 잠 || Jason Yu || South Korea
+|-
+| ''[[When Evil Lurks]]'' || ''Cuando Acecha la Maldad''|| Demián Rugna || Argentina
+|-
+| ''Working Class Goes to Hell'' || ''Radnička klasa ide u pakao''|| Mladen Đorđević || Serbia, Greece, Bulgaria, Montenegro, Croatia, Romania
+|}
+
+===Primetime===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Alice & Jack]]'' || Victor Levin, [[Juho Kuosmanen]], [[Hong Khaou]] || United Kingdom
+|-
+| colspan=2| ''[[All the Light We Cannot See (TV series)|All the Light We Cannot See]]'' || [[Shawn Levy]], [[Steven Knight]] || United States
+|-
+| colspan=2| ''Bad Boy'' || Hagar Ben-Asher, [[Ron Leshem]], Daniel Chen, Roee Florentin, Moshe Malka, Amit Cohen, Daniel Amsel || Israel
+|-
+| colspan=2| ''[[Bargain (TV series)|Bargain]]'' || Byun Seung-min, Jeon Woo-sung || South Korea
+|-
+| colspan=2| ''[[Black Life: Untold Stories]]'' || Leslie Norville || Canada
+|-
+| colspan=2| ''[[Bria Mack Gets a Life]]'' || [[Sasha Leigh Henry]] || Canada
+|-
+| colspan=2| ''[[Estonia (TV series)|Estonia]]'' || Miikko Oikkonen || Finland, Sweden, Belgium, Estonia
+|-
+| colspan=2| ''[[Expats (TV series)|Expats]]'' || [[Lulu Wang (filmmaker)|Lulu Wang]] || United States
+|-
+| colspan=2| ''[[Telling Our Story]]'' || [[Kim O'Bomsawin]] || Canada
+|}
+
+===Short Cuts===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| ''6 Minutes per Kilometre'' || ''6 minutes/km'' || Catherine Boivin || Canada
+|-
+| colspan=2| ''[[27 (film)|27]]'' || [[Flóra Anna Buda]] || France, Hungary
+|-
+| ''1001 Nights'' || ''1001 noć'' || Rea Rajčić || Croatia
+|-
+| colspan=2| ''Aftercare'' || Anubha Momin || Canada
+|-
+| colspan=2| ''Alberto and the Beast'' || John Paul Lopez-Ali || United States
+|-
+| ''All the Days of May'' || ''Tous les jours de mai'' || [[Miryam Charles]] || rowspan="2 | Canada
+|-
+| ''[[Aphasia (film)|Aphasia]]'' || ''Aphasie'' || [[Marielle Dalpé]]
+|-
+| colspan=2| ''Been There'' || Corina Schwingruber Ilić || Switzerland
+|-
+| ''Bird'' || ''Ave'' || Ana Cristina Barragán || Ecuador, Spain
+|-
+| ''A Bird Called Memory'' || ''Pássaro Memória'' || Leonardo Martinelli || Brazil, United Kingdom
+|-
+| colspan=2| ''Bloom'' || Kasey Lum || Canada
+|-
+| colspan=2| ''DAMMI'' || Yann Mounir Demange || France
+|-
+| colspan=2| ''[[Electra (2023 film)|Electra]]'' || [[Daria Kashcheeva]] || Czech Republic, France, Slovakia
+|-
+| ''Ever Since, I Have Been Flying'' || ''O Gündür Bu Gündür, Uçuyorum'' || Aylin Gökmen || Switzerland
+|-
+| colspan=2| ''Express'' || Ivan D. Ossa || Canada
+|-
+| colspan=2| ''[[Fár]]'' || [[Gunnur Martinsdóttir Schlüter]] || Iceland
+|-
+| ''[[Gaby's Hills]]'' || ''Gaby les collines''  || [[Zoé Pelchat]] || Canada
+|-
+| colspan=2| ''The Heart'' || [[Malia Obama|Malia Ann]] || United States
+|-
+| ''Human Resources'' || ''Ressources humaines'' || Trinidad Plass Caussade, Titouan Tillier, Isaac Wenzek || France
+|-
+| colspan=2| ''[[I Used to Live There]]'' || [[Ryan McKenna (filmmaker)|Ryan McKenna]] || rowspan="3" | Canada
+|-
+| ''[[Lake Baikal (film)|Lake Baikal]]'' || ''Baigal Nuur'' || [[Alisi Telengut]] 
+|-
+| ''[[Making Babies (2023 film)|Making Babies]]'' || ''Faire un enfant'' || [[Eric K. Boulianne]] 
+|-
+| colspan=2| ''Mboa Matanda'' || Jules Kalla Eyango || Cameroon
+|-
+| colspan=2| ''Meteor'' || Atefeh Khademolreza || rowspan="4" | Canada
+|-
+| colspan=2| ''Modern Goose'' || Karsten Wall 
+|-
+| ''[[Motherland (2023 Canadian film)|Motherland]]'' || سرزمین مادری || [[Jasmin Mozaffari]] 
+|-
+| colspan=2| ''[[Mothers and Monsters]]'' || [[Édith Jorisch]] 
+|-
+| colspan=2| ''Nada de todo esto'' || Francisco Cantón, Patricio Martínez || Argentina, Spain, United States
+|-
+| colspan=2| ''Nun or Never!'' || Heta Jäälinoja || Finland
+|-
+| colspan=2| ''The Passing'' || Ivete Lucas, Patrick Xavier Bresnan || United States
+|-
+| colspan=2| ''La Perra'' || Carla Melo Gampert || Colombia, France
+|-
+| colspan=2| ''Primetime Mother'' || Sonny Calvento || Philippines, Singapore
+|-
+| colspan=2| ''[[Nika and Madison|Redlights]]'' || [[Eva Thomas]] || Canada
+|-
+| colspan=2| ''[[Sawo Matang]]'' || [[Andrea Nirmala Widjajanto]] || Canada, Indonesia, United States
+|-
+| colspan=2| ''[[Shé (Snake)]]'' || Renee Zhan || United Kingdom
+|-
+| colspan=2| ''Sheephead'' || Spencer Creigh || United States
+|-
+| ''The Skates'' || ''Les Patins'' || [[Halima Ouardiri]] || rowspan="2" | Canada
+|-
+| colspan=2| ''This Is Not About Swimming'' || Marni Van Dyk 
+|-
+| colspan=2| ''This Is TMI'' || Subarna Dash, Vidushi Gupta || India
+|-
+| ''Titanic, Suitable Version for Iranian Families'' || ''Titanic, noskhe monaseb baraye khanevadehaye irani'' || Farnoosh Samadi || Iran, France
+|-
+| colspan=2| ''WOACA'' || [[Mackenzie Davis]] || United Kingdom
+|-
+| colspan=2| ''Xie Xie, Ollie'' || James Michael Chiang || Canada
+|}
+
+===Wavelengths===
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="32%"| English title
+!scope="col" width="28%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''Bouquets 31-40'' || Rose Lowder || France
+|-
+| colspan=2| ''Chantal Akerman: Her First Look Behind the Camera'' || [[Chantal Akerman]] || Belgium
+|-
+| ''The Daughters of Fire'' || ''As Filhas do Fogo'' || [[Pedro Costa]] || Portugal
+|-
+| ''[[Do Not Expect Too Much from the End of the World]]'' || ''Nu astepta prea mult de la sfârsitul lumii'' || [[Radu Jude]] || Romania
+|-
+| colspan=2| ''Film Sculpture (1-4)'' || Philipp Fleischmann || Austria
+|-
+| colspan=2| ''He Thought He Died'' || [[Isiah Medina]] || Canada
+|-
+| colspan=2| ''Here'' || Bas Devos || Belgium
+|-
+| ''[[The Human Surge 3]]'' || ''El Auge del Humano 3'' || [[Eduardo Williams]] || Argentina, Portugal, Brazil, Netherlands, Taiwan, Hong Kong, Sri Lanka, Peru
+|-
+| ''[[Inside the Yellow Cocoon Shell]]'' || ''Bên trong vỏ kén vàng'' || [[Phạm Thiên Ân]] || Vietnam, Singapore, France, Spain
+|-
+| colspan=2| ''It follows It passes on'' || Erica Sheu || Taiwan, United States
+|-
+| colspan=2| ''Laberint Sequences'' || Blake Williams || Canada
+|-
+| colspan=2| ''Let's Talk'' || Simon Liu || Hong Kong
+|-
+| colspan=2| ''Light, Noise, Smoke, and Light, Noise, Smoke'' || Tomonari Nishikawa || Japan
+|-
+| colspan=2| ''[[Mademoiselle Kenopsia]]'' || [[Denis Côté]] || Canada
+|-
+| colspan=2| ''Mambar Pierrette'' || [[Rosine Mbakam]] || Belgium, Cameroon
+|-
+| colspan=2| ''Mast-del'' || Maryam Tafakory || United Kingdom, Iran
+|-
+| colspan=2| ''[[Music (2023 film)|Music]]'' || [[Angela Schanelec]] || Germany, France, Serbia
+|-
+| colspan=2| ''Nowhere Near'' || [[Miko Revereza]] || Philippines
+|-
+| colspan=2| ''NYC RGB'' || Viktoria Schmid || Austria, United States
+|-
+| ''[[Orlando, My Political Biography]]'' || ''Orlando, ma biographie politique'' || [[Paul B. Preciado]] || France
+|-
+| ''[[Pictures of Ghosts]]'' || ''Retratos Fantasmas'' || [[Kleber Mendonça Filho]] || Brazil
+|-
+| colspan=2| ''Quiet As It's Kept'' || [[Ja'Tovia Gary]] || United States
+|-
+| colspan=2| ''Shrooms'' || Jorge Jácome || Portugal
+|-
+| colspan=2| ''Slow Shift'' || Shambhavi Kaul || India, United States
+|-
+| colspan=2| ''Sundown'' || [[Steve Reinke]] || United States, Canada, Austria
+|-
+| ''[[Trailer of the Film That Will Never Exist: "Phony Wars"]]''|| ''Film annonce du film qui n’existera jamais: Drôles de guerres''|| [[Jean-Luc Godard]] || France, Switzerland
+|-
+| colspan=2| ''We Don't Talk Like We Used To'' || Joshua Gen Solondz || United States, Japan, Hong Kong
+|-
+| ''[[Youth (Spring)]]'' || 青春 || [[Wang Bing (director)|Wang Bing]] || China, France, Luxembourg, Netherlands
+|}
+
+===TIFF Classics===
+
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="20%"| English title
+!scope="col" width="20%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[L'Amour fou (1969 film)|L'Amour fou]]'' (1969) || [[Jacques Rivette]] || France
+|-
+| colspan=2| ''[[Artie Shaw: Time Is All You've Got]]'' (1985) || [[Brigitte Berman]] || Canada
+|-
+| ''[[Farewell My Concubine (film)|Farewell My Concubine]]'' (1993) || 霸王別姬 || [[Chen Kaige]] || China, Hong Kong
+|-
+| colspan=2| ''[[Touki Bouki]]'' (1973) || [[Djibril Diop Mambéty]] || rowspan="2" | Senegal
+|-
+| colspan=2| ''[[Xala]]'' (1975) || [[Ousmane Sembène]] 
+|}
+
+===Industry Selects===
+Films that were screened for film buyers and all industry professionals at the festival, but not open to the general public:
+
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="20%"| English title
+!scope="col" width="20%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''Amelia’s Children'' || Gabriel Abrantes || Portugal
+|-
+| colspan=2| ''[[Bonus Track (film)|Bonus Track]]'' || Julia Jackman || United Kingdom
+|-
+| colspan=2| ''Borderline'' || Jimmy Warden || United States
+|-
+| colspan=2| ''[[The Boy in the Woods]]'' || Rebecca Snow || Canada
+|-
+| colspan=2| ''[[Dance First]]'' || [[James Marsh (director)|James Marsh]] || United Kingdom
+|-
+| colspan=2| ''[[The Home (2024 film)|The Home]]'' || [[James DeMonaco]] || United States
+|-
+| colspan=2| ''Inheritance'' || [[Neil Burger]] || United States, United Kingdom, Egypt, India
+|-
+| ''[[My Mother's Men]]'' || ''Les Hommes de ma mère'' || [[Anik Jean]] || Canada
+|-
+| colspan=2| ''[[Orah (film)|Orah]]'' || [[Lonzo Nzekwe]] || Canada
+|-
+| colspan=2| ''[[Queen of Bones]]'' || [[Robert Budreau]] || Canada, United States
+|-
+| colspan=2| ''Umbrella Men II: Escape from Robben Island'' || [[John Barker (filmmaker)|John Barker]] || South Africa
+|-
+| ''Vera and the Pleasure of Others'' || ''Vera y el placer de los otros'' || Romina Tamburello, Federic Actis || Argentina
+|}
+
+===Festival Street===
+Older films, usually with some sort of connection to a film screening as part of the main program, shown at [[David Pecaut Square]] as part of TIFF's Festival Street event.
+
+{| class="wikitable sortable" width="100%"
+|-
+!scope="col" width="20%"| English title
+!scope="col" width="20%"| Original title
+!scope="col" width="20%"| Director(s)
+!scope="col" width="20%"| Production country
+|-
+| colspan=2| ''[[Addams Family Values]]'' (1993) || [[Barry Sonnenfeld]] || United States
+|-
+| colspan=2| ''[[Batman (1989 film)|Batman]]'' (1989) || [[Tim Burton]] || United States
+|-
+| colspan=2| ''[[Clueless]]'' (1995) || [[Amy Heckerling]] || United States
+|-
+| colspan=2| ''[[Contact (1997 American film)|Contact]]'' (1997) || [[Robert Zemeckis]] || United States
+|-
+| colspan=2| ''[[Hunt for the Wilderpeople]]'' (2016) || [[Taika Waititi]] || New Zealand
+|-
+| colspan=2| ''[[Pee-Wee's Big Adventure]]'' (1985) || Tim Burton || United States
+|-
+| colspan=2| ''[[Rocky]]'' (1975) || [[John G. Avildsen]] || United States
+|-
+| colspan=2| ''[[Superman III]]'' (1983) || [[Richard Lester]] || United States
+|-
+| colspan=2| ''[[The Spiderwick Chronicles (film)|The Spiderwick Chronicles]]'' (2008) || [[Mark Waters]] || United States
+|-
+| colspan=2| ''[[Where the Wild Things Are (film)|Where the Wild Things Are]]'' (2009) || [[Spike Jonze]] || United States
+|}
+
+==Canada's Top Ten==
+TIFF's annual [[Canada's Top Ten]] list of the ten best Canadian feature and short films of the year was released on December 6, 2023.<ref>Pat Mullen, [https://thatshelf.com/tiffs-canadas-top-ten-includes-blackberry-solo-humanist-vampire/ "TIFF’s Canada’s Top Ten Includes BlackBerry, Solo, Humanist Vampire"]. ''That Shelf'', December 6, 2023.</ref>
+
+===Feature films===
+*''[[BlackBerry (film)|BlackBerry]]'' — [[Matt Johnson (director)|Matt Johnson]]
+*''[[Hey, Viktor!]]'' — [[Cody Lightning]]
+*''[[Humanist Vampire Seeking Consenting Suicidal Person]] (Vampire humaniste cherche suicidaire consentant)'' — [[Ariane Louis-Seize]]
+*''[[Kanaval (film)|Kanaval]]'' — [[Henri Pardo]]
+*''[[The Queen of My Dreams]]'' — [[Fawzia Mirza]]
+*''[[Seagrass (film)|Seagrass]]'' — [[Meredith Hama-Brown]]
+*''[[Seven Veils (film)|Seven Veils]]'' — [[Atom Egoyan]]
+*''[[Solo (2023 film)|Solo]]'' — [[Sophie Dupuis]]
+*''[[Someone Lives Here]]'' — [[Zack Russell]]
+*''[[Tautuktavuk (What We See)]]'' — [[Carol Kunnuk]], [[Lucy Tulugarjuk]]
+
+===Short films===
+*''[[Gaby's Hills]] (Gaby les collines)'' — [[Zoé Pelchat]]
+*''[[I Used to Live There]]'' — [[Ryan McKenna (filmmaker)|Ryan McKenna]]
+*''[[Katshinau]]'' — [[Julien G. Marcotte]], [[Jani Bellefleur-Kaltush]]
+*''[[Lake Baikal (film)|Lake Baikal]] (Baigal Nuur)'' — [[Alisi Telengut]]
+*''[[Madeleine (2023 film)|Madeleine]]'' — [[Raquel Sancinetti]]
+*''[[Making Babies (2023 film)|Making Babies]] (Faire un enfant)'' — [[Eric K. Boulianne]]
+*''[[Motherland (2023 Canadian film)|Motherland]]'' — [[Jasmin Mozaffari]]
+*''[[Mothers and Monsters]]'' — [[Édith Jorisch]]
+*''[[Sawo Matang]]'' — [[Andrea Nirmala Widjajanto]]
+*''[[Thriving: A Dissociated Reverie]]'' — [[Nicole Bazuin]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{official website|https://tiff.net/festivals/thefestival}}
+
+{{TIFF |state=collapsed}}
+
+[[Category:Toronto International Film Festival by year|2022]]
+[[Category:2023 film festivals|Toronto]]
+[[Category:2023 in Toronto]]
+[[Category:2023 in Canadian cinema|Toronto]]
+[[Category:September 2023 in Canada]]
+[[Category:2023 festivals in North America|Toronto]]

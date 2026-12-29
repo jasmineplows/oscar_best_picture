@@ -1,0 +1,581 @@
+{{Short description|Annual Canadian film festival}}
+{{Use mdy dates|date=June 2018}}
+{{Infobox film festival
+| name           = 2013 Toronto International Film Festival
+| image          = 2013 Toronto International Film Festival poster.jpg
+| caption        = Festival poster
+| host           = Toronto International Film Festival Group
+| number         = 366
+| opening        = ''[[The Fifth Estate (film)|The Fifth Estate]]''
+| closing        = ''[[Life of Crime (film)|Life of Crime]]''
+| awards         = ''[[12 Years a Slave (film)|12 Years a Slave]]'' ([[Toronto International Film Festival People's Choice Award|People's Choice Award]])
+| location       = [[Toronto]], [[Ontario]], Canada
+| language       = English
+| date           = {{Start date|2013|9|5}}–{{End date|2013|9|15}}
+| website        = {{URL|tiff.net}}
+| previous       = [[2012 Toronto International Film Festival|2012]]
+| next           = [[2014 Toronto International Film Festival|2014]]
+}}
+
+The 38th annual '''[[Toronto International Film Festival]]''' ('''TIFF''') took place in [[Toronto]], [[Ontario]], Canada between September 5 and 15, 2013. ''[[The Fifth Estate (film)|The Fifth Estate]]'' was selected as the opening film<ref name="OpeningFilm">{{cite news|url=https://www.theguardian.com/film/2013/jul/23/toronto-film-festival-lineup |title=Toronto film festival 2013: the full line-up |access-date=July 24, 2013|work=The Guardian|location=London|date=July 23, 2013}}</ref> and ''[[Life of Crime (film)|Life of Crime]]'' was the closing film.<ref name="ClosingFilm">{{cite news|url=https://www.bbc.co.uk/news/entertainment-arts-23419164 |title=Nelson Mandela biopic to have world premiere at Toronto |access-date=July 24, 2013 |work=BBC News |date=July 23, 2013}}</ref> 75 films were added to the festival line-up in August.<ref name="Indiewire">{{cite web |url=http://www.indiewire.com/article/toronto-adds-75-titles-to-2013-edition-james-franco-alex-gibney-hayao-miyazaki-sean-durkin-and-kevin-macdonald-among-them?page=2 |title=Toronto Adds 75+ Titles To 2013 Edition |access-date=August 15, 2013 |work=Indiewire}}</ref> A total of 366 films from 70 countries were screened, including 146 world premieres.<ref name="numbers">{{cite news|url=https://www.bbc.co.uk/news/entertainment-arts-23778216 |title=Jay Z documentary to show at Toronto film festival |access-date=August 21, 2013 |work=BBC News |date=August 21, 2013}}</ref>
+
+==Awards==
+{| class="wikitable"
+|-
+! Award<ref name="awards">{{cite news |last=Reuters |title=TIFF 2013: 12 Years a Slave wins film fest’s top prize |date=September 15, 2013 |work=[[Toronto Star]] |archive-date=2013-09-18 |archive-url=https://web.archive.org/web/20130918120033/http://www.thestar.com/entertainment/tiff/2013/09/15/tiff_2013_12_years_a_slave_wins_top_prize_at_film_fest.html |url-access=subscription |url-status=live |url=https://www.thestar.com/entertainment/movies/tiff-2013-12-years-a-slave-wins-film-fest-s-top-prize/article_885185b7-c947-5d35-865e-7b6217b51733.html}}</ref><ref name="BBCawards">[https://www.bbc.co.uk/news/entertainment-arts-24103690 "British director Steve McQueen takes People's Choice award at Toronto Festival"]. ''[[BBC News]]'', September 16, 2013.</ref><ref>[http://tiff.net/thefestival/festivalawards/awardsarchive "TIFF Awards"] {{webarchive |url=https://web.archive.org/web/20120927032100/http://tiff.net/thefestival/festivalawards/awardsarchive |date=September 27, 2012 }}. ''tiff.net'', October 11, 2013.</ref>
+! Film
+! Director
+|-
+| People's Choice Award
+| ''[[12 Years a Slave (film)|12 Years a Slave]]''
+| [[Steve McQueen (director)|Steve McQueen]]
+|-
+| People's Choice Award First Runner Up
+| ''[[Philomena (film)|Philomena]]''
+| [[Stephen Frears]]
+|-
+| People's Choice Award Second Runner Up
+| ''[[Prisoners (2013 film)|Prisoners]]''
+| [[Denis Villeneuve]]
+|-
+| People's Choice Award, Documentary Winner
+| ''[[The Square (2013 film)|The Square (Al-Midan)]]''
+| [[Jehane Noujaim]]
+|-
+| People's Choice Award, Documentary First Runner Up
+| ''[[Hi-Ho Mistahey!]]''
+| [[Alanis Obomsawin]]
+|-
+| People's Choice Award, Documentary Second Runner Up
+| ''[[Beyond the Edge (2013 film)|Beyond the Edge]]''
+| [[Leanne Pooley]]
+|-
+| People's Choice Award, Midnight Madness Winner
+| ''[[Why Don't You Play in Hell?]]''
+| [[Sion Sono]]
+|-
+| People's Choice Award, Midnight Madness First Runner Up
+| ''[[Oculus (film)|Oculus]]''
+| [[Mike Flanagan (filmmaker)|Mike Flanagan]]
+|-
+| People's Choice Award, Midnight Madness Second Runner Up
+| ''[[Witching and Bitching]]''
+| [[Álex de la Iglesia]]
+|-
+| Best Canadian Feature Film
+| ''[[When Jews Were Funny]]''
+| [[Alan Zweig]]
+|-
+| Best Canadian Short Film
+| ''[[Noah (2013 film)|Noah]]''
+| [[Walter Woodman]] and [[Patrick Cederberg]]
+|-
+| Best Canadian First Feature Film
+| ''[[Asphalt Watches]]''
+| [[Shayne Ehman]] and [[Seth Scriver]]
+|-
+| [[FIPRESCI]] Discovery
+| ''[[The Amazing Catfish]]''
+| [[Claudia Sainte-Luce]]
+|-
+| Grolsch Film Works Discovery Award
+| ''[[All the Wrong Reasons (film)|All the Wrong Reasons]]''
+| [[Gia Milani]]
+|-
+| FIPRESCI Special Presentations
+| ''[[Ida (film)|Ida]]''
+| [[Paweł Pawlikowski]]
+|-
+| Netpac Award for World or International Asian Film Premiere
+| ''[[Qissa (film)|Qissa]]''
+| [[Anup Singh (filmmaker)|Anup Singh]]
+|}
+
+==Programme==
+
+===Gala Presentations===
+*''[[American Dreams in China]]'' by [[Peter Chan]]
+*''[[The Art of the Steal (2013 film)|The Art of the Steal]]'' by [[Jonathan Sobol]]
+*''[[August: Osage County (film)|August: Osage County]]'' by [[John Wells (TV producer)|John Wells]]
+*''[[Blood Ties (2013 film)|Blood Ties]]'' by [[Guillaume Canet]]
+*''[[Bright Days Ahead]]'' by [[Marion Vernoux]]
+*''[[Cold Eyes]]'' by [[Cho Ui-seok]] and [[Kim Byeong-seo]]
+*''[[The Fifth Estate (film)|The Fifth Estate]]'' by [[Bill Condon]]
+*''[[The Grand Seduction]]'' by [[Don McKellar]]
+*''[[Kill Your Darlings (2013 film)|Kill Your Darlings]]'' by [[John Krokidas]]
+*''[[Life of Crime (film)|Life of Crime]]'' by [[Daniel Schechter (director)|Daniel Schechter]]
+*''[[The Love Punch]]'' by [[Joel Hopkins]]
+*''[[Dabba (film)|The Lunchbox]]'' by [[Ritesh Batra]]
+*''[[Mandela: Long Walk to Freedom]]'' by [[Justin Chadwick]]
+*''[[Parkland (film)|Parkland]]'' by [[Peter Landesman]]
+*''[[The Railway Man (film)|The Railway Man]]'' by [[Jonathan Teplitzky]]
+*''[[The Right Kind of Wrong (film)|The Right Kind of Wrong]]'' by [[Jeremiah S. Chechik]]
+*''[[Rush (2013 film)|Rush]]'' by [[Ron Howard]]
+*''[[Shuddh Desi Romance]]'' (English title: A Random Desi Romance) by [[Maneesh Sharma]]
+*''[[Supermensch: The Legend of Shep Gordon]]'' by [[Mike Myers]]
+*''[[Words and Pictures (film)|Words and Pictures]]'' by [[Fred Schepisi]]
+
+===Special Presentations===
+*''[[12 Years a Slave (film)|12 Years a Slave]]'' by [[Steve McQueen (director)|Steve McQueen]]
+*''[[Jimi: All Is by My Side|All Is by My Side]]'' by [[John Ridley]]
+*''[[The Armstrong Lie]]'' by [[Alex Gibney]]
+*''[[Attila Marcel]]'' by [[Sylvain Chomet]]
+*''[[Bad Words (film)|Bad Words]]'' by [[Jason Bateman]]
+*''[[Belle (2013 film)|Belle]]'' by [[Amma Asante]] 
+*''[[Blind Detective]]'' by [[Johnnie To]]
+*''[[Blue Is the Warmest Colour]]'' by [[Abdellatif Kechiche]]
+*''[[Burning Bush (mini-series)|Burning Bush]]'' by [[Agnieszka Holland]]
+*''[[Can a Song Save Your Life?]]'' by [[John Carney (director)|John Carney]]
+*''[[Cannibal (2013 film)|Caníbal]]'' by [[Manuel Martín Cuenca]]
+*''[[Child of God (film)|Child of God]]'' by [[James Franco]]
+*''[[Dallas Buyers Club]]'' by [[Jean-Marc Vallée]]
+*''[[Devil's Knot (film)|Devil's Knot]]'' by [[Atom Egoyan]] 
+*''[[Eleanor Rigby (film)|The Disappearance of Eleanor Rigby]]'' by [[Ned Benson]]
+*''[[Dom Hemingway]]'' by [[Richard Shepard]]
+*''[[Don Jon]]'' by [[Joseph Gordon-Levitt]]
+*''[[The Double (2013 film)|The Double]]'' by [[Richard Ayoade]]
+*''[[Enemy (2013 film)|Enemy]]'' by [[Denis Villeneuve]]
+*''[[Enough Said (film)|Enough Said]]'' by [[Nicole Holofcener]]
+*''[[Exit Marrakech]]'' by [[Caroline Link]]
+*''[[The F Word (2013 film)|The F Word]]'' by [[Michael Dowse]]
+*''[[The Face of Love (2013 film)|The Face of Love]]'' by [[Arie Posin]]
+*''[[Fading Gigolo]]'' by [[John Turturro]]
+*''[[Felony (film)|Felony]]'' by [[Matthew Saville]]
+*''[[The Finishers]]'' by [[Nils Tavernier]]
+*''[[For Those Who Can Tell No Tales]]'' by [[Jasmila Žbanić]]
+*''[[Gabrielle (2013 film)|Gabrielle]]'' by [[Louise Archambault]]
+*''[[Gloria (2013 film)|Gloria]]'' by [[Sebastián Lelio]]
+*''[[Going Away]]'' by [[Nicole Garcia]]
+*''[[Gravity (2013 film)|Gravity]]'' by [[Alfonso Cuarón]]
+*''[[The Great Beauty]]'' by [[Paolo Sorrentino]]
+*''[[Half of a Yellow Sun (film)|Half of a Yellow Sun]]'' by [[Biyi Bandele]]
+*''[[Hateship, Loveship]]'' by [[Liza Johnson]]
+*''[[How I Live Now (film)|How I Live Now]]'' by [[Kevin Macdonald (director)|Kevin Macdonald]]
+*''[[The Husband (film)|The Husband]]'' by [[Bruce McDonald (director)|Bruce McDonald]]
+*''[[Ida (film)|Ida]]'' by [[Paweł Pawlikowski]]
+*''[[L'intrepido]]'' by [[Gianni Amelio]]
+*''[[The Invisible Woman (2013 film)|The Invisible Woman]]'' by [[Ralph Fiennes]]
+*''[[Joe (2013 film)|Joe]]'' by [[David Gordon Green]]
+*''[[Labor Day (film)|Labor Day]]'' by [[Jason Reitman]]
+*''[[The Last of Robin Hood]]'' by [[Richard Glatzer]], [[Wash Westmoreland]]
+*''[[The Liberator (film)|The Liberator]]'' by [[Alberto Arvelo]]
+*''[[Like Father, Like Son (2013 film)|Like Father, Like Son]]'' by [[Hirokazu Koreeda]]
+*''[[Love Is the Perfect Crime]]'' by [[Arnaud Larrieu]], [[Jean-Marie Larrieu]]
+*''[[Lucky Them]]'' by [[Megan Griffiths]]
+*''[[Man of Tai Chi]]'' by [[Keanu Reeves]]
+*''[[Mary Queen of Scots (2013 film)|Mary Queen of Scots]]'' by [[Thomas Imbach]]
+*''[[Mystery Road (film)|Mystery Road]]'' by [[Ivan Sen]]
+*''[[Night Moves (2013 film)|Night Moves]]'' by [[Kelly Reichardt]]
+*''[[Omar (2013 film)|Omar]]'' by [[Hany Abu-Assad]]
+*''[[One Chance (film)|One Chance]]'' by [[David Frankel]]
+*''[[Only Lovers Left Alive]]'' by [[Jim Jarmusch]]
+*''[[The Past (2013 film)|The Past]]'' by [[Asghar Farhadi]]
+*''[[Philomena (film)|Philomena]]'' by [[Stephen Frears]]
+*''[[Pioneer (film)|Pioneer]]'' by [[Erik Skjoldbjærg]]
+*''[[Prisoners (2013 film)|Prisoners]]'' by [[Denis Villeneuve]]
+*''[[A Promise (2013 film)|A Promise]]'' by [[Patrice Leconte]]
+*''[[The French Minister|Quai d'Orsay]]'' by [[Bertrand Tavernier]]
+*''[[Real (2013 film)|Real]]'' by [[Kiyoshi Kurosawa]]
+*''[[Rock the Casbah (2013 film)|Rock the Casbah]]'' by [[Laïla Marrakchi]]
+*''[[Singing Women]]'' by [[Reha Erdem]]
+*''[[Southcliffe]]'' by [[Sean Durkin]]
+*''[[Starred Up]]'' by [[David Mackenzie (director)|David Mackenzie]]
+*''[[Sunshine on Leith (film)|Sunshine on Leith]]'' by [[Dexter Fletcher]]
+*''[[In Secret (film)|Therese]]'' by [[Charlie Stratton]]
+*''[[Third Person (film)|Third Person]]'' by [[Paul Haggis]]
+*''[[Those Happy Years]]'' by [[Daniele Luchetti]]
+*''[[Tom at the Farm]]'' by [[Xavier Dolan]]
+*''[[Tracks (2013 film)|Tracks]]'' by [[John Curran (director)|John Curran]]
+*''[[Under the Skin (2013 film)|Under the Skin]]'' by [[Jonathan Glazer]]
+*''[[Unforgiven (2013 film)|Unforgiven]]'' by [[Lee Sang-il (film director)|Lee Sang-il]]
+*''[[Violette (2013 film)|Violette]]'' by [[Martin Provost]]
+*''[[Visitors (2013 film)|Visitors]]'' by [[Godfrey Reggio]]
+*''[[Walesa. Man of Hope]]'' by [[Andrzej Wajda]]
+*''[[Watermark (2013 film)|Watermark]]'' by [[Jennifer Baichwal]], [[Edward Burtynsky]]
+*''[[We Are the Best!]]'' by [[Lukas Moodysson]]
+*''[[Le Week-End]]'' by [[Roger Michell]]
+*''[[The Wind Rises]]'' by [[Hayao Miyazaki]]
+*''[[You Are Here (2013 film)|You Are Here]]'' by [[Matthew Weiner]]
+*''[[Young & Beautiful]]'' by [[François Ozon]]
+
+===Mavericks===
+*''[[12-12-12: The Concert for Sandy Relief|12.12.12.]]'' by [[Thom Powers (director)|Thom Powers]]
+*''[[For No Good Reason]]'' by [[Charlie Paul]]
+*''[[I Am Somebody (film)|I Am Somebody]]'' by [[Madeline Anderson]]
+*''[[In Conversation With...Irrfan Khan]]'' by [[Cameron Bailey]]
+*''[[In Conversation With...Spike Jonze]]'' by [[Cameron Bailey]]
+*''[[InRealLife]]'' by [[Beeban Kidron]] 
+*''[[Made in America (2013 film)|Made in America]]'' by [[Ron Howard]]
+*''[[Our Man in Tehran]]'' by [[Larry Weinstein]] and [[Drew Taylor]]
+*''[[What is Cinema?]]'' by [[Chuck Workman]]
+
+===Documentaries===
+*''[[Un Voyageur]]'' by [[Marcel Ophüls]]
+*''[[At Berkeley]]'' by [[Frederick Wiseman]]
+*''[[Beyond the Edge (2013 film)|Beyond the Edge]]'' by [[Leanne Pooley]]<ref name=2013TIFFcbc/>
+*''[[Burt's Buzz]]'' by [[Jody Shapiro]]
+*''[[The Dark Matter of Love]]'' by [[Sarah McCarthy]]
+*''[[The Dog (2013 film)|The Dog]]'' by [[Allison Berg]] and [[Frank Keraudren]]
+*''[[Faith Connections]]'' by [[Pan Nalin]]
+*''[[Filthy Gorgeous: The World of Bob Guccione]]'' by [[Barry Avrich]]<ref name=2013TIFFcbc/>
+*''[[Finding Vivian Maier]]'' by [[John Maloof]] and [[Charlie Siskel]]
+*''[[Hi-Ho Mistahey!]]'' by [[Alanis Obomsawin]].<ref name=2013TIFFcbc>{{cite news|url=https://www.cbc.ca/news/entertainment/toronto-film-fest-unveils-docs-horror-and-athens-lineup-additions-1.1350104|title=Toronto film fest unveils docs, horror and Athens lineup additions|date=July 20, 2013|work=[[CBC News]]|access-date=August 17, 2013}}</ref> 
+*''[[Ignasi M.]]'' by [[Ventura Pons]]
+*''[[Jodorowsky's Dune]]'' by [[Frank Pavich]]
+*''[[Le Dernier des injustes]]'' by [[Claude Lanzmann]]
+*''[[El Alcalde]]'' by [[Emiliano Altuna Fistolera]]
+*''[[Midway (2013 film)|Midway]]'' by [[Chris Jordan (artist)|Chris Jordan]]
+*''[[Pat Robertson controversies#Operation Blessing|Mission Congo]]'' by [[David Turner (director)|David Turner]] and [[Lara Zizic]]
+*''[[The Square (2013 film)|The Square (Al-Midan)]]'' by [[Jehane Noujaim]]
+*''[[A Story of Children and Film]]'' by [[Mark Cousins (film critic)|Mark Cousins]]
+*''[[Tim's Vermeer]]'' by [[Teller (magician)|Teller]]<ref name=2013TIFFcbc/>
+*''[[The Unknown Known]]'' by [[Errol Morris]]<ref name=2013TIFFcbc/>
+*''[[Unstable Elements]]'' by [[Madeleine Sackler]]
+*''[[When Jews Were Funny]]'' by [[Alan Zweig]]
+
+===Midnight Madness===
+*''[[Afflicted (film)|Afflicted]]'' by [[Derek Lee (director)|Derek Lee]] and [[Clif Prowse]]
+*''[[All Cheerleaders Die]]'' by [[Lucky McKee]] and [[Chris Sivertson]]
+*''[[Almost Human (2013 film)|Almost Human]]'' by [[Joe Begos]]
+*''[[The Green Inferno (film)|The Green Inferno]]'' by [[Eli Roth]]
+*''[[Oculus (film)|Oculus]]'' by [[Mike Flanagan (filmmaker)|Mike Flanagan]]
+*''[[R100 (film)|R100]]'' by [[Hitoshi Matsumoto]]
+*''[[Rigor Mortis (film)|Rigor Mortis]]'' by [[Juno Mak]]
+*''[[Blood Glacier|Blutgletscher]]'' by [[Marvin Kren]]
+*''[[Why Don't You Play in Hell?]]'' by [[Sion Sono]]
+*''[[Witching and Bitching]]'' by [[Álex de la Iglesia]]
+
+===Vanguard===
+*''[[Asphalt Watches]]'' by [[Shayne Ehman]] and [[Seth Scriver]]
+*''[[Blue Ruin]]'' by [[Jeremy Saulnier]]
+*''[[Borgman (film)|Borgman]]'' by [[Alex van Warmerdam]]
+*''[[Celestial Wives of the Meadow Mari]]'' by [[Aleksei Fedorchenko]]
+*''[[The Fake (2013 film)|The Fake]]'' by [[Yeon Sang-ho]]
+*''[[Gerontophilia (film)|Gerontophilia]]'' by [[Bruce LaBruce]]
+*''[[Horns (film)|Horns]]'' by [[Alexandre Aja]]
+*''[[People in Places]]'' by [[Juan Cavestany]]
+*''[[Proxy (film)|Proxy]]'' by [[Zack Parker]]
+*''[[The Sacrament (2013 film)|The Sacrament]]'' by [[Ti West]]
+*''[[Sapi (2013 film)|Sapi]]'' by [[Brillante Mendoza]]
+*''[[Sex, Drugs & Taxation]]'' by [[Christoffer Boe]]
+*''[[Soul (2013 film)|Soul]]'' by [[Chung Mong-Hong]]
+*''[[The Strange Colour of Your Body's Tears]]'' by [[Hélène Cattet]] and [[Bruno Forzani]]
+*''[[Thou Gild'st the Even]]'' by [[Onur Ünlü]]
+*''[[We Gotta Get Out of This Place (film)|We Gotta Get Out of This Place]]'' by [[Simon Hawkins]] and [[Zeke Hawkins]]
+
+===Contemporary World Cinema===
+*''[[The Animal Project]]'' by [[Ingrid Veninger]]
+*''[[Bad Hair (2013 film)|Bad Hair]]'' by [[Mariana Rondón]]
+*''[[Bastardo (film)|Bastardo]]'' by [[Nejib Belkadhi]]
+*''[[Berea (film)|Berea]]'' by [[Vincent Moloi]]
+*''[[The Bit Player]]'' by [[Jeffrey Jeturian]]
+*''[[Blind Dates]]'' by [[Levan Koguashvili]]
+*''[[Brazilian Western]]'' by [[René Sampaio]]
+*''[[Break Loose]]'' by [[Alexei Uchitel]]
+*''[[Child's Pose (film)|Child's Pose]]'' by [[Călin Peter Netzer]]
+*''[[Cinemanovels]]'' by [[Terry Miles (director)|Terry Miles]]
+*''[[Club Sandwich (film)|Club Sandwich]]'' by [[Fernando Eimbcke]]
+*''[[Cristo Rey (film)|Cristo Rey]]'' by [[Leticia Tonos]]
+*''[[The Dick Knost Show]]'' by [[Bruce Sweeney]]
+*''[[The Dinner (2013 film)|The Dinner]]'' by [[Menno Meyjes]]
+*''[[Eastern Boys]]'' by [[Robin Campillo]]
+*''[[El Mudo (film)|El Mudo]]'' by [[Vega brothers|Diego Vega, Daniel Vega]]
+*''[[Empire of Dirt (film)|Empire of Dirt]]'' by [[Peter Stebbings]]
+*''[[An Episode in the Life of an Iron Picker]]'' by [[Danis Tanović]]
+*''[[Friends from France]]'' by [[Anne Weil]], [[Philippe Kotlarski]]
+*''[[Giselle (film)|Giselle]]'' by [[Toa Fraser]]
+*''[[The Notebook (2013 Hungarian film)|Le Grand Cahier]]'' by [[János Szász]]
+*''[[Heart of a Lion]]'' by [[Dome Karukoski]]
+*''[[Homecoming (2013 film)|Homecoming]]'' by [[Jim Chuchu]]
+*''[[Honeymoon (2013 film)|Honeymoon]]'' by [[Jan Hřebejk]]
+*''[[Hotell]]'' by [[Lisa Langseth]]
+*''[[The Immoral]]'' by [[Lars Daniel Krutzkoff Jacobsen]]
+*''[[Intruders (2013 film)|Intruders]]'' by [[Noh Young-seok]]
+*''[[Avenged (2013 South African film)|iNumber Number]]'' by [[Donovan Marsh]]
+*''[[The Kids from the Port]]'' by [[Alberto Morais]]
+*''[[Kwaku Ananse (film)|Kwaku Ananse]]'' by [[Akosua Adoma Owusu]]
+*''[[Ladder to Damascus]]'' by [[Mohammad Malas]]
+*''[[The Dismantling|Le Démantèlement]]'' by [[Sébastien Pilote]]
+*''[[Life's a Breeze]]'' by [[Lance Daly]]
+*''[[Little Feet (film)|Little Feet]]'' by [[Alexandre Rockwell]]
+*''[[The Major (film)|The Major]]'' by [[Yuri Bykov (director)|Yuri Bykov]]
+*''[[Manuscripts Don't Burn]]'' by [[Mohammad Rasoulof]]
+*''[[McCanick]]'' by [[Josh C. Waller]]
+*''[[Metalhead (film)|Metalhead]]'' by [[Ragnar Bragason]]
+*''[[Ningen (2013 film)|Ningen]]'' by [[Guillaume Giovanetti]], [[Cagla Zencirci]]
+*''[[Noye's Fludde (film)|Noye's Fludde]]'' by [[Mark Dornford-May]]
+*''[[October November]]'' by [[Götz Spielmann]]
+*''[[Old Moon (film)|Old Moon]]'' by [[Raisa Bonnet]]
+*''[[Palestine Stereo]]'' by [[Rashid Masharawi]]
+*''[[Paradise: Hope]]'' by [[Ulrich Seidl]]
+*''[[A Place in Heaven]]'' by [[Yossi Madmoni]]
+*''[[Qissa (film)|Qissa]]'' by [[Anup Singh (filmmaker)|Anup Singh]]
+*''[[Rags and Tatters]]'' by [[Ahmad Abdalla]]
+*''[[The Sea (2013 film)|The Sea]]'' by [[Stephen Brown (director)|Stephen Brown]]
+*''[[The Selfish Giant (2013 film)|The Selfish Giant]]'' by [[Clio Barnard]]
+*''[[Siddharth (2013 film)|Siddharth]]'' by [[Richie Mehta]]
+*''[[Something Necessary]]'' by [[Judy Kibinge]]
+*''[[Stay (2013 film)|Stay]]'' by [[Wiebke von Carolsfeld]]
+*''[[Stop the Pounding Heart]]'' by [[Roberto Minervini]]
+*''[[Stranger by the Lake]]'' by [[Alain Guiraudie]]
+*''[[This Is Sanlitun]]'' by [[Róbert Ingi Douglas]]
+*''[[To Repel Ghosts]]'' by [[Philippe Lacôte]]
+*''[[Unbeatable (film)|Unbeatable]]'' by [[Dante Lam]]
+*''[[Under the Starry Sky]]'' by [[Dyana Gaye]]
+*''[[A Journey (2013 film)|A Journey]]'' by [[Catherine Martin (director)|Catherine Martin]]
+*''[[When Evening Falls on Bucharest or Metabolism]]'' by [[Corneliu Porumboiu]]
+*''[[White Lies (2013 New Zealand film)|White Lies]]'' by [[Dana Rotberg]]
+*''[[A Wolf at the Door (film)|A Wolf at the Door]]'' by [[Fernando Coimbra]]
+*''[[The Wonders (2013 film)|The Wonders]]'' by [[Avi Nesher]] <!-- http://v1.tiff.net/festivals/thefestivalarchive/2013-programmes/cwc/the-wonders (per IMDb: https://www.imdb.com/title/tt2882590/ ) not to be confused with Alice Rohrwacher's Le meraviglie, known in English as The Wonders -->
+
+===Contemporary World Speakers===
+*''[[Cristo Rey (film)|Cristo Rey]]'' by [[Leticia Tonos]]
+*''[[Qissa (film)|Qissa]]'' by [[Anup Singh (filmmaker)|Anup Singh]]
+*''[[The Wonders (2013 film)|The Wonders]]'' by [[Avi Nesher]]
+
+===Masters===
+*''[[Abuse of Weakness]]'' by [[Catherine Breillat]]
+*''[[Bastards (2013 film)|Bastards]]'' by [[Claire Denis]]
+*''[[Closed Curtain]]'' by [[Jafar Panahi]] and [[Kambuzia Partovi]]
+*''[[Concrete Night]]'' by [[Pirjo Honkasalo]]
+*''[[Home From Home - Chronicle of a Vision]]'' by [[Edgar Reitz]]
+*''[[How Strange to be Named Federico: Scola narrates Fellini]]'' by [[Ettore Scola]]
+*''[[Moebius (2013 film)|Moebius]]'' by [[Kim Ki-duk]]
+*''[[Norte, the End of History]]'' by [[Lav Diaz]]
+*''[[Our Sunhi]]'' by [[Hong Sang-soo]]
+*''[[A Touch of Sin]]'' by [[Jia Zhangke]]
+*''[[Triptych (film)|Triptych]] (Triptyque)'' by [[Robert Lepage]] and [[Pedro Pires (director)|Pedro Pires]]
+
+===City to City: Athens===
+*''[[The Daughter (2012 film)|The Daughter]]'' by Thanos Anastopoulos
+*''[[The Eternal Return of Antonis Paraskevas]]'' by {{ill|Elina Psykou|el|Ελίνα Ψύκου}}
+*''[[J.A.C.E.|J.A.C.E. - Just Another Confused Elephant]]'' by [[Menelaos Karamaghiolis]]
+*''[[Miss Violence]]'' by [[Alexandros Avranas]]
+*''[[September (2013 film)|September]]'' by [[Penny Panayotopoulou]]
+*''[[Standing Aside, Watching]]'' by [[Yorgos Servetas]]
+*''[[To the Wolf]]'' by [[Aran Hughes]] and [[Christina Koutsospyrou]]
+*''[[Unfair World]]'' by [[Filippos Tsitos]]
+*''[[Wasted Youth (film)|Wasted Youth]]'' by [[Argyris Papadimitropoulos]] and [[Jan Vogel]]
+*''[[Wild Duck (film)|Wild Duck]]'' by [[Yannis Sakaridis]]
+
+===Discovery===
+*''[[1982 (2013 film)|1982]]'' by [[Tommy Oliver (director)|Tommy Oliver]]
+*''[[All About the Feathers]]'' by [[Neto Villalobos]]
+*''[[The Amazing Catfish]]'' by [[Claudia Sainte-Luce]]
+*''[[All the Wrong Reasons (film)|All the Wrong Reasons]]'' by [[Gia Milani]]
+*''[[Around the Block (film)|Around the Block]]'' by [[Sarah Spillane]]
+*''[[Bends (film)|Bends]]'' by [[Flora Lau]]
+*''[[Beneath the Harvest Sky]]'' by [[Aron Gaudet]] and [[Gita Pullapilly]]
+*''[[Bethlehem (2013 film)|Bethlehem]]'' by [[Yuval Adler]]
+*''[[Bobô (film)|Bobô]]'' by [[Inês Oliveira]]
+*''[[Border (2013 film)|Border]]'' by [[Alessio Cremonini]]
+*''[[Canopy (film)|Canopy]]'' by [[Aaron Wilson (director)|Aaron Wilson]]
+*''[[Fat (film)|Fat]]'' by [[Mark Phinney]]
+*''[[Giraffada]]'' by [[Rani Massalha]]
+*''[[I Am Yours (film)|I Am Yours]]'' by [[Iram Haq]]
+*''[[Ilo Ilo]]'' by [[Anthony Chen]]
+*''[[The Militant (film)|The Militant]]'' by [[Manolo Nieto]]
+*''[[Miracle (2013 film)|Miracle]]'' by [[Juraj Lehotský]]
+*''[[My Love Awaits Me by the Sea]]'' by [[Mais Darwazah]]
+*''[[Of Good Report]]'' by [[Jahmil X.T. Qubeka]]
+*''[[Rhymes for Young Ghouls]]'' by [[Jeff Barnaby]]
+*''[[Palo Alto (2013 film)|Palo Alto]]'' by [[Gia Coppola]]
+*''[[Paraíso (2013 film)|Paraíso]]'' by [[Mariana Chenillo]]
+*''[[Sarah Prefers to Run]]'' by [[Chloé Robichaud]]
+*''[[Salvation Army (film)|Salvation Army]]'' by [[Abdellah Taïa]]
+*''[[South Is Nothing]]'' by [[Fabio Mollo]]
+*''[[The Stag (film)|The Stag]]'' by [[John Butler (director)|John Butler]]
+*''[[The Summer of Flying Fish]]'' by [[Marcela Said]]
+*''[[Trap Street (film)|Trap Street]]'' by [[Vivian Qu]]
+
+===Short Cuts Canada===
+*''[[Anatomy of Assistance]]'' by [[Cory Bowles]]
+*''[[Beasts in the Real World]]'' by [[Sol Friedman]]
+*''[[Candy (2013 film)|Candy]]'' by [[Cassandra Cronenberg]]
+*''[[The Chaperone 3D]]'' by [[Fraser Munden]] and [[Neil Rathbone]]
+*''[[Cochemare]]'' by [[Chris Lavis]] and [[Maciek Szczerbowski]]
+*''[[CRIME: Joe Loya - The Beirut Bandit]]'' by [[Alix Lambert]] and [[Sam Chou]]
+*''Daybreak (Éclat du jour)'' by [[Ian Lagarde]]
+*''[[Hello Destroyer|Destroyer]]'' by [[Kevan Funk]]
+*''[[Der Untermensch]]'' by [[Kays Mejri]]
+*''[[Drop (film)|Drop]]'' by [[Chris Goldade]]
+*''[[The End of Pinky]]'' by [[Claire Blanchet]]
+*''[[An Extraordinary Person]] (Quelqu'un d'extraordinaire)'' by [[Monia Chokri]]
+*''[[Firecrackers (film)|Firecrackers]]'' by [[Jasmin Mozaffari]]
+*''[[Foreclosure (film)|Foreclosure]]'' by [[Wayne Robinson (director)|Wayne Robinson]]
+*''[[Gloria Victoria]]'' by [[Theodore Ushev]]
+*''[[A Grand Canal]]'' by [[Johnny Ma]]
+*''[[Impromptu (2013 film)|Impromptu]]'' by [[Bruce Alcock]]
+*''[[In Guns We Trust]]'' by [[Nicolas Lévesque (director)|Nicolas Lévesque]]
+*''[[Jimbo (film)|Jimbo]]'' by [[Ryan Flowers]]
+*''[[Lay Over]]'' by [[Jordan Hayes (director)|Jordan Hayes]]
+*''[[Method (2013 film)|Method]]'' by [[Gregory Smith(director)|Gregory Smith]]
+*''[[Noah (2013 film)|Noah]]'' by [[Patrick Cederberg]] and [[Walter Woodman]]
+*''[[Numbers & Friends]]'' by [[Alexander Carson (director)|Alexander Carson]]
+*''[[Out (2013 film)|Out]]'' by [[Jeremy Lalonde]]
+*''[[Paradise Falls (film)|Paradise Falls]]'' by [[Fantavious Fritz]]
+*''Paradiso'' by [[Devan Scott]]
+*''[[Pilgrims (film)|Pilgrims]]'' by [[Marie Clements]]
+*''[[Portrait as a Random Act of Violence]]'' by [[Randall Okita]]
+*''[[Relax, I'm from the Future]]'' by [[Luke Higginson]]
+*''[[Remember Me (2013 film)|Remember Me]] (Mémorable moi)'' by [[Jean-Francois Asselin]]
+*''[[Roland (film)|Roland]]'' by [[Trevor Cornish]]
+*''[[Sam's Formalwear]]'' by [[Yael Staav]]
+*''[[Seasick (flm)|Seasick]]'' by [[Eva Cvijanovic]]
+*''[[The Sparkling River]]'' by [[Felix Lajeunesse]] and [[Paul Raphaël]]
+*''[[Subconscious Password]]'' by [[Chris Landreth]]
+*''[[A Time is a Terrible Thing to Waste]]'' by [[Leslie Supnet]]
+*''[[Time Flies (2013 film)|Time Flies]] (Nous avions)'' by [[Stéphane Moukarzel]]
+*''[[We Wanted More]]'' by [[Stephen Dunn (director)|Stephen Dunn]]
+*''[[Yellowhead (film)|Yellowhead]]'' by [[Kevan Funk]]
+*''Young Wonder'' by [[James Wilkes (director)|James Wilkes]]
+
+===Wavelengths===
+*''[[A Thousand Suns and Letter to a Refusing Pilot]]'' by [[Mati Diop]] and [[Akram Zaatari]]
+*''[[Airships (film)|Airships]]'' by [[Kenneth Anger]]
+*''[[Bann (film)|Bann]]'' by [[Nina Könnemann]]
+*''[[A Batalha de Tabatô]]'' by [[Joao Viana (director)|Joao Viana]]
+*''[[Brimstone Line]]'' by [[Chris Kennedy (filmmaker)|Chris Kennedy]]
+*''[[Konstellationen]]'' by [[Helga Fanderl]]
+*''[[Un Conte de Michel Montaigne]]'' by [[Jean-Marie Straub]]
+*''[[The Disquiet]]'' by [[Ali Cherri]]
+*''[[Dry Standpipe (film)|Dry Standpipe]]'' by [[Wojciech Bakowski]]
+*''[[El Adios Largos]]'' by [[Andrew Lampert]]
+*''[[Farther Than the Eye Can See]]'' by [[Basma Alsharif]]
+*''[[A Field in England]]'' by [[Ben Wheatley]]
+*''[[Flower (2013 film)|Flower]]'' by [[Naoko Tasaka]]
+*''[[Gowanus Canal (film)|Gowanus Canal]]'' by [[Sarah J. Christman]]
+*''[[I'm the same I'm an other]]'' by [[Caroline Strubbe]]
+*''[[Instants]]'' by [[Hannes Schüpbach]]
+*''[[La última película]]'' by [[Raya Martin]] and [[Mark Peranson]]
+*''[[Le Conte de Michel de Montaigne and The King's Body and Redemption]]'' by [[Jean-Marie Straub]], [[João Pedro Rodrigues]] and [[Miguel Gomes (director)|Miguel Gomes]]
+*''[[Letter to a Refusing Pilot]]'' by [[Akram Zaatari]]
+*''[[Listening to the Space in my Room]]'' by [[Robert Beavers]]
+*''[[Main Hall (film)|Main Hall]]'' by [[Philipp Fleischmann]]
+*''[[Homme en Mouvement, 2012]]'' by [[Christophe M. Saber]], [[Ruben Glauser]] and [[Max Idje]]
+*''[[Manakamana (film)|Manakamana]]'' by [[Stephanie Spray]] and [[Pacho Velez]]
+*''[[The Missing Picture|L'image manquante]]'' by [[Rithy Panh]]
+*''[[Mount Song (film)|Mount Song]]'' by [[Shambhavi Kaul]]
+*''[[Natpwe, le festin des esprits]]'' by [[Tiane Doan na Champassak]] and [[Jean Dubrel]]
+*''[[Nefandus]]'' by [[Carlos Motta (director)|Carlos Motta]]
+*''[[Pays Barbare]]'' by [[Angela Ricci Lucchi]] and [[Yervant Gianikian]]
+*''[[Pepper's Ghost (film)|Pepper's Ghost]]'' by [[Stephen Broomer]]
+*''[[The Police Officer's Wife]]'' by [[Philip Gröning]]
+*''[[Pop Takes]]'' by [[Luther Price]]
+*''[[The Realist (film)|The Realist]]'' by [[Scott Stark]]
+*''[[Redemption (2013 film)|Redemption]]'' by [[Miguel Gomes (director)|Miguel Gomes]]
+*''[[RP31]]'' by [[Lucy Raven]]
+*''[[La última película]]'' by [[Raya Martin]] and [[Mark Peranson]]
+*''[[Song (film)|Song]]'' by [[Nathaniel Dorsky]]
+*''[[A Spell to Ward Off the Darkness]]'' by [[Ben Russell (filmmaker)|Ben Russell]]
+*''[[Spring (2013 film)|Spring]]'' by [[Nathaniel Dorsky]]
+*''[[Historia de la meva mort]]'' by [[Albert Serra]]
+*''{{Ill|The Strange Little Cat|de|Das merkwürdige Kätzchen}}'' by {{Ill|Ramon Zürcher|de|Ramon Zürcher (Regisseur)}}
+*''[[Stray Dogs (2013 film)|Stray Dogs]]'' by [[Tsai Ming Liang]]
+*''[[O Corpo de Afonso]]'' by [[João Pedro Rodrigues]]
+*''[[Mille Soleils]]'' by [[Mati Diop]]
+*''[[Trois exercises d'interpretation]]'' by [[Cristi Puiu]]
+*''[[Three Landscapes]]'' by [[Peter Hutton (filmmaker)|Peter Hutton]]
+*''[[Trissákia 3]]'' by [[Nick Collins (filmmaker)|Nick Collins]]
+*''[[Variations on a Cellophane Wrapper]]'' by [[David Rimmer]]
+
+===TIFF Kids===
+*''[[Amazonia (film)|Amazonia]]'' by [[Thierry Ragobert]]
+*''[[Antboy]]'' by [[Ask Hasselbalch]]
+*''[[Khumba]]'' by [[Anthony Silverston]]
+*''[[The Adventures of Goopy and Bagha]]'' by [[Shilpa Ranade]]
+*''[[Zip & Zap and the Marble Gang]]'' by [[Óskar Santos]]
+*''[[Miffy the Movie]]'' by [[Hans Perk]]<ref>{{cite web|url=http://www.toronto.com/events/tiff-kids-international-film-festival/|title=TIFF Kids International Film Festival - Toronto.com}}</ref>
+
+===TIFF Cinematheque===
+*''[[An Autumn Afternoon]]'' by [[Yasujirō Ozu]]
+*''[[Gun Crazy]]'' by [[Joseph H. Lewis]]
+*''[[Hiroshima mon amour]]'' by [[Alain Resnais]]
+*''[[Le Joli Mai]]'' by [[Chris Marker]] and [[Pierre Lhomme]]
+*''[[The Claws of Light|Manila in the Claws of Light]]'' by [[Lino Brocka]]
+*''[[Rome, Open City]]'' by [[Roberto Rossellini]]
+*''[[Shivers (1975 film)|Shivers]]'' by [[David Cronenberg]]
+
+===Future Projections===
+*''[[David Cronenberg|David Cronenberg Transformation]]''
+*''[[Grosse Fatigue (2013 film)|Grosse Fatigue]]'' by [[Camille Henrot]]
+*''[[Introduction to the Memory Personality]]'' by Jeremy Shaw
+*''[[Ralph Steadman For No Good Reason]]'' by [[Ralph Steadman]]
+*''[[Rough Cut (Hiker Meat)]]'' by [[Jamie Shovlin]]
+*''[[Swarm (2013 film)|Swarm]]'' by [[James Coupe]]
+*''Sweat'' by [[Radical Friend]] (Kirby McClure and Julia Grigorian)
+*''[[Treatment (2013 film)|Treatment]]'' by [[Candice Breitz]]
+*''[[A Jester's Dance]]'' by [[Marcel Dzama]]
+*''[[walkthrough (film)|walkthrough]]'' by [[Laurel Woodcock]]
+
+===Next Wave===
+*''[[Around the Block (film)|Around the Block]]'' by [[Sarah Spillane]]
+*''[[Beneath the Harvest Sky]]'' by [[Aron Gaudet]] and [[Gita Pullapilly]]
+*''[[The Finishers]]'' by [[Nils Tavernier]]
+*''[[Giraffada]]'' by [[Rani Massalha]]
+*''[[How I Live Now (film)|How I Live Now]]'' by [[Kevin Macdonald (director)|Kevin Macdonald]]
+*''[[Palo Alto (2013 film)|Palo Alto]]'' by [[Gia Coppola]]
+*''[[The Square (2013 film)|The Square (Al-Midan)]]'' by [[Jehane Noujaim]]
+*''[[Tracks (2013 film)|Tracks]]'' by [[John Curran (director)|John Curran]]
+
+===Manifesto===
+*''[[All Is by My Side]]'' by [[John Ridley]]
+*''[[Belle (2013 film)|Belle]]'' by [[Amma Asante]]
+*''[[Cristo Rey (film)|Cristo Rey]]'' by [[Leticia Tonos]]
+*''[[Empire of Dirt (film)|Empire of Dirt]]'' by [[Peter Stebbings]]
+*''[[Half of a Yellow Sun (film)|Half of a Yellow Sun]]'' by [[Biyi Bandele]]
+*''[[Made in America (2013 film)|Made in America]]'' by [[Ron Howard]]
+*''[[Omar (2013 film)|Omar]]'' by [[Hany Abu-Assad]]
+*''[[Starred Up]]'' by [[David Mackenzie (director)|David Mackenzie]]
+*''[[Supermensch: The Legend of Shep Gordon]]'' by [[Mike Myers]]
+*''[[Words and Pictures (film)|Words and Pictures]]'' by [[Fred Schepisi]]
+
+===TIFF Special Event===
+*''[[The Big Chill (film)|The Big Chill]]'' by [[Lawrence Kasdan]]
+*''[[Jason Reitman's Live Read]]'' by [[Jason Reitman]]
+*''[[Metallica: Through the Never]]'' by [[Nimród Antal]]
+*''[[The Wizard of Oz (1939 film)|The Wizard of Oz]]'' by [[Victor Fleming]]
+
+==Canada's Top Ten==
+TIFF's annual [[Canada's Top Ten]] list, its national critics and festival programmers poll of the ten best feature and short films of the year, was released on December 3, 2013.<ref>"TIFF selects top 10 Canadian films". ''[[Screen International]]'', December 3, 2013.</ref>
+===Feature films===
+*''[[Asphalt Watches]]'' — [[Shayne Ehman]], [[Seth Scriver]]
+*''[[Enemy (2013 film)|Enemy]]'' — [[Denis Villeneuve]]
+*''[[The F Word (2013 film)|The F Word]]'' — [[Michael Dowse]]
+*''[[Gabrielle (2013 film)|Gabrielle]]'' — [[Louise Archambault]]
+*''[[Rhymes for Young Ghouls]]'' — [[Jeff Barnaby]]
+*''[[Sarah Prefers to Run]] (Sarah préfère la course)'' — [[Chloé Robichaud]]
+*''[[Tom at the Farm]] (Tom à la ferme)'' — [[Xavier Dolan]]
+*''[[Vic and Flo Saw a Bear]] (Vic et Flo ont vu un ours)'' — [[Denis Côté]]
+*''[[Watermark (2013 film)|Watermark]]'' — [[Jennifer Baichwal]], [[Edward Burtynsky]]
+*''[[When Jews Were Funny]]'' — [[Alan Zweig]] 
+
+===Short films===
+*''[[A Grand Canal]]'' — [[Johnny Ma]]
+*''[[The Chaperone 3D]]'' — [[Fraser Munden]], [[Neil Rathbone]]
+*''[[The End of Pinky]]'' — [[Claire Blanchet]]
+*''[[An Extraordinary Person]] (Quelqu'un d'extraordinaire)'' — [[Monia Chokri]]
+*''[[In Guns We Trust]]'' — [[Nicolas Lévesque (director)|Nicolas Lévesque]]
+*''[[Noah (2013 film)|Noah]]'' — [[Walter Woodman]], [[Patrick Cederberg]]
+*''[[Paradise Falls (film)|Paradise Falls]]'' — [[Fantavious Fritz]]
+*''[[Subconscious Password]]'' — [[Chris Landreth]]
+*''[[Time Flies (2013 film)|Time Flies]] (Nous avions)'' — [[Stéphane Moukarzel]]
+*''[[Yellowhead (film)|Yellowhead]]'' — [[Kevan Funk]]
+
+==References==
+{{Reflist|30em}}
+
+==External links==
+{{Commons category-inline}}
+* {{official|http://www.tiff.net }}
+* [https://www.imdb.com/event/ev0000659/2013 2013 Toronto International Film Festival] at [[IMDb]]
+
+{{TIFF}}
+
+{{DEFAULTSORT:Toronto International Film Festival 2013}}
+[[Category:Toronto International Film Festival by year|2013]]
+[[Category:2013 film festivals]]
+[[Category:2013 in Toronto]]
+[[Category:2013 in Canadian cinema]]
+[[Category:2013 festivals in North America]]
+[[Category:September 2013 in Canada]]

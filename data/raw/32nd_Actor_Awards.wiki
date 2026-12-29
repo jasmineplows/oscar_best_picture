@@ -1,0 +1,455 @@
+{{SAG awards short description|perform-year=2025}}
+{{Use American English|date=March 2026}}
+{{Use mdy dates|date=March 2026}}
+{{Infobox award
+| name = 32nd Actor Awards
+| subheader = 
+| current_awards = 
+| image = 32nd Actor Awards.jpg
+| image_size = 300px
+| alt = 
+| caption = Official poster
+| description = Outstanding motion picture and primetime television performances
+| sponsor = 
+| date = {{start date|2026|3|1}}
+| location = [[Shrine Auditorium and Expo Hall]], [[Los Angeles]], [[California]]
+| country = United States
+| presenter = [[SAG-AFTRA]]
+| reward = 
+| holder = 
+| host = [[Kristen Bell]]
+| preshow_host = [[Paige DeSorbo]]<br>Scott Evans
+| acts = 
+| network = [[Netflix]]
+| runtime = 
+| viewership = 
+| producer = 
+| director = 
+| most_awards = '''Film'''<br>''[[Sinners (2025 film)|Sinners]]'' (2)<br>'''Television'''<br>''[[The Studio (TV series)|The Studio]]'' (3)
+| most_nominations = '''Film'''<br>''[[One Battle After Another]]'' (7)<br>'''Television'''<br>''[[The Studio (TV series)|The Studio]]'' (5)
+| website = {{URL|www.actorawards.org}}
+| image2 = 
+| image2size = 
+| alt2 = 
+| caption2 = 
+| previous = [[31st Screen Actors Guild Awards|31st]]
+| main = [[Actor Awards]]
+| next = [[33rd Actor Awards|33rd]]
+}}
+
+The '''32nd Actor Awards''' (formerly known as the '''Screen Actors Guild Awards'''), honoring the best achievements in film and television performances for the year 2025, were presented on March 1, 2026, at the [[Shrine Auditorium and Expo Hall]] in [[Los Angeles]], [[California]]. For the third year in a row, the ceremony streamed live on [[Netflix]], starting at 8:00 p.m. [[Eastern Time Zone|EST]] / 5:00 p.m. [[Pacific Time Zone|PST]].<ref>{{cite web |url=https://deadline.com/2025/04/2026-sag-awards-date-timeline-screen-actors-guild-1236373426/ |title=SAG Awards Set 2026 Date & Timeline |last=Hipes |first=Patrick |work=[[Deadline Hollywood]] |date=April 22, 2025 |access-date=January 26, 2026 |archive-date=November 14, 2025 |archive-url=https://web.archive.org/web/20251114205154/https://deadline.com/2025/04/2026-sag-awards-date-timeline-screen-actors-guild-1236373426/ |url-status=live}}</ref><ref>{{cite web |url=https://variety.com/2026/film/awards/sag-actor-awards-winners-sinners-studio-pitt-1236672938/ |title=SAG's Actor Awards Winners: 'Sinners' Wins Top Prize, 'The Studio' and 'The Pitt' Lead for TV |last1=Lang |first1=Brent |last2=Moreau |first2=Jordan |work=[[Variety (magazine)|Variety]] |date=March 1, 2026 |access-date=March 1, 2026}}</ref><ref name="Winners">{{cite web |url=https://deadline.com/2026/03/2026-sag-actor-awards-winners-1236740466/ |title=SAG-AFTRA's Actor Awards: 'Sinners' Wins Ensemble Prize; Michael B. Jordan, Jessie Buckley, 'The Studio', 'The Pitt', and Catherine O'Hara Score – Full Winners List |last=Hipes |first=Patrick |work=[[Deadline Hollywood]] |date=March 1, 2026 |access-date=March 1, 2026 |archive-date=March 3, 2026 |archive-url=https://web.archive.org/web/20260303041933/https://deadline.com/2026/03/2026-sag-actor-awards-winners-1236740466/ |url-status=live}}</ref>
+
+Actress [[Kristen Bell]] hosted the ceremony for the third time, after previously hosting in [[24th Screen Actors Guild Awards|2018]] and [[31st Screen Actors Guild Awards|2025]].{{efn|Attributed to multiple references:<ref>{{cite web |url=https://variety.com/2026/tv/news/kristen-bell-host-sag-aftra-actor-awards-1236636289/ |title=Kristen Bell to Host SAG-AFTRA's Actor Awards for a Third Time |last=Schneider |first=Michael |work=[[Variety (magazine)|Variety]] |date=January 22, 2026 |access-date=January 26, 2026 |archive-date=January 22, 2026 |archive-url=https://web.archive.org/web/20260122014922/https://variety.com/2026/tv/news/kristen-bell-host-sag-aftra-actor-awards-1236636289/ |url-status=live}}</ref><ref>{{cite press release |url=https://www.actorawards.org/media/news/releases/32nd-annual-actor-awards-presented-sag-aftra-reveals-official-trailer-and-key |title=The 32nd Annual Actor Awards Presented by SAG-AFTRA Reveals Official Trailer and Key Art |publisher=[[Actor Awards]] |date=February 11, 2026 |access-date=February 11, 2026}}</ref><ref>{{cite web |url=https://deadline.com/2026/02/kristen-bell-actor-awards-host-2026-interview-1236732013/ |title=Kristen Bell Reveals Her Actor Awards Hosting Plan: 'I Don't Roast, It's Not in Me', Heavier Topics Are 'Not My Vibe' and She 'Would Love to' Sing Again |last=Blyth |first=Antonia |work=[[Deadline Hollywood]] |date=February 23, 2026 |access-date=February 24, 2026 |archive-date=March 2, 2026 |archive-url=https://web.archive.org/web/20260302052345/https://deadline.com/2026/02/kristen-bell-actor-awards-host-2026-interview-1236732013/ |url-status=live}}</ref><ref>{{cite web |url=https://www.usatoday.com/story/entertainment/tv/2026/02/26/kristen-bell-host-actor-awards-sag-awards-name-change/88832150007/ |title=SAG Awards are now Actor Awards? Kristen Bell forgets and she's host |last=Alexander |first=Bryan |work=[[USA Today]] |date=February 26, 2026 |access-date=February 26, 2026 |archive-date=February 27, 2026 |archive-url=https://web.archive.org/web/20260227080103/https://www.usatoday.com/story/entertainment/tv/2026/02/26/kristen-bell-host-actor-awards-sag-awards-name-change/88832150007/ |url-status=live}}</ref><ref name="Kristen">{{cite news |url=https://www.latimes.com/entertainment-arts/awards/story/2026-03-01/kristen-bell-actor-awards-2026-sag-aftra-opening-monologue |title='New name, same girl': Kristen Bell returns to host the rechristened Actor Awards |last=Luna |first=Itzel |newspaper=[[Los Angeles Times]] |date=March 1, 2026 |access-date=March 1, 2026 |archive-date=March 2, 2026 |archive-url=https://web.archive.org/web/20260302120916/https://www.latimes.com/entertainment-arts/awards/story/2026-03-01/kristen-bell-actor-awards-2026-sag-aftra-opening-monologue |url-status=live}}</ref>}}
+
+Nominations were announced by [[Janelle James]] and [[Connor Storrie]] on January 7, 2026. ''[[One Battle After Another]]'' led with seven nominations, the most in Actor Awards history.<ref>{{cite web |url=https://deadline.com/2026/01/actor-awards-noms-announcement-connor-storrie-janelle-james-1236664599/ |title=Janelle James and 'Heated Rivalry's Connor Storrie to Reveal SAG-AFTRA's Actor Awards Nominees |last=Hipes |first=Patrick |work=[[Deadline Hollywood]] |date=January 5, 2026 |access-date=January 26, 2026 |archive-date=February 4, 2026 |archive-url=https://web.archive.org/web/20260204030027/https://deadline.com/2026/01/actor-awards-noms-announcement-connor-storrie-janelle-james-1236664599/ |url-status=live}}</ref><ref>{{cite press release |url=https://www.actorawards.org/media/news/releases/nominations-announced-32nd-annual-actor-awards-presented-sag-aftra |title=Nominations Announced for the 32nd Annual Actor Awards Presented by SAG-AFTRA |publisher=[[Actor Awards]] |date=January 7, 2026 |access-date=January 26, 2026 |archive-date=January 21, 2026 |archive-url=https://web.archive.org/web/20260121193231/https://www.actorawards.org/media/news/releases/nominations-announced-32nd-annual-actor-awards-presented-sag-aftra |url-status=live}}</ref><ref>{{cite web |url=https://variety.com/2026/film/awards/sag-actor-awards-2026-nominations-one-battle-after-another-1236623773/ |title=Actor Awards Nominations 2026: 'One Battle After Another' Earns Record-Breaking 7 Nods, 'The Studio' Leads TV with 5 Noms |last1=Davis |first1=Clayton |last2=Moreau |first2=Jordan |work=[[Variety (magazine)|Variety]] |date=January 7, 2026 |access-date=January 26, 2026 |archive-date=January 7, 2026 |archive-url=https://web.archive.org/web/20260107211625/https://variety.com/2026/film/awards/sag-actor-awards-2026-nominations-one-battle-after-another-1236623773/ |url-status=live}}</ref> At the age of 16, [[Owen Cooper]] became the youngest performer to win an individual award.<ref>{{cite web|url=https://www.itv.com/news/granada/2026-03-02/adolescence-star-dethrones-kate-winslet-as-youngest-ever-actor-awards-winner|title=Adolescence star Owen Cooper dethrones Kate Winslet to become youngest winner of Actor Award|publisher=[[ITV plc]]|date=March 2, 2026|access-date=November 14, 2026|archive-url=https://web.archive.org/web/20260530132309/https://www.itv.com/news/granada/2026-03-02/adolescence-star-dethrones-kate-winslet-as-youngest-ever-actor-awards-winner|archive-date=May 30, 2026|url-status=live}}</ref>
+
+[[Harrison Ford]] was announced as the 2025 [[SAG-AFTRA Life Achievement Award]] recipient on December 18, 2025.<ref>{{cite web |url=https://deadline.com/2025/12/harrison-ford-2026-sag-aftra-life-achievement-award-set-1236652543/ |title=Harrison Ford to Receive 2026 SAG-AFTRA Life Achievement Award |last=Hipes |first=Patrick |work=[[Deadline Hollywood]] |date=December 18, 2025 |access-date=January 26, 2026 |archive-date=January 1, 2026 |archive-url=https://web.archive.org/web/20260101082818/https://deadline.com/2025/12/harrison-ford-2026-sag-aftra-life-achievement-award-set-1236652543/ |url-status=live}}</ref>
+
+==Ceremony information==
+This was the first ceremony in which the awards were titled the "Actor Awards".<ref name="Winners"/> The name change was announced on November 14, 2025. Per the official website, the "changing [of] its name [is] to better reflect its true spirit and position as the only industry honor given to actors, by actors".{{efn|Attributed to multiple references:<ref name="Winners"/><ref>{{cite web |url=https://variety.com/2025/tv/news/sag-awards-renamed-the-actor-awards-1236582268/ |title=SAG Awards Changes Name to 'The Actor Awards' Starting Next Year |last=Schneider |first=Michael |work=[[Variety (magazine)|Variety]] |date=November 14, 2025 |access-date=February 28, 2026 |archive-date=February 11, 2026 |archive-url=https://web.archive.org/web/20260211072416/https://variety.com/2025/tv/news/sag-awards-renamed-the-actor-awards-1236582268/ |url-status=live}}</ref><ref>{{cite web |url=https://www.actorawards.org/newname |title=The Actor Awards Presented by SAG-AFTRA FAQ |publisher=[[Actor Awards]] |access-date=February 28, 2026 |archive-date=December 14, 2025 |archive-url=https://web.archive.org/web/20251214175001/https://www.actorawards.org/newname |url-status=live}}</ref><ref>{{cite magazine |url=https://ew.com/sag-awards-shock-with-new-name-change-ahead-of-2026-ceremony-11850037 |title=SAG Awards shock with generic, unexpected name change: 'A new chapter' |last=Nolfi |first=Joey |magazine=[[Entertainment Weekly]] |date=November 14, 2025 |access-date=February 28, 2026}}</ref><ref name="Kristen"/>}}
+
+[[Evan Funke]] served as executive chef for the event.<ref>{{cite web |url=https://www.hollywoodreporter.com/lifestyle/lifestyle-news/the-actor-awards-netflix-ceremony-chef-evan-funke-1236501646/ |title=Evan Funke Named Executive Chef for Actor Awards |last=Gardner |first=Chris |work=[[The Hollywood Reporter]] |date=February 11, 2026 |access-date=February 28, 2026 |archive-date=February 14, 2026 |archive-url=https://web.archive.org/web/20260214040552/https://www.hollywoodreporter.com/lifestyle/lifestyle-news/the-actor-awards-netflix-ceremony-chef-evan-funke-1236501646/ |url-status=live}}</ref>
+
+==Winners and nominees==
+[[File:Michael B Jordan - Sinners (cropped).jpg|right|thumb|150px|[[Michael B. Jordan]], Outstanding Performance by a Male Actor in a Leading Role winner]]
+[[File:Jessie Buckley at the Toronto International Film Festival 01.jpg (Cropped & Centered).jpg|right|thumb|150px|[[Jessie Buckley]], Outstanding Performance by a Female Actor in a Leading Role winner]]
+[[File:Superpower (2023)-60523 (cropped).jpg|right|thumb|150px|[[Sean Penn]], Outstanding Performance by a Male Actor in a Supporting Role winner]]
+[[File:Amy Madigan (40389212382).jpg|right|thumb|150px|[[Amy Madigan]], Outstanding Performance by a Female Actor in a Supporting Role winner]]
+[[File:Owen Cooper at BAFTA 2026 02 (cropped).jpg|right|thumb|150px|[[Owen Cooper]], Outstanding Performance by a Male Actor in a Television Movie or Limited Series winner]]
+[[File:MichelleWilliams-byPhilipRomano.jpg|right|thumb|150px|[[Michelle Williams (actress)|Michelle Williams]], Outstanding Performance by a Female Actor in a Television Movie or Limited Series winner]]
+[[File:Noah Wyle - Walk of Fame-01.jpg|right|thumb|150px|[[Noah Wyle]], Outstanding Performance by a Male Actor in a Drama Series winner]]
+[[File:Keri Russell (13948636905) (cropped).jpg|right|thumb|150px|[[Keri Russell]], Outstanding Performance by a Female Actor in a Drama Series winner]]
+[[File:Seth Rogen - Good Fortune LA Premiere.jpg|right|thumb|150px|[[Seth Rogen]], Outstanding Performance by a Male Actor in a Comedy Series winner]]
+[[File:Catherine O'Hara at the 2024 Toronto International Film Festival (further cropped).jpg|right|thumb|150px|[[Catherine O'Hara]], Outstanding Performance by a Female Actor in a Comedy Series winner]]
+
+===Film===
+{| class="wikitable" style=font-size:"100%"
+|-
+| style="vertical-align:top;" width="50%"| {{Award category|#FAEB86|[[Actor Award for Outstanding Performance by a Male Actor in a Leading Role|Outstanding Performance by a Male Actor in a Leading Role]]}}
+* '''[[Michael B. Jordan]] – ''[[Sinners (2025 film)|Sinners]]'' as Elijah "Smoke" Moore / Elias "Stack" Moore'''
+** [[Timothée Chalamet]] – ''[[Marty Supreme]]'' as Marty Mauser
+** [[Leonardo DiCaprio]] – ''[[One Battle After Another]]'' as Bob Ferguson
+** [[Ethan Hawke]] – ''[[Blue Moon (2025 film)|Blue Moon]]'' as [[Lorenz Hart]]
+** [[Jesse Plemons]] – ''[[Bugonia (film)|Bugonia]]'' as Teddy Gatz
+| style="vertical-align:top;" width="50%"| {{Award category|#FAEB86|[[Actor Award for Outstanding Performance by a Female Actor in a Leading Role|Outstanding Performance by a Female Actor in a Leading Role]]}}
+* '''[[Jessie Buckley]] – ''[[Hamnet (film)|Hamnet]]'' as [[Anne Hathaway (wife of Shakespeare)|Agnes Shakespeare]]'''
+** [[Rose Byrne]] – ''[[If I Had Legs I'd Kick You]]'' as Linda
+** [[Kate Hudson]] – ''[[Song Sung Blue (2025 film)|Song Sung Blue]]'' as [[Claire Sardina]]
+** [[Chase Infiniti]] – ''[[One Battle After Another]]'' as Willa Ferguson
+** [[Emma Stone]] – ''[[Bugonia (film)|Bugonia]]'' as Michelle Fuller
+|-
+| style="vertical-align:top;" width="50%"| {{Award category|#FAEB86|[[Actor Award for Outstanding Performance by a Male Actor in a Supporting Role|Outstanding Performance by a Male Actor in a Supporting Role]]}}
+* '''[[Sean Penn]] – ''[[One Battle After Another]]'' as Col. Steven J. Lockjaw'''
+** [[Miles Caton]] – ''[[Sinners (2025 film)|Sinners]]'' as Samuel "Sammie" Moore
+** [[Benicio del Toro]] – ''One Battle After Another'' as Sensei Sergio St. Carlos
+** [[Jacob Elordi]] – ''[[Frankenstein (2025 film)|Frankenstein]]'' as [[Frankenstein's monster|The Creature]]
+** [[Paul Mescal]] – ''[[Hamnet (film)|Hamnet]]'' as [[William Shakespeare]]
+| style="vertical-align:top;" width="50%"| {{Award category|#FAEB86|[[Actor Award for Outstanding Performance by a Female Actor in a Supporting Role|Outstanding Performance by a Female Actor in a Supporting Role]]}}
+* '''[[Amy Madigan]] – ''[[Weapons (2025 film)|Weapons]]'' as [[Aunt Gladys|Gladys]]'''
+** [[Odessa A'zion]] – ''[[Marty Supreme]]'' as Rachel Mizler
+** [[Ariana Grande]] – ''[[Wicked: For Good]]'' as [[Glinda|Galinda "Glinda" Upland]]
+** [[Wunmi Mosaku]] – ''[[Sinners (2025 film)|Sinners]]'' as Annie
+** [[Teyana Taylor]] – ''[[One Battle After Another]]'' as Perfidia Beverly Hills
+|-
+| colspan="2" style="vertical-align:top;" width="50%"| {{Award category|#FAEB86|[[Actor Award for Outstanding Performance by a Cast in a Motion Picture|Outstanding Performance by a Cast in a Motion Picture]]}}
+* '''''[[Sinners (2025 film)|Sinners]]'' – [[Miles Caton]], [[Buddy Guy]], [[Michael B. Jordan]], [[Jayme Lawson]], [[Delroy Lindo]], [[Omar Benson Miller|Omar Miller]], [[Wunmi Mosaku]], [[Jack O'Connell (actor)|Jack O'Connell]], and [[Hailee Steinfeld]]'''
+** ''[[Frankenstein (2025 film)|Frankenstein]]'' – [[David Bradley (English actor)|David Bradley]], [[Christian Convery]], [[Charles Dance]], [[Jacob Elordi]], [[Mia Goth]], [[Oscar Isaac]], [[Felix Kammerer]], [[Lars Mikkelsen]], and [[Christoph Waltz]]
+** ''[[Hamnet (film)|Hamnet]]'' – [[Joe Alwyn]], [[Jessie Buckley]], [[Noah Jupe]], [[Paul Mescal]], and [[Emily Watson]]
+** ''[[Marty Supreme]]'' – [[Odessa A'zion]], [[Sandra Bernhard]], [[Timothée Chalamet]], [[Emory Cohen]], [[Fran Drescher]], [[Abel Ferrara]], [[Penn Jillette]], [[Koto Kawaguchi]], [[Luke Manley]], [[Tyler, the Creator|Tyler Okonma]], [[Kevin O'Leary]], [[Gwyneth Paltrow]], [[Géza Röhrig]], and [[Larry Sloman]]
+** ''[[One Battle After Another]]'' – [[Benicio del Toro]], [[Leonardo DiCaprio]], [[Regina Hall]], [[Chase Infiniti]], [[Sean Penn]], and [[Teyana Taylor]]
+|-
+| style="vertical-align:top;" width="50%" colspan="2"| {{Award category|#FAEB86|[[Actor Award for Outstanding Action Performance by a Stunt Ensemble in a Motion Picture|Outstanding Action Performance by a Stunt Ensemble in a Motion Picture]]}}
+* '''''[[Mission: Impossible – The Final Reckoning]]'''''
+** ''[[F1 (film)|F1]]''
+** ''[[Frankenstein (2025 film)|Frankenstein]]''
+** ''[[One Battle After Another]]''
+** ''[[Sinners (2025 film)|Sinners]]''
+|}
+
+===Television===
+{| class="wikitable" style=font-size:"100%"
+|-
+| style="vertical-align:top;" width="50%"| {{Award category|#FAEB86|[[Actor Award for Outstanding Performance by a Male Actor in a Television Movie or Limited Series|Outstanding Performance by a Male Actor in a Television Movie or Limited Series]]}}
+* '''[[Owen Cooper]] – ''[[Adolescence (TV series)|Adolescence]]'' ([[Netflix]]) as Jamie Miller'''
+** [[Jason Bateman]] – ''[[Black Rabbit]]'' (Netflix) as Vince Friedken
+** [[Stephen Graham]] – ''Adolescence'' (Netflix) as Eddie Miller
+** [[Charlie Hunnam]] – ''[[Monster: The Ed Gein Story]]'' (Netflix) as [[Ed Gein]]
+** [[Matthew Rhys]] – ''[[The Beast in Me (TV series)|The Beast in Me]]'' (Netflix) as Nile Jarvis
+| style="vertical-align:top;" width="50%"| {{Award category|#FAEB86|[[Actor Award for Outstanding Performance by a Female Actor in a Television Movie or Limited Series|Outstanding Performance by a Female Actor in a Television Movie or Limited Series]]}}
+* '''[[Michelle Williams (actress)|Michelle Williams]] – ''[[Dying for Sex]]'' ([[FX (TV channel)|FX]]) as [[Molly Kochan]]'''
+** [[Claire Danes]] – ''[[The Beast in Me (TV series)|The Beast in Me]]'' (Netflix) as Agatha Wiggs
+** [[Erin Doherty]] – ''[[Adolescence (TV series)|Adolescence]]'' (Netflix) as Briony Ariston
+** [[Sarah Snook]] – ''[[All Her Fault]]'' ([[Peacock (streaming service)|Peacock]]) as Marissa Irvine
+** [[Christine Tremarco]] – ''Adolescence'' (Netflix) as Manda Miller
+|-
+| style="vertical-align:top;" width="50%"| {{Award category|#FAEB86|[[Actor Award for Outstanding Performance by a Male Actor in a Drama Series|Outstanding Performance by a Male Actor in a Drama Series]]}}
+* '''[[Noah Wyle]] – ''[[The Pitt]]'' ([[HBO Max]]) as [[Michael Robinavitch|Dr. Michael "Robby" Robinavitch]]'''
+** [[Sterling K. Brown]] – ''[[Paradise (2025 TV series)|Paradise]]'' ([[Hulu]]) as Xavier Collins
+** [[Billy Crudup]] – ''[[The Morning Show (American TV series)|The Morning Show]]'' ([[Apple TV (streaming service)|Apple TV]]) as Cory Ellison
+** [[Walton Goggins]] – ''[[The White Lotus]]'' ([[HBO]]) as Rick Hatchett
+** [[Gary Oldman]] – ''[[Slow Horses]]'' (Apple TV) as Jackson Lamb
+| style="vertical-align:top;" width="50%"| {{Award category|#FAEB86|[[Actor Award for Outstanding Performance by a Female Actor in a Drama Series|Outstanding Performance by a Female Actor in a Drama Series]]}}
+* '''[[Keri Russell]] – ''[[The Diplomat (American TV series)|The Diplomat]]'' (Netflix) as Kate Wyler'''
+** [[Britt Lower]] – ''[[Severance (TV series)|Severance]]'' (Apple TV) as [[Helly R.|Helena Eagan / Helly R.]]
+** [[Parker Posey]] – ''[[The White Lotus]]'' (HBO) as Victoria Ratliff
+** [[Rhea Seehorn]] – ''[[Pluribus (TV series)|Pluribus]]'' (Apple TV) as [[Carol Sturka]]
+** [[Aimee Lou Wood]] – ''The White Lotus'' (HBO) as Chelsea
+|-
+| style="vertical-align:top;" width="50%"| {{Award category|#FAEB86|[[Actor Award for Outstanding Performance by a Male Actor in a Comedy Series|Outstanding Performance by a Male Actor in a Comedy Series]]}}
+* '''[[Seth Rogen]] – ''[[The Studio (TV series)|The Studio]]'' (Apple TV) as Matt Remick'''
+** [[Ike Barinholtz]] – ''The Studio'' (Apple TV) as Sal Saperstein
+** [[Adam Brody]] – ''[[Nobody Wants This]]'' (Netflix) as Noah Roklov
+** [[Ted Danson]] – ''[[A Man on the Inside]]'' (Netflix) as Charles Nieuwendyk
+** [[Martin Short]] – ''[[Only Murders in the Building]]'' (Hulu) as Oliver Putnam
+| style="vertical-align:top;" width="50%"| {{Award category|#FAEB86|[[Actor Award for Outstanding Performance by a Female Actor in a Comedy Series|Outstanding Performance by a Female Actor in a Comedy Series]]}}
+* '''[[Catherine O'Hara]] – ''[[The Studio (TV series)|The Studio]]'' (Apple TV) as Patty Leigh {{small|(posthumous)}}'''
+** [[Kathryn Hahn]] – ''The Studio'' (Apple TV) as Maya Mason
+** [[Jenna Ortega]] – ''[[Wednesday (TV series)|Wednesday]]'' (Netflix) as [[Wednesday Addams]]
+** [[Jean Smart]] – ''[[Hacks (TV series)|Hacks]]'' (HBO Max) as Deborah Vance
+** [[Kristen Wiig]] – ''[[Palm Royale]]'' (Apple TV) as Maxine Simmons
+|-
+| colspan="2" style="vertical-align:top;" width="50%"| {{Award category|#FAEB86|[[Actor Award for Outstanding Performance by an Ensemble in a Drama Series|Outstanding Performance by an Ensemble in a Drama Series]]}}
+* '''''[[The Pitt]]'' (HBO Max) – Amielynn Abellera, [[Shabana Azeez]], [[Patrick Ball (actor)|Patrick Ball]], [[Isa Briones]], [[Jalen Thomas Brooks]], [[Taylor Dearden]], [[Fiona Dourif]], [[Supriya Ganesh]], [[Joanna Going]], [[Gerran Howell]], [[Michael Hyatt]], [[Tracy Ifeachor]], [[Katherine LaNasa]], Krystel V. McNeil, Brandon Mendez Homer, [[Alexandra Metz]], [[Tracy Vilar]], [[Kristin Villanueva]], and [[Noah Wyle]]'''
+** ''[[The Diplomat (American TV series)|The Diplomat]]'' (Netflix) – [[Ali Ahn]], [[Penny Downie]], [[Rosaline Elbay]], [[Ato Essandoh]], [[David Gyasi]], [[Rory Kinnear]], [[Nana Mensah]], Graham Miller, [[Keri Russell]], and [[Rufus Sewell]]
+** ''[[Landman (TV series)|Landman]]'' ([[Paramount+]]) – [[Paulina Chávez]], [[Mark Collie]], [[Sam Elliott]], [[Colm Feore]], [[Andy Garcia]], [[James Jordan (actor)|James Jordan]], [[Ali Larter]], [[Jacob Lofland]], Caleb Martin, [[Demi Moore]], [[Michelle Randolph]], Mustafa Speaks, [[Billy Bob Thornton]], and [[Kayla Wallace]]
+** ''[[Severance (TV series)|Severance]]'' (Apple TV) – [[Patricia Arquette]], [[Sarah Bock]], [[Michael Chernus]], [[Zach Cherry]], [[Dichen Lachman]], [[Britt Lower]], [[Ólafur Darri Ólafsson|Darri Ólafsson]], [[Adam Scott]], [[Tramell Tillman]], [[Jen Tullock]], [[John Turturro]], and [[Christopher Walken]]
+** ''[[The White Lotus]]'' (HBO) – [[Leslie Bibb]], [[Carrie Coon]], [[Nicholas Duvernay]], [[Arnas Fedaravicius]], [[Christian Friedel]], [[Scott Glenn]], [[Walton Goggins]], [[Jon Gries]], [[Dom Hetrakul]], [[Sarah Catherine Hook]], [[Jason Isaacs]], [[Yuri Kolokolnikov]], [[Julian Kostov]], [[Charlotte Le Bon]], [[Lisa (rapper)|Lalisa Manobal]], [[Michelle Monaghan]], [[Sam Nivola]], [[Morgana O'Reilly]], [[Patravadi Mejudhon|Lek Patravadi]], Shalini Peiris, [[Parker Posey]], [[Sam Rockwell]], [[Natasha Rothwell]], [[Patrick Schwarzenegger]], [[Tayme Thapthimthong]], and [[Aimee Lou Wood]]
+|-
+| colspan="2" style="vertical-align:top;" width="50%"| {{Award category|#FAEB86|[[Actor Award for Outstanding Performance by an Ensemble in a Comedy Series|Outstanding Performance by an Ensemble in a Comedy Series]]}}
+* '''''[[The Studio (TV series)|The Studio]]'' (Apple TV) – [[Ike Barinholtz]], [[Kathryn Hahn]], [[Catherine O'Hara]] {{small|(posthumous)}}, [[Seth Rogen]], and [[Chase Sui Wonders]]'''
+** ''[[Abbott Elementary]]'' ([[American Broadcasting Company|ABC]]) – [[Quinta Brunson]], [[William Stanford Davis]], [[Janelle James]], [[Chris Perfetti]], [[Sheryl Lee Ralph]], [[Lisa Ann Walter]], and [[Tyler James Williams]]
+** ''[[The Bear (TV series)|The Bear]]'' (FX) – [[Lionel Boyce]], [[Liza Colón-Zayas]], [[Ayo Edebiri]], [[Abby Elliott]], [[Edwin Lee Gibson]], [[Corey Hendrix]], [[Andrew Lopez]], [[Matty Matheson]], [[Ebon Moss-Bachrach]], [[Oliver Platt]], [[Sarah Ramos]], [[Ricky Staffieri]], and [[Jeremy Allen White]]
+** ''[[Hacks (TV series)|Hacks]]'' (HBO Max) – [[Rose Abdoo]], [[Dan Bucatinsky]], [[Carl Clemons-Hopkins]], [[Paul W. Downs]], [[Hannah Einbinder]], [[Mark Indelicato]], [[Jean Smart]], [[Megan Stalter]], and [[Michaela Watkins]]
+** ''[[Only Murders in the Building]]'' (Hulu) – [[Michael Cyril Creighton]], [[Beanie Feldstein]], [[Jermaine Fowler]], [[Selena Gomez]], [[Jackie Hoffman]], [[Steve Martin]], [[Martin Short]], and [[Dianne Wiest]]
+|-
+| style="vertical-align:top;" width="50%" colspan="2"| {{Award category|#FAEB86|[[Actor Award for Outstanding Action Performance by a Stunt Ensemble in a Television Series|Outstanding Action Performance by a Stunt Ensemble in a Television Series]]}}
+* '''''[[The Last of Us (TV series)|The Last of Us]]'' (HBO)'''
+** ''[[Andor]]'' ([[Disney+]])
+** ''[[Landman (TV series)|Landman]]'' (Paramount+)
+** ''[[Squid Game]]'' (Netflix)
+** ''[[Stranger Things]]'' (Netflix)
+|}
+
+===SAG-AFTRA Life Achievement Award===
+* [[Harrison Ford]]
+
+==In Memoriam==
+The "In Memoriam" segment, introduced by [[Sarah Paulson]], paid tribute to actors who died in 2025 and early 2026.<ref>{{cite magazine |url=https://people.com/sarah-paulson-pays-tribute-to-friend-diane-keaton-at-2026-actor-awards-11916950 |title=Sarah Paulson Introduces Actor Awards 'In Memoriam' Segment Featuring Her Late Friend Diane Keaton |last1=Blanchet |first1=Brenton |last2=Esquibias |first2=Liza |magazine=[[People (magazine)|People]] |date=March 1, 2026 |access-date=March 1, 2026}}</ref>
+
+{{div col}}
+
+* [[James Van Der Beek]]
+* [[Jerry Adler]]
+* [[Melanie Watson Bernhardt]]
+* [[Gil Gerard]]
+* [[Peter Kwong (actor)|Peter Kwong]]
+* [[Eric Dane]]
+* [[Terence Stamp]]
+* [[Isiah Whitlock Jr.]]
+* [[Anthony Geary]]
+* [[Pat Finn]]
+* [[Jean Marsh]]
+* [[Elizabeth Franz]]
+* [[Bobby Sherman]]
+* [[James McEachin]]
+* Dawn Didawick
+* [[David Johansen]]
+* [[Richard Chamberlain]]
+* [[Michelle Trachtenberg]]
+* [[Valerie Mahaffey]]
+* [[Denis Arndt]]
+* [[Peter Greene]]
+* [[Sally Kirkland]]
+* [[Lar Park Lincoln]]
+* [[Ron Dean]]
+* [[Cary-Hiroyuki Tagawa]]
+* [[Samantha Eggar]]
+* [[Udo Kier]]
+* [[Wings Hauser]]
+* [[Pat Crowley]]
+* Sheila Ivy Traister
+* [[Jay North]]
+* [[Connie Francis]]
+* [[Stephen Mendillo]]
+* [[Tristan Rogers]]
+* [[Graham Greene (actor)|Graham Greene]]
+* [[Harris Yulin]]
+* [[Polly Holliday]]
+* [[Nicky Katt]]
+* [[Robert Carradine]]
+* [[Marcia Rodd]]
+* [[Peter Jason]]
+* [[Priscilla Pointer]]
+* [[Gailard Sartain]]
+* [[Aki Aleong]]
+* [[Sian Barbara Allen]]
+* [[Alfie Wise]]
+* [[Clive Revill]]
+* [[Eileen Fulton]]
+* [[Rick Hurst]]
+* [[Brigitte Bardot]]
+* [[Robert Trebor]]
+* [[Joe Don Baker]]
+* [[James Ransone]]
+* [[Tom Noonan]]
+* [[Claudia Cardinale]]
+* [[T. K. Carter]]
+* [[Pippa Scott]]
+* [[Danny Seagren]]
+* [[Ronnie Rondell Jr.]]
+* [[Michael Madsen]]
+* [[Loni Anderson]]
+* [[Lynn Hamilton (actress)|Lynn Hamilton]]
+* [[George Wendt]]
+* [[Danielle Spencer (American actress)|Danielle Spencer]]
+* [[Ruth Buzzi]]
+* [[Demond Wilson]]
+* [[Renée Victor]]
+* [[Jonathan Joss]]
+* [[Bud Cort]]
+* [[Loretta Swit]]
+* [[Diane Ladd]]
+* [[Julian McMahon]]
+* [[June Lockhart]]
+* [[Rob Reiner]]
+* [[Malcolm-Jamal Warner]]
+* [[Robert Duvall]]
+* [[Gene Hackman]]
+* [[Val Kilmer]]
+* [[Catherine O'Hara]]
+* [[Diane Keaton]]
+* [[Robert Redford]]
+
+{{div col end}}
+
+==Presenters==
+The following individuals, listed in order of appearance, presented the following categories:<ref>{{cite press release |url=https://www.actorawards.org/media/news/releases/presenters-announces-32nd-annual-actor-awards-presented-sag-aftra |title=Presenters Announced for the 32nd Annual Actor Awards Presented by SAG-AFTRA |publisher=[[Actor Awards]] |date=February 27, 2026 |access-date=February 28, 2026 |archive-date=February 28, 2026 |archive-url=https://web.archive.org/web/20260228125154/https://www.actorawards.org/media/news/releases/presenters-announces-32nd-annual-actor-awards-presented-sag-aftra |url-status=live}}</ref>
+
+{| class="wikitable plainrowheaders sortable"
+|+ Presenters
+|-
+! scope="col"| Name(s)
+! scope="col"| Role
+|-
+| scope="row"| {{sortname|Kristen|Wiig}}<br>[[Teyana Taylor]]<br>[[Delroy Lindo]]<br>[[Kate Hudson]]<br>[[Michael J. Fox]]
+| "I Am An Actor" segment
+|-
+| scope="row"| {{sortname|Kathryn|Hahn}}<br>[[Connor Storrie]]
+| Presented [[Actor Award for Outstanding Performance by a Female Actor in a Drama Series|Outstanding Performance by a Female Actor in a Drama Series]]
+|-
+| scope="row"| {{sortname|Jenna|Ortega}}
+| Presented [[Actor Award for Outstanding Performance by a Male Actor in a Comedy Series|Outstanding Performance by a Male Actor in a Comedy Series]]
+|-
+| scope="row"| {{sortname|Jacob|Elordi}}<br>[[Mia Goth]]<br>[[Christoph Waltz]]
+| Presented the film ''[[Frankenstein (2025 film)|Frankenstein]]'' on the Outstanding Performance by a Cast in a Motion Picture segment
+|-
+| scope="row"| {{sortname|Sterling|K. Brown}}<br>[[Janelle James]]
+| Presented [[Actor Award for Outstanding Performance by a Female Actor in a Television Movie or Limited Series|Outstanding Performance by a Female Actor in a Television Movie or Limited Series]]
+|-
+| scope="row"| {{sortname|Benicio|del Toro}}<br>[[Teyana Taylor]]<br>[[Regina Hall]]<br>[[Chase Infiniti]]
+| Presented the film ''[[One Battle After Another]]'' on the Outstanding Performance by a Cast in a Motion Picture segment
+|-
+| scope="row"| {{sortname|Lisa|Kudrow}}
+| Presented [[Actor Award for Outstanding Performance by a Female Actor in a Comedy Series|Outstanding Performance by a Female Actor in a Comedy Series]]
+|-
+| scope="row"| {{sortname|Jessie|Buckley}}<br>[[Paul Mescal]]
+| Presented the film ''[[Hamnet (film)|Hamnet]]'' on the Outstanding Performance by a Cast in a Motion Picture segment
+|-
+| scope="row"| {{sortname|Paul|W. Downs}}<br>[[Megan Stalter]]
+| Presented [[Actor Award for Outstanding Performance by a Male Actor in a Drama Series|Outstanding Performance by a Male Actor in a Drama Series]]
+|-
+| scope="row"| {{sortname|Jenna|Fischer}}<br>[[Mindy Kaling]]<br>[[Ellie Kemper]]<br>[[Angela Kinsey]]
+| Presented [[Actor Award for Outstanding Performance by an Ensemble in a Comedy Series|Outstanding Performance by an Ensemble in a Comedy Series]]
+|-
+| scope="row"| {{sortname|Damson|Idris}}<br>[[Yerin Ha]]
+| Presented [[Actor Award for Outstanding Performance by a Male Actor in a Television Movie or Limited Series|Outstanding Performance by a Male Actor in a Television Movie or Limited Series]]
+|-
+| scope="row"| {{sortname|Michael|B. Jordan}}<br>[[Wunmi Mosaku]]<br>[[Miles Caton]]<br>[[Delroy Lindo]]
+| Presented the film ''[[Sinners (2025 film)|Sinners]]'' on the Outstanding Performance by a Cast in a Motion Picture segment
+|-
+| scope="row"| {{sortname|Claire|Danes}}<br>[[Damian Lewis]]
+| Presented [[Actor Award for Outstanding Performance by an Ensemble in a Drama Series|Outstanding Performance by an Ensemble in a Drama Series]]
+|-
+| scope="row"| {{sortname|Allison|Janney}}
+| Presented [[Actor Award for Outstanding Performance by a Male Actor in a Supporting Role|Outstanding Performance by a Male Actor in a Supporting Role]]
+|-
+| scope="row"| {{sortname|Tyler|Okonma|Tyler, the Creator}}<br>[[Timothée Chalamet]]<br>[[Odessa A'zion]]<br>[[Gwyneth Paltrow]]
+| Presented the film ''[[Marty Supreme]]'' on the Outstanding Performance by a Cast in a Motion Picture segment
+|-
+| scope="row"| {{sortname|Woody|Harrelson}}
+| Presented the [[SAG-AFTRA Life Achievement Award]] for [[Harrison Ford]]
+|-
+| scope="row"| {{sortname|Sean|Astin}}
+| [[SAG-AFTRA]] President's remarks
+|-
+| scope="row"| {{sortname|Orlando|Bloom}}
+| Presented [[Actor Award for Outstanding Performance by a Female Actor in a Supporting Role|Outstanding Performance by a Female Actor in a Supporting Role]]
+|-
+| scope="row"| {{sortname|Sarah|Paulson}}
+| Presented the In Memoriam tribute
+|-
+| scope="row"| {{sortname|Andy|Garcia}}
+| Presented [[Actor Award for Outstanding Performance by a Female Actor in a Leading Role|Outstanding Performance by a Female Actor in a Leading Role]]
+|-
+| scope="row"| {{sortname|Viola|Davis}}
+| Presented [[Actor Award for Outstanding Performance by a Male Actor in a Leading Role|Outstanding Performance by a Male Actor in a Leading Role]]
+|-
+| scope="row"| {{sortname|Samuel|L. Jackson}}
+| Presented [[Actor Award for Outstanding Performance by a Cast in a Motion Picture|Outstanding Performance by a Cast in a Motion Picture]]
+|}
+
+==Multiple nominations==
+{{col-begin}}
+
+{{col-2}}
+
+===Film===
+{| class="wikitable plainrowheaders" style="text-align: center"
+|-
+! scope="col" style="width:55px;"| Nominations
+! scope="col" style="text-align:center;"| Film
+|-
+| scope="row"| 7
+| ''[[One Battle After Another]]''
+|-
+| scope="row"| 5
+| ''[[Sinners (2025 film)|Sinners]]''
+|-
+| scope="row" rowspan="3"| 3
+| ''[[Frankenstein (2025 film)|Frankenstein]]''
+|-
+| ''[[Hamnet (film)|Hamnet]]''
+|-
+| ''[[Marty Supreme]]''
+|-
+| scope="row"| 2
+| ''[[Bugonia (film)|Bugonia]]''
+|}
+
+{{col-2}}
+
+===Television===
+{| class="wikitable plainrowheaders" style="text-align: center"
+|-
+! scope="col" style="width:55px;"| Nominations
+! scope="col" style="text-align:center;"| Series
+|-
+| scope="row"| 5
+| ''[[The Studio (TV series)|The Studio]]''
+|-
+| scope="row" rowspan="2"| 4
+| ''[[Adolescence (TV series)|Adolescence]]''
+|-
+| ''[[The White Lotus]]''
+|-
+| scope="row" rowspan="7"| 2
+| ''[[The Beast in Me (TV series)|The Beast in Me]]''
+|-
+| ''[[The Diplomat (American TV series)|The Diplomat]]''
+|-
+| ''[[Hacks (TV series)|Hacks]]''
+|-
+| ''[[Landman (TV series)|Landman]]''
+|-
+| ''[[Only Murders in the Building]]''
+|-
+| ''[[The Pitt]]''
+|-
+| ''[[Severance (TV series)|Severance]]''
+|}
+
+{{col-end}}
+
+==Multiple wins==
+{{col-begin}}
+
+{{col-2}}
+
+===Film===
+{| class="wikitable plainrowheaders" style="text-align: center"
+|-
+! scope="col" style="width:55px;"| Wins
+! scope="col" style="text-align:center;"| Film
+|-
+| scope="row"| 2
+| ''[[Sinners (2025 film)|Sinners]]''
+|}
+
+{{col-2}}
+
+===Television===
+{| class="wikitable plainrowheaders" style="text-align: center"
+|-
+! scope="col" style="width:55px;"| Wins
+! scope="col" style="text-align:center;"| Series
+|-
+| scope="row"| 3
+| ''[[The Studio (TV series)|The Studio]]''
+|-
+| scope="row"| 2
+| ''[[The Pitt]]''
+|}
+
+{{col-end}}
+
+==Notes==
+{{notelist|2}}
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|actorawards.org}}
+* {{IMDb title|38946993}}
+
+{{SAGAwards}}
+
+{{DEFAULTSORT:Actor Awards, 32nd}}
+[[Category:Screen Actors Guild Awards|*2025]]
+[[Category:2025 film awards]]
+[[Category:2026 in Los Angeles]]
+[[Category:2026 television awards]]
+[[Category:2025 in American cinema]]
+[[Category:2025 in American television]]
+[[Category:March 2026 in the United States]]
+[[Category:2026 awards in the United States]]

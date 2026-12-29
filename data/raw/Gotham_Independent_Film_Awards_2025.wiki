@@ -1,0 +1,223 @@
+{{Short description|Annual US film awards ceremony}}
+{{Use mdy dates|date=December 2025}}
+{{Infobox award
+| name             = 35th Annual Gotham Film Awards
+| image            = Gotham Independent Film Awards 2025.png
+| image_size       = 300px
+| date             = {{start date|2025|12|01}}
+| location         = [[55 Wall Street|Cipriani Wall Street]], New York
+| country          = United States
+| presenter        = [[The Gotham Film & Media Institute]]
+| award1_type      = Best Feature
+| award1_winner    = ''[[One Battle After Another]]''
+| award2_type      = Best Director
+| award2_winner    = [[Jafar Panahi]] – ''[[It Was Just an Accident]]''
+| most_wins        = ''[[It Was Just an Accident]]'' (3)
+| most_nominations = ''[[One Battle After Another]]'' (6)
+| previous         = [[Gotham Independent Film Awards 2024|34th]]
+| main             = [[Gotham Awards]]
+| next             = [[Gotham Independent Film Awards 2026|36th]]
+}}
+
+The '''35th Annual Gotham Film Awards''', presented by [[the Gotham Film & Media Institute]], were held on December 1, 2025, at [[55 Wall Street|Cipriani Wall Street]] in [[New York City]].<ref>{{cite web |last=Anderson |first=Erik |title=35th Annual Gotham Film Awards Submissions Now Open |url=https://awardswatch.com/35th-annual-gotham-film-awards-submissions-now-open/ |access-date=September 28, 2025 |publisher=AwardsWatch |date=August 12, 2025}}</ref><ref>{{cite web |last1=Tangcay |first1=Jazz |last2=Mendoza |first2=Leia |last3=McGowan |first3=Andrew |last4=Levy |first4=Giana |title=''The Running Man'' Delays November Release Date by One Week – Film News in Brief |url=https://variety.com/2025/film/news/film-news-in-brief-aug-11-2025-1236486588/ |access-date=September 28, 2025 |work=[[Variety (magazine)|Variety]] |date=August 14, 2025}}</ref><ref>{{cite web |last1=Goldsmith |first1=Jill |last2=Pedersen |first2=Erik |title=Gotham Awards: ''One Battle After Another'' Takes Best Feature; Three Wins for Jafar Panahi – Full List |url=https://deadline.com/2025/12/gotham-awards-2025-winners-list-1236631811/ |access-date=December 1, 2025 |work=[[Deadline Hollywood]] |date=December 1, 2025}}</ref><ref>{{cite web |last=Davis |first=Clayton |title=Gotham Awards: ''One Battle After Another'' Wins Best Feature as Jafar Panahi's ''It Was Just an Accident'' Takes Three Prizes |url=https://variety.com/2025/film/awards/gotham-awards-winners-2025-1236595886/ |access-date=December 1, 2025 |work=[[Variety (magazine)|Variety]] |date=December 1, 2025}}</ref><ref>{{cite web |last=Lewis |first=Hilary |title=Gotham Film Awards: ''One Battle After Another'' Wins Best Feature; Jafar Panahi's ''It Was Just an Accident'' Sweeps |url=https://www.hollywoodreporter.com/movies/movie-news/2025-gotham-film-awards-winners-list-1236437998/ |access-date=December 1, 2025 |work=[[The Hollywood Reporter]] |date=December 1, 2025}}</ref>
+
+The nominees were announced on October 28, 2025.<ref>{{cite web |last=Goldsmith |first=Jill |title=Gotham Awards Film Nominations: ''One Battle After Another'' Leads Pack; Multiple Noms for ''If I Had Legs I'd Kick You'', ''It Was Just An Accident'', ''No Other Choice'' |url=https://deadline.com/2025/10/2025-gotham-award-nominations-1236599967/ |access-date=October 28, 2025 |work=[[Deadline Hollywood]] |date=October 28, 2025}}</ref><ref>{{cite web |last=Lewis |first=Hilary |title=Gotham Film Awards Nominations: ''One Battle After Another'' Leads with a Record Six Nods |url=https://www.hollywoodreporter.com/lists/2025-gotham-film-awards-nominations-nominees-list/ |access-date=November 7, 2025 |work=[[The Hollywood Reporter]] |date=October 28, 2025}}</ref><ref>{{cite press release |title=Nominations Announced for 35th Annual Gotham Film Awards |url=https://thegotham.org/press/nominations-announced-for-35th-annual-gotham-film-awards/ |publisher=[[The Gotham Film & Media Institute]] |access-date=November 7, 2025 |location=New York, NY |date=October 28, 2025}}</ref> ''[[One Battle After Another]]'' led the nominations with a record six, followed by ''[[If I Had Legs I'd Kick You]]'' with four, and ''[[It Was Just an Accident]]'' and ''[[No Other Choice]]'', both with three each.
+
+The film ''[[Frankenstein (2025 film)|Frankenstein]]'' ([[Guillermo del Toro]], [[Oscar Isaac]], and [[Jacob Elordi]]), [[Noah Baumbach]], [[Tessa Thompson]], [[Luca Guadagnino]] and [[Julia Roberts]], [[Hugh Jackman]] and [[Kate Hudson]], [[Jeremy Allen White]] and [[Scott Cooper (director)|Scott Cooper]], and the cast of ''[[Sinners (2025 film)|Sinners]]'' received tribute awards.<ref name="Vanguard Tribute">{{cite web |last1=Levy |first1=Giana |title=Guillermo del Toro, Oscar Isaac and Jacob Elordi to Receive Gotham Vanguard Tribute for ''Frankenstein'' (Exclusive) |url=https://variety.com/2025/film/news/guillermo-del-toro-frankenstein-gotham-vanguard-tribute-1236544950/ |access-date=October 10, 2025 |work=[[Variety (magazine)|Variety]] |date=October 9, 2025}}</ref><ref name="Director Tribute">{{cite web |last=Lewis |first=Hilary |title=Noah Baumbach to Receive Director Tribute at 2025 Gotham Film Awards (Exclusive) |url=https://www.hollywoodreporter.com/movies/movie-news/noah-baumbach-director-tribute-gotham-awards-1236408429/ |access-date=October 25, 2025 |work=[[The Hollywood Reporter]] |date=October 23, 2025}}</ref><ref name="Spotlight Tribute">{{cite web |last=Hipes |first=Patrick |title=''Hedda'' Star Tessa Thompson to Receive Gotham Film Awards' Spotlight Award |url=https://deadline.com/2025/10/tessa-thompson-gotham-awards-hedda-1236592621/ |access-date=October 22, 2025 |work=[[Deadline Hollywood]] |date=October 21, 2025}}</ref><ref name="Visionary Tribute">{{cite web |url=https://deadline.com/2025/11/after-the-hunt-luca-guadagnino-julia-roberts-gotham-tribute-1236615927/ |title=''After the Hunt'' Duo Luca Guadagnino & Julia Roberts Set for Gotham Awards' Visionary Tribute |last=Hipes |first=Patrick |work=[[Deadline Hollywood]] |date=November 13, 2025 |access-date=November 13, 2025}}</ref><ref name="Musical Tribute">{{cite web |url=https://deadline.com/2025/11/song-sung-blue-hugh-jackman-kate-hudson-gotham-tribute-1236605742/ |title=''Song Sung Blue'' Stars Hugh Jackman & Kate Hudson to Receive Inaugural Musical Tribute at Gotham Film Awards |work=[[Deadline Hollywood]] |last=Hipes |first=Patrick |date=November 4, 2025 |access-date=November 5, 2025}}</ref><ref name="Cultural Icon Tribute">{{cite web |url=https://deadline.com/2025/11/gotham-awards-jeremy-allen-white-scott-cooper-tribute-pringsteen-1236608689/ |title=Gotham Awards Set Jeremy Allen White & Scott Cooper Cultural Icon Tribute for ''Springsteen'' |work=[[Deadline Hollywood]] |last=Goldsmith |first=Jill |date=November 6, 2025 |access-date=November 7, 2025}}</ref><ref name="Ensemble Tribute">{{cite web |url=https://deadline.com/2025/10/gotham-film-awards-sinners-ensemble-tribute-1236587370/ |title=''Sinners'' Cast Set for Ensemble Tribute at 2025 Gotham Film Awards |last=Grobar |first=Matt |work=[[Deadline Hollywood]] |date=October 16, 2025 |access-date=October 16, 2025}}</ref>
+
+==Winners and nominees==
+[[File:Paul Thomas Anderson in 2025.jpg|right|thumb|150px|[[Paul Thomas Anderson]], Best Feature co-winner]]
+[[File:Jafar Panahi at 2025 Cannes Film Festival Photocall.jpg|right|thumb|150px|[[Jafar Panahi]], Best Director and Best Original Screenplay winner, and Best International Feature co-winner]]
+[[File:Akinola Davies at 2025 Cannes Photocall for My Father's Shadow 2.jpg|right|thumb|150px|[[Akinola Davies Jr.]], Breakthrough Director winner]]
+[[File:Harry Lighton on the Green Carpet at the 2025 Zurich Film Festival 05.jpg|right|thumb|150px|[[Harry Lighton]], Best Adapted Screenplay winner]]
+[[File:Sope Dirisu at 2025 Cannes Photocall for My Father's Shadow 3.jpg|right|thumb|150px|[[Sope Dirisu|Sopé Dìrísù]], Outstanding Lead Performance winner]]
+[[File:Wunmi Mosaku - Sinners (cropped).jpg|right|thumb|150px|[[Wunmi Mosaku]], Outstanding Supporting Performance winner]]
+
+{| class="wikitable" role="presentation"
+| colspan="2" style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Feature|Best Feature]]}}
+* '''''[[One Battle After Another]]'' – [[Paul Thomas Anderson]], [[Sara Murphy (film producer)|Sara Murphy]], and [[Adam Somner]], producers'''
+** ''[[Bugonia (film)|Bugonia]]'' – [[Ari Aster]], [[Ed Guiney]], [[Lars Knudsen (producer)|Lars Knudsen]], Jerry Kyoungboum Ko, [[Yorgos Lanthimos]], [[Miky Lee]], [[Andrew Lowe (producer)|Andrew Lowe]], and [[Emma Stone]], producers
+** ''[[East of Wall]]'' – Kate Beecroft, Shannon Moss, Melanie Ramsayer, and Lila Yacoub, producers
+** ''[[Familiar Touch]]'' – Alexandra Byer, [[Sarah Friedland]], and Matthew Thurm, producers
+** ''[[Hamnet (film)|Hamnet]]'' – [[Nicolas Gonda]], [[Pippa Harris]], [[Liza Marshall]], [[Sam Mendes]], and [[Steven Spielberg]], producers
+** ''[[If I Had Legs I'd Kick You]]'' – [[Ronald Bronstein]], [[Eli Bush]], Richie Doyle, Conor Hannon, [[Sara Murphy (film producer)|Sara Murphy]], [[Josh Safdie]], and Ryan Zacarias, producers
+** ''[[Lurker (film)|Lurker]]'' – Galen Core, [[Archie Madekwe]], Marc Marrie, [[Charlie McDowell]], Francesco Melzi d'Eril, Duncan Montgomery, Alex Orlovsky, Olmo Schnabel, and Jack Selby, producers
+** ''[[Sorry, Baby (2025 film)|Sorry, Baby]]'' – Mark Ceryak, [[Barry Jenkins]], and [[Adele Romanski]], producers
+** ''[[The Testament of Ann Lee]]'' – [[Brady Corbet]], [[Mona Fastvold]], Joshua Horsfield, Gregory Jankilevitsch, Mark Lampert, Lillian LaSalle, [[Andrew Morrison (filmmaker)|Andrew Morrison]], Viktória Petrányi, and [[Klaudia Śmieja-Rostworowska]], producers
+** ''[[Train Dreams (film)|Train Dreams]]'' – [[Michael Heimler]], [[Will Janowitz]], Marissa McMahon, [[Ashley Schlaifer]], and [[Teddy Schwarzman]], producers
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Director|Best Director]]}}
+* '''[[Jafar Panahi]] – ''[[It Was Just an Accident]]'''''
+** [[Mary Bronstein]] – ''[[If I Had Legs I'd Kick You]]''
+** [[Kelly Reichardt]] – ''[[The Mastermind (2025 film)|The Mastermind]]''
+** [[Paul Thomas Anderson]] – ''[[One Battle After Another]]''
+** [[Oliver Laxe]] – ''[[Sirāt (film)|Sirāt]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Director|Breakthrough Director]]}}
+* '''[[Akinola Davies Jr.]] – ''[[My Father's Shadow]]'''''
+** [[Constance Tsang]] – ''[[Blue Sun Palace]]''
+** Carson Lund – ''[[Eephus]]''
+** [[Sarah Friedland]] – ''[[Familiar Touch]]''
+** [[Harris Dickinson]] – ''[[Urchin (2025 film)|Urchin]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Original Screenplay|Best Original Screenplay]]}}
+* '''''[[It Was Just an Accident]]'' – [[Jafar Panahi]]'''
+** ''[[If I Had Legs I'd Kick You]]'' – [[Mary Bronstein]]
+** ''[[The Secret Agent (2025 film)|The Secret Agent]]'' – [[Kleber Mendonça Filho]]
+** ''[[Sorry, Baby (2025 film)|Sorry, Baby]]'' – [[Eva Victor]]
+** ''[[Sound of Falling]]'' – [[Mascha Schilinski]] and Louise Peter
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Adapted Screenplay|Best Adapted Screenplay]]}}
+* '''''[[Pillion (film)|Pillion]]'' – [[Harry Lighton]]'''
+** ''[[No Other Choice]]'' – [[Park Chan-wook]], [[Lee Kyoung-mi]], Ja-hye Lee, and [[Don McKellar]]
+** ''[[One Battle After Another]]'' – [[Paul Thomas Anderson]]
+** ''[[Preparation for the Next Life (film)|Preparation for the Next Life]]'' – [[Martyna Majok]]
+** ''[[Train Dreams (film)|Train Dreams]]'' – [[Clint Bentley]] and [[Greg Kwedar]]
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Documentary|Best Documentary Feature]]}}
+* '''''[[My Undesirable Friends: Part I — Last Air in Moscow]]'' – [[Julia Loktev]], director; Julia Loktev, producer'''
+** ''[[2000 Meters to Andriivka]]'' – [[Mstyslav Chernov]], director; [[Raney Aronson-Rath]], Mstyslav Chernov, and [[Michelle Mizner]], producers
+** ''[[BLKNWS: Terms & Conditions]]'' – [[Kahlil Joseph (filmmaker)|Kahlil Joseph]], director; Onye Anyanwu, Kahlil Joseph, David Linde, Anikah McLaren, James Shani, and [[Steven Soderbergh]], producers
+** ''[[The Perfect Neighbor]]'' – [[Geeta Gandbhir]], director; [[Sam Bisbee]], Geeta Gandbhir, [[Nikon Kwantu]], and [[Alisa Payne]], producers
+** ''[[Put Your Soul on Your Hand and Walk]]'' – [[Sepideh Farsi]], director; Javad Djavahery and Sepideh Farsi, producers
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best International Feature|Best International Feature]]}}
+* '''''[[It Was Just an Accident]]'' – Philippe Martin and [[Jafar Panahi]], producers'''
+** ''[[No Other Choice]]'' – [[Park Chan-wook]], Alexandre Gavras, Michèle Ray Gavras, and Back Jisun, producers
+** ''[[Nouvelle Vague (2025 film)|Nouvelle Vague]]'' – Laurent Pétin and Michèle Pétin, producers
+** ''[[Resurrection (2025 film)|Resurrection]]'' – [[Charles Gillibert]], Yang Lele, and Shan Zuolong, producers
+** ''[[Sound of Falling]]'' – Lucas Schmidt and Maren Schmitt, producers
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Outstanding Lead Performance|Outstanding Lead Performance]]}}
+* '''[[Sope Dirisu|Sopé Dìrísù]] – ''[[My Father's Shadow]]'' as Folarin'''
+** [[Jessie Buckley]] – ''[[Hamnet (film)|Hamnet]]'' as [[Anne Hathaway (wife of Shakespeare)|Agnes Shakespeare]]
+** [[Rose Byrne]] – ''[[If I Had Legs I'd Kick You]]'' as Linda
+** [[Lee Byung-hun]] – ''[[No Other Choice]]'' as Yoo Man-su
+** [[Ethan Hawke]] – ''[[Blue Moon (2025 film)|Blue Moon]]'' as [[Lorenz Hart]]
+** [[Jennifer Lawrence]] – ''[[Die My Love]]'' as Grace
+** [[Wagner Moura]] – ''[[The Secret Agent (2025 film)|The Secret Agent]]'' as Marcelo Alves / Armando Solimões / Fernando Solimões
+** [[Josh O'Connor]] – ''[[The Mastermind (2025 film)|The Mastermind]]'' as James Blaine "J.B." Mooney
+** [[Amanda Seyfried]] – ''[[The Testament of Ann Lee]]'' as [[Ann Lee]]
+** [[Tessa Thompson]] – ''[[Hedda (2025 film)|Hedda]]'' as Hedda Gabler
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Outstanding Supporting Performance|Outstanding Supporting Performance]]}}
+* '''[[Wunmi Mosaku]] – ''[[Sinners (2025 film)|Sinners]]'' as Annie'''
+** [[Benicio del Toro]] – ''[[One Battle After Another]]'' as Sergio St. Carlos
+** [[Jacob Elordi]] – ''[[Frankenstein (2025 film)|Frankenstein]]'' as [[Frankenstein's monster|The Creature]]
+** [[Inga Ibsdotter Lilleaas]] – ''[[Sentimental Value]]'' as Agnes Borg Pettersen
+** [[Indya Moore]] – ''[[Father Mother Sister Brother]]'' as Skye
+** [[Adam Sandler]] – ''[[Jay Kelly]]'' as Ron Sukenick
+** [[Andrew Scott (actor)|Andrew Scott]] – ''[[Blue Moon (2025 film)|Blue Moon]]'' as [[Richard Rodgers]]
+** [[Alexander Skarsgård]] – ''[[Pillion (film)|Pillion]]'' as Ray
+** [[Stellan Skarsgård]] – ''[[Sentimental Value]]'' as Gustav Borg
+** [[Teyana Taylor]] – ''[[One Battle After Another]]'' as Perfidia Beverly Hills
+|-
+| colspan="2" style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Performer|Breakthrough Performer]]}}
+* '''[[Abou Sangaré]] – ''[[Souleymane's Story]]'' as Souleymane'''
+** [[ASAP Rocky|A$AP Rocky]] – ''[[Highest 2 Lowest]]'' as Yung Felon
+** Sebiye Behtiyar – ''[[Preparation for the Next Life (film)|Preparation for the Next Life]]'' as Aishe
+** [[Chase Infiniti]] – ''[[One Battle After Another]]'' as Willa Ferguson
+** [[Tonatiuh (actor)|Tonatiuh]] – ''[[Kiss of the Spider Woman (2025 film)|Kiss of the Spider Woman]]'' as Luis Molina / Kendall Nesbitt
+|}
+
+===Films with multiple wins and nominations===
+{{col-begin|width=70%}}
+
+{{col-1-of-2}}
+
+{| class="wikitable" rowspan="2" border="2" style="text-align:center;"
+|+ Film that received multiple wins
+|-
+! scope="col" width="50" | Wins
+! scope="col" width="170"| Film
+|-
+| 3
+| ''[[It Was Just an Accident]]''
+|-
+| rowspan="2"| 2
+| ''[[My Father's Shadow]]''
+|-
+| ''[[Sinners (2025 film)|Sinners]]''
+|-
+|}
+
+{{col-2-of-2}}
+
+{| class="wikitable" rowspan="2" border="2" style="text-align:center;"
+|+ Films that received multiple nominations
+|-
+! scope="col" width="50" | Nominations
+! scope="col" width="180"| Film
+|-
+| 6
+| ''[[One Battle After Another]]''
+|-
+| 4
+| ''[[If I Had Legs I'd Kick You]]''
+|-
+| rowspan="2"| 3
+| ''[[It Was Just an Accident]]''
+|-
+| ''[[No Other Choice]]''
+|-
+| rowspan="13"| 2
+| ''[[Blue Moon (2025 film)|Blue Moon]]''
+|-
+| ''[[Familiar Touch]]''
+|-
+| ''[[Hamnet (film)|Hamnet]]''
+|-
+| ''[[The Mastermind (2025 film)|The Mastermind]]''
+|-
+| ''[[My Father's Shadow]]''
+|-
+| ''[[Pillion (film)|Pillion]]''
+|-
+| ''[[Preparation for the Next Life (film)|Preparation for the Next Life]]''
+|-
+| ''[[The Secret Agent (2025 film)|The Secret Agent]]''
+|-
+| ''[[Sentimental Value]]''
+|-
+| ''[[Sorry, Baby (2025 film)|Sorry, Baby]]''
+|-
+| ''[[Sound of Falling]]''
+|-
+| ''[[The Testament of Ann Lee]]''
+|-
+| ''[[Train Dreams (film)|Train Dreams]]''
+|}
+
+{{col-end}}
+
+==Special awards==
+
+===Cultural Icon Tribute===
+* '''[[Jeremy Allen White]] and [[Scott Cooper (director)|Scott Cooper]] – ''[[Springsteen: Deliver Me from Nowhere]]'''''<ref name="Cultural Icon Tribute"/>
+
+===Director Tribute===
+* '''[[Noah Baumbach]] – ''[[Jay Kelly]]'''''<ref name="Director Tribute"/>
+
+===Ensemble Tribute===
+* '''''[[Sinners (2025 film)|Sinners]]'' – [[Michael B. Jordan]], [[Hailee Steinfeld]], [[Miles Caton]], [[Jack O'Connell (actor)|Jack O'Connell]], [[Wunmi Mosaku]], [[Jayme Lawson]], [[Omar Benson Miller]], [[Buddy Guy]], [[Li Jun Li]], and [[Delroy Lindo]]'''<ref name="Ensemble Tribute"/>
+
+===Musical Tribute===
+* '''[[Hugh Jackman]] and [[Kate Hudson]] – ''[[Song Sung Blue (2025 film)|Song Sung Blue]]'''''<ref name="Musical Tribute"/>
+
+===Spotlight Tribute===
+* '''[[Tessa Thompson]] – ''[[Hedda (2025 film)|Hedda]]'''''<ref name="Spotlight Tribute"/>
+
+===Vanguard Tribute===
+* '''[[Guillermo del Toro]], [[Oscar Isaac]], and [[Jacob Elordi]] – ''[[Frankenstein (2025 film)|Frankenstein]]'''''<ref name="Vanguard Tribute"/>
+
+===Visionary Tribute===
+* '''[[Luca Guadagnino]] and [[Julia Roberts]] – ''[[After the Hunt]]'''''<ref name="Visionary Tribute"/>
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{Official website|url=https://awards.thegotham.org}}
+
+{{Gotham Awards}}
+
+[[Category:2025 film awards]]
+[[Category:Gotham Awards|2025]]
+[[Category:2025 in American cinema]]
+[[Category:2025 awards in the United States]]

@@ -1,0 +1,1562 @@
+{{Short description|none}}
+{{EngvarB|date=February 2023}}
+{{Use dmy dates|date=February 2023}}
+{{Infobox Film festival
+| name           = 2024 Cannes Film Festival
+| image          = 2024 Cannes Film Festival.png
+| caption        = Official poster of the 77th Cannes Film Festival featuring a still image from the movie ''[[Rhapsody in August]]'' by [[Akira Kurosawa]] (1991)
+| opening        = ''[[The Second Act (film)|The Second Act]]''
+| closing        = 
+| location       = [[Cannes]], [[France]]
+| founded        = 1946
+| awards         = [[Palme d'Or]]:<br>''[[Anora]]''
+| host           = [[Camille Cottin]]
+| number         = 22 (In Competition)
+| date           = 14–25 May 2024
+| website        = {{URL|festival-cannes.com/en}}
+| main     = [[Cannes Film Festival]]
+| previous    = [[2023 Cannes Film Festival|2023]]
+| next        = [[2025 Cannes Film Festival|2025]]
+| artistic_director = [[Thierry Frémaux]]
+}}
+The '''77th annual [[Cannes Film Festival]]''' took place from 14 to 25 May 2024.<ref>{{Cite web |title=Press Area |url=https://www.festival-cannes.com/en/press/ |access-date=2 January 2024 |website=Festival de Cannes |language=en-US |archive-date=2 January 2024 |archive-url=https://web.archive.org/web/20240102160557/https://www.festival-cannes.com/en/press/ |url-status=live }}</ref><ref>{{Cite web |title=Cornucopia Events {{!}} Cannes Film Festival 2024 |url=https://www.cornucopia-events.co.uk/cannesfilmfestival/ |access-date=2 January 2024 |website=www.cornucopia-events.co.uk |archive-date=2 January 2024 |archive-url=https://web.archive.org/web/20240102160558/https://www.cornucopia-events.co.uk/cannesfilmfestival/ |url-status=live }}</ref> American filmmaker and actress [[Greta Gerwig]] served as jury president for the main competition.<ref name=":0">{{Cite web |date=14 December 2023 |title=Greta Gerwig, Jury President of the 77th Cannes Film Festival |url=https://www.festival-cannes.com/en/press/press-releases/greta-gerwig-jury-president-of-the-77th-cannes-film-festival/ |access-date=3 January 2024 |website=Festival de Cannes |language=en-US |archive-date=23 January 2024 |archive-url=https://web.archive.org/web/20240123145351/https://www.festival-cannes.com/en/press/press-releases/greta-gerwig-jury-president-of-the-77th-cannes-film-festival/ |url-status=live }}</ref> American filmmaker [[Sean Baker (filmmaker)|Sean Baker]] won the [[Palme d'Or]], the festival's top prize, for the comedy-drama film ''[[Anora]]''.<ref name="77th Cannes winners">{{Cite web |date=25 May 2024 |title=The 77th Festival de Cannes winners' list |url=https://www.festival-cannes.com/en/press/press-releases/the-77th-festival-de-cannes-winners-list/ |access-date=26 May 2024 |website=Festival de Cannes |language=en-US |archive-date=28 May 2024 |archive-url=https://web.archive.org/web/20240528023700/https://www.festival-cannes.com/en/press/press-releases/the-77th-festival-de-cannes-winners-list/ |url-status=live }}</ref>
+
+The official poster for the festival featuring a still image from the movie ''[[Rhapsody in August]]'' (1991) by [[Akira Kurosawa]], selected for the [[1991 Cannes Film Festival|44th edition]], was designed by Hartland Villa.<ref>{{Cite web |date=19 April 2024 |title=The Official Poster of the 77th Festival de Cannes |url=https://www.festival-cannes.com/en/press/press-releases/the-official-poster-of-the-77th-festival-de-cannes/ |access-date=20 April 2024 |website=Festival de Cannes |language=en-US |archive-date=19 April 2024 |archive-url=https://web.archive.org/web/20240419230348/https://www.festival-cannes.com/en/press/press-releases/the-official-poster-of-the-77th-festival-de-cannes/ |url-status=live }}</ref> French actress [[Camille Cottin]] hosted the opening and closing ceremonies.<ref>{{Cite news |date=14 March 2024 |title=Camille Cottin, star of 'Call My Agent', to host Cannes Film Festival |url=https://www.lemonde.fr/en/culture/article/2024/03/14/camille-cottin-star-of-call-my-agent-to-host-cannes-film-festival_6620019_30.html |access-date=18 March 2024 |work=Le Monde.fr |archive-date=18 March 2024 |archive-url=https://web.archive.org/web/20240318065552/https://www.lemonde.fr/en/culture/article/2024/03/14/camille-cottin-star-of-call-my-agent-to-host-cannes-film-festival_6620019_30.html |url-status=live }}</ref>
+
+During the festival, three [[Honorary Palme d'Or]] were awarded: the first was awarded to [[Meryl Streep]] during the festival's opening ceremony;<ref name=":7">{{Cite web |date=2 May 2024 |title=Meryl Streep Guest of honour at the opening ceremony of the 77th Festival de Cannes |url=https://www.festival-cannes.com/en/press/press-releases/meryl-streep-guest-of-honour-at-the-opening-ceremony-of-the-77th-festival-de-cannes/ |access-date=2 May 2024 |website=Festival de Cannes |language=en-US |archive-date=14 May 2024 |archive-url=https://web.archive.org/web/20240514082631/https://www.festival-cannes.com/en/press/press-releases/meryl-streep-guest-of-honour-at-the-opening-ceremony-of-the-77th-festival-de-cannes/ |url-status=live }}</ref> the second was awarded to [[Studio Ghibli]];<ref name=":3">{{Cite web |last=Tangcay |first=Jazz |date=17 April 2024 |title=Studio Ghibli to Receive Honorary Palme d'Or at Cannes Film Festival |url=https://variety.com/2024/film/global/studio-ghibli-honorary-palme-dor-cannes-film-festival-1235973830/ |access-date=17 April 2024 |website=Variety |language=en-US |archive-date=18 April 2024 |archive-url=https://web.archive.org/web/20240418120359/https://variety.com/2024/film/global/studio-ghibli-honorary-palme-dor-cannes-film-festival-1235973830/ |url-status=live }}</ref><ref>{{Cite web |date=17 April 2024 |title=Studio Ghibli Honorary Palme d'or of the 77th Festival de Cannes |url=https://www.festival-cannes.com/en/press/press-releases/studio-ghibli-honorary-palme-d-or-of-the-77th-festival-de-cannes/ |access-date=18 April 2024 |website=Festival de Cannes |language=en-US |archive-date=18 April 2024 |archive-url=https://web.archive.org/web/20240418025431/https://www.festival-cannes.com/en/press/press-releases/studio-ghibli-honorary-palme-d-or-of-the-77th-festival-de-cannes/ |url-status=live }}</ref> and the third was awarded to [[George Lucas]] during the festival's closing ceremony.<ref name=":1">{{Cite web |date=9 April 2024 |title=George Lucas Honorary Palme d'or of the 77th Festival de Cannes |url=https://www.festival-cannes.com/en/press/press-releases/george-lucas-honorary-palme-d-or-of-the-77th-festival-de-cannes/ |access-date=9 April 2024 |website=Festival de Cannes |language=en-US |archive-date=9 April 2024 |archive-url=https://web.archive.org/web/20240409145623/https://www.festival-cannes.com/en/press/press-releases/george-lucas-honorary-palme-d-or-of-the-77th-festival-de-cannes/ |url-status=live }}</ref><ref>{{cite web |url=https://deadline.com/2024/05/les-miserables-cannes-film-festival-workers-planning-protests-potential-strike-action-over-pay-1235899443/ |title=Les Misérables! Cannes Film Festival Workers Planning Protests & Potential Strike Action Over Pay |date=May 2024 |publisher=Deadline |access-date=1 May 2024 |archive-date=10 May 2024 |archive-url=https://web.archive.org/web/20240510152409/https://deadline.com/2024/05/les-miserables-cannes-film-festival-workers-planning-protests-potential-strike-action-over-pay-1235899443/ |url-status=live }}</ref>
+
+Few days before the opening ceremony, festival workers called for a general strike. The Broke Behind the Screens ({{lang|fr|Sous les écrans la dèche}}) collective made public a complaint about the precarious nature of film festival work.<ref>{{Cite web |last=Roxborough |first=Scott |date=6 May 2024 |title=Cannes Festival Workers Group Calls for Strike Action |url=https://www.hollywoodreporter.com/movies/movie-news/cannes-festival-workers-calls-for-strike-action-1235890760/ |access-date=6 May 2024 |website=[[The Hollywood Reporter]] |language=en-US |archive-date=16 November 2024 |archive-url=https://web.archive.org/web/20241116221444/https://www.hollywoodreporter.com/movies/movie-news/cannes-festival-workers-calls-for-strike-action-1235890760/ |url-status=live }}</ref>
+
+Following the official announcement of ''[[The Seed of the Sacred Fig]]''<nowiki/>'s selection for the main competition, Iranian filmmaker [[Mohammad Rasoulof]] was sentenced to eight years in prison as well as flogging, a fine, and confiscation of his property, on the charge of "[[Censorship in Iran|propaganda against the regime]]." Cast and crew were interrogated and pressured to convince Rasoulof to withdraw the film from the festival.<ref>{{Cite web |last=Vivarelli |first=Nick |date=2 May 2024 |title=Iran Pressures Mohammed Rasoulof to Pull 'Seed of the Sacred Fig' From Cannes, Slaps Travel Ban on Film's Actors |url=https://variety.com/2024/film/festivals/iran-pressures-mohammed-rasoulof-to-pull-seed-of-the-sacred-fig-cannes-travel-ban-1235989516/ |access-date=19 May 2024 |website=Variety |language=en-US |archive-date=23 May 2024 |archive-url=https://web.archive.org/web/20240523225536/https://variety.com/2024/film/festivals/iran-pressures-mohammed-rasoulof-to-pull-seed-of-the-sacred-fig-cannes-travel-ban-1235989516/ |url-status=live }}</ref><ref>{{Cite web |last=Goodfellow |first=Melanie |date=8 May 2024 |title=Mohammad Rasoulof Sentenced To Eight Years In Prison, Flogging & Confiscation Of Property, Says Lawyer |url=https://deadline.com/2024/05/mohammad-rasoulof-sentenced-to-eight-years-prison-flogging-confiscation-1235908664/ |access-date=9 May 2024 |website=Deadline |language=en-US |archive-date=8 May 2024 |archive-url=https://web.archive.org/web/20240508151138/https://deadline.com/2024/05/mohammad-rasoulof-sentenced-to-eight-years-prison-flogging-confiscation-1235908664/ |url-status=live }}</ref> Shortly after, Rasoulof and some crew members managed to flee from [[Iran]] to [[Europe]], and attended the film's world premiere on 24 May 2024.<ref>{{Cite news |last1=Chrisafis |first1=Angelique |last2=Shoard |first2=Catherine |date=13 May 2024 |title=Iranian film director Mohammad Rasoulof flees Iran to avoid prison |url=https://www.theguardian.com/world/article/2024/may/13/iranian-film-director-mohammad-rasoulof-flees-iran-to-avoid-prison |access-date=13 May 2024 |work=The Guardian |language=en-GB |issn=0261-3077}}</ref> On the red carpet, Rasoulof held up images of stars Soheila Golestani and Missagh Zareh, who were unable to leave Iran for the premiere, and had their passport confiscated. The film received a 12-minute standing ovation, while cast and crew protested in solidarity with Iranian women fight for rights.<ref>{{Cite web |last1=Setoodeh |first1=Ramin |last2=Shafer |first2=Ellise |date=24 May 2024 |title=Mohammad Rasoulof's 'Seed of the Sacred Fig' Shakes Up Cannes With 2024 Record 12-Minute Standing Ovation, Becoming Palme d'Or Frontrunner |url=https://variety.com/2024/film/festivals/mohammad-rasoulof-seed-of-the-sacred-fig-cannes-standing-ovation-1236015491/ |access-date=24 May 2024 |website=Variety |language=en-US |archive-date=24 May 2024 |archive-url=https://web.archive.org/web/20240524163928/https://variety.com/2024/film/festivals/mohammad-rasoulof-seed-of-the-sacred-fig-cannes-standing-ovation-1236015491/ |url-status=live }}</ref>
+
+The festival opened with French comedy-film ''[[The Second Act (film)|The Second Act]]'' by [[Quentin Dupieux]].<ref>{{Cite web |date=3 April 2024 |title=Quentin Dupieux's new comedy to open the 77th Festival de Cannes |url=https://www.festival-cannes.com/en/press/press-releases/quentin-dupieux-s-new-comedy-to-open-the-77th-festival-de-cannes/ |website=Festival de Cannes |access-date=3 April 2024 |archive-date=17 April 2024 |archive-url=https://web.archive.org/web/20240417211524/https://www.festival-cannes.com/en/press/press-releases/quentin-dupieux-s-new-comedy-to-open-the-77th-festival-de-cannes/ |url-status=live }}</ref>
+
+== Juries ==
+[[File:Greta Gerwig Berlinale 2018.jpg|thumb|215x215px|[[Greta Gerwig]], Main Competition jury president]]
+[[File:Xavier Dolan Cannes 2015 3.jpg|thumb|227x227px|[[Xavier Dolan]], ''[[Un Certain Regard]]'' jury president]]
+
+=== Main Competition ===
+* [[Greta Gerwig]], American actress and filmmaker – Jury President<ref name=":0" />
+* [[J. A. Bayona]], Spanish filmmaker<ref>{{Cite web |date=29 April 2024 |title=The Jury of the 77th Festival de Cannes |url=https://www.festival-cannes.com/en/press/press-releases/the-jury-of-the-77th-festival-de-cannes/ |access-date=29 April 2024 |website=Festival de Cannes |language=en-US |archive-date=13 May 2024 |archive-url=https://web.archive.org/web/20240513145500/https://www.festival-cannes.com/en/press/press-releases/the-jury-of-the-77th-festival-de-cannes/ |url-status=live }}</ref>
+* [[Ebru Ceylan]], Turkish actress and screenwriter
+* [[Pierfrancesco Favino]], Italian actor and producer
+* [[Lily Gladstone]], American actress
+* [[Eva Green]], French actress
+* [[Hirokazu Kore-eda]], Japanese filmmaker and producer
+* [[Nadine Labaki]], Lebanese actress and filmmaker
+* [[Omar Sy]], French actor
+
+=== ''Un Certain Regard'' ===
+* [[Xavier Dolan]], Canadian filmmaker and actor – Jury President<ref>{{Cite web |last=Vlessing |first=Etan |date=29 February 2024 |title=Xavier Dolan Named Cannes Un Certain Regard Jury President for 2024 |url=https://www.hollywoodreporter.com/movies/movie-news/xavier-dolan-cannes-un-certain-regard-jury-president-1235839751/ |access-date=9 March 2024 |website=[[The Hollywood Reporter]] |language=en-US |archive-date=5 March 2024 |archive-url=https://web.archive.org/web/20240305215616/https://www.hollywoodreporter.com/movies/movie-news/xavier-dolan-cannes-un-certain-regard-jury-president-1235839751/ |url-status=live }}</ref>
+* [[Maïmouna Doucouré]], French-Senegalese filmmaker<ref>{{Cite web |date=24 April 2024 |title=The Un Certain Regard Jury of the 77th Festival de Cannes |url=https://www.festival-cannes.com/en/press/press-releases/the-un-certain-regard-jury-of-the-77th-festival-de-cannes/ |access-date=24 April 2024 |website=Festival de Cannes |language=en-US |archive-date=24 April 2024 |archive-url=https://web.archive.org/web/20240424211303/https://www.festival-cannes.com/en/press/press-releases/the-un-certain-regard-jury-of-the-77th-festival-de-cannes/ |url-status=live }}</ref>
+* [[Asmae El Moudir]], Moroccan filmmaker and producer
+* [[Vicky Krieps]], Luxembourgish-German actress
+* [[Todd McCarthy]], American filmmaker, writer and film critic[[File:Avant première du film Les Hommes libres d'Ismaël Ferroukhi - Paris Cinéma (5910444290) (cropped-rot15-00).jpg|thumb|233x233px|[[Lubna Azabal]], ''Cinéfondation'' and Short Films Competition jury president]]
+
+=== {{lang|fr|Cinéfondation}} and Short Films Competition ===
+* [[Lubna Azabal]], Belgian actress – Jury President<ref name=":5">{{Cite web |date=23 April 2024 |title=Short films and La Cinef Jury and selections of the 77th Festival de Cannes |url=https://www.festival-cannes.com/en/press/press-releases/short-films-and-la-cinef-jury-and-selections-of-the-77th-festival-de-cannes/ |access-date=23 April 2024 |website=Festival de Cannes |language=en-US |archive-date=3 May 2024 |archive-url=https://web.archive.org/web/20240503034200/https://www.festival-cannes.com/en/press/press-releases/short-films-and-la-cinef-jury-and-selections-of-the-77th-festival-de-cannes/ |url-status=live }}</ref>
+* [[Marie-Castille Mention-Schaar]], French filmmaker and producer
+* Paolo Moretti, Italian programmer
+* Claudine Nougaret, French producer
+* [[Vladimir Perišić (film director)|Vladimir Perišić]], Serbian filmmaker
+
+=== {{lang|fr|Caméra d'Or}} ===
+* [[Baloji (rapper)|Baloji]], Belgian-Congolese singer and filmmaker – Jury Co-president<ref>{{Cite web |date=16 April 2024 |title=Baloji and Emmanuelle Béart will co-preside over the Caméra d'or Jury of the 77th Festival de Cannes |url=https://www.festival-cannes.com/en/press/press-releases/baloji-and-emmanuelle-beart-will-co-preside-over-the-camera-d-or-jury-of-the-77th-festival-de-cannes/ |access-date=16 April 2024 |website=Festival de Cannes |language=en-US |archive-date=16 April 2024 |archive-url=https://web.archive.org/web/20240416204213/https://www.festival-cannes.com/en/press/press-releases/baloji-and-emmanuelle-beart-will-co-preside-over-the-camera-d-or-jury-of-the-77th-festival-de-cannes/ |url-status=live }}</ref>
+* [[Emmanuelle Béart]], French actress – Jury Co-president
+* Pascal Buron, French TSF board member
+* Nathalie Chifflet, French journalist
+* [[Gilles Porte]], French cinematographer and filmmaker
+* Zoé Wittock, Belgian filmmaker
+
+=== {{lang|fr|L'Œil d'Or}} ===
+* [[Nicolas Philibert]], French filmmaker and actor – Jury President<ref>{{Cite web |date=25 March 2024 |title=Cannes 2024 : Nicolas Philibert sera président du jury de l'Œil d'or |url=https://www.troiscouleurs.fr/article/cannes-2024-nicolas-philibert-sera-president-du-ju |access-date=26 March 2024 |website=[[Trois couleurs (magazine)|Trois Couleurs]] |language=fr-fr |archive-date=26 March 2024 |archive-url=https://web.archive.org/web/20240326005036/https://www.troiscouleurs.fr/article/cannes-2024-nicolas-philibert-sera-president-du-ju |url-status=live }}</ref>
+* [[Dyana Gaye]], French-Senegalese filmmaker<ref>{{Cite web |title=The Jury années |url=https://loeildor.scam.fr/en/the-jury-annees/ |access-date=25 April 2024 |website=Scam : Société civile des auteurs multimédia |language=fr-FR |archive-date=27 February 2022 |archive-url=https://web.archive.org/web/20220227203634/https://loeildor.scam.fr/en/the-jury-annees/ |url-status=live }}</ref>
+* Elise Jalladeau, French producer and executive director of the [[Thessaloniki International Film Festival]]
+* [[Mina Kavani]], Iranian-French actress
+* Francis Legault, Canadian filmmaker and director at [[Ici Radio-Canada Première]]
+
+=== Critics' Week ===
+* Sylvie Pialat, French producer – Jury President{{efn|Spanish filmmaker [[Rodrigo Sorogoyen]] was set to be president but he resigned from the jury for "personal circumstances" days before the festival. Pialat overtook as president and Kaltenbäck was added.<ref>{{cite news |last=Leffler |first=Rebecca |date=12 May 2024 |url=https://www.screendaily.com/news/rodrigo-sorogoyen-steps-down-as-cannes-critics-week-president-for-personal-reasons/5193293.article |title=Rodrigo Sorogoyen steps down as Cannes Critics' Week president for personal reasons |work=Screen Daily |access-date=12 May 2024 |archive-date=11 May 2024 |archive-url=https://web.archive.org/web/20240511235422/https://www.screendaily.com/news/rodrigo-sorogoyen-steps-down-as-cannes-critics-week-president-for-personal-reasons/5193293.article |url-status=live }}</ref>}}
+* Ben Croll, Canadian film critic and journalist<ref>{{Cite web |title=Rodrigo Sorogoyen, president of the jury of the 63rd Semaine de la Critique {{!}} La Semaine de la Critique of Festival de Cannes |url=https://www.semainedelacritique.com/en/news/rodrigo-sorogoyen-president-of-the-jury-of-the-63rd-semaine-de-la-critique |access-date=15 April 2024 |website=Semaine de la Critique du Festival de Cannes |archive-date=10 April 2024 |archive-url=https://web.archive.org/web/20240410125628/https://www.semainedelacritique.com/en/news/rodrigo-sorogoyen-president-of-the-jury-of-the-63rd-semaine-de-la-critique |url-status=dead }}</ref>
+* Iris Kaltenbäck, French filmmaker
+* Virginie Surdej, Belgian cinematographer
+* [[Eliane Umuhire]], Rwandan actress
+
+=== Queer Palm ===
+* [[Lukas Dhont]], Belgian filmmaker – Jury President<ref>{{Cite web |last=Calnan |first=Ellie |date=21 February 2024 |title=Lukas Dhont to head Queer Palm jury at Cannes |url=https://www.screendaily.com/news/lukas-dhont-to-head-queer-palm-jury-at-cannes/5190869.article |access-date=8 March 2024 |website=[[Screen International]] |archive-date=28 February 2024 |archive-url=https://web.archive.org/web/20240228030559/https://www.screendaily.com/news/lukas-dhont-to-head-queer-palm-jury-at-cannes/5190869.article |url-status=live }}</ref>
+* [[Paloma (drag queen)|Hugo Bardin]], French singer and director<ref>{{Cite web |date=29 April 2024 |title=Queer Palm 2024 : Lukas Dhont tient son jury |url=https://www.troiscouleurs.fr/article/queer-palm-2024-jury |access-date=29 April 2024 |website=[[Trois couleurs (magazine)|Trois Couleurs]] |language=fr-fr |archive-date=29 April 2024 |archive-url=https://web.archive.org/web/20240429182637/https://www.troiscouleurs.fr/article/queer-palm-2024-jury |url-status=live }}</ref>
+* Sophie Letourneur, French filmmaker
+* [[Juliana Rojas]], Brazilian filmmaker
+* Jad Salfiti, British-Palestinian journalist
+
+== Official Selection ==
+
+=== In Competition ===
+The following films were selected to compete for the [[Palme d'Or]]:<ref>{{cite web |title=Cannes Film Festival Reveals Lineup: Coppola, Cronenberg, Lanthimos, Schrader and Donald Trump Portrait 'The Apprentice' in Competition |date=11 April 2024 |url=https://variety.com/2024/film/global/cannes-film-festival-2024-lineup-1235966528/ |publisher=Variety |access-date=11 April 2024 |archive-date=11 April 2024 |archive-url=https://web.archive.org/web/20240411154023/https://variety.com/2024/film/global/cannes-film-festival-2024-lineup-1235966528/ |url-status=live }}</ref><ref>{{Cite web |last=Keslassy |first=Elsa |date=22 April 2024 |title=Cannes Film Festival Adds Michel Hazanavicius, Mohammad Rasoulof Movies to Competition Lineup (EXCLUSIVE) |url=https://variety.com/2024/film/global/cannes-film-festival-michel-hazanavicius-mohammad-rasoulof-competition-lineup-1235977837/ |access-date=22 April 2024 |website=Variety |language=en-US |archive-date=28 April 2024 |archive-url=https://web.archive.org/web/20240428171014/https://variety.com/2024/film/global/cannes-film-festival-michel-hazanavicius-mohammad-rasoulof-competition-lineup-1235977837/ |url-status=live }}</ref>
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+|''[[All We Imagine as Light]]''
+|{{lang|ml|പ്രഭയായ് നിനച്ചതെല്ലം}}
+|[[Payal Kapadia (filmmaker)|Payal Kapadia]]
+|France, India, Netherlands, Luxembourg, Italy
+|-style="background:#FFDEAD;"
+| colspan="2" |'''''[[Anora]]'''''
+|[[Sean Baker (filmmaker)|'''Sean Baker''']]
+|'''United States'''
+|-
+| colspan="2" |''[[The Apprentice (2024 film)|The Apprentice]]''
+|[[Ali Abbasi (director)|Ali Abbasi]]
+|Canada, Denmark, Ireland, United States
+|-
+|''[[Beating Hearts]]''
+|{{lang|fr|L'Amour Ouf}}
+|[[Gilles Lellouche]]
+|France, Belgium
+|-
+| colspan="2" |''[[Bird (2024 film)|Bird]]'' <small>(QP)</small>
+|[[Andrea Arnold]]
+|United Kingdom, France, Germany, United States
+|-
+|''[[Caught by the Tides]]''
+|{{lang|zh|风流一代}}
+|[[Jia Zhangke]]
+|China
+|-
+| colspan="2" |''[[Emilia Pérez]]'' <small>(QP)</small>
+|[[Jacques Audiard]]
+|France
+|-
+|''[[The Girl with the Needle]]''
+|{{lang|da|Pigen med nålen}}
+|[[Magnus von Horn]]
+|Denmark, Poland, Sweden
+|-
+| colspan="2" |''[[Grand Tour (film)|Grand Tour]]''
+|[[Miguel Gomes (director)|Miguel Gomes]]
+|Portugal, France, Italy
+|-
+| colspan="2" |''[[Kinds of Kindness]]''
+|[[Yorgos Lanthimos]]
+|Ireland, United Kingdom, United States
+|-
+| colspan="2" |''[[Limonov: The Ballad]]''
+|[[Kirill Serebrennikov]]
+|France, Italy, Spain
+|-
+| colspan="2" |''[[Marcello Mio]]'' <small>(QP)</small>
+|[[Christophe Honoré]]
+|France, Italy
+|-
+| colspan="2" |''[[Megalopolis (film)|Megalopolis]]''
+|[[Francis Ford Coppola]]
+|United States
+|-
+|''[[The Most Precious of Cargoes (film)|The Most Precious of Cargoes]]''
+|{{lang|fr|La plus précieuse des marchandises}}
+|[[Michel Hazanavicius]]
+|France, Belgium
+|-
+| colspan="2" |''[[Motel Destino]]'' <small>(QP)</small>
+|[[Karim Aïnouz]]
+|Brazil, France, Germany
+|-
+| colspan="2" |''[[Oh, Canada (film)|Oh, Canada]]''
+|[[Paul Schrader]]
+|United States
+|-
+| colspan="2" |''[[Parthenope (film)|Parthenope]]''
+|[[Paolo Sorrentino]]
+|Italy, France
+|-
+|''[[The Seed of the Sacred Fig]]''
+|{{lang|fa|دانه انجیر مقدس}}
+|[[Mohammad Rasoulof]]
+|Iran, Germany, France
+|-
+| colspan="2" |''[[The Shrouds]]''
+|[[David Cronenberg]]
+|France, Canada
+|-
+| colspan="2" |''[[The Substance]]''
+|[[Coralie Fargeat]]
+|France, United Kingdom, United States
+|-
+|''[[Three Kilometres to the End of the World]]'' <small>(QP)</small>
+|{{lang|ro|Trei Kilometri Pana La Capatul Lumii}}
+|[[Emanuel Pârvu]]
+|Romania
+|-
+|''[[Wild Diamond]]'' <small>(CdO)</small>
+|{{lang|fr|Diamant brut}}
+|[[Agathe Riedinger]]
+|France
+|}
+:'''<small>(CdO)</small>''' indicates film eligible for the ''[[Caméra d'Or]]'' as a feature directorial debut.
+:'''<small>(QP)</small>''' indicates film in competition for the [[Queer Palm]].<ref name=":8">{{cite magazine |last=Dams |first=Tim |date=9 May 2024 |title=Queer Palm reveals eligible titles from 2024 Cannes lineup |url=https://www.screendaily.com/news/queer-palm-reveals-eligible-titles-from-2024-cannes-lineup/5193204.article |magazine=[[Screen International]] |access-date=9 May 2024 |archive-date=16 May 2024 |archive-url=https://web.archive.org/web/20240516203129/https://www.screendaily.com/news/queer-palm-reveals-eligible-titles-from-2024-cannes-lineup/5193204.article |url-status=live }}</ref>
+
+=== ''Un Certain Regard'' ===
+The following films were selected to compete in the [[Un Certain Regard]] section:<ref name=":2">{{Cite web |date=11 April 2024 |title=The films of the Official Selection 2024 |url=https://www.festival-cannes.com/en/press/press-releases/the-films-of-the-official-selection-2024/ |access-date=11 April 2024 |website=Festival de Cannes |language=en-US |archive-date=11 April 2024 |archive-url=https://web.archive.org/web/20240411105901/https://www.festival-cannes.com/en/press/press-releases/the-films-of-the-official-selection-2024/ |url-status=live }}</ref><ref name=":4">{{Cite web |date=22 April 2024 |title=Additions to the selection of the 77th Festival de Cannes |url=https://www.festival-cannes.com/en/press/press-releases/additions-to-the-selection-of-the-77th-festival-de-cannes/ |access-date=22 April 2024 |website=Festival de Cannes |language=en-US |archive-date=27 February 2025 |archive-url=https://web.archive.org/web/20250227114329/https://www.festival-cannes.com/en/press/press-releases/additions-to-the-selection-of-the-77th-festival-de-cannes/ |url-status=live }}</ref>
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+| colspan="2" |''[[Armand (film)|Armand]]'' <small>(CdO)</small>
+|[[Halfdan Ullmann Tøndel]]
+|Norway, Netherlands, Germany, Sweden
+|-style="background:#FFDEAD;"
+|'''''[[Black Dog (2024 film)|Black Dog]]'''''
+|'''{{lang|zh-Hans|狗阵}}'''
+|'''[[Guan Hu]]'''
+|'''China'''
+|-
+|''[[The Damned (2024 Minervini film)|The Damned]]''
+|{{lang|fr|Les Damnés}}
+|[[Roberto Minervini]]
+|Italy, Belgium, United States
+|-
+|''[[Dog on Trial]]'' <small>(CdO)</small>
+|{{lang|fr|Le Procès du chien}}
+|[[Laetitia Dosch]]
+|Switzerland, France
+|-
+|''[[Flow (2024 film)|Flow]]''
+|{{lang|fr|Straume}}
+|[[Gints Zilbalodis]]
+|Belgium, France, Latvia
+|-
+|''[[Holy Cow (2024 film)|Holy Cow]]'' <small>(CdO)</small>
+|{{lang|fr|Vingt Dieux!}}
+|[[Louise Courvoisier]]
+| rowspan="2" |France
+|-
+|''[[The Kingdom (2024 French film)|The Kingdom]]'' <small>(CdO)</small>
+|{{lang|fr|Le Royaume}}
+|[[Julien Colonna]]
+|-
+|''[[My Sunshine (film)|My Sunshine]]'' <small>(QP)</small>
+|{{lang|ja|ぼくのお日さま}}
+|[[Hiroshi Okuyama]]
+|Japan
+|-
+| colspan="2" |''[[Niki (2024 film)|Niki]]'' <small>(CdO)</small>
+|[[Céline Sallette]]
+|France
+|-
+|''[[Norah (film)|Norah]]'' <small>(CdO)</small>
+|{{lang|ar|نورة}}
+|[[Tawfik Alzaidi]]
+|Saudi Arabia
+|-
+| colspan="2" |''[[On Becoming a Guinea Fowl]]''
+|[[Rungano Nyoni]]
+|Ireland, United Kingdom, United States, Zambia
+|-
+| colspan="2" |''[[Santosh (2024 film)|Santosh]]''
+|[[Sandhya Suri]]
+|India, France, Germany, United Kingdom
+|-
+| colspan="2" |''[[September Says]]'' <small>(CdO)</small>
+|[[Ariane Labed]]
+|France, Germany, Greece, Ireland, United Kingdom
+|-
+| colspan="2" |''[[The Shameless (2024 film)|The Shameless]]'' <small>(QP)</small>
+|[[Konstantin Bojanov]]
+|India, Bulgaria, France, Switzerland, Taiwan
+|-
+|''[[Souleymane's Story]]''
+|{{lang|fr|L'Histoire de Souleymane}}
+|[[Boris Lojkine]]
+|France
+|-
+| colspan="2" |''[[The Village Next to Paradise]]'' <small>(CdO)</small>
+| [[Mo Harawe]]
+|Austria, France, Somalia
+|-
+|''[[Viet and Nam]]'' <small>(QP)</small>
+|{{lang|vi|Trong lòng đất}}
+|[[Minh Quý Trương]]
+|Vietnam, Philippines, Singapore, France, Netherlands
+|-
+| ''[[When the Light Breaks]]'' <small>(opening film)</small>
+| {{lang|is|Ljósbrot}}
+|[[Rúnar Rúnarsson]]
+|Iceland, Netherlands, Croatia, France
+|}
+:'''<small>(CdO)</small>''' indicates film eligible for the ''[[Caméra d'Or]]'' as a feature directorial debut.
+:'''<small>(QP)</small>''' indicates film in competition for the [[Queer Palm]].<ref name=":8" />
+
+=== Out of Competition ===
+Besides the world premieres of Hollywood, French and Chinese blockbusters, alongside the Midnight Screenings section, the festival also screened four [[Studio Ghibli]] short films at the Grand Théâtre Lumière, three of them never screened outside of Japan before, as a part of the celebration for Ghibli's [[Honorary Palme d'Or]]. The following films were selected to be screened out of competition:<ref name=":2" /><ref name=":4" /><ref>{{Cite web |date=18 May 2024 |title=Studio Ghibli Honorary Palme d'or of the 77th Festival de Cannes - In the presence of Gorō Miyazaki |url=https://www.festival-cannes.com/en/press/press-releases/studio-ghibli-honorary-palme-d-or-of-the-77th-festival-de-cannes-in-the-presence-of-goro-miyazaki/ |access-date=18 May 2024 |website=Festival de Cannes |language=en-US |archive-date=9 December 2024 |archive-url=https://web.archive.org/web/20241209030917/https://www.festival-cannes.com/en/press/press-releases/studio-ghibli-honorary-palme-d-or-of-the-77th-festival-de-cannes-in-the-presence-of-goro-miyazaki/ |url-status=live }}</ref>
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+|''[[The Count of Monte Cristo (2024 film)|The Count of Monte Cristo]]''
+|{{lang|fr|Le Comte de Monte-Cristo}}
+|Alexandre De La Patellière and Matthieu Delaporte
+|France
+|-
+| colspan="2" |''[[Furiosa: A Mad Max Saga]]''
+|[[George Miller (filmmaker)|George Miller]]
+|Australia, United States
+|-
+| colspan="2" |''[[Horizon: An American Saga – Chapter 1]]''
+|[[Kevin Costner]]
+|United States
+|-
+| colspan="2" |''[[Rumours (2024 film)|Rumours]]''
+|[[Guy Maddin]], [[Evan Johnson (filmmaker)|Evan Johnson]] and [[Galen Johnson (filmmaker)|Galen Johnson]]
+|Canada, Germany
+|-
+|''[[The Second Act (film)|The Second Act]]'' <small>(opening film)</small>
+|{{lang|fr|Le Deuxième Acte}}
+|[[Quentin Dupieux]]
+|France
+|-
+|''[[She's Got No Name]]''
+| {{lang|zh-Hant|醬園弄}}
+|[[Peter Chan]]
+|China, Hong Kong
+|-
+! colspan="4" |Midnight Screenings
+|-
+|''[[The Balconettes]]'' <small>(QP)</small>
+|{{lang|fr|Les Femmes au Balcon}}
+|[[Noémie Merlant]]
+|France
+|-
+|''[[I, the Executioner (2024 film)|I, the Executioner]]''
+| {{lang|ko|베테랑 2}}
+|[[Ryoo Seung-wan]]
+|South Korea
+|-
+| colspan="2" |''[[The Surfer (2024 film)|The Surfer]]''
+| [[Lorcan Finnegan]]
+| Australia, Ireland
+|-
+| ''[[Twilight of the Warriors: Walled In]]''
+| {{lang|yue-HK|九龍城寨之圍城}}
+|[[Soi Cheang]]
+| Hong Kong
+|-
+! colspan="4" |[[Studio Ghibli]]'s [[Honorary Palme d'Or]] Celebrations
+|-
+|''[[Boro the Caterpillar]]'' (2018)
+|{{lang|ja|毛虫のボロ}}
+| rowspan="4" |[[Hayao Miyazaki]]
+| rowspan="4" |Japan
+|-
+|''[[Looking for a Home (film)|Looking for a Home]]'' (2006)
+|{{lang|ja|やどさがし}}
+|-
+|''Mei and the Baby Cat Bus'' (2002)
+|{{lang|ja|めいとこねこバス}}
+|-
+|''Mr. Dough and the Egg Princess'' (2010)
+|{{lang|ja|パン種とタマゴ姫}}
+|}
+:'''<small>(QP)</small>''' indicates film in competition for the [[Queer Palm]].<ref name=":8" />
+
+=== Cannes Premiere ===
+The following films were selected to be screened in the Cannes Premiere section:''<ref name=":10">{{Cite web |last=Ntim |first=Zac |date=11 April 2024 |title=Cannes Film Festival Lineup Set: Competition Includes Coppola, Audiard, Cronenberg, Arnold, Lanthimos, Sorrentino & Abbasi's Trump Movie — Full List |url=https://deadline.com/2024/04/cannes-film-festival-lineup-2024-live-francis-ford-coppola-thierry-fremaux-1235881376/ |access-date=25 May 2024 |website=Deadline |language=en-US |archive-date=10 May 2024 |archive-url=https://web.archive.org/web/20240510021739/https://deadline.com/2024/04/cannes-film-festival-lineup-2024-live-francis-ford-coppola-thierry-fremaux-1235881376/ |url-status=live }}</ref>''
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+|''[[Being Maria]]''
+|{{lang|fr|Maria}}
+|[[Jessica Palud]]
+|France
+|-
+|''[[Everybody Loves Touda]]''
+|{{lang|ar|الجميع يحب تودة}}
+|[[Nabil Ayouch]]
+|Belgium, Denmark, France, Morocco, Netherlands, Norway
+|-
+|''[[It's Not Me]]''
+|{{lang|fr|C'est Pas Moi}}
+|[[Leos Carax]]
+| rowspan="3" |France
+|-
+|''[[Jim's Story]]''
+|{{lang|fr|Le Roman de Jim}}
+|[[Arnaud Larrieu]] and [[Jean-Marie Larrieu]]
+|-
+|''[[The Marching Band]]''
+|{{lang|fr|En Fanfare}}
+|[[Emmanuel Courcol]]
+|-
+|''[[Meeting with Pol Pot]]''
+|{{lang|fr|Rendez-vous avec Pol Pot}}
+|[[Rithy Panh]]
+|France, Cambodia, Taiwan, Qatar, Turkey
+|-
+|''[[Misericordia (2024 film)|Misericordia]]'' <small>(QP)</small>
+|{{lang|fr|Miséricorde}}
+|[[Alain Guiraudie]]
+|France, Portugal, Spain
+|-
+|''[[To Live, to Die, to Live Again]]'' <small>(QP)</small>
+|{{lang|fr|Vivre, Mourir, Renaître}}
+|[[Gaël Morel]]
+|France
+|}
+:'''<small>(QP)</small>''' indicates film in competition for the [[Queer Palm]].<ref name=":8" />
+
+=== Special Screenings ===
+The following films were selected to be screened in the Special Screenings section:''<ref name=":10" />''<ref name=":6">{{Cite web |date=26 April 2024 |title=New information on the Official Selection |url=https://www.festival-cannes.com/en/press/press-releases/new-information-on-the-official-selection/ |access-date=26 April 2024 |website=Festival de Cannes |language=en-US |archive-date=23 May 2024 |archive-url=https://web.archive.org/web/20240523014004/https://www.festival-cannes.com/en/press/press-releases/new-information-on-the-official-selection/ |url-status=live }}</ref>
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+|''[[An Ordinary Case]]''
+|{{lang|fr|Le fil}}
+|[[Daniel Auteuil]]
+|France
+|-
+|''[[An Unfinished Film]]'' <small>(ŒdO)</small>
+|{{lang|zh|一部未完成的电影}}
+|[[Lou Ye]]
+|Singapore, Germany
+|-
+|''[[The Art of Joy (miniseries)|The Art of Joy]]'' <small>(series)</small>
+|{{lang|it|L'arte della gioia}}
+|[[Valeria Golino]] and Nicolangelo Gelormini
+|Italy
+|-
+|''[[The Belle from Gaza]]'' <small>(ŒdO)</small> <small>(QP)</small>
+|{{lang|fr|La Belle de Gaza}}
+|[[Yolande Zauberman]]
+|France
+|-
+| colspan="2" |''[[Ernest Cole: Lost and Found]]'' <small>(ŒdO)</small>
+|[[Raoul Peck]]
+|France, United States
+|-
+|''[[Filmlovers!]]'' <small>(ŒdO)</small>
+|{{lang|fr|Spectateurs!}}
+|[[Arnaud Desplechin]]
+|France
+|-
+|''Into the Wonderwoods''
+|{{lang|fr|Angelo dans la forêt mystérieuse}}
+|[[Vincent Paronnaud]] and Alexis Ducord
+|France, Luxembourg
+|-
+| colspan="2" |''The Invasion'' <small>(ŒdO)</small>
+|[[Sergei Loznitsa]]
+|France, Netherlands, Ukraine, United States
+|-
+|''Learn'' <small>(ŒdO)</small>
+|{{lang|fr|Apprendre}}
+|[[Claire Simon]]
+|France
+|-
+| colspan="2" |''[[Lula (film)|Lula]]'' <small>(ŒdO)</small>
+|[[Oliver Stone]] and Rob Wilson
+|United States, Brazil
+|-
+|''Nasty – More Than Just Tennis'' <small>(ŒdO)</small>
+|''Nasty''
+|[[Tudor Giurgiu]], Cristian Pascariu and Tudor D. Popescu
+|Romania
+|-
+|''[[Savages (2024 film)|Savages]]''
+|{{lang|fr|Sauvages}}
+|[[Claude Barras]]
+|Switzerland, France, Belgium
+|}
+
+: '''<small>(ŒdO)</small>''' indicates film eligible for the ''[[L'Œil d'or]]'' as documentary.<ref name=":9">{{Cite web |title=2024 Competition |url=https://loeildor.scam.fr/en/2024-competition/ |access-date=10 May 2024 |website=Scam : Société civile des auteurs multimédia |language=fr-FR |archive-date=10 May 2024 |archive-url=https://web.archive.org/web/20240510105659/https://loeildor.scam.fr/en/2024-competition/ |url-status=dead }}</ref>
+:'''<small>(QP)</small>''' indicates film in competition for the [[Queer Palm]].<ref name=":8" />
+
+=== Short Films Competition ===
+Out of 4.420 entries, the following eleven short films were selected to compete for the [[Short Film Palme d'Or]]:<ref name=":5" />
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+|''Across the Waters''
+|{{lang|zh|在水一方}}
+|Viv Li
+|China, France
+|-
+|''Bad for a Moment''
+|{{lang|pt-PT|Mau Por Um Momento}}
+|Daniel Soares
+|Portugal
+|-
+| colspan="2" |{{lang|fr|Les Belles Cicatrices}}
+|Raphaël Jouzeau
+|France
+|-style="background:#FFDEAD;"
+|'''''[[The Man Who Could Not Remain Silent]]'''''
+|'''''Čovjek koji nije mogao šutjeti'''''
+|'''[[Nebojša Slijepčević]]'''
+|'''Croatia, France, Slovenia, Bulgaria'''
+|-
+|''Ootid''
+|{{lang|lt|Ootidé}}
+|Razumaitė Eglė
+|Lithuania
+|-
+|''On The Way''
+|{{lang|sq|Rruges}}
+|Samir Karahoda
+|Kosovo
+|-
+| colspan="2" |''[[Perfectly a Strangeness]]''
+|[[Alison McAlpine]]
+|Canada, Chile
+|-
+| colspan="2" |{{lang|az|Sanki Yoxsan}}
+|Azer Guliev
+|Azerbaijan
+|-
+| colspan="2" |''Tea''
+|Blake Rice
+|United States
+|-
+| colspan="2" |''Volcelest''
+|Éric Briche
+|France
+|-
+|''Yellow''
+|{{lang|pt-BR|Amarela}}
+|André Hayato Saito
+|Brazil
+|}
+
+=== ''Cinéfondation'' ===
+The ''[[Cinéfondation]]'' (or ''La Cinéf'') section focuses on films made by students at film schools. The Cannes Film Festival allocates a €15,000 grant for the winner of the First Prize, €11,250 for the winner of the Second Prize and €7,500 for the winner of the Third Prize. The following 18 shorts (14 live-action and 4 animated films) were selected from among the 2,263 films submitted by schools from all over the world:<ref name=":5" />
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| School
+|-
+|''Banished Love''
+|{{lang|zh-Hans|将爱放逐}}
+|Xiwen Cong
+|[[Beijing Film Academy]], China
+|-
+| colspan="2" |''[[Bunnyhood]]''
+|Mansi Maheshwari
+|[[National Film and Television School|NFTS]], United Kingdom
+|-
+| colspan="2" |''The Chaos She Left Behind''
+|Nikos Kolioukos
+|[[Aristotle University of Thessaloniki]], Greece
+|-
+| colspan="2" |''Crown Man''
+|Yohann Abdelnour
+|ALBA, Lebanon
+|-
+| colspan="2" |''The Deer's Tooth''
+|Saif Hammash
+|Dar Al-Kalima University, Palestine
+|-
+| colspan="2" |''Echoes''
+|Robinson Drossos
+|[[École nationale supérieure des arts décoratifs|ENSAD]], France
+|-
+|''Elevation''
+|{{lang|es|Elevación}}
+|Gabriel Esdras
+|[[University of Guadalajara]], Mexico
+|-
+|''Forest of Echoes''
+|{{lang|ko|메아리}}
+|Yoori Lim
+|[[Korea National University of Arts]], South Korea
+|-
+| colspan="2" |''In Spirito''
+|Nicolò Folin
+|[[Centro Sperimentale di Cinematografia]], Italy
+|-
+|''It'll Pass''
+|{{lang|lt|Praeis}}
+|Dovydas Drakšas
+|[[London Film School]], United Kingdom
+|-
+| colspan="2" |''It's Not Time For Pop''
+|Amit Vaknin
+|[[Tel Aviv University]], Israel
+|-
+| colspan="2" |''Out of the Window Through the Wall''
+|Asya Segalovich
+|[[Columbia University]], United States
+|-style="background:#FFDEAD;"
+| colspan="2" |'''''[[Sunflowers Were the First Ones to Know...]]'''''
+|'''[[Chidananda S Naik]]'''
+|'''[[Film and Television Institute of India|FTII Pune]], India'''
+|-
+| colspan="2" |''Terminal''
+|East Elliott
+|[[New York University|NYU]], United States
+|-
+|''Three'' <small>(QP)</small>
+|{{lang|zh|三}}
+|Amie Song
+|[[Columbia University]], United States
+|-
+|''Us and Them''
+|{{lang|fr|Mauvais Coton}}
+|Nicolas Dumaret
+|[[La Fémis]], France
+|-
+|''Weeds''
+|{{lang|sl|Plevel}}
+|Pola Kazak
+|[[Film and TV School of the Academy of Performing Arts in Prague|FAMU]], Czech Republic
+|-
+| colspan="2" |''Withered Blossoms''
+|Lionel Seah
+|[[Australian Film, Television and Radio School|AFTRS]], Australia
+|}
+'''<small>(QP)</small>''' indicates film in competition for the [[Queer Palm]].<ref name=":8" />
+
+=== Cannes Classics ===
+The first part (3 hours and 40 minutes) of the new restoration print of [[Abel Gance]]'s silent masterpiece ''[[Napoléon (1927 film)|Napoléon]]'' (1927), edited by Georges Mourier in association with the [[Cinémathèque française|Cinémathèque Française]] and support of the [[Centre national du cinéma et de l'image animée|CNC]], opened the ''Cannes Classics'' section on 14 May.<ref>{{Cite web |date=18 April 2024 |title=Napoléon by Abel Gance (1st period) opening Cannes Classics at the 77th Festival de Cannes |url=https://www.festival-cannes.com/en/press/press-releases/napoleon-by-abel-gance-1st-period-opening-cannes-classics-at-the-77th-festival-de-cannes/ |access-date=18 April 2024 |website=Festival de Cannes |language=en-US |archive-date=3 December 2024 |archive-url=https://web.archive.org/web/20241203074257/https://www.festival-cannes.com/en/press/press-releases/napoleon-by-abel-gance-1st-period-opening-cannes-classics-at-the-77th-festival-de-cannes/ |url-status=live }}</ref> The following films were selected to be screened:<ref>{{Cite web |date=25 April 2024 |title=Cannes Classics 2024 |url=https://www.festival-cannes.com/en/press/press-releases/cannes-classics-2024/ |access-date=25 April 2024 |website=Festival de Cannes |language=en-US |archive-date=8 February 2025 |archive-url=https://web.archive.org/web/20250208213446/https://www.festival-cannes.com/en/press/press-releases/cannes-classics-2024/ |url-status=live }}</ref><ref>{{Cite web |title=HAYAO MIYAZAKI AND THE HERON |url=https://www.festival-cannes.com/en/f/hayao-miyazaki-and-the-heron/ |access-date=18 May 2024 |website=Festival de Cannes |language=en-US |archive-date=19 December 2024 |archive-url=https://web.archive.org/web/20241219164615/https://www.festival-cannes.com/en/f/hayao-miyazaki-and-the-heron/ |url-status=live }}</ref>
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+! colspan="4" |Restored prints
+|-
+|''[[Army of Shadows]]'' (1969)
+|{{lang|fr|L'Armée des ombres}}
+|[[Jean-Pierre Melville]]
+|France, Italy
+|-
+| colspan="2" |''[[Bona (film)|Bona]]'' (1980)
+|[[Lino Brocka]]
+|Philippines
+|-
+|''[[Bye Bye Brazil]]'' (1979)
+|''Bye Bye Brasil''
+|[[Carlos Diegues]]
+|Brazil, France, Argentina
+|-
+|''The Churning'' (1976)
+|''[[Manthan]]''
+|[[Shyam Benegal]]
+|India
+|-
+|''The Declic Years'' (1984)
+|{{lang|fr|Les Années Déclic}}
+|[[Raymond Depardon]]
+|France
+|-
+|''[[Four Nights of a Dreamer]]'' (1971)
+|{{lang|fr|Quatre nuits d'un rêveur}}
+|[[Robert Bresson]]
+|France, Italy
+|-
+| colspan="2" |''[[Gilda (film)|Gilda]]'' (1946)
+|[[Charles Vidor]]
+| rowspan="3" |United States
+|-
+| colspan="2" |''[[Johnny Got His Gun (film)|Johnny Got His Gun]]'' (1971)
+|[[Dalton Trumbo]]
+|-
+| colspan="2" |''[[Law and Order (1969 film)|Law and Order]]'' (1969)
+|[[Frederick Wiseman]]
+|-
+|''[[Napoléon (1927 film)|Napoléon]]'' (1927) <small>(opening film)</small>
+|{{lang|fr|Napoléon vu par Abel Gance}}
+|[[Abel Gance]]
+|France
+|-
+| colspan="2" |''[[Paris, Texas (film)|Paris, Texas]]'' (1984)
+|[[Wim Wenders]]
+|West Germany, France
+|-
+|''[[Rosaura at 10 O'Clock]]'' (1958)
+|{{lang|es|Rosaura a las diez}}
+|[[Mario Soffici]]
+|Argentina
+|-
+|''[[Shanghai Blues]]'' (1984)
+|{{lang|zh|上海之夜}}
+|[[Tsui Hark]]
+|Hong Kong
+|-
+|''[[The Sea Rose]]'' (1947)
+|{{lang|fr|La rose de la mer}}
+|[[Jacques de Baroncelli]]
+|France
+|-
+|''[[Seven Samurai]]'' (1954)
+|{{lang|ja|七人の侍}}
+|[[Akira Kurosawa]]
+|Japan
+|-
+|''[[Slap the Monster on Page One]]'' (1972)
+|{{lang|it|Sbatti il mostro in prima pagina}}
+|[[Marco Bellocchio]]
+|France, Italy
+|-
+| colspan="2" |''[[The Sugarland Express]]'' (1974)
+|[[Steven Spielberg]]
+|United States
+|-
+| colspan="2" |''[[Tasio]]'' (1984)
+|[[Montxo Armendáriz]]
+|Spain
+|-
+|''[[The Umbrellas of Cherbourg]]'' (1964)
+|{{lang|fr|Les Parapluies de Cherbourg}}
+|[[Jacques Demy]]
+|France, West Germany
+|-
+! colspan="4" |[[World Cinema Project]]
+|-
+| colspan="2" |{{lang|fr|[[Camp de Thiaroye]]}} (1988)
+|[[Ousmane Sembène]] and [[Thierno Faty Sow]]
+|Senegal, Algeria, Tunisia
+|-
+! colspan="4" |Tribute Events
+|-
+| colspan="2" |{{lang|fr|Exposé du Film Annonce du Film "Scénario"}}
+| rowspan="2" |[[Jean-Luc Godard]]
+| rowspan="2" |France, Japan
+|-
+| colspan="2" |{{lang|fr|Scénarios}}
+|-
+! colspan="4" |Documentaries about Cinema
+|-
+| colspan="2" |''[[Elizabeth Taylor: The Lost Tapes]]'' <small>(ŒdO)</small>
+|[[Nanette Burstein]]
+| rowspan="2" |United States
+|-
+| colspan="2" |''[[Faye (film)|Faye]]'' <small>(ŒdO)</small>
+|[[Laurent Bouzereau]]
+|-
+|''François Truffaut, My Life, a Screenplay'' <small>(ŒdO)</small>
+|{{lang|fr|François Truffaut, le Scénario de Ma Vie}}
+|David Teboul
+|France
+|-
+| colspan="2" |''[[Hayao Miyazaki and the Heron]]'' <small>(ŒdO)</small>
+|Kaku Arakawa
+|Japan
+|-
+|''Jacques Demy, The Pink and the Black'' <small>(ŒdO)</small>
+|{{lang|fr|Jacques Demy, le Rose et le Noir}}
+|Florence Platarets
+| rowspan="2" |France
+|-
+|''Jacques Rozier: From One to Another'' <small>(ŒdO)</small>
+|{{lang|fr|Jacques Rozier, d'une Vague à l'Autre}}
+|Emmanuel Barnault
+|-
+| colspan="2" |''[[Jim Henson Idea Man]]'' <small>(ŒdO)</small>
+|[[Ron Howard]]
+|United States
+|-
+| colspan="2" |{{lang|fr|Le Siècle de Costa-Gavras}} <small>(episode 3):</small> {{lang|fr|La Vérité est Révolutionnaire – l'Aveu}}
+|[[Yannick Kergoat]]
+| rowspan="3" |France
+|-
+| colspan="2" |{{lang|fr|Olympiques! La France des jeux}} <small>(ŒdO)</small>
+|Mickaël Gamrasni
+|-
+|''Once Upon a Time Michel Legrand'' <small>(CdO)</small>
+|{{lang|fr|Il Était Une Fois Michel Legrand}}
+|David Hertzog Dessites
+|-
+|''Walking in the Movies'' <small>(ŒdO)</small>
+|{{lang|ko|영화 청년, 동호}}
+|Lyang Kim
+|South Korea
+|}
+'''<small>(ŒdO)</small>''' indicates film eligible for the ''[[L'Œil d'or]]'' as documentary.<ref name=":9" />
+
+=== {{lang|fr|Cinéma de la Plage}} ===
+The {{lang|fr|Cinéma de la Plage}} section line-up includes classics films, commemorations and world premieres of new productions at the Cannes's Plage Macé. ''[[Tales from Earthsea (film)|Tales from Earthsea]]'' (2006) and ''[[Porco Rosso]]'' (1992) will be screened as part of [[Studio Ghibli]] [[Honorary Palme d'Or]] commemorations, alongside the commemoration of the 50th anniversary of [[Brian De Palma]]'s ''[[Phantom of the Paradise]]'' (1974). The following films were selected to be screened:<ref>{{Cite web |date=10 May 2024 |title=Cinéma de la Plage 2024 : The Festival de Cannes under the stars |url=https://www.festival-cannes.com/en/press/press-releases/cinema-de-la-plage-2024-the-festival-de-cannes-under-the-stars/ |access-date=10 May 2024 |website=Festival de Cannes |language=en-US |archive-date=10 May 2024 |archive-url=https://web.archive.org/web/20240510135144/https://www.festival-cannes.com/en/press/press-releases/cinema-de-la-plage-2024-the-festival-de-cannes-under-the-stars/ |url-status=live }}</ref>
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+| colspan="2" |''[[After Hours (film)|After Hours]]'' (1985)
+|[[Martin Scorsese]]
+|United States
+|-
+|''[[Armour of God II: Operation Condor]]'' (1991)
+|{{lang|yue-HK|飛鷹計劃}}
+|[[Jackie Chan]]
+|Hong Kong
+|-
+|''A Boat in the Garden''
+|{{lang|fr|Slocum et Moi}}
+|[[Jean-François Laguionie]]
+|Luxemburg, France
+|-
+|''[[Days of Glory (2006 film)|Days of Glory]]'' (2006)
+|{{lang|fr|Indigènes}}
+|[[Rachid Bouchareb]]
+|France, Morocco, Belgium, Algeria
+|-
+| colspan="2" |''[[Exils]]'' (2004)
+|[[Tony Gatlif]]
+| rowspan="3" |France
+|-
+|''Me Too'' <small>(short film)</small>
+|{{lang|fr|Moi aussi}}
+|[[Judith Godrèche]]
+|-
+| colspan="2" |''My Way'' <small>(ŒdO)</small>
+|[[Lisa Azuelos]] and Thierry Teston
+|-
+|''[[Nine Queens]]'' (2000)
+|{{lang|es|Nueve reinas}}
+|[[Fabián Bielinsky]]
+|Argentina
+|-
+| colspan="2" |''[[Phantom of the Paradise]]'' (1974)
+|[[Brian De Palma]]
+|United States
+|-
+|''[[Porco Rosso]]'' (1992)
+|{{lang|ja|紅の豚}}
+|[[Hayao Miyazaki]]
+|Japan
+|-
+| colspan="2" |''Silex and the City''
+|[[Jul (writer)|Jul]]
+|France
+|-
+|''[[Tales from Earthsea (film)|Tales from Earthsea]]'' (2006)
+|{{lang|ja|ゲド戦記}}
+|[[Goro Miyazaki|Gorô Miyazaki]]
+|Japan
+|-
+| colspan="2" |''Transmitzvah''
+|[[Daniel Burman]]
+|Argentina
+|-
+! colspan="4" |Restored print
+|-
+| colspan="2" |''[[Trainspotting (film)|Trainspotting]]'' (1996)
+|[[Danny Boyle]]
+|United Kingdom
+|}
+'''<small>(ŒdO)</small>''' indicates film eligible for the ''[[L'Œil d'or]]'' as documentary.<ref name=":9" />
+
+=== Immersive Competition ===
+The ''Immersive Competition'' of the Festival de Cannes will be a new competition dedicated to immersive works.<ref>{{Cite web |date=10 April 2024 |title=For its 77th edition, the Festival de Cannes launches its Immersive Competition |url=https://www.festival-cannes.com/en/press/press-releases/for-its-77th-edition-the-festival-de-cannes-launches-its-immersive-competition/ |access-date=17 April 2024 |website=Festival de Cannes |language=en-US |archive-date=16 April 2024 |archive-url=https://web.archive.org/web/20240416204450/https://www.festival-cannes.com/en/press/press-releases/for-its-77th-edition-the-festival-de-cannes-launches-its-immersive-competition/ |url-status=live }}</ref> Besides the eight immersive work selected for the competition, six non-competitive productions will be featured at the exhibition exploring the evolution of the medium and drawing parallels between virtual reality, virtual production, cinema and collective storytelling. The following films were selected to be screened:<ref>{{Cite web |date=23 April 2024 |title=An immersive 2024 Festival |url=https://www.festival-cannes.com/en/press/press-releases/an-immersive-2024-festival/ |access-date=23 April 2024 |website=Festival de Cannes |language=en-US |archive-date=23 April 2024 |archive-url=https://web.archive.org/web/20240423113209/https://www.festival-cannes.com/en/press/press-releases/an-immersive-2024-festival/ |url-status=live }}</ref>
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+! colspan="4" |In Competition
+|-style="background:#FFDEAD;"
+|'''''Colored'''''
+|'''''Noire'''''
+|'''Tania de Montaigne, Stéphane Foenkinos and Pierre-Alain Giraud'''
+|'''France, Taiwan'''
+|-
+| colspan="2" |''En Amour''
+|Claire Bardainne, Adrien Mondot and Laurent Bardainne
+|France
+|-
+| colspan="2" |''Evolver''
+|Barnaby Steel, Ersin Han Ersin and Robin McNicholas
+|France, United Kingdom, United States
+|-
+| colspan="2" |''Human Violins: Prelude (multi-user version)''
+|Ioana Mischie
+|France, Romania
+|-
+| colspan="2" |''Maya: The Birth of a Superhero''
+|[[Poulomi Basu]] and [[CJ Clarke]]
+|France, United Kingdom, United States
+|-
+| colspan="2" |''The Roaming''
+|Mathieu Pradat
+|Canada, France, Luxembourg
+|-
+| colspan="2" |''Telos I''
+|Dorotea Saykaly and Emil Dam Seidel
+|Canada, Denmark, Sweden
+|-
+|''Traversing the Mist''
+|{{lang|zh-Hant|穿越霧中}}
+|[[Chou Tung-Yen]]
+|Taiwan
+|-
+! colspan="4" |Out of Competition
+|-
+| colspan="2" |''Battlescar''
+|Martin Allais and [[Nico Casavecchia]]
+|France, United States
+|-
+| colspan="2" |''Emperor''
+|Marion Burger and Ilan J. Cohen
+|France, Germany
+|-
+| colspan="2" |''Gloomy Eyes''
+|Fernando Maldonado and Jorge Tereso
+|Argentina, France, United States
+|-
+| colspan="2" |''Missing Pictures: Naomi Kawasi''
+|Clément Deneux
+|France, Luxembourg, South Korea, Taiwan, United Kingdom
+|-
+| colspan="2" |''Notes on Blindness''
+|Arnaud Colinart, Amaury La Burthe, Peter Middleton and James Spinney
+|France, United Kingdom
+|-
+| colspan="2" |''Spheres''
+|[[Eliza McNitt]]
+|France, United States
+|}
+
+== Parallel sections ==
+
+=== Critics' Week ({{lang|fr|Semaine de la critique}}) ===
+The ''[[Critics' Week]]'' is a parallel selection dedicated to first and second films. The following films were selected to be screened in competition:<ref>{{Cite web |title=La sélection 2024 |url=https://www.semainedelacritique.com/fr/edition/2024/selection |access-date=15 April 2024 |website=Semaine de la Critique du Festival de Cannes |language=fr |archive-date=16 April 2024 |archive-url=https://web.archive.org/web/20240416190050/https://www.semainedelacritique.com/fr/edition/2024/selection |url-status=live }}</ref><ref>{{Cite web |title=International Film Festival of Morelia {{!}} La Semaine de la Critique of Festival de Cannes |url=https://www.semainedelacritique.com/en/programme/morelia-2024 |access-date=25 April 2024 |website=Semaine de la Critique du Festival de Cannes |archive-date=25 April 2024 |archive-url=https://web.archive.org/web/20240425120346/https://www.semainedelacritique.com/en/programme/morelia-2024 |url-status=live }}</ref>
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+! colspan="4" |In Competition
+|-
+| colspan="2" |''[[Baby (2024 film)|Baby]]'' <small>(QP)</small>
+|[[Marcelo Caetano (director)|Marcelo Caetano]]
+|Brazil, France, Netherlands
+|-
+|''[[Block Pass]]'' <small>(CdO)</small> <small>(QP)</small>
+|''La Pampa''
+|[[Antoine Chevrollier]]
+|France
+|-
+| colspan="2" |''[[Blue Sun Palace]]'' <small>(CdO)</small>
+|[[Constance Tsang]]
+|United States
+|-
+|''[[The Brink of Dreams]]'' <small>(ŒdO)</small>
+|{{lang|ar|رفعت عيني للسما}}
+|Nada Riyadh and Ayman El Amir
+|Egypt, France
+|-
+|''[[Julie Keeps Quiet]]'' <small>(CdO)</small>
+|{{lang|nl|Julie zwijgt}}
+|Leonardo Van Dijl
+|Belgium, Sweden
+|-
+|[[Locust (2024 film)|''Locust'']] <small>(CdO)</small>
+|{{lang|zh|蟲}}
+|KEFF
+|Taiwan, France, United States
+|-style="background:#FFDEAD;"
+|'''''[[Simon of the Mountain]]'' <small>(CdO)</small>'''
+|'''{{lang|es|Simón de la montaña}}'''
+|'''[[Federico Luis]]'''
+|'''Argentina, Chile, Uruguay'''
+|-
+! colspan="4" |Special Screenings
+|-
+|''[[Across the Sea (film)|Across the Sea]]'' <small>(QP)</small>
+|{{lang|fr|La mer au loin}}
+|[[Saïd Hamich Benlarbi]]
+|France, Morocco, Belgium, Qatar
+|-
+| colspan="2" |''Animale'' <small>(closing film)</small>
+|Emma Benestan
+|France, Belgium
+|-
+|''Ghost Trail'' <small>(opening film)</small> <small>(CdO)</small>
+|{{lang|fr|Les Fantômes}}
+|Jonathan Millet
+|France, Germany, Belgium
+|-
+|''[[Queens of Drama (film)|Queens of Drama]]'' <small>(CdO)</small> <small>(QP)</small>
+|{{lang|fr|Les Reines du drame}}
+|[[Alexis Langlois]]
+|France, Belgium
+|-
+! colspan="4" |Short Films Competition
+|-
+|''Absent''
+|''Noksan''
+|Cem Demirer
+|Turkey
+|-
+| colspan="2" |''Alazar''
+|Beza Hailu Lemma
+|Ethiopia, France, Canada
+|-
+|''Dancing in the Corner''
+|{{lang|pl|Taniec w Narożniku}}
+|Jan Bujnowski
+|Poland
+|-
+|''The Girl and The Pot''
+|{{lang|pt-BR|A Menina e o Pote}}
+|Valentina Homem
+|Brazil
+|-
+|''Montsouris Park''
+|{{lang|fr|Montsouris}}
+|Guil Sela
+|France
+|-
+|''My Senses Are All I Have to Offer'' <small>(QP)</small>
+|{{lang|pt-PT|As Minhas Sensações São Tudo o que Tenho para Oferecer}}
+|Isadora Neves Marques
+|Portugal
+|-
+| colspan="2" |''Radikals''
+|Arvin Belarmino
+|Philippines, United States, Bangladesh, France
+|-
+|''She Stays''
+|{{lang|es|Ella se queda}}
+|Marinthia Gutiérrez Velazco
+|Mexico
+|-
+| colspan="2" |''Supersilly''
+|Veronica Martiradonna
+|France
+|-
+|''What We Ask of a Statue is That it Doesn't Move''
+|{{lang|el|Αυτο που ζηταμε απο ενα αγαλμα ειναι να μην κινειται}}
+|Daphné Hérétakis
+|Greece, France
+|-
+! colspan="4" |Special Screenings – Short Films
+|-
+|''1996''
+|{{lang|fr|1996 ou les Malheurs de Solveig}}
+|Lucie Borleteau
+|France
+|-
+|''Sauna Day'' <small>(QP)</small>
+|{{lang|et|Sannapäiv}}
+|Anna Hints & Tushar Prakash
+|Estonia
+|-
+|''Southern Brides'' <small>(QP)</small>
+|{{lang|es|Las novias del sur}}
+|Elena López Riera
+|Switzerland, Spain
+|-
+! colspan="4" |Special Screenings – 21st [[Morelia International Film Festival]]
+|-
+|''Extinction of the Species''
+|{{lang|es|Extinción de la especie}}
+|[[Matthew Porterfield]], Nicolasa Ruiz
+| rowspan="3" |Mexico
+|-
+| colspan="2" |''Ha''
+|María Almendra Castro Camacho
+|-
+|''The Navel''
+|{{lang|es|Xquipi (Ombligo)}}
+|Juan Pablo Villalobos Díaz
+|}
+:'''<small>(CdO)</small>''' indicates film eligible for the ''[[Caméra d'Or]]'' as a feature directorial debut.
+:'''<small>(ŒdO)</small>''' indicates film eligible for the ''[[L'Œil d'or]]'' as documentary.<ref name=":9" />
+:'''<small>(QP)</small>''' indicates film in competition for the [[Queer Palm]].<ref name=":8" />
+
+=== Directors' Fortnight ({{lang|fr|Quinzaine des cinéastes}}) ===
+In partnership with The Fondation Chantal Akerman, for the first time ever, the audience will award one of the films in the main selection with the "''Audience Award''" or "{{lang|fr|Choix du Public}}".<ref>{{Cite web |title=The "People's Choice": a vote for singularity! |url=https://www.quinzaine-cineastes.fr/en/news/le-choix-du-public |access-date=15 April 2024 |website=Quinzaine des cinéastes |archive-date=18 January 2025 |archive-url=https://web.archive.org/web/20250118233140/https://www.quinzaine-cineastes.fr/en/news/le-choix-du-public |url-status=dead }}</ref> It is the first ever official award presented by the section, since its creation in 1969.<ref>{{Cite web |last=Erbland |first=Kate |date=27 March 2024 |title=Cannes Directors' Fortnight Section Sets Festival's First Audience Award, in Honor of Chantal Akerman |url=https://www.indiewire.com/news/festivals/cannes-directors-fortnight-section-audience-award-chantal-akerman-1234968316/ |access-date=15 April 2024 |website=[[IndieWire]] |language=en-US |archive-date=15 May 2024 |archive-url=https://web.archive.org/web/20240515193916/https://www.indiewire.com/news/festivals/cannes-directors-fortnight-section-audience-award-chantal-akerman-1234968316/ |url-status=live }}</ref> The following films were selected to be screened in the [[Directors' Fortnight]] ({{lang|fr|Quinzaine des cinéastes}}) section:<ref>{{Cite web |title=Selection 2024 |url=https://www.quinzaine-cineastes.fr/en/selection/2024 |access-date=16 April 2024 |website=Quinzaine des cinéastes |archive-date=16 May 2024 |archive-url=https://web.archive.org/web/20240516100712/https://www.quinzaine-cineastes.fr/en/selection/2024 |url-status=live }}</ref>
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+! colspan="4" |Main Selection
+|-
+| colspan="2" |''[[Christmas Eve in Miller's Point]]''
+|[[Tyler Taormina]]
+|United States
+|-
+|''[[Desert of Namibia]]''
+|{{lang|ja|ナミビアの砂漠}}
+|[[Yôko Yamanaka]]
+|Japan
+|-
+|''East of Noon''
+|شرق ١٢
+|[[Hala Elkoussy]]
+|Egypt
+|-
+| colspan="2" |''[[Eat the Night]]'' <small>(QP)</small>
+|[[Caroline Poggi]] and [[Jonathan Vinel]]
+|France
+|-
+| colspan="2" |''[[Eephus]]'' <small>(CdO)</small>
+|Carson Lund
+|United States, France
+|-
+|''The Falling Sky'' <small>(ŒdO)</small>
+|{{lang|pt-BR|A queda do céu}}
+|[[Eryk Rocha]] and Gabriela Carneiro da Cunha
+|Brazil, France
+|-
+| colspan="2" |''Gazer'' <small>(CdO)</small>
+|Ryan J. Sloan
+|United States
+|-
+|''[[Ghost Cat Anzu (film)|Ghost Cat Anzu]]''
+|{{lang|ja|化け猫あんずちゃん}}
+|Yôko Kuno and [[Nobuhiro Yamashita]]
+|Japan, France
+|-
+| colspan="2" |''[[Good One (film)|Good One]]'' <small>(CdO)</small>
+|[[India Donaldson]]
+|United States
+|-
+|''In His Own Image''
+|{{lang|fr|À Son Image}}
+|Thierry de Peretti
+|France
+|-
+|''[[The Hyperboreans]]''
+|{{lang|es|Los hiperbóreos}}
+|[[Cristobal León & Joaquín Cociña|Cristóbal León & Joaquín Cociña]]
+|Chile
+|-
+|''[[Mongrel (2024 film)|Mongrel]]'' <small>(CdO)</small>
+|{{lang|zh-Hant|白衣蒼狗}}
+|Chiang Wei Liang and You Qiao Yin
+|Taiwan, Singapore, France
+|-
+|''[[The Other Way Around]]''
+|{{lang|es|Volveréis}}
+|[[Jonás Trueba]]
+|Spain, France
+|-
+|''Plastic Guns'' <small>(closing film)</small>
+|{{lang|fr|Les Pistolets en Plastique}}
+|Jean-Christophe Meurisse
+|France
+|-
+|''Savanna and the Mountain'' <small>(ŒdO)</small>
+|{{lang|pt-PT|A Savana e a Montanha}}
+|Paulo Carneiro
+|Portugal
+|-
+| colspan="2" |''[[Sister Midnight]]'' <small>(CdO)</small>
+|[[Karan Kandhari]]
+|United Kingdom, India, Sweden
+|-
+|''[[Something Old, Something New, Something Borrowed]]''
+|{{lang|es|Algo viejo, algo nuevo, algo prestado}}
+|Hernán Rosselli
+|Argentina
+|-
+|''[[This Life of Mine (2024 film)|This Life of Mine]]'' <small>(opening film)</small>
+|{{lang|fr|Ma Vie ma Gueule}}
+|[[Sophie Fillières]]
+|France
+|-
+| colspan="2" |''[[To a Land Unknown]]''
+|[[Mahdi Fleifel]]
+|Palestine, United Kingdom, France, Germany, Netherlands, Greece, Qatar, Saudi Arabia
+|-style="background:#FFDEAD;"
+|'''''[[Universal Language (2024 film)|Universal Language]]'''''
+|'''{{lang|fr|Une Langue universelle}}'''
+|'''[[Matthew Rankin]]'''
+|'''Canada'''
+|-
+|''Visiting Hours''
+|{{lang|fr|La Prisonnière de Bordeaux}}
+|[[Patricia Mazuy]]
+|France
+|-
+! colspan="4" |Short Films
+|-
+|''After the Sun''
+|{{lang|fr|Après le Soleil}}
+|Rayane Mcirdi
+|France, Algeria
+|-
+|{{lang|fr|Antoine, Élise and Léandre}}
+|{{lang|fr|Lés Météos d'Antoine}}
+|Jules Follet
+|France
+|-
+|''Extremely Short''
+|{{lang|ja|とても短い}}
+|[[Kōji Yamamura]]
+|Japan
+|-
+| colspan="2" |''Immaculata'' <small>(QP)</small>
+|Kim Lêa Sakkal
+|Germany, Lebanon
+|-
+|''The Moving Garden''
+|{{lang|pt-PT|O jardim em movimento}}
+|Inês Lima
+|Portugal
+|-
+|''Mulberry Fields''
+|{{lang|vi|Một lần dang dở'}}
+|Nguyễn Trung Nghĩa
+|Vietnam
+|-
+|''Very Gentle Work''
+|{{lang|fr|Travail très soigné}}
+|Nate Lavey
+|United States, France
+|-
+|''When the Land Runs Away''
+|{{lang|pt-PT|Quando a terra foge}}
+|Frederico Lobo
+|Portugal
+|-
+! colspan="4" |Special Screening
+|-
+|''[[American Stories: Food, Family and Philosophy]]''
+|{{lang|fr|Histoires d'Amérique: Food, Family and Philophy}}
+|[[Chantal Akerman]]
+|Belgium
+|}
+
+: '''<small>(CdO)</small>''' indicates film eligible for the ''[[Caméra d'Or]]'' as a feature directorial debut.
+: '''<small>(ŒdO)</small>''' indicates film eligible for the [[L'Œil d'or]] as documentary.<ref name=":9" />
+:'''<small>(QP)</small>''' indicates film in competition for the [[Queer Palm]].<ref name=":8" />
+
+=== ACID ===
+The following films were selected to be screened in the ''ACID'' (Association for the Distribution of Independent Cinema) section:<ref>{{Cite web |last=Goodfellow |first=Melanie |date=16 April 2024 |title=Cannes Parallel Section ACID Unveils 2024 line-Up: Josh Mond's 'It Doesn't Matter' With Christopher Abbott & Jay Will Makes Cut |url=https://deadline.com/2024/04/cannes-parallel-section-acid-unveils-2024-josh-mond-it-doesnt-matter-christopher-abbot-jay-will-1235886724/ |access-date=16 April 2024 |website=Deadline |language=en-US |archive-date=16 April 2024 |archive-url=https://web.archive.org/web/20240416083828/https://deadline.com/2024/04/cannes-parallel-section-acid-unveils-2024-josh-mond-it-doesnt-matter-christopher-abbot-jay-will-1235886724/ |url-status=live }}</ref><ref>{{Cite web |title=L'ACID – Discover the ACID Cannes 2024 programme |url=https://www.lacid.org/fr/en/Discover-the-ACID-Cannes-2024-programme |access-date=16 April 2024 |website=Le site de l'ACID – Association du Cinéma Indépendant pour sa Diffusion |archive-date=19 May 2024 |archive-url=https://web.archive.org/web/20240519030045/https://www.lacid.org/fr/en/Discover-the-ACID-Cannes-2024-programme |url-status=live }}</ref>
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+| colspan="2" | {{lang|fr|Ce n'est qu'un au revoir}}
+| [[Guillaume Brac]]
+| rowspan="4" | France
+|-
+| colspan="2" |{{lang|fr|Château Rouge}}
+|Hélène Milano
+|-
+|''A Fireland''
+|{{lang|fr|Un Pays en flammes}}
+|Mona Convert
+|-
+| colspan="2" |''Fotogenico''
+|Marcia Romano and Benoit Sabatier
+|-
+| colspan="2" |''In Retreat''
+|Maisam Ali
+|India, France
+|-
+| colspan="2" |''[[It Doesn't Matter (film)|It Doesn't Matter]]''
+|[[Josh Mond]]
+|United States, France
+|-
+| colspan="2" |''Kyuka – Before Summer's End''
+|Kostis Charamountanis
+|Greece, North Macedonia
+|-
+| colspan="2" |''Mi Bestia''
+|Camila Beltrán
+|Colombia, France
+|-
+| ''[[Most People Die on Sundays]]'' <small>(QP)</small>
+| {{lang|es|Los domingos mueren más personas}}
+|Iair Said
+|Argentina, Italy, Spain
+|}
+:'''<small>(QP)</small>''' indicates film in competition for the [[Queer Palm]].<ref name=":8" />
+
+== Parallel programs ==
+
+=== Cannes Écrans Juniors ===
+Cannes Écrans Juniors is a selection of eight international feature films of particular interest to young audiences from age 13. Below are the films featured in this selection:<ref name="Cannes Cinephiles – Selections">{{Cite web |url=https://www.cannes-cinema.com/festivals/cannes-cinephiles/selections/ |title=Cannes Cinephiles – Selections |access-date=15 April 2024 |archive-date=3 March 2024 |archive-url=https://web.archive.org/web/20240303092648/https://www.cannes-cinema.com/festivals/cannes-cinephiles/selections/ |url-status=live }}</ref>
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+| ''The Child Who Measured the World''
+| {{lang|fr|L'Enfant Qui Mesurait Le Monde}}
+| Takis Candilis
+| France, Greece, Belgium
+|-
+| ''[[Excursion (film)|Excursion]]''
+|''Ekskurzija''
+| Una Gunjak
+| Bosnia and Herzegovina, Croatia, Norway, Serbia
+|-
+| colspan="2" | ''[[Girls Will Be Girls (2024 film)|Girls Will Be Girls]]''
+| [[Shuchi Talati]]
+| India, France
+|-
+| colspan="2" | ''[[The Monk and the Gun]]''
+| [[Pawo Choyning Dorji]]
+| Bhutan
+|-
+| ''[[The Other Son (2023 film)|The Other Son]]''
+| {{lang|es|El Otro Hijo}}
+| Juan Sebastián Quebrada
+| Colombia, Argentina, France
+|-
+| ''[[Valentina or the Serenity]]''
+| {{lang|es|Valentina o la Serenidad}}
+| [[Ángeles Cruz]]
+| Mexico
+|-
+| colspan="2" | ''[[Sweet As]]''
+| [[Jub Clerc]]
+| Australia
+|-
+| colspan="2" | ''[[Young Hearts (2024 film)|Young Hearts]]''
+| Anthony Schatteman
+| Belgium, Netherlands
+|}
+
+=== {{lang|fr|Cannes Écrans Seniors}} ===
+Cannes Seniors Club takes the spotlight with three premiere screenings for the club's film enthusiasts. Below are the films featured in competition:<ref name="Cannes Cinephiles – Selections"/>
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+| colspan="2" |  ''[[Everything in Between (2022 film)|Everything In Between]]''
+| Nadi Sha
+| Australia
+|-
+| colspan="2" | ''Head South''
+| Jonathan Ogilvie
+| rowspan="2" | New Zealand
+|-
+| colspan="2" | ''Poppy''
+| Linda Niccol
+|}
+
+== Marché du Film ==
+
+=== Golden Horse Goes to Cannes ===
+The section is a new program collaborated by the [[Golden Horse Awards]] and [[Marché du Film]] with the support of [[Ministry of Culture (Taiwan)|Taiwan's Ministry of Culture]]. Five upcoming Taiwanese projects that feature numerous Golden Horse Awards-winning cast members and filmmakers were selected to be screened during the film festival, including:<ref>{{Cite web |url=https://www.screendaily.com/news/golden-horse-to-bring-five-taiwanese-projects-to-cannes/5192319.article |title=Golden Horse to bring five Taiwanese projects to Cannes |date=10 April 2024 |publisher=[[Screen Daily]] |last=Wong |first=Silvia |access-date=13 April 2024 |archive-date=13 April 2024 |archive-url=https://web.archive.org/web/20240413143521/https://www.screendaily.com/news/golden-horse-to-bring-five-taiwanese-projects-to-cannes/5192319.article |url-status=live }}</ref><ref>{{Cite web |url=https://deadline.com/2024/04/taiwan-golden-horse-projects-cannes-market-1235879162/ |title=Taiwan's Golden Horse To Present Five Upcoming Projects At Cannes Market |date=10 April 2024 |publisher=[[Deadline Hollywood]] |last=Merican |first=Sara |access-date=13 April 2024 |archive-date=10 April 2024 |archive-url=https://web.archive.org/web/20240410132646/https://deadline.com/2024/04/taiwan-golden-horse-projects-cannes-market-1235879162/amp/ |url-status=live }}</ref>
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+| ''The Chronicles Of Libidoists''
+| {{lang|zh|破浪男女}}
+| [[Yang Ya-che]]
+| rowspan="5" |Taiwan
+|-
+|''[[Dead Talents Society]]''
+| {{lang|zh|鬼才之道}}
+| [[John Hsu (filmmaker)|John Hsu]]
+|-
+|''Kung Fu''
+| {{lang|zh|功夫}}
+| [[Giddens Ko]]
+|-
+|''A Foggy Tale''
+| {{lang|zh|大濛}}
+| [[Chen Yu-hsun]]
+|-
+|''[[Daughter's Daughter]]''
+| {{lang|zh-Hant|女兒的女兒}}
+| [[Huang Xi]]
+|}
+
+=== Fantastic Pavilion Gala ===
+The 2nd edition of the Fantastic Pavilion Gala selected the following seven titles:<ref>{{cite web |url=https://variety.com/2024/film/global/cannes-fantastic-pavilion-graham-mctavish-1235992734/ |title=Cannes' Fantastic Pavilion Gala Screenings Feature a Woman Who Will 'Crash and Burn Cannes' and 'Bastard Offspring of 'The Sound of Music' (EXCLUSIVE) |date=6 May 2024 |publisher=Variety |access-date=6 May 2024 |archive-date=9 July 2024 |archive-url=https://web.archive.org/web/20240709174105/https://variety.com/2024/film/global/cannes-fantastic-pavilion-graham-mctavish-1235992734/ |url-status=live }}</ref><ref>{{Cite web |date=6 May 2024 |title=Fantastic Pavilion to host seven galas in Cannes – Fantastic Pavilion |url=https://fantasticpavilion.com/fantastic-pavilion-to-host-seven-galas-in-cannes/ |access-date=7 May 2024 |language=en-US |archive-date=7 May 2024 |archive-url=https://web.archive.org/web/20240507125322/https://fantasticpavilion.com/fantastic-pavilion-to-host-seven-galas-in-cannes/ |url-status=live }}</ref>
+{| class="wikitable" style="width:100%; margin-bottom:4px"
+!scope="col" style="width:25%;"| English Title
+!scope="col" style="width:25%;"| Original Title
+!scope="col" style="width:25%;"| Director(s)
+!scope="col" style="width:25%;"| Production Country
+|-
+|''[[Aire: Just Breathe|Aire, Just Breathe]]''
+|{{lang|es|Aire}}
+|[[Leticia Tonos]]
+|Spain, Dominican Republic
+|-
+| colspan="2" | ''Black.White.Red.''
+|  [[Andreas Marschall]]
+| Switzerland
+|-
+| colspan="2" |''Dirty Boy''
+|Doug Rao
+|United Kingdom
+|-
+|''[[Do Not Enter (2024 film)|Do Not Enter]]''
+|{{lang|es|No Entres}}
+|Hugo Cardozo
+|Paraguay
+|-
+| colspan="2" | ''Mourir or Not Mourir''
+| Anaïs Cave and Thomas Combret
+|  France
+|-
+| colspan="2" | ''Sayara''
+| [[Can Evrenol]]
+|Turkey
+|-
+| colspan="2" | ''Vadakkan''
+| Sajeed A. Raman
+|India
+|}
+
+== Official awards ==
+[[File:Sean Baker (7774638458) (cropped).jpg|thumb|232x232px|[[Sean Baker (filmmaker)|Sean Baker]], [[Palme d'Or]] winner]]
+[[File:All We Imagine as Light Director Payal Kapadia at 2024 Cannes Film Festival.jpg|thumb|244x244px|[[Payal Kapadia (filmmaker)|Payal Kapadia]], Grand Prix winner]]
+[[File:Jacques Audiard Cannes 2015.jpg|thumb|164x164px|[[Jacques Audiard]], Jury Prize winner]]
+[[File:Miguel Gomes at 2024 Cannes Film Festival (Grand Tour director).jpg|thumb|245x245px|[[Miguel Gomes (director)|Miguel Gomes]], Best Director winner]]
+[[File:Mohammad RASOULOF 03.jpg|thumb|162x162px|[[Mohammad Rasoulof]], Special Award winner]]
+
+===In Competition===
+* [[Palme d'Or]]: ''[[Anora]]'' by [[Sean Baker (filmmaker)|Sean Baker]]<ref name="77th Cannes winners" />
+* [[Grand Prix (Cannes Film Festival)|Grand Prix]]: ''[[All We Imagine as Light]]'' by [[Payal Kapadia (filmmaker)|Payal Kapadia]]
+* [[Jury Prize (Cannes Film Festival)|Jury Prize]]: ''[[Emilia Pérez]]'' by [[Jacques Audiard]]
+* [[Cannes Film Festival Award for Best Director|Best Director]]: [[Miguel Gomes (director)|Miguel Gomes]] for ''[[Grand Tour (film)|Grand Tour]]''
+* [[Cannes Film Festival Award for Best Actress|Best Actress]]: [[Adriana Paz]], [[Karla Sofía Gascón]], [[Selena Gomez]], and [[Zoe Saldaña]] for ''[[Emilia Pérez]]''
+* [[Cannes Film Festival Award for Best Actor|Best Actor]]: [[Jesse Plemons]] for ''[[Kinds of Kindness]]'' 
+* [[Cannes Film Festival Award for Best Screenplay|Best Screenplay]]: ''[[The Substance]]'' by [[Coralie Fargeat]]
+* '''Prix Spécial''':{{efn|The award was officially named ''Special Award'' or ''Prix Spécial'' by Cannes website. By the end of the year, during its theatrical release, the film shows its Cannes Official Selection card as a "Special Jury Prize" winner.<ref>{{Cite web |last=Mouriquand |first=David |date=30 October 2024 |title=‘The Seed of the Sacred Fig’ wins Arab Critics’ Award for EU Films |url=https://www.euronews.com/culture/2024/10/30/the-seed-of-the-sacred-fig-wins-arab-critics-award-for-european-films |access-date=31 October 2024 |website=[[Euronews]] |archive-date=1 November 2024 |archive-url=https://web.archive.org/web/20241101172328/https://www.euronews.com/culture/2024/10/30/the-seed-of-the-sacred-fig-wins-arab-critics-award-for-european-films |url-status=live }}</ref><!-- DO NOT CHANGE IT, UNLESS YOU HAVE REF. ABOUT THE OFFICIAL NAME -->|date=May 2025}} ''[[The Seed of the Sacred Fig]]'' by [[Mohammad Rasoulof]]
+
+=== {{lang|fr|Un Certain Regard}} ===
+
+* [[Un Certain Regard|Un Certain Regard Prize]]: ''[[Black Dog (2024 film)|Black Dog]]'' by [[Guan Hu]]<ref name="77th Cannes winners" />
+* '''Un Certain Regard Jury Prize''': ''[[Souleymane's Story]]'' by [[Boris Lojkine]]
+* '''Un Certain Regard Best Director''': 
+** ''[[The Damned (2024 Minervini film)|The Damned]]'' by [[Roberto Minervini]] 
+** ''[[On Becoming a Guinea Fowl]]'' by [[Rungano Nyoni]] 
+* '''Un Certain Regard Performance Prize''': 
+** [[Anasuya Sengupta (actress)|Anasuya Sengupta]] for ''[[The Shameless (2024 film)|The Shameless]]'' 
+** [[Abou Sangaré]] for ''[[Souleymane's Story]]''
+*'''Un Certain Regard Youth Prize:''' ''[[Holy Cow (2024 film)|Holy Cow]]'' by [[Louise Courvoisier]]
+*'''Special Mention''': ''[[Norah (film)|Norah]]'' by [[Tawfik Alzaidi]]
+
+=== Honorary Palme d'Or ===
+* [[Meryl Streep]]<ref name=":7" />
+* [[Studio Ghibli]]<ref name=":3" />
+* [[George Lucas]]<ref name=":1" />
+
+=== ''Caméra d'Or'' ===
+
+*''[[Armand (film)|Armand]]'' by [[Halfdan Ullmann Tøndel]]<ref name="77th Cannes winners" />
+** '''Special Mention''': ''[[Mongrel (2024 film)|Mongrel]]'' by Chiang Wei Liang and You Qiao Yin
+
+=== Short Film Palme d'Or ===
+
+* ''[[The Man Who Could Not Remain Silent]]'' by Nebojša Slijepčević<ref name="77th Cannes winners" />
+** '''Special Mention''': ''Bad for a Moment''  by Daniel Soares
+
+=== ''[[Cinéfondation]]'' ===
+
+* '''First Prize''': ''Sunflowers Were the First Ones to Know...'' by  [[Chidananda S Naik]]<ref>{{Cite web |date=23 May 2024 |title=The winners of the 27th La Cinef Selection |url=https://www.festival-cannes.com/en/press/press-releases/the-winners-of-the-27th-la-cinef-selection/ |access-date=23 May 2024 |website=Festival de Cannes |language=en-US |archive-date=27 December 2024 |archive-url=https://web.archive.org/web/20241227125701/https://www.festival-cannes.com/en/press/press-releases/the-winners-of-the-27th-la-cinef-selection/ |url-status=live }}</ref>
+* '''Second Prize''':
+** ''Out of the Window Through the Wall'' by Asya Segalovich
+** ''The Chaos She Left Behind'' by Nikos Kolioukos
+* '''Third Prize''': ''[[Bunnyhood]]'' by Mansi Maheshwari
+
+=== Immersive Competition ===
+
+* ''Colored'' by Tania de Montaigne, Stéphane Foenkinos, Pierre-Alain Giraud<ref>{{Cite web |date=23 May 2024 |title=Award for Best Immersive Work of the 77th Festival de Cannes |url=https://www.festival-cannes.com/en/press/press-releases/award-for-best-immersive-work-of-the-77th-festival-de-cannes/ |access-date=23 May 2024 |website=Festival de Cannes |language=en-US |archive-date=25 May 2024 |archive-url=https://web.archive.org/web/20240525220849/https://www.festival-cannes.com/en/press/press-releases/award-for-best-immersive-work-of-the-77th-festival-de-cannes/ |url-status=live }}</ref>
+
+== Independent awards ==
+
+=== [[International Federation of Film Critics|FIPRESCI Prizes]] ===
+* '''In Competition''': ''[[The Seed of the Sacred Fig]]'' by [[Mohammad Rasoulof]]<ref>{{Cite web |title=Cannes 2024 |url=https://fipresci.org/festival/cannes-2024/ |access-date=25 May 2024 |website=FIPRESCI |language=en-GB |archive-date=25 May 2024 |archive-url=https://web.archive.org/web/20240525144751/https://fipresci.org/festival/cannes-2024/ |url-status=live }}</ref>
+* '''Un Certain Regard''': ''[[Souleymane's Story]]'' by [[Boris Lojkine]]
+* '''Parallel section <small>(first features)</small>''': ''[[Desert of Namibia]]'' by [[Yôko Yamanaka]]
+
+===[[Prize of the Ecumenical Jury]]===
+*''[[The Seed of the Sacred Fig]]'' by [[Mohammad Rasoulof]]<ref>{{cite web |url=https://cannes.juryoecumenique.org/actualites/les-videos/2024/article/25-mai-2024-la-video-de-la-remise |title=The video of the presentation of the Ecumenical Prize to 'Les Graines du Figuier Sauvage' |author=Pierre Prudhomme-Lacroix |date=25 May 2024 |website=Cannes Ecumenical Jury |access-date=26 May 2024 |language=FR |archive-date=4 August 2024 |archive-url=https://web.archive.org/web/20240804193557/https://cannes.juryoecumenique.org/actualites/les-videos/2024/article/25-mai-2024-la-video-de-la-remise |url-status=live }}</ref>
+
+=== [[Critics' Week]] ===
+
+* '''Grand Prize''': ''[[Simon of the Mountain]]'' by Federico Luis<ref>{{Cite web |title=Awarded films of the 63rd edition {{!}} La Semaine de la Critique of Festival de Cannes |url=https://www.semainedelacritique.com/en/news/awarded-films-of-the-63supsrdsup-edition |access-date=22 May 2024 |website=Semaine de la Critique du Festival de Cannes |archive-date=22 May 2024 |archive-url=https://web.archive.org/web/20240522192401/https://www.semainedelacritique.com/en/news/awarded-films-of-the-63supsrdsup-edition |url-status=live }}</ref>
+* '''''French Touch'' Prize of the Jury''': ''Blue Sun Palace'' by Constance Tsang
+* '''''Leitz Cine'' Discovery Prize for Short Film''': ''Montsouris Park'' by Guil Sela
+* '''''Louis Roederer Foundation'' Rising Star Award''': Ricardo Teodoro for ''[[Baby (2024 film)|Baby]]''
+* '''''Gan Foundation'' Award for Distribution''': ''[[Julie Keeps Quiet]]'' by Leonardo Van Dijl
+* '''''Canal+'' Award for Short Film''': ''Absent'' by Cem Demirer
+* '''SACD Award''': ''[[Julie Keeps Quiet]]'' by Leonardo Van Dijl
+
+=== [[Directors' Fortnight]] ===
+* '''Audience Award''': ''[[Universal Language (2024 film)|Universal Language]]'' by [[Matthew Rankin]]
+* '''[[Europa Cinemas Label Award for Best European Film]]''': ''[[The Other Way Around]]'' by [[Jonás Trueba]]<ref>{{Cite web |last=Dalton |first=Ben |date=23 May 2024 |title='The Other Way Around' wins Cannes Directors' Fortnight Europa Cinemas prize |url=https://www.screendaily.com/news/the-other-way-around-wins-cannes-directors-fortnight-europa-cinemas-prize/5193977.article |access-date=23 May 2024 |website=Screen Daily |archive-date=23 May 2024 |archive-url=https://web.archive.org/web/20240523180627/https://www.screendaily.com/news/the-other-way-around-wins-cannes-directors-fortnight-europa-cinemas-prize/5193977.article |url-status=live }}</ref>
+* '''''SACD Prize'' for Best French Film''': ''[[This Life of Mine (2024 film)|This Life of Mine]]'' by [[Sophie Fillières]]
+* '''Golden Coach''': [[Andrea Arnold]]<ref>{{Cite web |last=Lavallée |first=Eric |date=9 April 2024 |title=2024 Directors' Fortnight Golden Coach Award: Andrea Arnold (and "Bird") Honored in Cannes |url=https://www.ioncinema.com/news/film-festivals/2024-directors-fortnight-golden-coach-award-andrea-arnold-bird |access-date=25 April 2024 |website=IONCINEMA.com |language=en-US |archive-date=25 April 2024 |archive-url=https://web.archive.org/web/20240425121349/https://www.ioncinema.com/news/film-festivals/2024-directors-fortnight-golden-coach-award-andrea-arnold-bird |url-status=live }}</ref>
+
+=== ''[[L'Œil d'or]]'' ===
+
+* ''[[Ernest Cole: Lost and Found]]'' by [[Raoul Peck]]<ref>{{Cite web |date=24 May 2024 |title=L'Œil d'or 2024 est décerné à Raoul Peck et Nada Riyadh & Ayman El Amir |url=https://www.scam.fr/actualites-ressources/loeil-dor-2024-est-decerne-a-raoul-peck-et-nada-riyadh-ayman-el-amir/ |access-date=24 May 2024 |website=Scam : Société civile des auteurs multimédia |language=fr-FR}}</ref>
+* ''[[The Brink of Dreams]]'' by Nada Riyadh and Ayman El Amir
+
+=== [[Queer Palm]] ===
+
+* ''[[Three Kilometres to the End of the World]]'' by [[Emanuel Pârvu]]<ref>{{Cite web |last=Beauvallet |first=Ève |title=Festival de Cannes 2024 : la Queer Palm, fluidité à tout prix |url=https://www.liberation.fr/culture/festival-de-cannes-2024-la-queer-palm-fluidite-a-tout-prix-20240524_RL7EHGVWRFG5NET2FPPOHSUXII/ |access-date=25 May 2024 |website=[[Libération]] |language=fr |archive-date=10 September 2024 |archive-url=https://web.archive.org/web/20240910110300/https://www.liberation.fr/culture/festival-de-cannes-2024-la-queer-palm-fluidite-a-tout-prix-20240524_RL7EHGVWRFG5NET2FPPOHSUXII/ |url-status=live }}</ref>
+* '''Best Short Film:''' ''Southern Brides'' by Elena López Riera
+
+=== [[François Chalais Prize|Prix François Chalais]] ===
+* ''[[The Seed of the Sacred Fig]]'' by [[Mohammad Rasoulof]]<ref>{{Cite web |date=25 May 2024 |title=Au Festival de Cannes, il n'y a pas que la Palme d'or, voici les autres films primés sur la Croisette |url=https://france3-regions.francetvinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/cannes/au-festival-de-cannes-il-n-y-a-pas-que-la-palme-d-or-voici-les-autres-films-primes-sur-la-croisette-2975324.html |access-date=26 May 2024 |website=France 3 Provence-Alpes-Côte d'Azur |language=fr-FR |archive-date=25 May 2024 |archive-url=https://web.archive.org/web/20240525161807/https://france3-regions.francetvinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/cannes/au-festival-de-cannes-il-n-y-a-pas-que-la-palme-d-or-voici-les-autres-films-primes-sur-la-croisette-2975324.html |url-status=live }}</ref>
+
+=== ''Prix de la Citoyenneté'' ===
+*  '''Citizenship Prize''': ''[[Bird (2024 film)|Bird]]'' by [[Andrea Arnold]]<ref>{{Cite web |date=25 May 2024 |title=Festival de Cannes 2024: le Prix de la Citoyenneté attribué à "Bird", le Belge Frédéric Sojcher dans le jury |url=https://www.lavenir.net/culture/2024/05/25/festival-de-cannes-2024-le-prix-de-la-citoyennete-attribue-a-bird-le-belge-frederic-sojcher-dans-le-jury-SC257EWVUJC5DHN6EGCOXM6TSM/ |access-date=25 May 2024 |website=[[L'Avenir (Belgian newspaper)|L’Avenir]] |language=fr |archive-date=25 May 2024 |archive-url=https://web.archive.org/web/20240525210647/https://www.lavenir.net/culture/2024/05/25/festival-de-cannes-2024-le-prix-de-la-citoyennete-attribue-a-bird-le-belge-frederic-sojcher-dans-le-jury-SC257EWVUJC5DHN6EGCOXM6TSM/ |url-status=live }}</ref>
+
+=== ''Prix des Cinémas Art et Essai'' ===
+*  '''AFCAE Art House Cinema Award''': ''[[The Seed of the Sacred Fig]]'' by [[Mohammad Rasoulof]]<ref>{{Cite web |title=Prix des Cinémas Art et Essai 2024 : LES GRAINES DU FIGUIER SAUVAGE de Mohammad Rasoulof |url=https://www.art-et-essai.org/manifestations/1201606/prix-des-cinemas-art-et-essai-2024-les-graines-du-figuier-sauvage-de-mohammad |access-date=25 May 2024 |website=Association Française des Cinémas d'Art et d'Essai |language=fr |archive-date=5 June 2024 |archive-url=https://web.archive.org/web/20240605040747/https://www.art-et-essai.org/manifestations/1201606/prix-des-cinemas-art-et-essai-2024-les-graines-du-figuier-sauvage-de-mohammad |url-status=live }}</ref>
+**  '''Special Mention''': ''[[All We Imagine as Light]]'' by [[Payal Kapadia (filmmaker)|Payal Kapadia]]
+
+=== [[Palm Dog Award|Palm Dog]] ===
+
+* Kodi for ''[[Dog on Trial]]''<ref>{{Cite web |last=Ritman |first=Alex |date=24 May 2024 |title=Palm Dog Award Won by Canine Star of 'Dog on Trial' While 'Anatomy of a Fall' Breakout Messi Looms Large Over Cannes |url=https://variety.com/2024/film/global/palm-dog-2024-winner-kodi-dog-on-trial-1236015207/ |access-date=24 May 2024 |website=Variety |language=en-US}}</ref>
+* '''Grand Jury Prize''': Xin for ''[[Black Dog (2024 film)|Black Dog]]''
+* '''Mutt Moment''':
+** ''[[Bird (2024 film)|Bird]]''
+** ''[[Kinds of Kindness]]''
+** ''[[Megalopolis (film)|Megalopolis]]''
+
+=== ''[[Trophée Chopard]]'' ===
+
+* [[Mike Faist]]<ref>{{Cite web |last=Gardner |first=Chris |date=10 May 2024 |title=Sophie Wilde, Mike Faist to Be Honored By Chopard During Cannes Film Festival |url=https://www.hollywoodreporter.com/lifestyle/style/mike-faist-sophie-wilde-chopard-cannes-film-festival-1235893809/ |access-date=10 May 2024 |website=The Hollywood Reporter |language=en-US |archive-date=11 May 2024 |archive-url=https://web.archive.org/web/20240511041409/https://www.hollywoodreporter.com/lifestyle/style/mike-faist-sophie-wilde-chopard-cannes-film-festival-1235893809/ |url-status=live }}</ref>
+* [[Sophie Wilde]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.festival-cannes.com/en/}}
+
+{{Cannes Film Festival}}
+
+[[Category:2024 film festivals|Cannes Film Festival]]
+[[Category:Cannes Film Festival by year]]
+[[Category:2024 festivals in Europe|Cannes Film Festival]]
+[[Category:2024 in French cinema]]
+[[Category:May 2024 in France|Cannes Film Festival]]

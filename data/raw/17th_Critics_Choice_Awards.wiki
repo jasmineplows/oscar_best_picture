@@ -1,0 +1,288 @@
+{{Short description|2012 US film awards}}
+{{Infobox film awards
+| number           = 17
+| award            = Critics' Choice Awards
+| date             = January 12, 2012
+| host             = [[Rob Huebel]] <br /> [[Paul Scheer]]
+| best_film        = '''''[[The Artist (film)|The Artist]]'''''
+| most_wins        = ''The Artist'' (4)
+| most_nominations = ''The Artist'' (11) <br /> ''[[Hugo (film)|Hugo]]'' (11)
+| website          = {{url|http://www.criticschoice.com}}
+| network          = [[VH1]]
+| last             = 16th
+| next             = 18th
+}}
+
+The '''17th Critics' Choice Awards''' were presented on January 12, 2012 at the [[Hollywood Palladium]], honoring the finest achievements of [[2011 in film|2011 filmmaking]].<ref>{{cite web |url=https://deadline.com/2012/01/the-artist-best-pic-george-clooney-viola-davis-top-actors-at-critics-choice-awards-214013/ |title='The Artist' Best Pic, George Clooney, Viola Davis Top Actors At Critics Choice Awards |date=January 12, 2012 |work=[[Deadline Hollywood]] |access-date=January 12, 2012}}</ref> The ceremony was broadcast on [[VH1]], and hosted by [[Rob Huebel]] and [[Paul Scheer]].<ref>{{cite web |url=https://www.hollywoodreporter.com/movies/movie-news/paul-scheer-rob-huebel-critics-choice-movie-awards-272854/ |title=Paul Scheer, Rob Huebel to Co-Host Critics' Choice Movie Awards |last=Ng |first=Philiana |date=December 13, 2011 |work=[[The Hollywood Reporter]] |access-date=December 13, 2011}}</ref> The nominees were announced on December 13, 2011.<ref>{{cite web |url=https://deadline.com/2011/12/hugo-the-artist-lead-critics-choice-movie-award-nominations-with-11-each-204346/ |title='Hugo' & 'The Artist' Lead Critics Choice Movie Award Nominations With 11 Each |last=Hammond |first=Pete |date=December 13, 2011 |work=[[Deadline Hollywood]] |access-date=December 13, 2011}}</ref>
+
+==Winners and nominees==
+[[File:Michel Hazanavicius Cannes 2015.jpg|thumb|right|150px|[[Michel Hazanavicius]], Best Director winner]]
+[[File:George Clooney 2016.jpg|thumb|right|150px|[[George Clooney]], Best Actor winner]]
+[[File:Viola Davis by Gage Skidmore.jpg|thumb|right|150px|[[Viola Davis]], Best Actress winner]]
+[[File:Christopher Plummer 2014.jpg|thumb|right|150px|[[Christopher Plummer]], Best Supporting Actor winner]]
+[[File:"Hidden Figures" Screening at the White House (NHQ201612150008) (cropped).jpg|thumb|right|150px|[[Octavia Spencer]], Best Supporting Actress winner]]
+[[File:Woody Allen (2006).jpeg|thumb|right|150px|[[Woody Allen]], Best Original Screenplay winner]]
+[[File:Aaron Sorkin at PaleyFest 2013.jpg|thumb|right|150px|[[Aaron Sorkin]], Best Adapted Screenplay co-winner]]
+
+{| class=wikitable
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Picture}}
+'''''[[The Artist (film)|The Artist]]'''''
+* ''[[The Descendants]]''
+* ''[[Drive (2011 film)|Drive]]''
+* ''[[Extremely Loud & Incredibly Close (film)|Extremely Loud & Incredibly Close]]''
+* ''[[The Help (film)|The Help]]''
+* ''[[Hugo (film)|Hugo]]''
+* ''[[Midnight in Paris]]''
+* ''[[Moneyball (film)|Moneyball]]''
+* ''[[The Tree of Life (film)|The Tree of Life]]''
+* ''[[War Horse (film)|War Horse]]''
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Director}}
+'''[[Michel Hazanavicius]] – ''[[The Artist (film)|The Artist]]'''''
+* [[Stephen Daldry]] – ''[[Extremely Loud & Incredibly Close (film)|Extremely Loud & Incredibly Close]]''
+* [[Alexander Payne]] – ''[[The Descendants]]''
+* [[Nicolas Winding Refn]] – ''[[Drive (2011 film)|Drive]]''
+* [[Martin Scorsese]] – ''[[Hugo (film)|Hugo]]''
+* [[Steven Spielberg]] – ''[[War Horse (film)|War Horse]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Actor}}
+'''[[George Clooney]] – ''[[The Descendants]]'' as Matt King'''
+* [[Leonardo DiCaprio]] – ''[[J. Edgar]]'' as [[J. Edgar Hoover]]
+* [[Jean Dujardin]] – ''[[The Artist (film)|The Artist]]'' as George Valentin
+* [[Michael Fassbender]] – ''[[Shame (2011 film)|Shame]]'' as Brandon Sullivan
+* [[Ryan Gosling]] – ''[[Drive (2011 film)|Drive]]'' as Driver
+* [[Brad Pitt]] – ''[[Moneyball (film)|Moneyball]]'' as [[Billy Beane]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Actress}}
+'''[[Viola Davis]] – ''[[The Help (film)|The Help]]'' as Aibileen Clark'''
+* [[Elizabeth Olsen]] – ''[[Martha Marcy May Marlene]]'' as Martha/Marcy May/Marlene Lewis
+* [[Meryl Streep]] – ''[[The Iron Lady (film)|The Iron Lady]]'' as [[Margaret Thatcher]]
+* [[Tilda Swinton]] – ''[[We Need to Talk About Kevin (film)|We Need to Talk About Kevin]]'' as Eva Khatchadourian
+* [[Charlize Theron]] – ''[[Young Adult (film)|Young Adult]]'' as Mavis Gary
+* [[Michelle Williams (actress)|Michelle Williams]] – ''[[My Week with Marilyn]]'' as [[Marilyn Monroe]]
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Supporting Actor}}
+'''[[Christopher Plummer]] – ''[[Beginners]]'' as Hal Fields'''
+* [[Kenneth Branagh]] – ''[[My Week with Marilyn]]'' as [[Laurence Olivier]]
+* [[Albert Brooks]] – ''[[Drive (2011 film)|Drive]]'' as Bernie Rose
+* [[Nick Nolte]] – ''[[Warrior (2011 film)|Warrior]]'' as Paddy Conlon
+* [[Patton Oswalt]] – ''[[Young Adult (film)|Young Adult]]'' as Matt Freehauf
+* [[Andy Serkis]] – ''[[Rise of the Planet of the Apes]]'' as [[Caesar (Planet of the Apes)|Caesar]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Supporting Actress}}
+'''[[Octavia Spencer]] – ''[[The Help (film)|The Help]]'' as Minny Jackson'''
+* [[Bérénice Bejo]] – ''[[The Artist (film)|The Artist]]'' as Peppy Miller
+* [[Jessica Chastain]] – ''[[The Help (film)|The Help]]'' as Celia Rae Foote
+* [[Melissa McCarthy]] – ''[[Bridesmaids (2011 film)|Bridesmaids]]'' as Megan Price
+* [[Carey Mulligan]] – ''[[Shame (2011 film)|Shame]]'' as Sissy Sullivan
+* [[Shailene Woodley]] – ''[[The Descendants]]'' as Alex King
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Young Actor/Actress}}
+'''Thomas Horn – ''[[Extremely Loud & Incredibly Close (film)|Extremely Loud & Incredibly Close]]'' as Oskar Schell'''
+* [[Asa Butterfield]] – ''[[Hugo (film)|Hugo]]'' as Hugo Cabret
+* [[Elle Fanning]] – ''[[Super 8 (2011 film)|Super 8]]'' as Alice Dainard
+* [[Ezra Miller]] – ''[[We Need to Talk About Kevin (film)|We Need to Talk About Kevin]]'' as Kevin Khatchadourian
+* [[Saoirse Ronan]] – ''[[Hanna (film)|Hanna]]'' as [[Hanna (character)|Hanna]]
+* [[Shailene Woodley]] – ''[[The Descendants]]'' as Alex King
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Acting Ensemble}}
+'''''[[The Help (film)|The Help]]'''''
+* ''[[The Artist (film)|The Artist]]''
+* ''[[Bridesmaids (2011 film)|Bridesmaids]]''
+* ''[[The Descendants]]''
+* ''[[The Ides of March (2011 film)|The Ides of March]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Original Screenplay}}
+'''''[[Midnight in Paris]]'' – [[Woody Allen]]'''
+* ''[[50/50 (2011 film)|50/50]]'' – [[Will Reiser]]
+* ''[[The Artist (film)|The Artist]]'' – [[Michel Hazanavicius]]
+* ''[[Win Win (film)|Win Win]]'' – [[Tom McCarthy (director)|Tom McCarthy]] and Joe Tiboni
+* ''[[Young Adult (film)|Young Adult]]'' – [[Diablo Cody]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Adapted Screenplay}}
+'''''[[Moneyball (film)|Moneyball]]'' – [[Aaron Sorkin]], [[Stan Chervin]], and [[Steven Zaillian]]'''
+* ''[[The Descendants]]'' – [[Alexander Payne]], [[Jim Rash]], and [[Nat Faxon]]
+* ''[[Extremely Loud & Incredibly Close (film)|Extremely Loud & Incredibly Close]]'' – [[Eric Roth]]
+* ''[[The Help (film)|The Help]]'' – [[Tate Taylor (filmmaker)|Tate Taylor]]
+* ''[[Hugo (film)|Hugo]]'' – [[John Logan (writer)|John Logan]]
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Animated Feature}}
+'''''[[Rango (2011 film)|Rango]]'''''
+* ''[[The Adventures of Tintin (film)|The Adventures of Tintin]]''
+* ''[[Arthur Christmas]]''
+* ''[[Kung Fu Panda 2]]''
+* ''[[Puss in Boots (2011 film)|Puss in Boots]]''
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Documentary Feature}}
+'''''[[George Harrison: Living in the Material World]]'''''
+* ''[[Buck (film)|Buck]]''
+* ''[[Cave of Forgotten Dreams]]''
+* ''[[Page One: Inside the New York Times]]''
+* ''[[Project Nim (film)|Project Nim]]''
+* ''[[Undefeated (2011 film)|Undefeated]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Action Movie}}
+'''''[[Drive (2011 film)|Drive]]'''''
+* ''[[Fast Five]]''
+* ''[[Hanna (film)|Hanna]]''
+* ''[[Rise of the Planet of the Apes]]''
+* ''[[Super 8 (2011 film)|Super 8]]''
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Comedy Movie}}
+'''''[[Bridesmaids (2011 film)|Bridesmaids]]'''''
+* ''[[Crazy, Stupid, Love]]''
+* ''[[Horrible Bosses]]''
+* ''[[Midnight in Paris]]''
+* ''[[The Muppets (2011 film)|The Muppets]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Foreign Language Film}}
+'''''[[A Separation]]'' • [[Iran]]'''
+* ''[[In Darkness (2011 film)|In Darkness]]'' • [[Poland]]
+* ''[[Le Havre (film)|Le Havre]]'' • [[Finland]]
+* ''[[The Skin I Live In]]'' • [[Spain]]
+* ''[[Where Do We Go Now?]]'' • [[Lebanon]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Art Direction}}
+'''''[[Hugo (film)|Hugo]]'' – [[Dante Ferretti]] (Production Design) / [[Francesca Lo Schiavo]] (Set Decoration)'''
+* ''[[The Artist (film)|The Artist]]'' – Laurence Bennett (Production Design) / [[Robert Gould (art director)|Robert Gould]] (Set Decoration)
+* ''[[Harry Potter and the Deathly Hallows – Part 2]]'' – [[Stuart Craig]] (Production Design) / [[Stephenie McMillan]] (Set Decoration)
+* ''[[The Tree of Life (film)|The Tree of Life]]'' – [[Jack Fisk]] (Production Design) / Jeanette Scott (Set Decoration)
+* ''[[War Horse (film)|War Horse]]'' – [[Rick Carter]] (Production Design) / [[Lee Sandales]] (Set Decoration)
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Cinematography}}
+'''''[[The Tree of Life (film)|The Tree of Life]]'' – [[Emmanuel Lubezki]] (TIE) <br /> ''[[War Horse (film)|War Horse]]'' – [[Janusz Kamiński]] (TIE)'''
+* ''[[The Artist (film)|The Artist]]'' – [[Guillaume Schiffman]]
+* ''[[Drive (2011 film)|Drive]]'' – [[Newton Thomas Sigel]]
+* ''[[Hugo (film)|Hugo]]'' – [[Robert Richardson (cinematographer)|Robert Richardson]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Costume Design}}
+'''''[[The Artist (film)|The Artist]]'' – [[Mark Bridges (costume designer)|Mark Bridges]]'''
+* ''[[The Help (film)|The Help]]'' – [[Sharen Davis]]
+* ''[[Hugo (film)|Hugo]]'' – [[Sandy Powell (costume designer)|Sandy Powell]]
+* ''[[Jane Eyre (2011 film)|Jane Eyre]]'' – [[Michael O'Connor (costume designer)|Michael O'Connor]]
+* ''[[My Week with Marilyn]]'' – Jill Taylor
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Editing}}
+'''''[[The Girl with the Dragon Tattoo (2011 film)|The Girl with the Dragon Tattoo]]'' – [[Kirk Baxter]] and [[Angus Wall]]'''
+* ''[[The Artist (film)|The Artist]]'' – [[Anne-Sophie Bion]] and [[Michel Hazanavicius]]
+* ''[[Drive (2011 film)|Drive]]'' – Matthew Newman
+* ''[[Hugo (film)|Hugo]]'' – [[Thelma Schoonmaker]]
+* ''[[War Horse (film)|War Horse]]'' – [[Michael Kahn (film editor)|Michael Kahn]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Makeup}}
+'''''[[Harry Potter and the Deathly Hallows – Part 2]]'''''
+* ''[[Albert Nobbs]]''
+* ''[[The Iron Lady (film)|The Iron Lady]]''
+* ''[[J. Edgar]]''
+* ''[[My Week with Marilyn]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Score}}
+'''''[[The Artist (film)|The Artist]]'' – [[Ludovic Bource]]'''
+* ''[[Drive (2011 film)|Drive]]'' – [[Cliff Martinez]]
+* ''[[The Girl with the Dragon Tattoo (2011 film)|The Girl with the Dragon Tattoo]]'' – [[Trent Reznor]] and [[Atticus Ross]]
+* ''[[Hugo (film)|Hugo]]'' – [[Howard Shore]]
+* ''[[War Horse (film)|War Horse]]'' – [[John Williams]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Song}}
+'''"Life's a Happy Song" – ''[[The Muppets (2011 film)|The Muppets]]'''''
+* "Hello Hello" – ''[[Gnomeo & Juliet]]''
+* "[[The Living Proof]]" – ''[[The Help (film)|The Help]]''
+* "[[Man or Muppet]]" – ''[[The Muppets (2011 film)|The Muppets]]''
+* "Pictures in My Head" – ''[[The Muppets (2011 film)|The Muppets]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Sound}}
+'''''[[Harry Potter and the Deathly Hallows – Part 2]]'''''
+* ''[[Hugo (film)|Hugo]]''
+* ''[[Super 8 (2011 film)|Super 8]]''
+* ''[[The Tree of Life (film)|The Tree of Life]]''
+* ''[[War Horse (film)|War Horse]]''
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Visual Effects}}
+'''''[[Rise of the Planet of the Apes]]'''''
+* ''[[Harry Potter and the Deathly Hallows – Part 2]]''
+* ''[[Hugo (film)|Hugo]]''
+* ''[[Super 8 (2011 film)|Super 8]]''
+* ''[[The Tree of Life (film)|The Tree of Life]]''
+|}
+
+===Joel Siegel Award===
+'''[[Sean Penn]]'''<ref>{{cite web |url=https://deadline.com/2012/01/sean-penn-to-receive-broadcast-critics-honor-211914/ |title=Sean Penn To Receive Broadcast Critics Honor |date=January 9, 2012 |work=[[Deadline Hollywood]] |access-date=January 9, 2012}}</ref>
+
+===Music+Film Award===
+'''[[Martin Scorsese]]'''<ref>{{cite web |url=https://deadline.com/2011/12/martin-scorsese-to-get-musicfilm-award-at-upcoming-critics-choice-movie-awards-201440/ |title=Martin Scorsese To Get Music+Film Award At Upcoming Critics' Choice Movie Awards |last=Andreeva |first=Nellie |date=December 6, 2011 |work=[[Deadline Hollywood]] |access-date=December 6, 2011}}</ref>
+
+==Statistics==
+{| class="wikitable" rowspan="2" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="width:55px;"| Nominations
+! scope="col" style="text-align:center;"| Film
+|-
+| rowspan="2" | 11
+| ''[[The Artist (film)|The Artist]]''
+|-
+| ''[[Hugo (film)|Hugo]]''
+|-
+| rowspan="2" | 8
+| ''[[Drive (2011 film)|Drive]]''
+|-
+| ''[[The Help (film)|The Help]]''
+|-
+| rowspan="2" | 7
+| ''[[The Descendants]]''
+|-
+| ''[[War Horse (film)|War Horse]]''
+|-
+| 5
+| ''[[The Tree of Life (film)|The Tree of Life]]''
+|-
+| rowspan="5" | 4
+| ''[[Extremely Loud & Incredibly Close (film)|Extremely Loud & Incredibly Close]]''
+|-
+| ''[[Harry Potter and the Deathly Hallows – Part 2]]''
+|-
+| ''[[The Muppets (2011 film)|The Muppets]]''
+|-
+| ''[[My Week with Marilyn]]''
+|-
+| ''[[Super 8 (2011 film)|Super 8]]''
+|-
+| rowspan="5" | 3
+| ''[[Bridesmaids (2011 film)|Bridesmaids]]''
+|-
+| ''[[Midnight in Paris]]''
+|-
+| ''[[Moneyball (film)|Moneyball]]''
+|-
+| ''[[Rise of the Planet of the Apes]]''
+|-
+| ''[[Young Adult (film)|Young Adult]]''
+|-
+| rowspan="6" | 2
+| ''[[The Girl with the Dragon Tattoo (2011 film)|The Girl with the Dragon Tattoo]]''
+|-
+| ''[[Hanna (film)|Hanna]]''
+|-
+| ''[[The Iron Lady (film)|The Iron Lady]]''
+|-
+| ''[[J. Edgar]]''
+|-
+| ''[[Shame (2011 film)|Shame]]''
+|-
+| ''[[We Need to Talk About Kevin (film)|We Need to Talk About Kevin]]''
+|}
+
+{| class="wikitable" rowspan="2" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="width:55px;"| Wins
+! scope="col" style="text-align:center;"| Film
+|-
+| 4
+| ''[[The Artist (film)|The Artist]]''
+|-
+| 3
+| ''[[The Help (film)|The Help]]''
+|-
+| 2
+| ''[[Harry Potter and the Deathly Hallows – Part 2]]''
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://www.criticschoice.com/movie-awards/17th-annual-critics-choice-movie-awards-2012/ 17th Annual Critics' Choice Movie Awards (2012) – Best Picture: The Artist] {{Webarchive|url=https://web.archive.org/web/20130108023529/http://www.criticschoice.com/movie-awards/17th-annual-critics-choice-movie-awards-2012/ |date=2013-01-08 }} at [[Critics Choice Association]]
+
+{{BFCA Awards Chron}}
+
+{{DEFAULTSORT:Critics' Choice Awards, 17}}
+[[Category:Broadcast Film Critics Association Awards]]
+[[Category:2011 film awards]]

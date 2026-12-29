@@ -1,0 +1,182 @@
+{{PGA awards short description|works-year=2013}}
+{{Infobox award
+| name          = 25th Annual Producers Guild Awards
+| date          = {{start date|2014|01|19}}
+| location      = [[The Beverly Hilton]], [[Beverly Hills, California]]
+| country       = [[United States]]
+| presenter     = [[Producers Guild of America]]
+| award1_type   = Best&nbsp;Producer(s) Motion Picture:
+| award1_winner = ''[[12 Years a Slave (film)|12 Years a Slave]]'' – [[Brad Pitt]], [[Dede Gardner]], [[Jeremy Kleiner]], [[Steve McQueen (director)|Steve McQueen]], and [[Anthony Katagas]]<br/>''[[Gravity (2013 film)|Gravity]]'' – [[Alfonso Cuarón]] and [[David Heyman]]
+| award2_type   = Best Producer(s) Animated Feature:
+| award2_winner = ''[[Frozen (2013 film)|Frozen]]'' – [[Peter Del Vecho]]
+| award3_type   = Best Producer(s) Documentary Motion Picture:
+| award3_winner = ''[[We Steal Secrets: The Story of WikiLeaks]]'' – [[Alexis Bloom]], [[Alex Gibney]], and Marc Shmuger 
+| award4_type   = 
+| award4_winner = 
+| award5_type   = 
+| award5_winner = 
+| previous      = [[24th Producers Guild of America Awards|24th]]
+| main          = [[Producers Guild of America Awards|PGA Awards]]
+| next          = [[26th Producers Guild of America Awards|26th]]
+}}
+
+The '''25th Producers Guild of America Awards''' (also known as '''2014 Producers Guild Awards'''), honoring the best [[Film producer|film]] and [[television producer]]s of 2013, were held at [[The Beverly Hilton|The Beverly Hilton Hotel]] in [[Beverly Hills, California]] on January 19, 2014.<ref>{{cite news|title=2014 PGA Awards: Winners and Nominees|url=https://variety.com/2014/film/news/2014-pga-awards-nominees-1201064599/|accessdate=February 9, 2018|work=Variety|date=January 19, 2014}}</ref><ref>{{cite web |title=2014 Producers Guild Awards Winners |url=https://www.producersguild.org/news/153353/2014-Producers-Guild-Awards-Winners.htm |publisher=Producers Guild of America |accessdate=July 8, 2018 |date=January 20, 2014 |archive-url=https://web.archive.org/web/20190819115334/https://www.producersguild.org/news/153353/2014-Producers-Guild-Awards-Winners.htm |archive-date=August 19, 2019 |url-status=dead}}</ref> The nominees for documentary motion picture were announced on November 26, 2013.<ref>{{cite web |title=Producers Guild Announces Documentary Film Nominees |url=https://deadline.com/2013/11/producers-guild-announces-documentary-film-nominees-644235/ |website=Deadline Hollywood |accessdate=July 8, 2018 |date=November 26, 2013}}</ref> The nominees for television and digital series were announced on December 3, 2013.<ref>{{cite web |title=PGA Awards Unveils TV Nominees |url=https://deadline.com/2013/12/tv-nominees-for-pga-awards-unveiled-646308/ |website=Deadline Hollywood |accessdate=July 8, 2018 |date=December 3, 2018}}</ref> The nominees for motion picture, animated feature, and long-form television were announced on January 2, 2014.<ref>{{cite web|url=http://www.producersguild.org/news/151419/|title=Nominations for Theatrical Motion Picture, Animated Theatrical Motion Picture and Long-Form TV|date=January 2, 2014|publisher=[[Producers Guild of America]]|accessdate=January 2, 2014|archive-date=January 3, 2014|archive-url=https://web.archive.org/web/20140103010918/http://www.producersguild.org/news/151419/|url-status=dead}}</ref><ref>{{cite web |title=Producers Guild Unveils Motion Picture And Long-Form TV Noms For 2014 PGA Awards |url=https://deadline.com/2014/01/producers-guild-unveils-motion-picture-and-long-form-tv-noms-for-2014-pga-awards-658251/ |website=Deadline Hollywood |accessdate=July 8, 2018 |date=January 2, 2014}}</ref>
+
+==Winners and nominees==
+
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Theatrical Motion Picture|Darryl F. Zanuck Award for Outstanding Producer of Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[12 Years a Slave (film)|12 Years a Slave]]''&nbsp;– [[Brad Pitt]], [[Dede Gardner]], [[Jeremy Kleiner]], [[Steve McQueen (director)|Steve McQueen]], and [[Anthony Katagas]] (TIE)'''
+* '''''[[Gravity (2013 film)|Gravity]]'' – [[Alfonso Cuarón]] and [[David Heyman]] (TIE)'''
+** ''[[American Hustle]]'' – [[Charles Roven]], [[Richard Suckle]], [[Megan Ellison]], and [[Jonathan Gordon]]
+** ''[[Blue Jasmine]]'' – [[Letty Aronson]] and [[Stephen Tenenbaum]]
+** ''[[Captain Phillips (film)|Captain Phillips]]'' – [[Scott Rudin]], [[Dana Brunetti]], and [[Michael De Luca]]
+** ''[[Dallas Buyers Club]]'' – [[Robbie Brenner]] and [[Rachel Winter]]
+** ''[[Her (2013 film)|Her]]'' – [[Megan Ellison]], [[Spike Jonze]], and [[Vincent Landay]]
+** ''[[Nebraska (film)|Nebraska]]'' – [[Albert Berger]] and [[Ron Yerxa]]
+** ''[[Saving Mr. Banks]]'' – [[Alison Owen]], Ian Collie, and Philip Steuer
+** ''[[The Wolf of Wall Street (2013 film)|The Wolf of Wall Street]]'' – [[Riza Aziz]], [[Emma Tillinger Koskoff]], and [[Joey McFarland]]
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Animated Motion Picture|Outstanding Producer of Animated Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Frozen (2013 film)|Frozen]]'' – [[Peter Del Vecho]]'''
+** ''[[The Croods]]'' – [[Kristine Belson]] and Jane Hartwell
+** ''[[Despicable Me 2]]'' – [[Chris Meledandri]] and [[Janet Healy]]
+** ''[[Epic (2013 film)|Epic]]'' – Lori Forte and Jerry Davis
+** ''[[Monsters University]]'' – [[Kori Rae]]
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Documentary Motion Picture|Outstanding Producer of Documentary Theatrical Motion Pictures]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[We Steal Secrets: The Story of WikiLeaks]]'' – [[Alexis Bloom]], [[Alex Gibney]], and [[Marc Shmuger]]'''
+** ''[[Far Out Isn't Far Enough: The Tomi Ungerer Story]]'' – Brad Bernstein and Rick Cikowski
+** ''[[Life According to Sam]]'' – [[Andrea Nix Fine]], [[Sean Fine]], and Miriam Weintraub
+** ''[[A Place at the Table]]'' – [[Julie Goldman (producer)|Julie Goldman]], Ryan Harrington, Kristi Jacobson, and Lori Silverbush
+** ''Which Way Is the Front Line from Here? The Life and Time of Tim Hetherington'' – [[James Brabazon]] and Nick Quested
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Episodic Drama|Norman Felton Award for Outstanding Producer of Episodic Television, Drama]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Breaking Bad]]'''''
+** ''[[Downton Abbey]]''
+** ''[[Game of Thrones]]''
+** ''[[Homeland (TV series)|Homeland]]''
+** ''[[House of Cards (U.S. TV series)|House of Cards]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Episodic Comedy|Danny Thomas Award for Outstanding Producer of Episodic Television, Comedy]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Modern Family]]'''''
+** ''[[30 Rock]]''
+** ''[[Arrested Development (TV series)|Arrested Development]]''
+** ''[[The Big Bang Theory]]''
+** ''[[Veep]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Long-Form Television|David L. Wolper Award for Outstanding Producer of Long-Form Television]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Behind the Candelabra]]'''''
+** ''[[American Horror Story: Asylum]]''
+** ''[[Killing Kennedy]]''
+** ''[[Phil Spector (film)|Phil Spector]]''
+** ''[[Top of the Lake]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Best Non-Fiction Television|Outstanding Producer of Non-Fiction Television]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Anthony Bourdain: Parts Unknown]]'''''
+** ''[[30 for 30]]''
+** ''[[Duck Dynasty]]''
+** ''[[Inside the Actors Studio]]''
+** ''[[Shark Tank]]''
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Producer of Competition Television
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The Voice (U.S. TV series)|The Voice]]'''''
+** ''[[The Amazing Race (U.S. TV series)|The Amazing Race]]''
+** ''[[Dancing with the Stars (U.S. TV series)|Dancing with the Stars]]''
+** ''[[Project Runway]]''
+** ''[[Top Chef]]''
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Producer of Live Entertainment & Talk Television
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[The Colbert Report]]'''''
+** ''[[Jimmy Kimmel Live!]]''
+** ''[[Late Night with Jimmy Fallon]]''
+** ''[[Real Time with Bill Maher]]''
+** ''[[Saturday Night Live]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Outstanding Sports Program|Outstanding Sports Program]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[SportsCenter]]'''''
+** ''24/7''
+** ''[[Hard Knocks (documentary series)|Hard Knocks]]''
+** ''[[Monday Night Football]]''
+** ''[[Real Sports with Bryant Gumbel]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Producers Guild of America Award for Outstanding Children's Program|Outstanding Children's Program]]
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''[[Sesame Street]]'''''
+** ''[[Dora the Explorer (TV series)|Dora the Explorer]]''
+** ''[[iCarly]]''
+** ''[[Phineas and Ferb]]''
+** ''[[SpongeBob SquarePants]]''
+|}
+
+===Digital===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| Outstanding Digital Series
+|-
+| colspan="2" style="vertical-align:top;"|
+* '''''Wired: What's Inside'''''
+** ''[[Burning Love (web series)|Burning Love]]''
+** ''[[Epic Rap Battles of History]]''
+** ''[[The Lizzie Bennet Diaries]]''
+** ''[[Video Game High School]]''
+|}
+
+===David O. Selznick Achievement Award in Theatrical Motion Pictures===
+*'''[[Barbara Broccoli]] and [[Michael G. Wilson]]'''
+
+===Milestone Award===
+*'''[[Bob Iger]]'''<ref>{{cite magazine|url=https://www.hollywoodreporter.com/news/bob-iger-receive-pgas-milestone-646297 |title=Bob Iger to Receive PGA's Milestone Award |magazine=The Hollywood Reporter |date=October 9, 2013 |accessdate=January 25, 2015 }}</ref>
+
+===Norman Lear Achievement Award in Television===
+*'''[[Chuck Lorre]]'''
+
+===Stanley Kramer Award===
+*'''''[[Fruitvale Station]]'''''
+
+===Vanguard Award===
+*'''[[Peter Jackson]] and [[Joe Letteri]]'''
+
+===Visionary Award===
+*'''[[Chris Meledandri]]'''
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{Official website|https://www.producersguild.org/|name=Official PGA website}}
+
+{{PGA Awards Chron}}
+
+{{DEFAULTSORT:Producers Guild of America Awards 2013}}
+[[Category:Producers Guild of America Awards|* 2013]]
+[[Category:2013 film awards]]
+[[Category:2013 television awards]]
+[[Category:2014 awards in the United States]]

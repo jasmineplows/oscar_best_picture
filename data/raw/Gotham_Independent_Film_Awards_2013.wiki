@@ -1,0 +1,92 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox award
+| name          = 23rd Annual Gotham Independent Film Awards
+| date          = {{start date|2013|12|02}}
+| host          = [[Nick Kroll]]
+| location      = 
+| country       = United States
+| presenter     = [[Independent Filmmaker Project]]
+| most_wins     = ''[[Fruitvale Station]]'' (2)
+| most_nominations = ''[[12 Years a Slave (film)|12 Years a Slave]]'' (4)
+| award1_type   = Best Feature
+| award1_winner = ''[[Inside Llewyn Davis]]''
+| award2_type   = Breakthrough Director
+| award2_winner = [[Ryan Coogler]] – ''[[Fruitvale Station]]''
+| previous      = [[Gotham Independent Film Awards 2012|22nd]]
+| main          = [[Gotham Awards]]
+| next          = [[Gotham Independent Film Awards 2014|24th]]
+}}
+
+The '''23rd Annual Gotham Independent Film Awards''', presented by the [[Independent Filmmaker Project]], were held on December 2, 2013.<ref>{{cite web|last1=Yamato|first1=Jen|title=2013 Gotham Awards: ''Inside Llewyn Davis'', ''Fruitvale Station'', ''Short Term 12'', ''Dallas Buyers Club''; Lee Daniels Talks Racism: "I Became Very Angry At White People"|url=https://deadline.com/2013/12/2013-ifp-gotham-awards-winners-646008/|website=Deadline Hollywood|accessdate=February 18, 2017|date=December 2, 2013|archive-date=January 24, 2017|archive-url=https://web.archive.org/web/20170124204029/http://deadline.com/2013/12/2013-ifp-gotham-awards-winners-646008/|url-status=live}}</ref><ref>{{cite news |last1=Setoodeh |first1=Ramin |title=With More Stars, Gotham Awards Stay True to Indie Roots |url=https://variety.com/2013/film/awards/gotham-awards-audience-award-goes-to-life-on-four-strings-1200911450/ |accessdate=October 6, 2018 |work=Variety |date=December 2, 2013 |archive-date=May 25, 2024 |archive-url=https://web.archive.org/web/20240525002812/https://variety.com/2013/film/awards/gotham-awards-audience-award-goes-to-life-on-four-strings-1200911450/ |url-status=live }}</ref> The nominees were announced on October 24, 2013.<ref>{{cite web |last1=Fleming |first1=Mike |title=Gotham Awards: ''12 Years A Slave'', ''Ain't Them Bodies Saints'', ''Before Midnight'', ''Inside Llewyn Davis'' & ''Upstream Color'' Win Best Picture Noms |url=https://deadline.com/2013/10/gotham-awards-12-years-a-slave-aint-them-bodies-saints-before-midnight-inside-llewyn-davis-and-upstream-color-win-best-picture-noms-619275/ |website=Deadline Hollywood |accessdate=October 6, 2018 |date=October 24, 2013 |archive-date=January 30, 2021 |archive-url=https://web.archive.org/web/20210130003058/https://deadline.com/2013/10/gotham-awards-12-years-a-slave-aint-them-bodies-saints-before-midnight-inside-llewyn-davis-and-upstream-color-win-best-picture-noms-619275/ |url-status=live }}</ref><ref>{{cite web|last1=Schoenbrun|first1=Dan|title=Nominees Announced for the 23rd Annual Gotham Independent Film Awards by IFP|url=http://www.ifp.org/press/nominees-announced-for-the-23rd-annual-gotham-independent-film-awards-by-ifp/|publisher=Independent Filmmaker Project|accessdate=February 18, 2017|date=October 24, 2013|archive-date=August 2, 2019|archive-url=https://web.archive.org/web/20190802152025/https://www.ifp.org/press/nominees-announced-for-the-23rd-annual-gotham-independent-film-awards-by-ifp/|url-status=dead}}</ref> The ceremony was hosted by [[Nick Kroll]].<ref>{{cite web|last1=Cox|first1=Gordon|title=Nick Kroll to Host 2013 Gotham Independent Film Awards|url=https://variety.com/2013/film/news/nick-kroll-host-gotham-awards-2013-1200779014/|website=Variety|accessdate=February 19, 2017|date=October 30, 2013|archive-date=October 31, 2019|archive-url=https://web.archive.org/web/20191031050116/https://variety.com/2013/film/news/nick-kroll-host-gotham-awards-2013-1200779014/|url-status=live}}</ref> It is the first [[Gotham Awards]] ceremony where the awards for [[Gotham Independent Film Award for Best Actor|best actor]] and [[Gotham Independent Film Award for Best Actress|best actress]] were given out.<ref>{{cite web |last1=Dawson |first1=Nick |title=2013 Gotham Awards to Add Best Actor and Actress Categories |url=https://filmmakermagazine.com/75147-2013-gotham-awards-to-add-best-actor-and-actress-categories/ |publisher=Filmmaker Magazine |accessdate=October 6, 2018 |date=July 31, 2013 |archive-date=October 6, 2018 |archive-url=https://web.archive.org/web/20181006154930/https://filmmakermagazine.com/75147-2013-gotham-awards-to-add-best-actor-and-actress-categories/ |url-status=live }}</ref>
+
+==Winners and nominees==
+{| class="wikitable" role="presentation"
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Feature|Best Feature]]}}
+* '''''[[Inside Llewyn Davis]]'''''
+** ''[[12 Years a Slave (film)|12 Years a Slave]]''
+** ''[[Ain't Them Bodies Saints]]''
+** ''[[Before Midnight (2013 film)|Before Midnight]]''
+** ''[[Upstream Color]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Documentary|Best Documentary Feature]]}}
+* '''''[[The Act of Killing]]'''''
+** ''[[The Crash Reel]]''
+** ''[[First Cousin Once Removed]]''
+** ''[[Let the Fire Burn (film)|Let the Fire Burn]]''
+** ''[[Our Nixon]]''
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Director|Breakthrough Director]]}}
+* '''[[Ryan Coogler]] – ''[[Fruitvale Station]]'''''
+** [[Adam Leon]] – ''[[Gimme the Loot (film)|Gimme the Loot]]''
+** [[Alexandre Moors]] – ''[[Blue Caprice]]''
+** [[Stacie Passon]] – ''[[Concussion (2013 film)|Concussion]]''
+** [[Amy Seimetz]] – ''[[Sun Don't Shine]]''
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Breakthrough Performer|Breakthrough Actor]]}}
+* '''[[Michael B. Jordan]] – ''[[Fruitvale Station]]'' as Oscar Grant III'''
+** [[Dane DeHaan]] – ''[[Kill Your Darlings (2013 film)|Kill Your Darlings]]'' as Lucien Carr
+** [[Kathryn Hahn]] – ''[[Afternoon Delight (film)|Afternoon Delight]]'' as Rachel
+** [[Lupita Nyong'o]] – ''[[12 Years a Slave (film)|12 Years a Slave]]'' as Patsey
+** [[Robin Weigert]] – ''[[Concussion (2013 film)|Concussion]]'' as Abby Ableman / Eleanor
+|-
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actor|Best Actor]]}}
+* '''[[Matthew McConaughey]] – ''[[Dallas Buyers Club]]'' as [[Ron Woodroof]]'''
+** [[Chiwetel Ejiofor]] – ''[[12 Years a Slave (film)|12 Years a Slave]]'' as [[Solomon Northup]]
+** [[Oscar Isaac]] – ''[[Inside Llewyn Davis]]'' as Llewyn Davis
+** [[Robert Redford]] – ''[[All Is Lost]]'' as Our Man
+** [[Isaiah Washington]] – ''[[Blue Caprice]]'' as [[John Allen Muhammad|John Muhammad]]
+| style="vertical-align:top; width:50%;"| {{Award category|#ccccff|[[Gotham Independent Film Award for Best Actress|Best Actress]]}}
+* '''[[Brie Larson]] – ''[[Short Term 12]]'' as Grace Howard'''
+** [[Cate Blanchett]] – ''[[Blue Jasmine]]'' as Jeanette "Jasmine" Francis
+** [[Scarlett Johansson]] – ''[[Don Jon]]'' as Barbara Sugarman
+** [[Amy Seimetz]] – ''[[Upstream Color]]'' as Kris
+** [[Shailene Woodley]] – ''[[The Spectacular Now]]'' as Aimee Finecky
+|-
+| colspan="2" style="vertical-align:top;"| {{Award category|#ccccff|[[Gotham Independent Film Audience Award|Audience Award]]}}
+* '''''Jake Shimabukuro: Life on Four Strings'''''
+** ''[[12 Years a Slave (film)|12 Years a Slave]]''
+** ''[[Best Kept Secret (film)|Best Kept Secret]]''
+** ''[[Don't Stop Believin': Everyman's Journey]]''
+** ''[[Fruitvale Station]]''
+|}
+
+==Special awards==
+===Spotlight on Women Filmmakers "Live the Dream" Grant===
+* ''' [[Gita Pullapilly]] – ''[[Beneath the Harvest Sky]]'''''
+** [[Afia Nathaniel]] – ''[[Dukhtar]]''
+** Deb Shoval – ''AWOL''
+
+===Gotham Tributes===
+* [[James Gandolfini]]
+* [[Richard Linklater]]
+* [[Katherine Oliver]]
+* [[Forest Whitaker]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://gotham.ifp.org/}}
+
+[[Category:2013 film awards]]
+[[Category:Gotham Awards|2013]]
+
+{{Gotham Awards}}

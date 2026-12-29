@@ -1,0 +1,158 @@
+{{Use mdy dates|date=February 2025}}
+{{DGA awards short description|works-year=2009}}
+{{Infobox award
+| name          = 62nd Directors Guild of America Awards
+| date          = {{start date|2010|01|30}}
+| location      = [[Hyatt Regency Century Plaza]], [[Los Angeles, California]]
+| country       = United States
+| presenter     = [[Directors Guild of America]]
+| host          = [[Carl Reiner]]
+| award1_type   = Best Director Feature Film:
+| award1_winner = ''[[The Hurt Locker]]'' – [[Kathryn Bigelow]]
+| award2_type   = Best Director Documentary:
+| award2_winner = ''[[The Cove (film)|The Cove]]'' – [[Louie Psihoyos]]
+| previous      = [[61st Directors Guild of America Awards|61st]]
+| main          = [[Directors Guild of America Awards|DGA Awards]]
+| next          = [[63rd Directors Guild of America Awards|63rd]]
+}}
+
+The '''62nd Directors Guild of America Awards''', honoring the outstanding directorial achievements in [[film director|film]]s, [[documentary]] and [[television director|television]] in 2009, were presented on January 30, 2010, at the [[Hyatt Regency Century Plaza]].<ref>{{cite news|last1=DiOrio|first1=Carl|title=Kathryn Bigelow wins DGA Award|url=https://www.hollywoodreporter.com/news/kathryn-bigelow-wins-dga-award-20117|access-date=January 20, 2018|work=The Hollywood Reporter|date=January 30, 2010}}</ref><ref>{{cite news|last1=McNary|first1=Dave|title=DGA honors Bigelow for 'Hurt Locker'|url=https://variety.com/2010/film/awards/dga-honors-bigelow-for-hurt-locker-1118014513/|access-date=20 January 2018|work=Variety|date=January 30, 2010}}</ref><ref>{{cite web |title=Kathryn Bigelow wins DGA Feature Film Award for The Hurt Locker. Other winners of 2009 DGA Awards announced. |url=https://www.dga.org/News/PressReleases/2010/0131-Kathryn-Bigelow-wins-DGA-Feature-Film-Award-for-The-Hurt-Locker.aspx |publisher=Directors Guild of America |access-date=August 9, 2018 |date=January 31, 2010}}</ref> The ceremony was hosted by [[Carl Reiner]].<ref>{{cite web|title=DGA Sets Host and Presenters for 62nd Annual DGA Awards Dinner|url=https://www.dga.org/News/PressReleases/2010/0125-DGA-Sets-Host-and-Presenters-for-62nd-Annual-DGA-Awards-Dinner.aspx|publisher=Directors Guild of America|access-date=January 20, 2018|date=January 25, 2010}}</ref> The nominees for the feature film category were announced on January 7, 2010,<ref>{{cite web|last1=Knegt|first1=Peter|title=Directors Guild Announces 2009 Nominees|url=https://www.indiewire.com/2010/01/directors-guild-announces-2009-nominees-246030/|website=IndieWire|access-date=January 20, 2018|date=January 7, 2010}}</ref> the nominations for the television and commercial categories were announced on January 8, 2010,<ref>{{cite news|last1=McNary|first1=Dave|title=DGA TV nominations announced|url=https://variety.com/2010/scene/awards/dga-tv-nominations-announced-1118013521/|access-date=January 20, 2018|work=Variety|date=January 8, 2010}}</ref><ref>{{cite web|title=Nominees for Directorial Achievement in Movies for Television/Mini-Series, Dramatic Series Night, Comedy Series, Musical Variety, Reality Programs, Daytime Serials, Children's Programs, Commercials|url=https://www.dga.org/News/PressReleases/2010/0108-Nominees-for-Directorial-Achievement-in-Movies-for-Television-MiniSeries-Dramatic.aspx|publisher=Directors Guild of America|access-date=January 22, 2018|date=January 8, 2010}}</ref> and the nominees for documentary directing were announced on January 12, 2010.<ref>{{cite web|last1=Pond|first1=Steve|title=DGA Doc Nominations: 'Anvil,' 'Cove,' 'Food Inc.'|url=https://www.thewrap.com/dga-doc-nominations-anvil-cove-food-inc-12852/|website=The Wrap|access-date=January 20, 2018|date=January 12, 2010}}</ref>
+
+==Winners and nominees==
+
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Feature Film|Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Kathryn Bigelow]] – ''[[The Hurt Locker]]'''''
+* [[James Cameron]] – ''[[Avatar (2009 film)|Avatar]]''
+* [[Lee Daniels]] – ''[[Precious (film)|Precious]]''
+* [[Jason Reitman]] – ''[[Up in the Air (2009 film)|Up in the Air]]''
+* [[Quentin Tarantino]] – ''[[Inglourious Basterds]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Documentaries|Documentaries]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Louie Psihoyos]] – ''[[The Cove (film)|The Cove]]'''''
+* [[Sacha Gervasi]] – ''[[Anvil! The Story of Anvil]]''
+* Mai Iskander – ''[[Garbage Dreams]]''
+* [[Robert Kenner]] – ''[[Food, Inc.]]''
+* Geoffrey Smith – ''[[The English Surgeon]]''
+* [[Agnès Varda]] – ''[[The Beaches of Agnès]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Drama Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Lesli Linka Glatter]] – ''[[Mad Men]]'' for "[[Guy Walks Into an Advertising Agency]]"'''
+* [[Paris Barclay]] – ''[[In Treatment (U.S. TV series)|In Treatment]]'' for "Week 4: Gina"
+* [[Jack Bender]] – ''[[Lost (2004 TV series)|Lost]]'' for "[[The Incident (Lost)|The Incident]]"
+* [[Jennifer Getzinger]] – ''Mad Men'' for "The Gypsy and the Hobo"
+* [[Matthew Weiner]] – ''Mad Men'' for "[[Shut the Door. Have a Seat.]]"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Jason Winer]] – ''[[Modern Family]]'' for "[[Pilot (Modern Family)|Pilot]]"'''
+* [[Paris Barclay]] – ''[[Glee (TV series)|Glee]]'' for "[[Wheels (Glee)|Wheels]]"
+* [[Larry Charles]] – ''[[Curb Your Enthusiasm]]'' for "The Table Read"
+* [[Ryan Murphy (writer)|Ryan Murphy]] – ''Glee'' for "[[Pilot (Glee)|Pilot]]"
+* [[Jeff Schaffer]] – ''Curb Your Enthusiasm'' for "[[Seinfeld (Curb Your Enthusiasm)|Seinfeld]]"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Television Film|Miniseries or TV Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Ross Katz]] – ''[[Taking Chance]]'''''
+* [[Bob Balaban]] – ''[[Georgia O'Keeffe (2009 film)|Georgia O'Keeffe]]''
+* [[Thomas Carter (director)|Thomas Carter]] – ''[[Gifted Hands: The Ben Carson Story]]''
+* [[John Kent Harrison]] – ''[[The Courageous Heart of Irena Sendler]]''
+* [[Michael Sucsy]] – ''[[Grey Gardens (2009 film)|Grey Gardens]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Musical Variety|Musical Variety]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Don Mischer]] – ''[[We Are One: The Obama Inaugural Celebration at the Lincoln Memorial]]'''''
+* [[Joel Gallen]] – ''The 25th Anniversary Rock and Roll Hall of Fame Concert''
+* [[Roger Goodman (director)|Roger Goodman]] – ''[[81st Academy Awards|The 81st Annual Academy Awards]]''
+* [[Louis J. Horvitz]] – ''[[Kennedy Center Honors|2009 Kennedy Center Honors]]''
+* [[Don Roy King]] – ''[[Saturday Night Live]]'' for "Host: Justin Timberlake"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Daytime Serials|Daytime Serials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Christopher Goutman]] – ''[[As The World Turns]]'' for "Once Upon a Time"'''
+* [[Casey Childs]] – ''[[All My Children]]'' for "Bianca and Reese Get Married"
+* [[Dean LaMont]] – ''[[The Young and the Restless]]'' for "Billy's New Year's Eve Revelation"
+* [[William Ludel]] – ''[[General Hospital]]'' for "Macho Men"
+* [[Sally McDonald]] – ''The Young and the Restless'' for "Six Minutes and Counting"
+* [[Cynthia J. Popp]] – ''[[The Bold and the Beautiful]]'' for "Fashion Challenge Sabotage"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Reality Programs|Reality Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Craig Borders – ''[[Extreme Engineering]]'' for "Hong Kong Bridge"'''
+* Sueann Fincke – ''[[Dog Whisperer with Cesar Millan]]'' for "Puppy Mills Exposed"
+* Eytan Keller – ''[[The Next Iron Chef]]'' for "201"
+* Zach Merck – ''[[Six Beers of Separation]]''
+* [[Bertram van Munster]] – ''[[The Amazing Race (U.S. TV series)|The Amazing Race]]'' for "Don't Let a Cheese Hit Me"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Children's Programs|Children's Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Allison Liddi-Brown]] – ''[[Princess Protection Program]]'''''
+* [[Martha Coolidge]] – ''[[An American Girl: Chrissa Stands Strong]]''
+* [[Fred Savage]] – ''[[Zeke & Luther]]'' for "Pilot"
+* [[Amy Schatz]] – ''Hard Times for an American Girl: The Great Depression''
+* [[Andy Wolk]] – ''[[Lincoln Heights (TV series)|Lincoln Heights]]'' for "Time To Let Go"
+|}
+
+===Commercials===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Commercials|Commercials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Tom Kuntz]] – [[Cadbury]]'s "[[Eyebrows (advertisement)|Eyebrows]]", [[Old Spice]]'s "Scents For Gents", [[Skittles (confectionery)|Skittles]]' "Tailor", and [[CareerBuilder]]'s "Tips"'''
+* Joaquin Baca-Asay – [[CSX Corporation|CSX]]'s "Breathe", [[Bank of America]]'s "Doors", [[LensCrafters]]' "See What You Love", and [[Volvo]]'s "Switch"
+* [[Garth Davis]] – [[U.S. Cellular]]'s "Shadow Puppets"
+* [[Craig Gillespie]] – [[Cars.com]]'s "David Abernathy", [[Guinness]]' "Slide", and [[Orbit (gum)|Orbit]]'s "Dusty"
+* Chris Palmer – [[Budweiser]]'s "Lyric" and [[J2O]]'s "Riviera Truckstop (Garage Playboy)" and "A Horse Called Cynthia (Cowboy - Mr. Darcy)"
+|}
+
+===[[Directors Guild of America Lifetime Achievement Award – Feature Film|Lifetime Achievement in Feature Film]]===
+* [[Norman Jewison]]
+
+===Lifetime Achievement in News Direction===
+* [[Roger Goodman (director)|Roger Goodman]]
+
+===[[Frank Capra Achievement Award]]===
+* Cleve Landsberg
+
+===Franklin J. Schaffner Achievement Award===
+* [[Maria Jimenez Henley]]
+
+===Honorary Life Member===
+* [[Bob Iger]]
+* [[Barry Meyer]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://www.dga.org/Awards/History/2000s/2009.aspx?value=2009|name=62nd Annual Directors Guild of America Awards}}
+
+{{DGAAwards}}
+
+{{DEFAULTSORT:Directors Guild of America Awards, 62}}
+[[Category:Directors Guild of America Awards]]
+[[Category:2009 film awards]]
+[[Category:2009 guild awards]]
+[[Category:2009 television awards]]
+[[Category:2009 in American cinema|Direct]]
+[[Category:2009 in American television|Direct]]
+[[Category:2010 awards in the United States]]

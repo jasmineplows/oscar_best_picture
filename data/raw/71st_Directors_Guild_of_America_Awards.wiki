@@ -1,0 +1,163 @@
+{{Use mdy dates|date=February 2025}}
+{{DGA awards short description|works-year=2018}}
+{{Infobox award
+| name          = 71st Directors Guild of America Awards
+| date          = {{start date|2019|02|02}}
+| location      = [[Hollywood and Highland Center]], [[Los Angeles, California]]
+| country       = United States
+| presenter     = [[Directors Guild of America]]
+| host          = [[Aisha Tyler]]
+| award1_type   = Best Director Feature Film:
+| award1_winner = ''[[Roma (2018 film)|Roma]]'' – [[Alfonso Cuarón]]
+| award2_type   = Best Director Documentary:
+| award2_winner = ''[[Three Identical Strangers]]'' – Tim Wardle
+| award3_type   = Best Director First-Time Feature Film:
+| award3_winner = ''[[Eighth Grade (film)|Eighth Grade]]'' – [[Bo Burnham]]
+| previous      = [[70th Directors Guild of America Awards|70th]]
+| main          = [[Directors Guild of America Awards|DGA Awards]]
+| next          = [[72nd Directors Guild of America Awards|72nd]]
+}}
+
+The '''71st Directors Guild of America Awards''', honoring the outstanding directorial achievement in feature [[Film director|films]], [[Documentary film|documentary]], [[Television director|television]] and [[Television advertisement|commercials]] of 2018, were presented on February 2, 2019, at the [[Hollywood and Highland Center]], Los Angeles, California.<ref>{{cite web |title=71st Annual DGA Awards Winners |url=https://www.dga.org/News/PressReleases/2019/190202-DGA-Awards-Winners.aspx |publisher=Directors Guild of America |access-date=February 3, 2019 |date=February 2, 2019}}</ref><ref>{{cite news |title=DGA Awards: The Complete Winners List |url=https://variety.com/2019/film/news/dga-awards-2019-winners-list-1203127035/ |access-date=February 3, 2019 |work=Variety |date=February 2, 2019}}</ref><ref>{{cite web |last1=Petski |first1=Denise |title=DGA Awards: Alfonso Cuarón Wins For 'Roma'; Adam McKay & 'Succession' Top TV — Full Winners List |url=https://deadline.com/2019/02/dga-awards-winners-full-list-directors-guild-1202548237/ |website=Deadline Hollywood |access-date=February 3, 2019 |date=February 2, 2019}}</ref> The ceremony was hosted by [[Aisha Tyler]].<ref>{{cite news |last1=McNary |first1=Dave |title=Aisha Tyler to Host 2019 Directors Guild Awards |url=https://variety.com/2019/film/news/aisha-tyler-host-directors-guild-awards-1203108759/ |access-date=February 3, 2019 |work=Variety |date=January 15, 2019}}</ref> The nominations for the television and documentary categories were announced on January 7, 2019,<ref>{{cite web |title=DGA Announces Nominees for Outstanding Directorial Achievement in Television, Commercials and Documentary for 2018 |url=https://www.dga.org/News/PressReleases/2019/19007-71st-Annual-DGA-Awards-Television-Commercial-and-Documentary-Nominees-Announced.aspx |publisher=Directors Guild of America |date=January 7, 2019 |access-date=January 7, 2019 |archive-url=https://web.archive.org/web/20190108050140/https://www.dga.org/News/PressReleases/2019/19007-71st-Annual-DGA-Awards-Television-Commercial-and-Documentary-Nominees-Announced.aspx |archive-date=January 8, 2019 |url-status=dead}}</ref><ref>{{cite news |last1=Nordyke |first1=Kimberly |title=DGA Awards Unveils Nominations in TV, Commercial and Documentary Categories |url=https://www.hollywoodreporter.com/lists/dga-awards-2019-nominations-list-full-1172544 |access-date=January 7, 2019 |work=The Hollywood Reporter |date=January 7, 2019}}</ref> while the nominations for the feature film categories were announced on January 8, 2019.<ref>{{cite web |title=DGA Announces Nominees for Outstanding Directorial Achievement in Feature Film for 2018 |url=https://www.dga.org/News/PressReleases/2019/190108-71st-Annual-DGA-Awards-Feature-Film-Nominees-Announced.aspx |publisher=Directors Guild of America |access-date=January 8, 2019 |date=January 8, 2019}}</ref><ref>{{cite web |last1=Hammond |first1=Pete |title=Directors Guild Film Nominations Set: 'A Star Is Born', 'Roma', 'Green Book', 'BlacKkKlansman', 'Vice' |url=https://deadline.com/2019/01/directors-guild-2019-film-nominees-dga-awards-nominations-list-1202531374/ |website=Deadline Hollywood |access-date=January 8, 2019 |date=January 8, 2019}}</ref>
+
+==Winners and nominees==
+
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Feature Film|Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Alfonso Cuarón]] – ''[[Roma (2018 film)|Roma]]'''''
+* [[Bradley Cooper]] – ''[[A Star Is Born (2018 film)|A Star Is Born]]''
+* [[Peter Farrelly]] – ''[[Green Book (film)|Green Book]]''
+* [[Spike Lee]] – ''[[BlacKkKlansman]]''
+* [[Adam McKay]] – ''[[Vice (2018 film)|Vice]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Documentaries|Documentaries]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Tim Wardle – ''[[Three Identical Strangers]]'''''
+* [[Morgan Neville]] – ''[[Won't You Be My Neighbor? (film)|Won't You Be My Neighbor?]]''
+* RaMell Ross – ''[[Hale County This Morning, This Evening]]''
+* [[Elizabeth Chai Vasarhelyi]] and [[Jimmy Chin]] – ''[[Free Solo]]''
+* [[Betsy West]] and Julie Cohen – ''[[RBG (film)|RBG]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – First-Time Feature Film|First-Time Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Bo Burnham]] – ''[[Eighth Grade (film)|Eighth Grade]]'''''
+* [[Bradley Cooper]] – ''[[A Star Is Born (2018 film)|A Star Is Born]]''
+* [[Carlos López Estrada]] – ''[[Blindspotting]]''
+* [[Matthew Heineman]] – ''[[A Private War]]''
+* [[Boots Riley]] – ''[[Sorry to Bother You]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Drama Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Adam McKay]] – ''[[Succession (TV series)|Succession]]'' for "[[Celebration (Succession)|Celebration]]"'''
+* [[Jason Bateman]] – ''[[Ozark (TV series)|Ozark]]'' for "Reparations"
+* [[Lesli Linka Glatter]] – ''[[Homeland (TV series)|Homeland]]'' for "[[Paean to the People]]"
+* [[Chris Long (director)|Chris Long]] – ''[[The Americans]]'' for "[[START (The Americans)|START]]"
+* [[Daina Reid]] – ''[[The Handmaid's Tale (TV series)|The Handmaid's Tale]]'' for "Holly"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Bill Hader]] – ''[[Barry (TV series)|Barry]]'' for "[[Chapter One: Make Your Mark]]"'''
+* [[Donald Glover]] – ''[[Atlanta (TV series)|Atlanta]]'' for "FUBU"
+* [[Hiro Murai]] – ''Atlanta'' for "[[Teddy Perkins]]"
+* [[Daniel Palladino]] – ''[[The Marvelous Mrs. Maisel]]'' for "[[We're Going to the Catskills!]]"
+* [[Amy Sherman-Palladino]] – ''The Marvelous Mrs. Maisel'' for "All Alone"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Television Film|Movies for Television and Limited Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Ben Stiller]] – ''[[Escape at Dannemora]]'''''
+* [[Cary Joji Fukunaga]] – ''[[Maniac (miniseries)|Maniac]]''
+* [[David Leveaux]] and Alex Rudzinski – ''[[Jesus Christ Superstar Live in Concert]]''
+* [[Barry Levinson]] – ''[[Paterno (film)|Paterno]]''
+* [[Jean-Marc Vallée]] – ''[[Sharp Objects (miniseries)|Sharp Objects]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Series|Variety/Talk/News/Sports – Regularly Scheduled Programming]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Don Roy King]] – ''[[Saturday Night Live]]'' for "Host Adam Driver/Musical Guest Kanye West"'''
+* Paul G. Casey – ''[[Real Time with Bill Maher]]'' for "#1633"
+* [[Sacha Baron Cohen]], [[Nathan Fielder]], Daniel Gray Longino, and [[Dan Mazer]] – ''[[Who Is America?]]'' for "Episode 102"
+* [[Jim Hoskinson]] – ''[[The Late Show with Stephen Colbert]]'' for "#480"
+* Paul Pennolino – ''[[Last Week Tonight with John Oliver]]'' for "Italian Election"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Specials|Variety/Talk/News/Sports – Specials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Louis J. Horvitz]] – ''[[60th Annual Grammy Awards|The 60th Annual Grammy Awards]]'''''
+* Tim Mancinelli and Glenn Clements – ''[[Carpool Karaoke#The Late Late Show Primetime Special|The Late Late Show Carpool Karaoke Primetime Special 2018]]''
+* [[Beth McCarthy-Miller]] – ''[[Bill Maher: Live from Oklahoma]]''
+* [[Marcus Raboy]] – ''Steve Martin and Martin Short: An Evening You Will Forget for the Rest of Your Life''
+* [[Glenn Weiss]] – ''[[72nd Tony Awards|The 72nd Annual Tony Awards]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Reality Programs|Reality Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Russell Norman – ''[[The Final Table (2018 TV series)|The Final Table]]'' for "Japan"'''
+* Neil P. DeGroot – ''[[Better Late Than Never (TV series)|Better Late Than Never]]'' for "How Do You Say Roots in German?"
+* Eytan Keller – ''[[Iron Chef Gauntlet]]'' for "Episode 201"
+* Patrick McManus – ''[[American Ninja Warrior]]'' for "Miami City Qualifiers" 
+* [[Bertram van Munster]] – ''[[The Amazing Race (U.S. TV series)|The Amazing Race]]'' for "It's Just a Million Dollars, No Pressure"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Children's Programs|Children's Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Jack Jameson – ''When You Wish Upon a Pickle: A Sesame Street Special'''''
+* [[Allan Arkush]] – ''[[A Series of Unfortunate Events (TV series)|A Series of Unfortunate Events]]'' for "The Hostile Hospital: Part 1"
+* [[Greg Mottola]] – ''[[The Dangerous Book for Boys (TV series)|The Dangerous Book for Boys]]'' for "How to Walk on the Moon"
+* [[Barry Sonnenfeld]] – ''A Series of Unfortunate Events'' for "The Vile Village: Part 1"
+* [[Bo Welch]] – ''A Series of Unfortunate Events'' for "The Ersatz Elevator: Part 1"
+|}
+
+===Commercials===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Commercials|Commercials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Spike Jonze]] – [[Apple Inc.|Apple]]'s "Welcome Home"'''
+* Steve Ayson – [[Dollar Shave Club]]'s "Getting Ready" and [[Speight's]]' "The Dance"
+* Fredrik Bond – [[Virgin TV]]'s "Harmony", [[BT Sport]]'s "Take Them All On", and [[Confused.com]]'s "The Big Win"
+* [[Martin de Thurah]] – [[Audi]]'s "Final Breath", [[Chase Bank]]'s "Mama Said Knock You Out", and [[Macy's]]' "Space Station"
+* David Shane – [[Babbel]]'s "Alien" and [[Cure Alzheimer's Fund]]'s "Mothers & Daughters"
+|}
+
+===Lifetime Achievement in Television===
+* [[Don Mischer]]<ref>{{cite news |last1=McNary |first1=Dave |title=Don Mischer to Receive Directors Guild's Lifetime Achievement Award |url=https://variety.com/2018/tv/news/don-mischer-directors-guild-lifetime-achievement-award-1203037606/ |access-date=January 6, 2019 |work=Variety |date=November 27, 2018}}</ref>
+
+===[[Frank Capra Achievement Award]]===
+* Kathleen McGill<ref name="THRSpecialAwards">{{cite news |last1=Kilday |first1=Gregg |title=Directors Guild Unveils Special Award Winners |url=https://www.hollywoodreporter.com/news/directors-guild-unveils-special-award-winners-1167128 |access-date=January 6, 2019 |work=The Hollywood Reporter |date=December 6, 2018}}</ref>
+
+===Franklin J. Schaffner Achievement Award===
+* Mimi Deaton<ref name="THRSpecialAwards" />
+
+===Diversity Award===
+* [[FX (TV channel)|FX Networks]]<ref>{{cite web |title=FX Networks to Receive DGA Diversity Award at 71st Annual DGA Awards |url=https://www.dga.org/News/PressReleases/2018/181129-FX-DGA-Diversity-Award.aspx |publisher=Directors Guild of America |access-date=January 7, 2019 |date=November 29, 2018}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://www.dga.org/Awards/Annual.aspx}}
+
+{{DGA Awards Chron}}
+
+{{DEFAULTSORT:Directors Guild Of America Awards, 71}}
+[[Category:Directors Guild of America Awards]]
+[[Category:2018 film awards]]
+[[Category:2018 television awards]]
+[[Category:2018 in American cinema]]
+[[Category:2018 in American television]]
+[[Category:2019 awards in the United States]]
+[[Category:2018 guild awards]]

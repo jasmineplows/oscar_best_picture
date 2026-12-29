@@ -1,0 +1,2780 @@
+{
+  "as_of_date": "2026-12-29",
+  "forecast_film_year": 2026,
+  "oscar_nomination_date": "2027-01-21",
+  "regime": "as_of_dec29",
+  "validation": "leave-one-year-out (LOYO); top-k with k = actual number of nominees that year",
+  "backtest_years": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "ten_nominee_era_years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "n_training_rows": 441,
+  "feature_columns": [
+    "gg_drama_nom",
+    "gg_comedy_nom",
+    "cca_picture_nom",
+    "afi_top10",
+    "nbr_best_film",
+    "nbr_top10",
+    "nyfcc_best_film",
+    "lafca_best_film",
+    "gotham_feature_nom",
+    "cannes_palme_dor",
+    "cannes_grand_prix",
+    "venice_golden_lion",
+    "tiff_peoples_choice",
+    "tiff_peoples_choice_runner_up",
+    "a_count",
+    "a_major4",
+    "a_critics_best",
+    "a_festival_prizes",
+    "a_gg_any",
+    "a_share_in_year",
+    "a_rank_pct_in_year"
+  ],
+  "selected_model": "blend",
+  "selection_criterion": "max mean_hits_at_k, then max mean_ndcg_at_k, then min mean_brier_score (as_of_dec29 regime)",
+  "models": {
+    "precursor_count_baseline": {
+      "summary": {
+        "mean_hits_at_k": 7.4706,
+        "mean_precision_at_k": 0.8088,
+        "mean_recall_at_k": 0.8088,
+        "mean_ndcg_at_k": 0.8517,
+        "mean_brier_score": 0.1024,
+        "mean_log_loss": 0.3588,
+        "total_hits": 127,
+        "total_nominees": 156,
+        "n_years": 17
+      },
+      "per_year": {
+        "2009": {
+          "n_nominees": 10,
+          "n_contenders": 31,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.863,
+          "brier_score": 0.123,
+          "log_loss": 0.4712
+        },
+        "2010": {
+          "n_nominees": 10,
+          "n_contenders": 26,
+          "hits": 9,
+          "precision_at_k": 0.9,
+          "recall_at_k": 0.9,
+          "ndcg_at_k": 0.9306,
+          "brier_score": 0.0618,
+          "log_loss": 0.2261
+        },
+        "2011": {
+          "n_nominees": 9,
+          "n_contenders": 29,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9292,
+          "brier_score": 0.0636,
+          "log_loss": 0.2483
+        },
+        "2012": {
+          "n_nominees": 9,
+          "n_contenders": 25,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9217,
+          "brier_score": 0.0725,
+          "log_loss": 0.2515
+        },
+        "2013": {
+          "n_nominees": 9,
+          "n_contenders": 24,
+          "hits": 7,
+          "precision_at_k": 0.7778,
+          "recall_at_k": 0.7778,
+          "ndcg_at_k": 0.8117,
+          "brier_score": 0.1307,
+          "log_loss": 0.4959
+        },
+        "2014": {
+          "n_nominees": 8,
+          "n_contenders": 28,
+          "hits": 5,
+          "precision_at_k": 0.625,
+          "recall_at_k": 0.625,
+          "ndcg_at_k": 0.727,
+          "brier_score": 0.1101,
+          "log_loss": 0.3386
+        },
+        "2015": {
+          "n_nominees": 8,
+          "n_contenders": 29,
+          "hits": 6,
+          "precision_at_k": 0.75,
+          "recall_at_k": 0.75,
+          "ndcg_at_k": 0.7606,
+          "brier_score": 0.1037,
+          "log_loss": 0.3695
+        },
+        "2016": {
+          "n_nominees": 9,
+          "n_contenders": 28,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9259,
+          "brier_score": 0.0813,
+          "log_loss": 0.2772
+        },
+        "2017": {
+          "n_nominees": 9,
+          "n_contenders": 23,
+          "hits": 7,
+          "precision_at_k": 0.7778,
+          "recall_at_k": 0.7778,
+          "ndcg_at_k": 0.8455,
+          "brier_score": 0.1335,
+          "log_loss": 0.4286
+        },
+        "2018": {
+          "n_nominees": 8,
+          "n_contenders": 20,
+          "hits": 6,
+          "precision_at_k": 0.75,
+          "recall_at_k": 0.75,
+          "ndcg_at_k": 0.7561,
+          "brier_score": 0.189,
+          "log_loss": 0.6824
+        },
+        "2019": {
+          "n_nominees": 9,
+          "n_contenders": 22,
+          "hits": 7,
+          "precision_at_k": 0.7778,
+          "recall_at_k": 0.7778,
+          "ndcg_at_k": 0.8551,
+          "brier_score": 0.0998,
+          "log_loss": 0.3104
+        },
+        "2020": {
+          "n_nominees": 8,
+          "n_contenders": 28,
+          "hits": 5,
+          "precision_at_k": 0.625,
+          "recall_at_k": 0.625,
+          "ndcg_at_k": 0.6238,
+          "brier_score": 0.1404,
+          "log_loss": 0.4351
+        },
+        "2021": {
+          "n_nominees": 10,
+          "n_contenders": 28,
+          "hits": 9,
+          "precision_at_k": 0.9,
+          "recall_at_k": 0.9,
+          "ndcg_at_k": 0.9364,
+          "brier_score": 0.0548,
+          "log_loss": 0.211
+        },
+        "2022": {
+          "n_nominees": 10,
+          "n_contenders": 25,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.858,
+          "brier_score": 0.1174,
+          "log_loss": 0.421
+        },
+        "2023": {
+          "n_nominees": 10,
+          "n_contenders": 22,
+          "hits": 10,
+          "precision_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "ndcg_at_k": 1.0,
+          "brier_score": 0.0464,
+          "log_loss": 0.1908
+        },
+        "2024": {
+          "n_nominees": 10,
+          "n_contenders": 26,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.8669,
+          "brier_score": 0.1032,
+          "log_loss": 0.3749
+        },
+        "2025": {
+          "n_nominees": 10,
+          "n_contenders": 27,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.8669,
+          "brier_score": 0.1091,
+          "log_loss": 0.3675
+        }
+      }
+    },
+    "logistic_l2": {
+      "summary": {
+        "mean_hits_at_k": 7.7059,
+        "mean_precision_at_k": 0.8366,
+        "mean_recall_at_k": 0.8366,
+        "mean_ndcg_at_k": 0.8856,
+        "mean_brier_score": 0.0819,
+        "mean_log_loss": 0.2798,
+        "total_hits": 131,
+        "total_nominees": 156,
+        "n_years": 17
+      },
+      "per_year": {
+        "2009": {
+          "n_nominees": 10,
+          "n_contenders": 31,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.863,
+          "brier_score": 0.1073,
+          "log_loss": 0.3974
+        },
+        "2010": {
+          "n_nominees": 10,
+          "n_contenders": 26,
+          "hits": 9,
+          "precision_at_k": 0.9,
+          "recall_at_k": 0.9,
+          "ndcg_at_k": 0.9216,
+          "brier_score": 0.0806,
+          "log_loss": 0.2587
+        },
+        "2011": {
+          "n_nominees": 9,
+          "n_contenders": 29,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9292,
+          "brier_score": 0.0473,
+          "log_loss": 0.1766
+        },
+        "2012": {
+          "n_nominees": 9,
+          "n_contenders": 25,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9259,
+          "brier_score": 0.0423,
+          "log_loss": 0.1591
+        },
+        "2013": {
+          "n_nominees": 9,
+          "n_contenders": 24,
+          "hits": 7,
+          "precision_at_k": 0.7778,
+          "recall_at_k": 0.7778,
+          "ndcg_at_k": 0.8551,
+          "brier_score": 0.0965,
+          "log_loss": 0.2852
+        },
+        "2014": {
+          "n_nominees": 8,
+          "n_contenders": 28,
+          "hits": 5,
+          "precision_at_k": 0.625,
+          "recall_at_k": 0.625,
+          "ndcg_at_k": 0.7458,
+          "brier_score": 0.1024,
+          "log_loss": 0.3091
+        },
+        "2015": {
+          "n_nominees": 8,
+          "n_contenders": 29,
+          "hits": 7,
+          "precision_at_k": 0.875,
+          "recall_at_k": 0.875,
+          "ndcg_at_k": 0.8735,
+          "brier_score": 0.0788,
+          "log_loss": 0.3162
+        },
+        "2016": {
+          "n_nominees": 9,
+          "n_contenders": 28,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9259,
+          "brier_score": 0.0664,
+          "log_loss": 0.2439
+        },
+        "2017": {
+          "n_nominees": 9,
+          "n_contenders": 23,
+          "hits": 7,
+          "precision_at_k": 0.7778,
+          "recall_at_k": 0.7778,
+          "ndcg_at_k": 0.8551,
+          "brier_score": 0.0915,
+          "log_loss": 0.3075
+        },
+        "2018": {
+          "n_nominees": 8,
+          "n_contenders": 20,
+          "hits": 6,
+          "precision_at_k": 0.75,
+          "recall_at_k": 0.75,
+          "ndcg_at_k": 0.8067,
+          "brier_score": 0.1275,
+          "log_loss": 0.4178
+        },
+        "2019": {
+          "n_nominees": 9,
+          "n_contenders": 22,
+          "hits": 9,
+          "precision_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "ndcg_at_k": 1.0,
+          "brier_score": 0.0518,
+          "log_loss": 0.1929
+        },
+        "2020": {
+          "n_nominees": 8,
+          "n_contenders": 28,
+          "hits": 6,
+          "precision_at_k": 0.75,
+          "recall_at_k": 0.75,
+          "ndcg_at_k": 0.8224,
+          "brier_score": 0.1187,
+          "log_loss": 0.3624
+        },
+        "2021": {
+          "n_nominees": 10,
+          "n_contenders": 28,
+          "hits": 9,
+          "precision_at_k": 0.9,
+          "recall_at_k": 0.9,
+          "ndcg_at_k": 0.9337,
+          "brier_score": 0.0443,
+          "log_loss": 0.1609
+        },
+        "2022": {
+          "n_nominees": 10,
+          "n_contenders": 25,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.8669,
+          "brier_score": 0.1125,
+          "log_loss": 0.3675
+        },
+        "2023": {
+          "n_nominees": 10,
+          "n_contenders": 22,
+          "hits": 10,
+          "precision_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "ndcg_at_k": 1.0,
+          "brier_score": 0.0322,
+          "log_loss": 0.1562
+        },
+        "2024": {
+          "n_nominees": 10,
+          "n_contenders": 26,
+          "hits": 9,
+          "precision_at_k": 0.9,
+          "recall_at_k": 0.9,
+          "ndcg_at_k": 0.9337,
+          "brier_score": 0.0768,
+          "log_loss": 0.2865
+        },
+        "2025": {
+          "n_nominees": 10,
+          "n_contenders": 27,
+          "hits": 7,
+          "precision_at_k": 0.7,
+          "recall_at_k": 0.7,
+          "ndcg_at_k": 0.7968,
+          "brier_score": 0.1159,
+          "log_loss": 0.3594
+        }
+      }
+    },
+    "extra_trees": {
+      "summary": {
+        "mean_hits_at_k": 7.4706,
+        "mean_precision_at_k": 0.8126,
+        "mean_recall_at_k": 0.8126,
+        "mean_ndcg_at_k": 0.8682,
+        "mean_brier_score": 0.0866,
+        "mean_log_loss": 0.2909,
+        "total_hits": 127,
+        "total_nominees": 156,
+        "n_years": 17
+      },
+      "per_year": {
+        "2009": {
+          "n_nominees": 10,
+          "n_contenders": 31,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.858,
+          "brier_score": 0.1089,
+          "log_loss": 0.3806
+        },
+        "2010": {
+          "n_nominees": 10,
+          "n_contenders": 26,
+          "hits": 9,
+          "precision_at_k": 0.9,
+          "recall_at_k": 0.9,
+          "ndcg_at_k": 0.9266,
+          "brier_score": 0.0795,
+          "log_loss": 0.2465
+        },
+        "2011": {
+          "n_nominees": 9,
+          "n_contenders": 29,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9292,
+          "brier_score": 0.037,
+          "log_loss": 0.1484
+        },
+        "2012": {
+          "n_nominees": 9,
+          "n_contenders": 25,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9259,
+          "brier_score": 0.0769,
+          "log_loss": 0.2373
+        },
+        "2013": {
+          "n_nominees": 9,
+          "n_contenders": 24,
+          "hits": 7,
+          "precision_at_k": 0.7778,
+          "recall_at_k": 0.7778,
+          "ndcg_at_k": 0.828,
+          "brier_score": 0.0913,
+          "log_loss": 0.3016
+        },
+        "2014": {
+          "n_nominees": 8,
+          "n_contenders": 28,
+          "hits": 6,
+          "precision_at_k": 0.75,
+          "recall_at_k": 0.75,
+          "ndcg_at_k": 0.8359,
+          "brier_score": 0.0938,
+          "log_loss": 0.304
+        },
+        "2015": {
+          "n_nominees": 8,
+          "n_contenders": 29,
+          "hits": 7,
+          "precision_at_k": 0.875,
+          "recall_at_k": 0.875,
+          "ndcg_at_k": 0.8735,
+          "brier_score": 0.0726,
+          "log_loss": 0.2855
+        },
+        "2016": {
+          "n_nominees": 9,
+          "n_contenders": 28,
+          "hits": 7,
+          "precision_at_k": 0.7778,
+          "recall_at_k": 0.7778,
+          "ndcg_at_k": 0.8551,
+          "brier_score": 0.0731,
+          "log_loss": 0.261
+        },
+        "2017": {
+          "n_nominees": 9,
+          "n_contenders": 23,
+          "hits": 7,
+          "precision_at_k": 0.7778,
+          "recall_at_k": 0.7778,
+          "ndcg_at_k": 0.8551,
+          "brier_score": 0.094,
+          "log_loss": 0.3209
+        },
+        "2018": {
+          "n_nominees": 8,
+          "n_contenders": 20,
+          "hits": 6,
+          "precision_at_k": 0.75,
+          "recall_at_k": 0.75,
+          "ndcg_at_k": 0.801,
+          "brier_score": 0.145,
+          "log_loss": 0.4856
+        },
+        "2019": {
+          "n_nominees": 9,
+          "n_contenders": 22,
+          "hits": 7,
+          "precision_at_k": 0.7778,
+          "recall_at_k": 0.7778,
+          "ndcg_at_k": 0.8551,
+          "brier_score": 0.0743,
+          "log_loss": 0.2468
+        },
+        "2020": {
+          "n_nominees": 8,
+          "n_contenders": 28,
+          "hits": 6,
+          "precision_at_k": 0.75,
+          "recall_at_k": 0.75,
+          "ndcg_at_k": 0.812,
+          "brier_score": 0.1077,
+          "log_loss": 0.3281
+        },
+        "2021": {
+          "n_nominees": 10,
+          "n_contenders": 28,
+          "hits": 9,
+          "precision_at_k": 0.9,
+          "recall_at_k": 0.9,
+          "ndcg_at_k": 0.9337,
+          "brier_score": 0.0594,
+          "log_loss": 0.1927
+        },
+        "2022": {
+          "n_nominees": 10,
+          "n_contenders": 25,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.8604,
+          "brier_score": 0.1323,
+          "log_loss": 0.4157
+        },
+        "2023": {
+          "n_nominees": 10,
+          "n_contenders": 22,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.8701,
+          "brier_score": 0.0628,
+          "log_loss": 0.2118
+        },
+        "2024": {
+          "n_nominees": 10,
+          "n_contenders": 26,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.8701,
+          "brier_score": 0.0725,
+          "log_loss": 0.2652
+        },
+        "2025": {
+          "n_nominees": 10,
+          "n_contenders": 27,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.8701,
+          "brier_score": 0.0916,
+          "log_loss": 0.3143
+        }
+      }
+    },
+    "lightgbm": {
+      "summary": {
+        "mean_hits_at_k": 7.7059,
+        "mean_precision_at_k": 0.8368,
+        "mean_recall_at_k": 0.8368,
+        "mean_ndcg_at_k": 0.8839,
+        "mean_brier_score": 0.0865,
+        "mean_log_loss": 0.2916,
+        "total_hits": 131,
+        "total_nominees": 156,
+        "n_years": 17
+      },
+      "per_year": {
+        "2009": {
+          "n_nominees": 10,
+          "n_contenders": 31,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.858,
+          "brier_score": 0.1084,
+          "log_loss": 0.367
+        },
+        "2010": {
+          "n_nominees": 10,
+          "n_contenders": 26,
+          "hits": 9,
+          "precision_at_k": 0.9,
+          "recall_at_k": 0.9,
+          "ndcg_at_k": 0.9266,
+          "brier_score": 0.0801,
+          "log_loss": 0.2507
+        },
+        "2011": {
+          "n_nominees": 9,
+          "n_contenders": 29,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9292,
+          "brier_score": 0.048,
+          "log_loss": 0.1762
+        },
+        "2012": {
+          "n_nominees": 9,
+          "n_contenders": 25,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9259,
+          "brier_score": 0.0761,
+          "log_loss": 0.2471
+        },
+        "2013": {
+          "n_nominees": 9,
+          "n_contenders": 24,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9091,
+          "brier_score": 0.0839,
+          "log_loss": 0.2836
+        },
+        "2014": {
+          "n_nominees": 8,
+          "n_contenders": 28,
+          "hits": 6,
+          "precision_at_k": 0.75,
+          "recall_at_k": 0.75,
+          "ndcg_at_k": 0.8359,
+          "brier_score": 0.11,
+          "log_loss": 0.3401
+        },
+        "2015": {
+          "n_nominees": 8,
+          "n_contenders": 29,
+          "hits": 7,
+          "precision_at_k": 0.875,
+          "recall_at_k": 0.875,
+          "ndcg_at_k": 0.8735,
+          "brier_score": 0.073,
+          "log_loss": 0.2645
+        },
+        "2016": {
+          "n_nominees": 9,
+          "n_contenders": 28,
+          "hits": 7,
+          "precision_at_k": 0.7778,
+          "recall_at_k": 0.7778,
+          "ndcg_at_k": 0.8551,
+          "brier_score": 0.0762,
+          "log_loss": 0.2723
+        },
+        "2017": {
+          "n_nominees": 9,
+          "n_contenders": 23,
+          "hits": 7,
+          "precision_at_k": 0.7778,
+          "recall_at_k": 0.7778,
+          "ndcg_at_k": 0.8551,
+          "brier_score": 0.0984,
+          "log_loss": 0.3405
+        },
+        "2018": {
+          "n_nominees": 8,
+          "n_contenders": 20,
+          "hits": 6,
+          "precision_at_k": 0.75,
+          "recall_at_k": 0.75,
+          "ndcg_at_k": 0.801,
+          "brier_score": 0.1374,
+          "log_loss": 0.4474
+        },
+        "2019": {
+          "n_nominees": 9,
+          "n_contenders": 22,
+          "hits": 7,
+          "precision_at_k": 0.7778,
+          "recall_at_k": 0.7778,
+          "ndcg_at_k": 0.8551,
+          "brier_score": 0.0649,
+          "log_loss": 0.2274
+        },
+        "2020": {
+          "n_nominees": 8,
+          "n_contenders": 28,
+          "hits": 6,
+          "precision_at_k": 0.75,
+          "recall_at_k": 0.75,
+          "ndcg_at_k": 0.801,
+          "brier_score": 0.1219,
+          "log_loss": 0.3735
+        },
+        "2021": {
+          "n_nominees": 10,
+          "n_contenders": 28,
+          "hits": 9,
+          "precision_at_k": 0.9,
+          "recall_at_k": 0.9,
+          "ndcg_at_k": 0.9337,
+          "brier_score": 0.0597,
+          "log_loss": 0.1992
+        },
+        "2022": {
+          "n_nominees": 10,
+          "n_contenders": 25,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.8604,
+          "brier_score": 0.1377,
+          "log_loss": 0.4414
+        },
+        "2023": {
+          "n_nominees": 10,
+          "n_contenders": 22,
+          "hits": 10,
+          "precision_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "ndcg_at_k": 1.0,
+          "brier_score": 0.0435,
+          "log_loss": 0.1772
+        },
+        "2024": {
+          "n_nominees": 10,
+          "n_contenders": 26,
+          "hits": 9,
+          "precision_at_k": 0.9,
+          "recall_at_k": 0.9,
+          "ndcg_at_k": 0.9364,
+          "brier_score": 0.0588,
+          "log_loss": 0.2284
+        },
+        "2025": {
+          "n_nominees": 10,
+          "n_contenders": 27,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.8701,
+          "brier_score": 0.092,
+          "log_loss": 0.3201
+        }
+      }
+    },
+    "blend": {
+      "summary": {
+        "mean_hits_at_k": 7.7647,
+        "mean_precision_at_k": 0.8433,
+        "mean_recall_at_k": 0.8433,
+        "mean_ndcg_at_k": 0.8876,
+        "mean_brier_score": 0.0834,
+        "mean_log_loss": 0.2825,
+        "total_hits": 132,
+        "total_nominees": 156,
+        "n_years": 17
+      },
+      "per_year": {
+        "2009": {
+          "n_nominees": 10,
+          "n_contenders": 31,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.858,
+          "brier_score": 0.1075,
+          "log_loss": 0.3785
+        },
+        "2010": {
+          "n_nominees": 10,
+          "n_contenders": 26,
+          "hits": 9,
+          "precision_at_k": 0.9,
+          "recall_at_k": 0.9,
+          "ndcg_at_k": 0.9266,
+          "brier_score": 0.079,
+          "log_loss": 0.25
+        },
+        "2011": {
+          "n_nominees": 9,
+          "n_contenders": 29,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9292,
+          "brier_score": 0.0433,
+          "log_loss": 0.1658
+        },
+        "2012": {
+          "n_nominees": 9,
+          "n_contenders": 25,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9259,
+          "brier_score": 0.0631,
+          "log_loss": 0.2054
+        },
+        "2013": {
+          "n_nominees": 9,
+          "n_contenders": 24,
+          "hits": 7,
+          "precision_at_k": 0.7778,
+          "recall_at_k": 0.7778,
+          "ndcg_at_k": 0.8383,
+          "brier_score": 0.0887,
+          "log_loss": 0.2804
+        },
+        "2014": {
+          "n_nominees": 8,
+          "n_contenders": 28,
+          "hits": 6,
+          "precision_at_k": 0.75,
+          "recall_at_k": 0.75,
+          "ndcg_at_k": 0.8256,
+          "brier_score": 0.1,
+          "log_loss": 0.3124
+        },
+        "2015": {
+          "n_nominees": 8,
+          "n_contenders": 29,
+          "hits": 7,
+          "precision_at_k": 0.875,
+          "recall_at_k": 0.875,
+          "ndcg_at_k": 0.8735,
+          "brier_score": 0.0742,
+          "log_loss": 0.2827
+        },
+        "2016": {
+          "n_nominees": 9,
+          "n_contenders": 28,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9259,
+          "brier_score": 0.071,
+          "log_loss": 0.2571
+        },
+        "2017": {
+          "n_nominees": 9,
+          "n_contenders": 23,
+          "hits": 7,
+          "precision_at_k": 0.7778,
+          "recall_at_k": 0.7778,
+          "ndcg_at_k": 0.8551,
+          "brier_score": 0.0935,
+          "log_loss": 0.3204
+        },
+        "2018": {
+          "n_nominees": 8,
+          "n_contenders": 20,
+          "hits": 6,
+          "precision_at_k": 0.75,
+          "recall_at_k": 0.75,
+          "ndcg_at_k": 0.7834,
+          "brier_score": 0.1343,
+          "log_loss": 0.444
+        },
+        "2019": {
+          "n_nominees": 9,
+          "n_contenders": 22,
+          "hits": 8,
+          "precision_at_k": 0.8889,
+          "recall_at_k": 0.8889,
+          "ndcg_at_k": 0.9259,
+          "brier_score": 0.0618,
+          "log_loss": 0.2201
+        },
+        "2020": {
+          "n_nominees": 8,
+          "n_contenders": 28,
+          "hits": 6,
+          "precision_at_k": 0.75,
+          "recall_at_k": 0.75,
+          "ndcg_at_k": 0.8224,
+          "brier_score": 0.1128,
+          "log_loss": 0.3463
+        },
+        "2021": {
+          "n_nominees": 10,
+          "n_contenders": 28,
+          "hits": 9,
+          "precision_at_k": 0.9,
+          "recall_at_k": 0.9,
+          "ndcg_at_k": 0.9337,
+          "brier_score": 0.0535,
+          "log_loss": 0.1795
+        },
+        "2022": {
+          "n_nominees": 10,
+          "n_contenders": 25,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.863,
+          "brier_score": 0.1259,
+          "log_loss": 0.396
+        },
+        "2023": {
+          "n_nominees": 10,
+          "n_contenders": 22,
+          "hits": 10,
+          "precision_at_k": 1.0,
+          "recall_at_k": 1.0,
+          "ndcg_at_k": 1.0,
+          "brier_score": 0.0437,
+          "log_loss": 0.1785
+        },
+        "2024": {
+          "n_nominees": 10,
+          "n_contenders": 26,
+          "hits": 9,
+          "precision_at_k": 0.9,
+          "recall_at_k": 0.9,
+          "ndcg_at_k": 0.9364,
+          "brier_score": 0.0678,
+          "log_loss": 0.257
+        },
+        "2025": {
+          "n_nominees": 10,
+          "n_contenders": 27,
+          "hits": 8,
+          "precision_at_k": 0.8,
+          "recall_at_k": 0.8,
+          "ndcg_at_k": 0.8669,
+          "brier_score": 0.0983,
+          "log_loss": 0.3281
+        }
+      }
+    }
+  },
+  "ten_nominee_era_summary": {
+    "as_of_dec29": {
+      "precursor_count_baseline": {
+        "mean_hits_at_k": 8.6,
+        "mean_precision_at_k": 0.86,
+        "mean_recall_at_k": 0.86,
+        "mean_ndcg_at_k": 0.9056,
+        "mean_brier_score": 0.0862,
+        "mean_log_loss": 0.313,
+        "total_hits": 43,
+        "total_nominees": 50,
+        "n_years": 5
+      },
+      "logistic_l2": {
+        "mean_hits_at_k": 8.6,
+        "mean_precision_at_k": 0.86,
+        "mean_recall_at_k": 0.86,
+        "mean_ndcg_at_k": 0.9062,
+        "mean_brier_score": 0.0763,
+        "mean_log_loss": 0.2661,
+        "total_hits": 43,
+        "total_nominees": 50,
+        "n_years": 5
+      },
+      "extra_trees": {
+        "mean_hits_at_k": 8.2,
+        "mean_precision_at_k": 0.82,
+        "mean_recall_at_k": 0.82,
+        "mean_ndcg_at_k": 0.8809,
+        "mean_brier_score": 0.0837,
+        "mean_log_loss": 0.2799,
+        "total_hits": 41,
+        "total_nominees": 50,
+        "n_years": 5
+      },
+      "lightgbm": {
+        "mean_hits_at_k": 8.8,
+        "mean_precision_at_k": 0.88,
+        "mean_recall_at_k": 0.88,
+        "mean_ndcg_at_k": 0.9201,
+        "mean_brier_score": 0.0783,
+        "mean_log_loss": 0.2733,
+        "total_hits": 44,
+        "total_nominees": 50,
+        "n_years": 5
+      },
+      "blend": {
+        "mean_hits_at_k": 8.8,
+        "mean_precision_at_k": 0.88,
+        "mean_recall_at_k": 0.88,
+        "mean_ndcg_at_k": 0.92,
+        "mean_brier_score": 0.0778,
+        "mean_log_loss": 0.2678,
+        "total_hits": 44,
+        "total_nominees": 50,
+        "n_years": 5
+      }
+    },
+    "full_pre_nomination": {
+      "precursor_count_baseline": {
+        "mean_hits_at_k": 8.6,
+        "mean_precision_at_k": 0.86,
+        "mean_recall_at_k": 0.86,
+        "mean_ndcg_at_k": 0.9067,
+        "mean_brier_score": 0.0762,
+        "mean_log_loss": 0.2721,
+        "total_hits": 43,
+        "total_nominees": 50,
+        "n_years": 5
+      },
+      "logistic_l2": {
+        "mean_hits_at_k": 8.8,
+        "mean_precision_at_k": 0.88,
+        "mean_recall_at_k": 0.88,
+        "mean_ndcg_at_k": 0.9203,
+        "mean_brier_score": 0.0678,
+        "mean_log_loss": 0.2322,
+        "total_hits": 44,
+        "total_nominees": 50,
+        "n_years": 5
+      },
+      "extra_trees": {
+        "mean_hits_at_k": 8.8,
+        "mean_precision_at_k": 0.88,
+        "mean_recall_at_k": 0.88,
+        "mean_ndcg_at_k": 0.9214,
+        "mean_brier_score": 0.0745,
+        "mean_log_loss": 0.2506,
+        "total_hits": 44,
+        "total_nominees": 50,
+        "n_years": 5
+      },
+      "lightgbm": {
+        "mean_hits_at_k": 9.0,
+        "mean_precision_at_k": 0.9,
+        "mean_recall_at_k": 0.9,
+        "mean_ndcg_at_k": 0.9341,
+        "mean_brier_score": 0.0675,
+        "mean_log_loss": 0.2413,
+        "total_hits": 45,
+        "total_nominees": 50,
+        "n_years": 5
+      },
+      "blend": {
+        "mean_hits_at_k": 8.8,
+        "mean_precision_at_k": 0.88,
+        "mean_recall_at_k": 0.88,
+        "mean_ndcg_at_k": 0.9214,
+        "mean_brier_score": 0.0682,
+        "mean_log_loss": 0.2368,
+        "total_hits": 44,
+        "total_nominees": 50,
+        "n_years": 5
+      }
+    }
+  },
+  "full_pre_nomination": {
+    "feature_columns": [
+      "gg_drama_nom",
+      "gg_comedy_nom",
+      "cca_picture_nom",
+      "afi_top10",
+      "nbr_best_film",
+      "nbr_top10",
+      "nyfcc_best_film",
+      "lafca_best_film",
+      "gotham_feature_nom",
+      "cannes_palme_dor",
+      "cannes_grand_prix",
+      "venice_golden_lion",
+      "tiff_peoples_choice",
+      "tiff_peoples_choice_runner_up",
+      "pga_nom",
+      "dga_nom",
+      "sag_ensemble_nom",
+      "wga_original_nom",
+      "wga_adapted_nom",
+      "bafta_film_nom",
+      "a_count",
+      "a_major4",
+      "a_critics_best",
+      "a_festival_prizes",
+      "a_gg_any",
+      "a_share_in_year",
+      "a_rank_pct_in_year",
+      "b_count",
+      "b_wga_any",
+      "ab_count",
+      "ab_share_in_year"
+    ],
+    "selected_model": "logistic_l2",
+    "models": {
+      "precursor_count_baseline": {
+        "summary": {
+          "mean_hits_at_k": 7.7647,
+          "mean_precision_at_k": 0.844,
+          "mean_recall_at_k": 0.844,
+          "mean_ndcg_at_k": 0.891,
+          "mean_brier_score": 0.0818,
+          "mean_log_loss": 0.2792,
+          "total_hits": 132,
+          "total_nominees": 156,
+          "n_years": 17
+        },
+        "per_year": {
+          "2009": {
+            "n_nominees": 10,
+            "n_contenders": 31,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.8701,
+            "brier_score": 0.0885,
+            "log_loss": 0.3673
+          },
+          "2010": {
+            "n_nominees": 10,
+            "n_contenders": 26,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9306,
+            "brier_score": 0.0555,
+            "log_loss": 0.1777
+          },
+          "2011": {
+            "n_nominees": 9,
+            "n_contenders": 29,
+            "hits": 8,
+            "precision_at_k": 0.8889,
+            "recall_at_k": 0.8889,
+            "ndcg_at_k": 0.9292,
+            "brier_score": 0.0808,
+            "log_loss": 0.2824
+          },
+          "2012": {
+            "n_nominees": 9,
+            "n_contenders": 25,
+            "hits": 8,
+            "precision_at_k": 0.8889,
+            "recall_at_k": 0.8889,
+            "ndcg_at_k": 0.9217,
+            "brier_score": 0.0815,
+            "log_loss": 0.2622
+          },
+          "2013": {
+            "n_nominees": 9,
+            "n_contenders": 24,
+            "hits": 7,
+            "precision_at_k": 0.7778,
+            "recall_at_k": 0.7778,
+            "ndcg_at_k": 0.8509,
+            "brier_score": 0.0801,
+            "log_loss": 0.2539
+          },
+          "2014": {
+            "n_nominees": 8,
+            "n_contenders": 28,
+            "hits": 6,
+            "precision_at_k": 0.75,
+            "recall_at_k": 0.75,
+            "ndcg_at_k": 0.8224,
+            "brier_score": 0.0742,
+            "log_loss": 0.2357
+          },
+          "2015": {
+            "n_nominees": 8,
+            "n_contenders": 29,
+            "hits": 6,
+            "precision_at_k": 0.75,
+            "recall_at_k": 0.75,
+            "ndcg_at_k": 0.7937,
+            "brier_score": 0.0925,
+            "log_loss": 0.3127
+          },
+          "2016": {
+            "n_nominees": 9,
+            "n_contenders": 28,
+            "hits": 9,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0,
+            "ndcg_at_k": 1.0,
+            "brier_score": 0.0292,
+            "log_loss": 0.1343
+          },
+          "2017": {
+            "n_nominees": 9,
+            "n_contenders": 23,
+            "hits": 7,
+            "precision_at_k": 0.7778,
+            "recall_at_k": 0.7778,
+            "ndcg_at_k": 0.8551,
+            "brier_score": 0.134,
+            "log_loss": 0.4255
+          },
+          "2018": {
+            "n_nominees": 8,
+            "n_contenders": 20,
+            "hits": 7,
+            "precision_at_k": 0.875,
+            "recall_at_k": 0.875,
+            "ndcg_at_k": 0.9021,
+            "brier_score": 0.1112,
+            "log_loss": 0.3688
+          },
+          "2019": {
+            "n_nominees": 9,
+            "n_contenders": 22,
+            "hits": 8,
+            "precision_at_k": 0.8889,
+            "recall_at_k": 0.8889,
+            "ndcg_at_k": 0.9259,
+            "brier_score": 0.0668,
+            "log_loss": 0.2079
+          },
+          "2020": {
+            "n_nominees": 8,
+            "n_contenders": 28,
+            "hits": 6,
+            "precision_at_k": 0.75,
+            "recall_at_k": 0.75,
+            "ndcg_at_k": 0.812,
+            "brier_score": 0.1162,
+            "log_loss": 0.3566
+          },
+          "2021": {
+            "n_nominees": 10,
+            "n_contenders": 28,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9337,
+            "brier_score": 0.059,
+            "log_loss": 0.1967
+          },
+          "2022": {
+            "n_nominees": 10,
+            "n_contenders": 25,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.863,
+            "brier_score": 0.1041,
+            "log_loss": 0.3573
+          },
+          "2023": {
+            "n_nominees": 10,
+            "n_contenders": 22,
+            "hits": 10,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0,
+            "ndcg_at_k": 1.0,
+            "brier_score": 0.0374,
+            "log_loss": 0.1474
+          },
+          "2024": {
+            "n_nominees": 10,
+            "n_contenders": 26,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.8669,
+            "brier_score": 0.0914,
+            "log_loss": 0.3413
+          },
+          "2025": {
+            "n_nominees": 10,
+            "n_contenders": 27,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.8701,
+            "brier_score": 0.089,
+            "log_loss": 0.318
+          }
+        }
+      },
+      "logistic_l2": {
+        "summary": {
+          "mean_hits_at_k": 7.8824,
+          "mean_precision_at_k": 0.8564,
+          "mean_recall_at_k": 0.8564,
+          "mean_ndcg_at_k": 0.9031,
+          "mean_brier_score": 0.0678,
+          "mean_log_loss": 0.2267,
+          "total_hits": 134,
+          "total_nominees": 156,
+          "n_years": 17
+        },
+        "per_year": {
+          "2009": {
+            "n_nominees": 10,
+            "n_contenders": 31,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.8643,
+            "brier_score": 0.0937,
+            "log_loss": 0.3198
+          },
+          "2010": {
+            "n_nominees": 10,
+            "n_contenders": 26,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9306,
+            "brier_score": 0.0737,
+            "log_loss": 0.2153
+          },
+          "2011": {
+            "n_nominees": 9,
+            "n_contenders": 29,
+            "hits": 7,
+            "precision_at_k": 0.7778,
+            "recall_at_k": 0.7778,
+            "ndcg_at_k": 0.8551,
+            "brier_score": 0.0837,
+            "log_loss": 0.2534
+          },
+          "2012": {
+            "n_nominees": 9,
+            "n_contenders": 25,
+            "hits": 8,
+            "precision_at_k": 0.8889,
+            "recall_at_k": 0.8889,
+            "ndcg_at_k": 0.9259,
+            "brier_score": 0.0385,
+            "log_loss": 0.1352
+          },
+          "2013": {
+            "n_nominees": 9,
+            "n_contenders": 24,
+            "hits": 8,
+            "precision_at_k": 0.8889,
+            "recall_at_k": 0.8889,
+            "ndcg_at_k": 0.9217,
+            "brier_score": 0.0682,
+            "log_loss": 0.2122
+          },
+          "2014": {
+            "n_nominees": 8,
+            "n_contenders": 28,
+            "hits": 6,
+            "precision_at_k": 0.75,
+            "recall_at_k": 0.75,
+            "ndcg_at_k": 0.8301,
+            "brier_score": 0.0604,
+            "log_loss": 0.1922
+          },
+          "2015": {
+            "n_nominees": 8,
+            "n_contenders": 29,
+            "hits": 7,
+            "precision_at_k": 0.875,
+            "recall_at_k": 0.875,
+            "ndcg_at_k": 0.9021,
+            "brier_score": 0.063,
+            "log_loss": 0.2541
+          },
+          "2016": {
+            "n_nominees": 9,
+            "n_contenders": 28,
+            "hits": 8,
+            "precision_at_k": 0.8889,
+            "recall_at_k": 0.8889,
+            "ndcg_at_k": 0.9292,
+            "brier_score": 0.0439,
+            "log_loss": 0.1598
+          },
+          "2017": {
+            "n_nominees": 9,
+            "n_contenders": 23,
+            "hits": 8,
+            "precision_at_k": 0.8889,
+            "recall_at_k": 0.8889,
+            "ndcg_at_k": 0.9259,
+            "brier_score": 0.089,
+            "log_loss": 0.3067
+          },
+          "2018": {
+            "n_nominees": 8,
+            "n_contenders": 20,
+            "hits": 7,
+            "precision_at_k": 0.875,
+            "recall_at_k": 0.875,
+            "ndcg_at_k": 0.9202,
+            "brier_score": 0.0498,
+            "log_loss": 0.1845
+          },
+          "2019": {
+            "n_nominees": 9,
+            "n_contenders": 22,
+            "hits": 9,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0,
+            "ndcg_at_k": 1.0,
+            "brier_score": 0.0336,
+            "log_loss": 0.1322
+          },
+          "2020": {
+            "n_nominees": 8,
+            "n_contenders": 28,
+            "hits": 5,
+            "precision_at_k": 0.625,
+            "recall_at_k": 0.625,
+            "ndcg_at_k": 0.7458,
+            "brier_score": 0.1162,
+            "log_loss": 0.3274
+          },
+          "2021": {
+            "n_nominees": 10,
+            "n_contenders": 28,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9337,
+            "brier_score": 0.0676,
+            "log_loss": 0.2176
+          },
+          "2022": {
+            "n_nominees": 10,
+            "n_contenders": 25,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.8669,
+            "brier_score": 0.1035,
+            "log_loss": 0.3278
+          },
+          "2023": {
+            "n_nominees": 10,
+            "n_contenders": 22,
+            "hits": 10,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0,
+            "ndcg_at_k": 1.0,
+            "brier_score": 0.0068,
+            "log_loss": 0.0662
+          },
+          "2024": {
+            "n_nominees": 10,
+            "n_contenders": 26,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9306,
+            "brier_score": 0.0784,
+            "log_loss": 0.2864
+          },
+          "2025": {
+            "n_nominees": 10,
+            "n_contenders": 27,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.8701,
+            "brier_score": 0.0828,
+            "log_loss": 0.2629
+          }
+        }
+      },
+      "extra_trees": {
+        "summary": {
+          "mean_hits_at_k": 7.8235,
+          "mean_precision_at_k": 0.8498,
+          "mean_recall_at_k": 0.8498,
+          "mean_ndcg_at_k": 0.9002,
+          "mean_brier_score": 0.0729,
+          "mean_log_loss": 0.2405,
+          "total_hits": 133,
+          "total_nominees": 156,
+          "n_years": 17
+        },
+        "per_year": {
+          "2009": {
+            "n_nominees": 10,
+            "n_contenders": 31,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.8669,
+            "brier_score": 0.0918,
+            "log_loss": 0.3254
+          },
+          "2010": {
+            "n_nominees": 10,
+            "n_contenders": 26,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9266,
+            "brier_score": 0.0694,
+            "log_loss": 0.206
+          },
+          "2011": {
+            "n_nominees": 9,
+            "n_contenders": 29,
+            "hits": 7,
+            "precision_at_k": 0.7778,
+            "recall_at_k": 0.7778,
+            "ndcg_at_k": 0.8551,
+            "brier_score": 0.0741,
+            "log_loss": 0.2405
+          },
+          "2012": {
+            "n_nominees": 9,
+            "n_contenders": 25,
+            "hits": 8,
+            "precision_at_k": 0.8889,
+            "recall_at_k": 0.8889,
+            "ndcg_at_k": 0.9259,
+            "brier_score": 0.0726,
+            "log_loss": 0.2452
+          },
+          "2013": {
+            "n_nominees": 9,
+            "n_contenders": 24,
+            "hits": 8,
+            "precision_at_k": 0.8889,
+            "recall_at_k": 0.8889,
+            "ndcg_at_k": 0.9259,
+            "brier_score": 0.0635,
+            "log_loss": 0.2044
+          },
+          "2014": {
+            "n_nominees": 8,
+            "n_contenders": 28,
+            "hits": 6,
+            "precision_at_k": 0.75,
+            "recall_at_k": 0.75,
+            "ndcg_at_k": 0.8301,
+            "brier_score": 0.0807,
+            "log_loss": 0.2383
+          },
+          "2015": {
+            "n_nominees": 8,
+            "n_contenders": 29,
+            "hits": 6,
+            "precision_at_k": 0.75,
+            "recall_at_k": 0.75,
+            "ndcg_at_k": 0.8359,
+            "brier_score": 0.0546,
+            "log_loss": 0.1808
+          },
+          "2016": {
+            "n_nominees": 9,
+            "n_contenders": 28,
+            "hits": 8,
+            "precision_at_k": 0.8889,
+            "recall_at_k": 0.8889,
+            "ndcg_at_k": 0.9292,
+            "brier_score": 0.0343,
+            "log_loss": 0.1332
+          },
+          "2017": {
+            "n_nominees": 9,
+            "n_contenders": 23,
+            "hits": 7,
+            "precision_at_k": 0.7778,
+            "recall_at_k": 0.7778,
+            "ndcg_at_k": 0.8551,
+            "brier_score": 0.1126,
+            "log_loss": 0.3812
+          },
+          "2018": {
+            "n_nominees": 8,
+            "n_contenders": 20,
+            "hits": 7,
+            "precision_at_k": 0.875,
+            "recall_at_k": 0.875,
+            "ndcg_at_k": 0.9202,
+            "brier_score": 0.0787,
+            "log_loss": 0.2508
+          },
+          "2019": {
+            "n_nominees": 9,
+            "n_contenders": 22,
+            "hits": 9,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0,
+            "ndcg_at_k": 1.0,
+            "brier_score": 0.0344,
+            "log_loss": 0.1402
+          },
+          "2020": {
+            "n_nominees": 8,
+            "n_contenders": 28,
+            "hits": 6,
+            "precision_at_k": 0.75,
+            "recall_at_k": 0.75,
+            "ndcg_at_k": 0.8256,
+            "brier_score": 0.0999,
+            "log_loss": 0.2888
+          },
+          "2021": {
+            "n_nominees": 10,
+            "n_contenders": 28,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9337,
+            "brier_score": 0.077,
+            "log_loss": 0.2542
+          },
+          "2022": {
+            "n_nominees": 10,
+            "n_contenders": 25,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.8669,
+            "brier_score": 0.1148,
+            "log_loss": 0.3638
+          },
+          "2023": {
+            "n_nominees": 10,
+            "n_contenders": 22,
+            "hits": 10,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0,
+            "ndcg_at_k": 1.0,
+            "brier_score": 0.0434,
+            "log_loss": 0.1515
+          },
+          "2024": {
+            "n_nominees": 10,
+            "n_contenders": 26,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9364,
+            "brier_score": 0.067,
+            "log_loss": 0.2534
+          },
+          "2025": {
+            "n_nominees": 10,
+            "n_contenders": 27,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.8701,
+            "brier_score": 0.0702,
+            "log_loss": 0.2301
+          }
+        }
+      },
+      "lightgbm": {
+        "summary": {
+          "mean_hits_at_k": 7.8235,
+          "mean_precision_at_k": 0.8484,
+          "mean_recall_at_k": 0.8484,
+          "mean_ndcg_at_k": 0.8986,
+          "mean_brier_score": 0.0721,
+          "mean_log_loss": 0.245,
+          "total_hits": 133,
+          "total_nominees": 156,
+          "n_years": 17
+        },
+        "per_year": {
+          "2009": {
+            "n_nominees": 10,
+            "n_contenders": 31,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.8669,
+            "brier_score": 0.0811,
+            "log_loss": 0.2797
+          },
+          "2010": {
+            "n_nominees": 10,
+            "n_contenders": 26,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9306,
+            "brier_score": 0.0495,
+            "log_loss": 0.1623
+          },
+          "2011": {
+            "n_nominees": 9,
+            "n_contenders": 29,
+            "hits": 7,
+            "precision_at_k": 0.7778,
+            "recall_at_k": 0.7778,
+            "ndcg_at_k": 0.8551,
+            "brier_score": 0.0824,
+            "log_loss": 0.2728
+          },
+          "2012": {
+            "n_nominees": 9,
+            "n_contenders": 25,
+            "hits": 8,
+            "precision_at_k": 0.8889,
+            "recall_at_k": 0.8889,
+            "ndcg_at_k": 0.9259,
+            "brier_score": 0.0736,
+            "log_loss": 0.2661
+          },
+          "2013": {
+            "n_nominees": 9,
+            "n_contenders": 24,
+            "hits": 7,
+            "precision_at_k": 0.7778,
+            "recall_at_k": 0.7778,
+            "ndcg_at_k": 0.8551,
+            "brier_score": 0.0672,
+            "log_loss": 0.2183
+          },
+          "2014": {
+            "n_nominees": 8,
+            "n_contenders": 28,
+            "hits": 5,
+            "precision_at_k": 0.625,
+            "recall_at_k": 0.625,
+            "ndcg_at_k": 0.7458,
+            "brier_score": 0.0778,
+            "log_loss": 0.245
+          },
+          "2015": {
+            "n_nominees": 8,
+            "n_contenders": 29,
+            "hits": 7,
+            "precision_at_k": 0.875,
+            "recall_at_k": 0.875,
+            "ndcg_at_k": 0.9099,
+            "brier_score": 0.0671,
+            "log_loss": 0.2245
+          },
+          "2016": {
+            "n_nominees": 9,
+            "n_contenders": 28,
+            "hits": 9,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0,
+            "ndcg_at_k": 1.0,
+            "brier_score": 0.0361,
+            "log_loss": 0.1378
+          },
+          "2017": {
+            "n_nominees": 9,
+            "n_contenders": 23,
+            "hits": 7,
+            "precision_at_k": 0.7778,
+            "recall_at_k": 0.7778,
+            "ndcg_at_k": 0.8551,
+            "brier_score": 0.1072,
+            "log_loss": 0.372
+          },
+          "2018": {
+            "n_nominees": 8,
+            "n_contenders": 20,
+            "hits": 7,
+            "precision_at_k": 0.875,
+            "recall_at_k": 0.875,
+            "ndcg_at_k": 0.9157,
+            "brier_score": 0.0854,
+            "log_loss": 0.2745
+          },
+          "2019": {
+            "n_nominees": 9,
+            "n_contenders": 22,
+            "hits": 9,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0,
+            "ndcg_at_k": 1.0,
+            "brier_score": 0.043,
+            "log_loss": 0.1562
+          },
+          "2020": {
+            "n_nominees": 8,
+            "n_contenders": 28,
+            "hits": 5,
+            "precision_at_k": 0.625,
+            "recall_at_k": 0.625,
+            "ndcg_at_k": 0.7458,
+            "brier_score": 0.1175,
+            "log_loss": 0.349
+          },
+          "2021": {
+            "n_nominees": 10,
+            "n_contenders": 28,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9337,
+            "brier_score": 0.0748,
+            "log_loss": 0.2535
+          },
+          "2022": {
+            "n_nominees": 10,
+            "n_contenders": 25,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.8669,
+            "brier_score": 0.112,
+            "log_loss": 0.3651
+          },
+          "2023": {
+            "n_nominees": 10,
+            "n_contenders": 22,
+            "hits": 10,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0,
+            "ndcg_at_k": 1.0,
+            "brier_score": 0.0157,
+            "log_loss": 0.0993
+          },
+          "2024": {
+            "n_nominees": 10,
+            "n_contenders": 26,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9364,
+            "brier_score": 0.0633,
+            "log_loss": 0.2403
+          },
+          "2025": {
+            "n_nominees": 10,
+            "n_contenders": 27,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9337,
+            "brier_score": 0.0716,
+            "log_loss": 0.2483
+          }
+        }
+      },
+      "blend": {
+        "summary": {
+          "mean_hits_at_k": 7.7647,
+          "mean_precision_at_k": 0.8433,
+          "mean_recall_at_k": 0.8433,
+          "mean_ndcg_at_k": 0.8963,
+          "mean_brier_score": 0.0693,
+          "mean_log_loss": 0.2306,
+          "total_hits": 132,
+          "total_nominees": 156,
+          "n_years": 17
+        },
+        "per_year": {
+          "2009": {
+            "n_nominees": 10,
+            "n_contenders": 31,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.8669,
+            "brier_score": 0.0879,
+            "log_loss": 0.3035
+          },
+          "2010": {
+            "n_nominees": 10,
+            "n_contenders": 26,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9306,
+            "brier_score": 0.063,
+            "log_loss": 0.1906
+          },
+          "2011": {
+            "n_nominees": 9,
+            "n_contenders": 29,
+            "hits": 7,
+            "precision_at_k": 0.7778,
+            "recall_at_k": 0.7778,
+            "ndcg_at_k": 0.8551,
+            "brier_score": 0.079,
+            "log_loss": 0.2532
+          },
+          "2012": {
+            "n_nominees": 9,
+            "n_contenders": 25,
+            "hits": 8,
+            "precision_at_k": 0.8889,
+            "recall_at_k": 0.8889,
+            "ndcg_at_k": 0.9259,
+            "brier_score": 0.0597,
+            "log_loss": 0.1898
+          },
+          "2013": {
+            "n_nominees": 9,
+            "n_contenders": 24,
+            "hits": 7,
+            "precision_at_k": 0.7778,
+            "recall_at_k": 0.7778,
+            "ndcg_at_k": 0.8551,
+            "brier_score": 0.0639,
+            "log_loss": 0.2065
+          },
+          "2014": {
+            "n_nominees": 8,
+            "n_contenders": 28,
+            "hits": 6,
+            "precision_at_k": 0.75,
+            "recall_at_k": 0.75,
+            "ndcg_at_k": 0.8301,
+            "brier_score": 0.0709,
+            "log_loss": 0.2209
+          },
+          "2015": {
+            "n_nominees": 8,
+            "n_contenders": 29,
+            "hits": 7,
+            "precision_at_k": 0.875,
+            "recall_at_k": 0.875,
+            "ndcg_at_k": 0.9157,
+            "brier_score": 0.0598,
+            "log_loss": 0.1984
+          },
+          "2016": {
+            "n_nominees": 9,
+            "n_contenders": 28,
+            "hits": 8,
+            "precision_at_k": 0.8889,
+            "recall_at_k": 0.8889,
+            "ndcg_at_k": 0.9292,
+            "brier_score": 0.0374,
+            "log_loss": 0.1415
+          },
+          "2017": {
+            "n_nominees": 9,
+            "n_contenders": 23,
+            "hits": 7,
+            "precision_at_k": 0.7778,
+            "recall_at_k": 0.7778,
+            "ndcg_at_k": 0.8551,
+            "brier_score": 0.1011,
+            "log_loss": 0.3461
+          },
+          "2018": {
+            "n_nominees": 8,
+            "n_contenders": 20,
+            "hits": 7,
+            "precision_at_k": 0.875,
+            "recall_at_k": 0.875,
+            "ndcg_at_k": 0.9202,
+            "brier_score": 0.0688,
+            "log_loss": 0.2288
+          },
+          "2019": {
+            "n_nominees": 9,
+            "n_contenders": 22,
+            "hits": 9,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0,
+            "ndcg_at_k": 1.0,
+            "brier_score": 0.0358,
+            "log_loss": 0.1409
+          },
+          "2020": {
+            "n_nominees": 8,
+            "n_contenders": 28,
+            "hits": 5,
+            "precision_at_k": 0.625,
+            "recall_at_k": 0.625,
+            "ndcg_at_k": 0.7458,
+            "brier_score": 0.1095,
+            "log_loss": 0.3161
+          },
+          "2021": {
+            "n_nominees": 10,
+            "n_contenders": 28,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9337,
+            "brier_score": 0.0726,
+            "log_loss": 0.2374
+          },
+          "2022": {
+            "n_nominees": 10,
+            "n_contenders": 25,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.8669,
+            "brier_score": 0.1086,
+            "log_loss": 0.3448
+          },
+          "2023": {
+            "n_nominees": 10,
+            "n_contenders": 22,
+            "hits": 10,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0,
+            "ndcg_at_k": 1.0,
+            "brier_score": 0.0174,
+            "log_loss": 0.1
+          },
+          "2024": {
+            "n_nominees": 10,
+            "n_contenders": 26,
+            "hits": 9,
+            "precision_at_k": 0.9,
+            "recall_at_k": 0.9,
+            "ndcg_at_k": 0.9364,
+            "brier_score": 0.0683,
+            "log_loss": 0.2574
+          },
+          "2025": {
+            "n_nominees": 10,
+            "n_contenders": 27,
+            "hits": 8,
+            "precision_at_k": 0.8,
+            "recall_at_k": 0.8,
+            "ndcg_at_k": 0.8701,
+            "brier_score": 0.0739,
+            "log_loss": 0.2442
+          }
+        }
+      }
+    },
+    "masking": "Group B values set to missing->0 for any film_year/precursor with used_in_model=False in data/precursor_cutoffs.csv",
+    "masked_precursor_years": [
+      "2022:wga_adapted_nom",
+      "2022:wga_original_nom",
+      "2023:wga_adapted_nom",
+      "2023:wga_original_nom",
+      "2025:bafta_film_nom",
+      "2025:wga_adapted_nom",
+      "2025:wga_original_nom",
+      "2026:bafta_film_nom",
+      "2026:dga_nom",
+      "2026:pga_nom",
+      "2026:sag_ensemble_nom",
+      "2026:wga_adapted_nom",
+      "2026:wga_original_nom"
+    ]
+  },
+  "dec29_vs_full_jump": {
+    "selected_dec29_model": "blend",
+    "dec29_mean_hits_at_k": 7.7647,
+    "full_same_model_mean_hits_at_k": 7.7647,
+    "full_best_model": "logistic_l2",
+    "full_best_mean_hits_at_k": 7.8824
+  },
+  "ablations": {
+    "as_of_dec29: drop Critics Choice": {
+      "regime": "as_of_dec29",
+      "dropped_features": [
+        "cca_picture_nom"
+      ],
+      "n_features": 20,
+      "mean_hits_at_k": 7.5882,
+      "mean_ndcg_at_k": 0.8696,
+      "mean_brier_score": 0.1011,
+      "mean_log_loss": 0.3384,
+      "delta_mean_hits_at_k": -0.1765,
+      "delta_mean_ndcg_at_k": -0.018,
+      "delta_mean_brier_score": 0.0177,
+      "per_year_hits": {
+        "2009": 7,
+        "2010": 9,
+        "2011": 8,
+        "2012": 8,
+        "2013": 8,
+        "2014": 5,
+        "2015": 7,
+        "2016": 7,
+        "2017": 7,
+        "2018": 6,
+        "2019": 7,
+        "2020": 6,
+        "2021": 9,
+        "2022": 8,
+        "2023": 10,
+        "2024": 8,
+        "2025": 9
+      }
+    },
+    "as_of_dec29: drop Golden Globes": {
+      "regime": "as_of_dec29",
+      "dropped_features": [
+        "gg_drama_nom",
+        "gg_comedy_nom"
+      ],
+      "n_features": 19,
+      "mean_hits_at_k": 7.4118,
+      "mean_ndcg_at_k": 0.8425,
+      "mean_brier_score": 0.0973,
+      "mean_log_loss": 0.3323,
+      "delta_mean_hits_at_k": -0.3529,
+      "delta_mean_ndcg_at_k": -0.0451,
+      "delta_mean_brier_score": 0.0139,
+      "per_year_hits": {
+        "2009": 8,
+        "2010": 9,
+        "2011": 8,
+        "2012": 8,
+        "2013": 7,
+        "2014": 5,
+        "2015": 6,
+        "2016": 7,
+        "2017": 7,
+        "2018": 6,
+        "2019": 8,
+        "2020": 5,
+        "2021": 9,
+        "2022": 8,
+        "2023": 8,
+        "2024": 9,
+        "2025": 8
+      }
+    },
+    "as_of_dec29: drop AFI Top 10": {
+      "regime": "as_of_dec29",
+      "dropped_features": [
+        "afi_top10"
+      ],
+      "n_features": 20,
+      "mean_hits_at_k": 7.7647,
+      "mean_ndcg_at_k": 0.8884,
+      "mean_brier_score": 0.0833,
+      "mean_log_loss": 0.2811,
+      "delta_mean_hits_at_k": 0.0,
+      "delta_mean_ndcg_at_k": 0.0008,
+      "delta_mean_brier_score": -0.0001,
+      "per_year_hits": {
+        "2009": 8,
+        "2010": 9,
+        "2011": 8,
+        "2012": 8,
+        "2013": 7,
+        "2014": 6,
+        "2015": 7,
+        "2016": 8,
+        "2017": 7,
+        "2018": 6,
+        "2019": 8,
+        "2020": 6,
+        "2021": 9,
+        "2022": 8,
+        "2023": 10,
+        "2024": 9,
+        "2025": 8
+      }
+    },
+    "as_of_dec29: drop NBR": {
+      "regime": "as_of_dec29",
+      "dropped_features": [
+        "nbr_best_film",
+        "nbr_top10"
+      ],
+      "n_features": 19,
+      "mean_hits_at_k": 7.7059,
+      "mean_ndcg_at_k": 0.8846,
+      "mean_brier_score": 0.0811,
+      "mean_log_loss": 0.2728,
+      "delta_mean_hits_at_k": -0.0588,
+      "delta_mean_ndcg_at_k": -0.003,
+      "delta_mean_brier_score": -0.0023,
+      "per_year_hits": {
+        "2009": 8,
+        "2010": 9,
+        "2011": 8,
+        "2012": 8,
+        "2013": 7,
+        "2014": 6,
+        "2015": 7,
+        "2016": 8,
+        "2017": 7,
+        "2018": 6,
+        "2019": 8,
+        "2020": 6,
+        "2021": 9,
+        "2022": 8,
+        "2023": 10,
+        "2024": 9,
+        "2025": 7
+      }
+    },
+    "as_of_dec29: drop Festivals (Cannes+Venice+TIFF)": {
+      "regime": "as_of_dec29",
+      "dropped_features": [
+        "cannes_palme_dor",
+        "cannes_grand_prix",
+        "venice_golden_lion",
+        "tiff_peoples_choice",
+        "tiff_peoples_choice_runner_up"
+      ],
+      "n_features": 16,
+      "mean_hits_at_k": 7.6471,
+      "mean_ndcg_at_k": 0.8808,
+      "mean_brier_score": 0.084,
+      "mean_log_loss": 0.2852,
+      "delta_mean_hits_at_k": -0.1176,
+      "delta_mean_ndcg_at_k": -0.0068,
+      "delta_mean_brier_score": 0.0006,
+      "per_year_hits": {
+        "2009": 8,
+        "2010": 9,
+        "2011": 8,
+        "2012": 8,
+        "2013": 7,
+        "2014": 6,
+        "2015": 7,
+        "2016": 8,
+        "2017": 7,
+        "2018": 6,
+        "2019": 7,
+        "2020": 6,
+        "2021": 9,
+        "2022": 8,
+        "2023": 9,
+        "2024": 9,
+        "2025": 8
+      }
+    },
+    "as_of_dec29: drop Critics Circles+Gotham": {
+      "regime": "as_of_dec29",
+      "dropped_features": [
+        "nyfcc_best_film",
+        "lafca_best_film",
+        "gotham_feature_nom"
+      ],
+      "n_features": 18,
+      "mean_hits_at_k": 7.6471,
+      "mean_ndcg_at_k": 0.8778,
+      "mean_brier_score": 0.0877,
+      "mean_log_loss": 0.2998,
+      "delta_mean_hits_at_k": -0.1176,
+      "delta_mean_ndcg_at_k": -0.0098,
+      "delta_mean_brier_score": 0.0043,
+      "per_year_hits": {
+        "2009": 8,
+        "2010": 9,
+        "2011": 8,
+        "2012": 8,
+        "2013": 7,
+        "2014": 5,
+        "2015": 7,
+        "2016": 8,
+        "2017": 7,
+        "2018": 6,
+        "2019": 8,
+        "2020": 6,
+        "2021": 9,
+        "2022": 8,
+        "2023": 9,
+        "2024": 9,
+        "2025": 8
+      }
+    },
+    "full_pre_nomination: drop PGA": {
+      "regime": "full_pre_nomination",
+      "dropped_features": [
+        "pga_nom"
+      ],
+      "n_features": 30,
+      "mean_hits_at_k": 7.8235,
+      "mean_ndcg_at_k": 0.8973,
+      "mean_brier_score": 0.0767,
+      "mean_log_loss": 0.2551,
+      "delta_mean_hits_at_k": 0.0588,
+      "delta_mean_ndcg_at_k": 0.001,
+      "delta_mean_brier_score": 0.0074,
+      "per_year_hits": {
+        "2009": 8,
+        "2010": 9,
+        "2011": 8,
+        "2012": 8,
+        "2013": 8,
+        "2014": 6,
+        "2015": 7,
+        "2016": 8,
+        "2017": 7,
+        "2018": 7,
+        "2019": 8,
+        "2020": 5,
+        "2021": 9,
+        "2022": 8,
+        "2023": 10,
+        "2024": 9,
+        "2025": 8
+      }
+    },
+    "full_pre_nomination: drop DGA": {
+      "regime": "full_pre_nomination",
+      "dropped_features": [
+        "dga_nom"
+      ],
+      "n_features": 30,
+      "mean_hits_at_k": 7.8235,
+      "mean_ndcg_at_k": 0.8991,
+      "mean_brier_score": 0.0702,
+      "mean_log_loss": 0.2349,
+      "delta_mean_hits_at_k": 0.0588,
+      "delta_mean_ndcg_at_k": 0.0028,
+      "delta_mean_brier_score": 0.0009,
+      "per_year_hits": {
+        "2009": 8,
+        "2010": 9,
+        "2011": 8,
+        "2012": 8,
+        "2013": 7,
+        "2014": 6,
+        "2015": 7,
+        "2016": 8,
+        "2017": 7,
+        "2018": 7,
+        "2019": 9,
+        "2020": 5,
+        "2021": 9,
+        "2022": 8,
+        "2023": 10,
+        "2024": 9,
+        "2025": 8
+      }
+    },
+    "full_pre_nomination: drop SAG": {
+      "regime": "full_pre_nomination",
+      "dropped_features": [
+        "sag_ensemble_nom"
+      ],
+      "n_features": 30,
+      "mean_hits_at_k": 7.8235,
+      "mean_ndcg_at_k": 0.9007,
+      "mean_brier_score": 0.0691,
+      "mean_log_loss": 0.2306,
+      "delta_mean_hits_at_k": 0.0588,
+      "delta_mean_ndcg_at_k": 0.0044,
+      "delta_mean_brier_score": -0.0002,
+      "per_year_hits": {
+        "2009": 8,
+        "2010": 9,
+        "2011": 7,
+        "2012": 8,
+        "2013": 7,
+        "2014": 6,
+        "2015": 7,
+        "2016": 8,
+        "2017": 7,
+        "2018": 7,
+        "2019": 9,
+        "2020": 6,
+        "2021": 9,
+        "2022": 8,
+        "2023": 10,
+        "2024": 9,
+        "2025": 8
+      }
+    },
+    "full_pre_nomination: drop WGA": {
+      "regime": "full_pre_nomination",
+      "dropped_features": [
+        "wga_original_nom",
+        "wga_adapted_nom"
+      ],
+      "n_features": 29,
+      "mean_hits_at_k": 7.8235,
+      "mean_ndcg_at_k": 0.8999,
+      "mean_brier_score": 0.0692,
+      "mean_log_loss": 0.2318,
+      "delta_mean_hits_at_k": 0.0588,
+      "delta_mean_ndcg_at_k": 0.0036,
+      "delta_mean_brier_score": -0.0001,
+      "per_year_hits": {
+        "2009": 8,
+        "2010": 9,
+        "2011": 7,
+        "2012": 8,
+        "2013": 8,
+        "2014": 6,
+        "2015": 7,
+        "2016": 8,
+        "2017": 7,
+        "2018": 7,
+        "2019": 9,
+        "2020": 5,
+        "2021": 9,
+        "2022": 8,
+        "2023": 10,
+        "2024": 9,
+        "2025": 8
+      }
+    },
+    "full_pre_nomination: drop BAFTA": {
+      "regime": "full_pre_nomination",
+      "dropped_features": [
+        "bafta_film_nom"
+      ],
+      "n_features": 30,
+      "mean_hits_at_k": 7.8235,
+      "mean_ndcg_at_k": 0.8993,
+      "mean_brier_score": 0.0716,
+      "mean_log_loss": 0.237,
+      "delta_mean_hits_at_k": 0.0588,
+      "delta_mean_ndcg_at_k": 0.003,
+      "delta_mean_brier_score": 0.0023,
+      "per_year_hits": {
+        "2009": 8,
+        "2010": 9,
+        "2011": 7,
+        "2012": 8,
+        "2013": 8,
+        "2014": 6,
+        "2015": 7,
+        "2016": 8,
+        "2017": 7,
+        "2018": 7,
+        "2019": 9,
+        "2020": 5,
+        "2021": 9,
+        "2022": 8,
+        "2023": 10,
+        "2024": 9,
+        "2025": 8
+      }
+    },
+    "full_pre_nomination: drop all Group B (Group A only)": {
+      "regime": "full_pre_nomination",
+      "dropped_features": [
+        "pga_nom",
+        "dga_nom",
+        "sag_ensemble_nom",
+        "wga_original_nom",
+        "wga_adapted_nom",
+        "bafta_film_nom"
+      ],
+      "n_features": 21,
+      "mean_hits_at_k": 7.7647,
+      "mean_ndcg_at_k": 0.8876,
+      "mean_brier_score": 0.0834,
+      "mean_log_loss": 0.2825,
+      "delta_mean_hits_at_k": 0.0,
+      "delta_mean_ndcg_at_k": -0.0087,
+      "delta_mean_brier_score": 0.0141,
+      "per_year_hits": {
+        "2009": 8,
+        "2010": 9,
+        "2011": 8,
+        "2012": 8,
+        "2013": 7,
+        "2014": 6,
+        "2015": 7,
+        "2016": 8,
+        "2017": 7,
+        "2018": 6,
+        "2019": 8,
+        "2020": 6,
+        "2021": 9,
+        "2022": 8,
+        "2023": 10,
+        "2024": 9,
+        "2025": 8
+      }
+    },
+    "Full pre-nomination (reference)": {
+      "regime": "full_pre_nomination",
+      "dropped_features": [],
+      "n_features": 31,
+      "mean_hits_at_k": 7.7647,
+      "mean_ndcg_at_k": 0.8963,
+      "mean_brier_score": 0.0693,
+      "mean_log_loss": 0.2306,
+      "delta_mean_hits_at_k": 0.0,
+      "delta_mean_ndcg_at_k": 0.0,
+      "delta_mean_brier_score": 0.0,
+      "per_year_hits": {
+        "2009": 8,
+        "2010": 9,
+        "2011": 7,
+        "2012": 8,
+        "2013": 7,
+        "2014": 6,
+        "2015": 7,
+        "2016": 8,
+        "2017": 7,
+        "2018": 7,
+        "2019": 9,
+        "2020": 5,
+        "2021": 9,
+        "2022": 8,
+        "2023": 10,
+        "2024": 9,
+        "2025": 8
+      }
+    }
+  },
+  "precursor_availability_2026": {
+    "announced": [
+      "afi_top10",
+      "cannes_grand_prix",
+      "cannes_palme_dor",
+      "cca_picture_nom",
+      "gg_comedy_nom",
+      "gg_drama_nom",
+      "gotham_feature_nom",
+      "lafca_best_film",
+      "nbr_best_film",
+      "nbr_top10",
+      "nyfcc_best_film",
+      "tiff_peoples_choice",
+      "tiff_peoples_choice_runner_up",
+      "venice_golden_lion"
+    ],
+    "pending": [
+      "bafta_film_nom",
+      "dga_nom",
+      "pga_nom",
+      "sag_ensemble_nom",
+      "wga_adapted_nom",
+      "wga_original_nom"
+    ]
+  },
+  "blend_components": [
+    "logistic_l2",
+    "lightgbm",
+    "extra_trees"
+  ],
+  "historical_misses_selected_model": [
+    {
+      "film_year": 2009,
+      "title": "The Blind Side",
+      "oof_rank": 24,
+      "k": 10,
+      "oof_prob": 0.038928709647929355,
+      "n_a": 0,
+      "precursors": ""
+    },
+    {
+      "film_year": 2009,
+      "title": "District 9",
+      "oof_rank": 23,
+      "k": 10,
+      "oof_prob": 0.038928709647929355,
+      "n_a": 0,
+      "precursors": ""
+    },
+    {
+      "film_year": 2017,
+      "title": "Phantom Thread",
+      "oof_rank": 21,
+      "k": 9,
+      "oof_prob": 0.04110855620547949,
+      "n_a": 1,
+      "precursors": "NBR"
+    },
+    {
+      "film_year": 2025,
+      "title": "F1",
+      "oof_rank": 19,
+      "k": 10,
+      "oof_prob": 0.04175639932737487,
+      "n_a": 1,
+      "precursors": "NBR"
+    },
+    {
+      "film_year": 2016,
+      "title": "Hidden Figures",
+      "oof_rank": 21,
+      "k": 9,
+      "oof_prob": 0.04367635662457383,
+      "n_a": 1,
+      "precursors": "NBR"
+    },
+    {
+      "film_year": 2024,
+      "title": "I'm Still Here",
+      "oof_rank": 22,
+      "k": 10,
+      "oof_prob": 0.0469398709280329,
+      "n_a": 0,
+      "precursors": ""
+    },
+    {
+      "film_year": 2022,
+      "title": "All Quiet on the Western Front",
+      "oof_rank": 18,
+      "k": 10,
+      "oof_prob": 0.049843839957858425,
+      "n_a": 0,
+      "precursors": ""
+    },
+    {
+      "film_year": 2014,
+      "title": "American Sniper",
+      "oof_rank": 15,
+      "k": 8,
+      "oof_prob": 0.10380429108788868,
+      "n_a": 2,
+      "precursors": "AFI, NBR"
+    },
+    {
+      "film_year": 2020,
+      "title": "Judas and the Black Messiah",
+      "oof_rank": 14,
+      "k": 8,
+      "oof_prob": 0.12059931039287553,
+      "n_a": 2,
+      "precursors": "AFI, NBR"
+    },
+    {
+      "film_year": 2022,
+      "title": "Triangle of Sadness",
+      "oof_rank": 12,
+      "k": 10,
+      "oof_prob": 0.12303898557301478,
+      "n_a": 2,
+      "precursors": "GG, Palme"
+    },
+    {
+      "film_year": 2010,
+      "title": "The Kids Are All Right",
+      "oof_rank": 11,
+      "k": 10,
+      "oof_prob": 0.13278031815515157,
+      "n_a": 3,
+      "precursors": "GG, AFI, Gotham"
+    },
+    {
+      "film_year": 2021,
+      "title": "Drive My Car",
+      "oof_rank": 11,
+      "k": 10,
+      "oof_prob": 0.23341528677330683,
+      "n_a": 2,
+      "precursors": "NYFCC, LAFCA"
+    },
+    {
+      "film_year": 2012,
+      "title": "Amour",
+      "oof_rank": 11,
+      "k": 9,
+      "oof_prob": 0.3053968768204176,
+      "n_a": 2,
+      "precursors": "LAFCA, Palme"
+    },
+    {
+      "film_year": 2011,
+      "title": "Extremely Loud & Incredibly Close",
+      "oof_rank": 11,
+      "k": 9,
+      "oof_prob": 0.30876082490168644,
+      "n_a": 1,
+      "precursors": "CCA"
+    },
+    {
+      "film_year": 2013,
+      "title": "Dallas Buyers Club",
+      "oof_rank": 12,
+      "k": 9,
+      "oof_prob": 0.3111136342191467,
+      "n_a": 1,
+      "precursors": "CCA"
+    },
+    {
+      "film_year": 2020,
+      "title": "The Father",
+      "oof_rank": 11,
+      "k": 8,
+      "oof_prob": 0.311502460005827,
+      "n_a": 1,
+      "precursors": "GG"
+    },
+    {
+      "film_year": 2017,
+      "title": "Darkest Hour",
+      "oof_rank": 10,
+      "k": 9,
+      "oof_prob": 0.3158102858581809,
+      "n_a": 1,
+      "precursors": "CCA"
+    },
+    {
+      "film_year": 2018,
+      "title": "Bohemian Rhapsody",
+      "oof_rank": 11,
+      "k": 8,
+      "oof_prob": 0.3189332333142077,
+      "n_a": 1,
+      "precursors": "GG"
+    },
+    {
+      "film_year": 2015,
+      "title": "Brooklyn",
+      "oof_rank": 11,
+      "k": 8,
+      "oof_prob": 0.32129194098985675,
+      "n_a": 1,
+      "precursors": "CCA"
+    },
+    {
+      "film_year": 2025,
+      "title": "The Secret Agent",
+      "oof_rank": 12,
+      "k": 10,
+      "oof_prob": 0.324426957251639,
+      "n_a": 1,
+      "precursors": "GG"
+    },
+    {
+      "film_year": 2019,
+      "title": "Ford v Ferrari",
+      "oof_rank": 11,
+      "k": 9,
+      "oof_prob": 0.3343288540875411,
+      "n_a": 2,
+      "precursors": "CCA, NBR"
+    },
+    {
+      "film_year": 2013,
+      "title": "Philomena",
+      "oof_rank": 10,
+      "k": 9,
+      "oof_prob": 0.3811978471284441,
+      "n_a": 2,
+      "precursors": "GG, TIFF-RU"
+    },
+    {
+      "film_year": 2014,
+      "title": "Whiplash",
+      "oof_rank": 10,
+      "k": 8,
+      "oof_prob": 0.41720032174301963,
+      "n_a": 2,
+      "precursors": "CCA, AFI"
+    },
+    {
+      "film_year": 2018,
+      "title": "Vice",
+      "oof_rank": 9,
+      "k": 8,
+      "oof_prob": 0.538710172010682,
+      "n_a": 2,
+      "precursors": "GG, CCA"
+    }
+  ]
+}

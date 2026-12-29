@@ -1,0 +1,82 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox film award
+| name          = 38th LAFCA Awards
+| date          = December 9, 2012
+| award1_type   = Best Picture
+| award1_winner = ''[[Amour (2012 film)|Amour]]''
+| previous      = [[2011 Los Angeles Film Critics Association Awards|37th]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2013 Los Angeles Film Critics Association Awards|39th]]
+}}
+
+The '''38th Los Angeles Film Critics Association Awards''', given by the [[Los Angeles Film Critics Association]] (LAFCA), honored the best in film for [[2012 in film|2012]].<ref>{{cite web |url=http://www.indiewire.com/2012/12/amour-the-master-lead-la-film-critics-association-awards-42603/ |title='Amour,' 'The Master' Lead LA Film Critics Association Awards |last=Knegt |first=Peter |date=9 December 2012 |publisher=[[IndieWire]] |accessdate=10 December 2012}}</ref><ref>{{cite web |url=https://www.hollywoodreporter.com/race/amour-named-best-film-by-399661 |title='Amour' Named Best Film by Los Angeles Film Critics |last=Kilday |first=Gregg |date=9 December 2012 |work=[[The Hollywood Reporter]] |accessdate=10 December 2012}}</ref><ref>{{cite web |url=http://www.latimes.com/entertainment/envelope/moviesnow/la-et-mn-la-film-critics-awards-20121209,0,1586293.story |title=L.A. Film Critics name 'Amour' 2012's best, praise 'The Master' |last=Kaufman |first=Amy |date=9 December 2012 |work=[[Los Angeles Times]] |accessdate=10 December 2012}}</ref>
+
+==Winners==
+[[File:Paul Thomas Anderson 2007 crop.jpg|thumb|right|150px|[[Paul Thomas Anderson]], Best Director winner]]
+[[File:Joaquin Phoenix at the 2018 Berlin Film Festival.jpg|thumb|right|150px|[[Joaquin Phoenix]], Best Actor winner]]
+[[File:Jennifer Lawrence SDCC 2015 X-Men.jpg|thumb|right|150px|[[Jennifer Lawrence]], Best Actress co-winner]]
+[[File:Emmanuelle Riva Cannes 2012.jpg|thumb|right|150px|[[Emmanuelle Riva]], Best Actress co-winner]]
+[[File:Amy Adams (29708985502) (cropped).jpg|thumb|right|150px|[[Amy Adams]], Best Supporting Actress winner]]
+
+*'''Best Picture:'''
+**'''''[[Amour (2012 film)|Amour]]'''''
+**Runner-up: ''[[The Master (2012 film)|The Master]]''
+*'''Best Director:'''
+**[[Paul Thomas Anderson]] – ''[[The Master (2012 film)|The Master]]''
+**Runner-up: [[Kathryn Bigelow]] – ''[[Zero Dark Thirty]]''
+*'''Best Actor:'''
+**[[Joaquin Phoenix]] – ''[[The Master (2012 film)|The Master]]''
+**Runner-up: [[Denis Lavant]] – ''[[Holy Motors]]''
+*'''Best Actress (TIE):'''
+**[[Jennifer Lawrence]] – ''[[Silver Linings Playbook]]''
+**[[Emmanuelle Riva]] – ''[[Amour (2012 film)|Amour]]''
+*'''Best Supporting Actor:'''
+**[[Dwight Henry (actor)|Dwight Henry]] – ''[[Beasts of the Southern Wild]]''
+**Runner-up: [[Christoph Waltz]] – ''[[Django Unchained]]''
+*'''Best Supporting Actress:'''
+**[[Amy Adams]] – ''[[The Master (2012 film)|The Master]]''
+**Runner-up: [[Anne Hathaway]] – ''[[The Dark Knight Rises]]'' and ''[[Les Misérables (2012 film)|Les Misérables]]''
+*'''Best Screenplay:'''
+**[[Chris Terrio]] – ''[[Argo (2012 film)|Argo]]''
+**Runner-up: [[David O. Russell]] – ''[[Silver Linings Playbook]]''
+*'''Best Cinematography:'''
+**[[Roger Deakins]]'' – [[Skyfall]]''
+**Runner-up: [[Mihai Mălaimare Jr.]] – ''[[The Master (2012 film)|The Master]]''
+*'''Best Editing:'''
+**[[Dylan Tichenor]] and [[William Goldenberg]] – ''[[Zero Dark Thirty]]''
+**Runner-up: [[William Goldenberg]] – ''[[Argo (2012 film)|Argo]]''
+*'''Best Production Design:'''
+**[[David Crank]] and [[Jack Fisk]] – ''[[The Master (2012 film)|The Master]]''
+**Runner-up: [[Adam Stockhausen]] – ''[[Moonrise Kingdom]]''
+*'''Best Music Score:'''
+**[[Dan Romer]] and [[Benh Zeitlin]] – ''[[Beasts of the Southern Wild]]''
+**Runner-up: [[Jonny Greenwood]] – ''[[The Master (2012 film)#Music|The Master]]''
+*'''Best Foreign Language Film:'''
+**''[[Holy Motors]]'' • [[France]]/[[Germany]]
+**Runner-up: ''[[Footnote (film)|Footnote]]'' (''Hearat Shulayim'') • [[Israel]]
+*'''Best Documentary/Non-Fiction Film:'''
+**''[[The Gatekeepers (film)|The Gatekeepers]]''
+**Runner-up: ''[[Searching for Sugar Man]]''
+*'''Best Animation:'''
+**''[[Frankenweenie (2012 film)|Frankenweenie]]''
+**Runner-up: ''[[It's Such a Beautiful Day (film)|It's Such a Beautiful Day]]''
+*'''New Generation Award:'''
+**[[Benh Zeitlin]] – ''[[Beasts of the Southern Wild]]''
+*'''Career Achievement Award:'''
+**[[Frederick Wiseman]]
+*'''The Douglas Edwards Experimental/Independent Film/Video Award:'''
+**[[Lucien Castaing-Taylor]] and [[Véréna Paravel]] – ''[[Leviathan (2012 film)|Leviathan]]''
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://web.archive.org/web/20131210235205/http://www.lafca.net/years/2012.html 38th Annual Los Angeles Film Critics Association Awards]
+
+{{LAFCA Awards Chron}}
+
+[[Category:Los Angeles Film Critics Association Awards|2012]]
+[[Category:2012 film awards|Los Angeles Film Critics Association Awards]]
+[[Category:2012 in American cinema|Los Angeles Film Critics Association Awards]]
+[[Category:2012 in Los Angeles|Los Angeles Film Critics Association Awards]]
+[[Category:December 2012 in the United States|Los Angeles Film Critics Association Awards]]

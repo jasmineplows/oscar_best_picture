@@ -1,0 +1,2106 @@
+{
+ "generated": "2026-12-29",
+ "as_of_date": "2026-12-29",
+ "method": "MediaWiki parse API (action=parse) with descriptive User-Agent; raw pages cached in data/raw/",
+ "user_agent": "OscarBestPictureResearch/1.0 (reproducible research data pipeline; python-requests)",
+ "precursor_list_pages": {
+  "gg_drama_nom": "https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Motion_Picture_–_Drama",
+  "gg_comedy_nom": "https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Motion_Picture_–_Musical_or_Comedy",
+  "cca_picture_nom": "https://en.wikipedia.org/wiki/Critics'_Choice_Movie_Award_for_Best_Picture",
+  "nbr_best_film": "https://en.wikipedia.org/wiki/National_Board_of_Review_Award_for_Best_Film",
+  "nyfcc_best_film": "https://en.wikipedia.org/wiki/New_York_Film_Critics_Circle_Award_for_Best_Film",
+  "lafca_best_film": "https://en.wikipedia.org/wiki/Los_Angeles_Film_Critics_Association_Award_for_Best_Film",
+  "gotham_feature_nom": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Award_for_Best_Feature",
+  "cannes_palme_dor": "https://en.wikipedia.org/wiki/Palme_d'Or",
+  "cannes_grand_prix": "https://en.wikipedia.org/wiki/Grand_Prix_(Cannes_Film_Festival)",
+  "venice_golden_lion": "https://en.wikipedia.org/wiki/Golden_Lion",
+  "tiff_peoples_choice": "https://en.wikipedia.org/wiki/Toronto_International_Film_Festival_People's_Choice_Award",
+  "pga_nom": "https://en.wikipedia.org/wiki/Producers_Guild_of_America_Award_for_Best_Theatrical_Motion_Picture",
+  "dga_nom": "https://en.wikipedia.org/wiki/Directors_Guild_of_America_Award_for_Outstanding_Directing_–_Feature_Film",
+  "sag_ensemble_nom": "https://en.wikipedia.org/wiki/Screen_Actors_Guild_Award_for_Outstanding_Performance_by_a_Cast_in_a_Motion_Picture",
+  "wga_original_nom": "https://en.wikipedia.org/wiki/Writers_Guild_of_America_Award_for_Best_Original_Screenplay",
+  "wga_adapted_nom": "https://en.wikipedia.org/wiki/Writers_Guild_of_America_Award_for_Best_Adapted_Screenplay",
+  "bafta_film_nom": "https://en.wikipedia.org/wiki/BAFTA_Award_for_Best_Film",
+  "afi_top10": "https://en.wikipedia.org/wiki/American_Film_Institute_Awards"
+ },
+ "ground_truth_page": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture",
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/15th_Critics'_Choice_Awards",
+   "revid": 1384034332,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/15th_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/16th_Critics'_Choice_Awards",
+   "revid": 1376719760,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/16th_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/16th_Screen_Actors_Guild_Awards",
+   "revid": 1386199925,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/16th_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/17th_Critics'_Choice_Awards",
+   "revid": 1384067581,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/17th_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/17th_Screen_Actors_Guild_Awards",
+   "revid": 1386203954,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/17th_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/18th_Critics'_Choice_Awards",
+   "revid": 1376720204,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/18th_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/18th_Screen_Actors_Guild_Awards",
+   "revid": 1386208647,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/18th_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/19th_Critics'_Choice_Awards",
+   "revid": 1376722383,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/19th_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/19th_Screen_Actors_Guild_Awards",
+   "revid": 1387831615,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/19th_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2009_Cannes_Film_Festival",
+   "revid": 1375943880,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2009_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2009_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1371986001,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2009_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2009_New_York_Film_Critics_Circle_Awards",
+   "revid": 1388459456,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2009_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2009_Toronto_International_Film_Festival",
+   "revid": 1388113311,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2009_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2010_Cannes_Film_Festival",
+   "revid": 1388459533,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2010_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2010_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1318318123,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2010_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2010_New_York_Film_Critics_Circle_Awards",
+   "revid": 1275128601,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2010_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2010_Toronto_International_Film_Festival",
+   "revid": 1385555736,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2010_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2011_Cannes_Film_Festival",
+   "revid": 1387275846,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2011_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2011_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1358649697,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2011_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2011_New_York_Film_Critics_Circle_Awards",
+   "revid": 1275128645,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2011_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2011_Toronto_International_Film_Festival",
+   "revid": 1356721972,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2011_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2012_Cannes_Film_Festival",
+   "revid": 1388417568,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2012_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2012_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1318318144,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2012_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2012_New_York_Film_Critics_Circle_Awards",
+   "revid": 1275128695,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2012_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2012_Toronto_International_Film_Festival",
+   "revid": 1382595873,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2012_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2013_Cannes_Film_Festival",
+   "revid": 1387748672,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2013_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2013_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1334573875,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2013_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2013_New_York_Film_Critics_Circle_Awards",
+   "revid": 1275128785,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2013_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2013_Toronto_International_Film_Festival",
+   "revid": 1387126490,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2013_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2014_Cannes_Film_Festival",
+   "revid": 1375932497,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2014_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2014_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1338670177,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2014_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2014_New_York_Film_Critics_Circle_Awards",
+   "revid": 1275128841,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2014_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2014_Toronto_International_Film_Festival",
+   "revid": 1393571536,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2014_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2015_Cannes_Film_Festival",
+   "revid": 1375931865,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2015_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2015_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1354458209,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2015_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2015_New_York_Film_Critics_Circle_Awards",
+   "revid": 1354457780,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2015_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2015_Toronto_International_Film_Festival",
+   "revid": 1390510685,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2015_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2016_Cannes_Film_Festival",
+   "revid": 1389206558,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2016_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2016_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1318318192,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2016_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2016_New_York_Film_Critics_Circle_Awards",
+   "revid": 1275128959,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2016_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2016_Toronto_International_Film_Festival",
+   "revid": 1393622569,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2016_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2017_Cannes_Film_Festival",
+   "revid": 1375930728,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2017_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2017_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1381487028,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2017_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2017_New_York_Film_Critics_Circle_Awards",
+   "revid": 1369593489,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2017_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2017_Toronto_International_Film_Festival",
+   "revid": 1373681557,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2017_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2018_Cannes_Film_Festival",
+   "revid": 1392059786,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2018_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2018_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1332944227,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2018_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2018_New_York_Film_Critics_Circle_Awards",
+   "revid": 1275129068,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2018_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2018_Toronto_International_Film_Festival",
+   "revid": 1369778899,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2018_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2019_Cannes_Film_Festival",
+   "revid": 1375929673,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2019_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2019_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1359015560,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2019_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2019_New_York_Film_Critics_Circle_Awards",
+   "revid": 1275129126,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2019_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2019_Toronto_International_Film_Festival",
+   "revid": 1387978494,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2019_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2020_Cannes_Film_Festival",
+   "revid": 1375929473,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2020_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2020_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1318318376,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2020_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2020_New_York_Film_Critics_Circle_Awards",
+   "revid": 1275129921,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2020_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2020_Toronto_International_Film_Festival",
+   "revid": 1389207003,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2020_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2021_Cannes_Film_Festival",
+   "revid": 1387646406,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2021_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2021_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1360506980,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2021_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2021_New_York_Film_Critics_Circle_Awards",
+   "revid": 1360506199,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2021_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2021_Toronto_International_Film_Festival",
+   "revid": 1388355216,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2021_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2022_Cannes_Film_Festival",
+   "revid": 1375928252,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2022_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2022_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1318318413,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2022_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2022_New_York_Film_Critics_Circle_Awards",
+   "revid": 1337762954,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2022_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2022_Toronto_International_Film_Festival",
+   "revid": 1393816504,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2022_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2023_Cannes_Film_Festival",
+   "revid": 1381922752,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2023_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2023_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1370562887,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2023_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2023_New_York_Film_Critics_Circle_Awards",
+   "revid": 1370562716,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2023_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2023_Toronto_International_Film_Festival",
+   "revid": 1387128176,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2023_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2024_Cannes_Film_Festival",
+   "revid": 1375927690,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2024_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2024_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1335926940,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2024_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2024_New_York_Film_Critics_Circle_Awards",
+   "revid": 1335926952,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2024_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2024_Toronto_International_Film_Festival",
+   "revid": 1387881784,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2024_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2025_Cannes_Film_Festival",
+   "revid": 1387125315,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2025_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2025_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1381295832,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2025_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2025_New_York_Film_Critics_Circle_Awards",
+   "revid": 1388867996,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2025_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2025_Toronto_International_Film_Festival",
+   "revid": 1390449782,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2025_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2026_Cannes_Film_Festival",
+   "revid": 1389877053,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2026_Cannes_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2026_Los_Angeles_Film_Critics_Association_Awards",
+   "revid": 1390115872,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2026_Los_Angeles_Film_Critics_Association_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2026_Toronto_International_Film_Festival",
+   "revid": 1393522226,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/2026_Toronto_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/20th_Critics'_Choice_Awards",
+   "revid": 1393571661,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/20th_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/20th_Screen_Actors_Guild_Awards",
+   "revid": 1386212337,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/20th_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/21st_Critics'_Choice_Awards",
+   "revid": 1388357175,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/21st_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/21st_Producers_Guild_of_America_Awards",
+   "revid": 1302706972,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/21st_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/21st_Screen_Actors_Guild_Awards",
+   "revid": 1386215380,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/21st_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/22nd_Critics'_Choice_Awards",
+   "revid": 1393571679,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/22nd_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/22nd_Producers_Guild_of_America_Awards",
+   "revid": 1307859761,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/22nd_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/22nd_Screen_Actors_Guild_Awards",
+   "revid": 1386216652,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/22nd_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/23rd_Critics'_Choice_Awards",
+   "revid": 1376723187,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/23rd_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/23rd_Producers_Guild_of_America_Awards",
+   "revid": 1302707056,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/23rd_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/23rd_Screen_Actors_Guild_Awards",
+   "revid": 1387211116,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/23rd_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/24th_Critics'_Choice_Awards",
+   "revid": 1376730266,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/24th_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/24th_Producers_Guild_of_America_Awards",
+   "revid": 1302707116,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/24th_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/24th_Screen_Actors_Guild_Awards",
+   "revid": 1386219653,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/24th_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/25th_Critics'_Choice_Awards",
+   "revid": 1376870211,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/25th_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/25th_Producers_Guild_of_America_Awards",
+   "revid": 1379468727,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/25th_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/25th_Screen_Actors_Guild_Awards",
+   "revid": 1386221894,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/25th_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/26th_Critics'_Choice_Awards",
+   "revid": 1376870178,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/26th_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/26th_Producers_Guild_of_America_Awards",
+   "revid": 1349613197,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/26th_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/26th_Screen_Actors_Guild_Awards",
+   "revid": 1386223389,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/26th_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/27th_Critics'_Choice_Awards",
+   "revid": 1376870294,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/27th_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/27th_Producers_Guild_of_America_Awards",
+   "revid": 1383881457,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/27th_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/27th_Screen_Actors_Guild_Awards",
+   "revid": 1386225194,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/27th_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/28th_Critics'_Choice_Awards",
+   "revid": 1386545577,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/28th_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/28th_Producers_Guild_of_America_Awards",
+   "revid": 1368058247,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/28th_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/28th_Screen_Actors_Guild_Awards",
+   "revid": 1386225602,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/28th_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/29th_Critics'_Choice_Awards",
+   "revid": 1379492408,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/29th_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/29th_Producers_Guild_of_America_Awards",
+   "revid": 1350403852,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/29th_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/29th_Screen_Actors_Guild_Awards",
+   "revid": 1386228131,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/29th_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/30th_Critics'_Choice_Awards",
+   "revid": 1392860339,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/30th_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/30th_Producers_Guild_of_America_Awards",
+   "revid": 1372452278,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/30th_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/30th_Screen_Actors_Guild_Awards",
+   "revid": 1386230404,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/30th_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/31st_Critics'_Choice_Awards",
+   "revid": 1392860346,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/31st_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/31st_Producers_Guild_of_America_Awards",
+   "revid": 1372452228,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/31st_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/31st_Screen_Actors_Guild_Awards",
+   "revid": 1392860367,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/31st_Screen_Actors_Guild_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/32nd_Actor_Awards",
+   "revid": 1392860377,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/32nd_Actor_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/32nd_Critics'_Choice_Awards",
+   "revid": 1393534491,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/32nd_Critics_Choice_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/32nd_Producers_Guild_of_America_Awards",
+   "revid": 1372452778,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/32nd_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/33rd_Producers_Guild_of_America_Awards",
+   "revid": 1374448869,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/33rd_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/34th_Producers_Guild_of_America_Awards",
+   "revid": 1372453103,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/34th_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/35th_Producers_Guild_of_America_Awards",
+   "revid": 1370562818,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/35th_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/36th_Producers_Guild_of_America_Awards",
+   "revid": 1353119866,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/36th_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/37th_Producers_Guild_of_America_Awards",
+   "revid": 1390764061,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/37th_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/38th_Producers_Guild_of_America_Awards",
+   "revid": 1392860395,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/38th_Producers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/62nd_Directors_Guild_of_America_Awards",
+   "revid": 1337425379,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/62nd_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/62nd_Writers_Guild_of_America_Awards",
+   "revid": 1358088672,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/62nd_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/63rd_British_Academy_Film_Awards",
+   "revid": 1386244848,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/63rd_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/63rd_Directors_Guild_of_America_Awards",
+   "revid": 1275292617,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/63rd_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/63rd_Writers_Guild_of_America_Awards",
+   "revid": 1383880900,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/63rd_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/64th_British_Academy_Film_Awards",
+   "revid": 1386245007,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/64th_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/64th_Directors_Guild_of_America_Awards",
+   "revid": 1380334022,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/64th_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/64th_Writers_Guild_of_America_Awards",
+   "revid": 1383881623,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/64th_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/65th_British_Academy_Film_Awards",
+   "revid": 1393383304,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/65th_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/65th_Directors_Guild_of_America_Awards",
+   "revid": 1333354308,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/65th_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/65th_Writers_Guild_of_America_Awards",
+   "revid": 1388354722,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/65th_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/66th_British_Academy_Film_Awards",
+   "revid": 1386245354,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/66th_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/66th_Directors_Guild_of_America_Awards",
+   "revid": 1346147695,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/66th_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/66th_Venice_International_Film_Festival",
+   "revid": 1391535769,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/66th_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/66th_Writers_Guild_of_America_Awards",
+   "revid": 1382162146,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/66th_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/67th_British_Academy_Film_Awards",
+   "revid": 1380345869,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/67th_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/67th_Directors_Guild_of_America_Awards",
+   "revid": 1378878947,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/67th_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/67th_Golden_Globe_Awards",
+   "revid": 1391315949,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/67th_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/67th_Venice_International_Film_Festival",
+   "revid": 1390543476,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/67th_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/67th_Writers_Guild_of_America_Awards",
+   "revid": 1382162630,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/67th_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/68th_British_Academy_Film_Awards",
+   "revid": 1386245511,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/68th_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/68th_Directors_Guild_of_America_Awards",
+   "revid": 1379100601,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/68th_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/68th_Golden_Globe_Awards",
+   "revid": 1393571774,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/68th_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/68th_Venice_International_Film_Festival",
+   "revid": 1390545682,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/68th_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/68th_Writers_Guild_of_America_Awards",
+   "revid": 1382174229,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/68th_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/69th_British_Academy_Film_Awards",
+   "revid": 1386245702,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/69th_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/69th_Directors_Guild_of_America_Awards",
+   "revid": 1275292713,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/69th_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/69th_Golden_Globe_Awards",
+   "revid": 1391316123,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/69th_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/69th_Venice_International_Film_Festival",
+   "revid": 1390545751,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/69th_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/69th_Writers_Guild_of_America_Awards",
+   "revid": 1380351611,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/69th_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/70th_British_Academy_Film_Awards",
+   "revid": 1386245913,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/70th_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/70th_Directors_Guild_of_America_Awards",
+   "revid": 1290724467,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/70th_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/70th_Golden_Globe_Awards",
+   "revid": 1391316206,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/70th_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/70th_Venice_International_Film_Festival",
+   "revid": 1390545882,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/70th_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/70th_Writers_Guild_of_America_Awards",
+   "revid": 1380377068,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/70th_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/71st_British_Academy_Film_Awards",
+   "revid": 1386246212,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/71st_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/71st_Directors_Guild_of_America_Awards",
+   "revid": 1380378727,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/71st_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/71st_Golden_Globe_Awards",
+   "revid": 1393571781,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/71st_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/71st_Venice_International_Film_Festival",
+   "revid": 1390546066,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/71st_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/71st_Writers_Guild_of_America_Awards",
+   "revid": 1386832290,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/71st_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/72nd_British_Academy_Film_Awards",
+   "revid": 1386246349,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/72nd_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/72nd_Directors_Guild_of_America_Awards",
+   "revid": 1355640056,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/72nd_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/72nd_Golden_Globe_Awards",
+   "revid": 1391395332,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/72nd_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/72nd_Venice_International_Film_Festival",
+   "revid": 1390546176,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/72nd_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/72nd_Writers_Guild_of_America_Awards",
+   "revid": 1375693785,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/72nd_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/73rd_British_Academy_Film_Awards",
+   "revid": 1386246561,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/73rd_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/73rd_Directors_Guild_of_America_Awards",
+   "revid": 1297391893,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/73rd_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/73rd_Golden_Globe_Awards",
+   "revid": 1393571786,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/73rd_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/73rd_Venice_International_Film_Festival",
+   "revid": 1393579390,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/73rd_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/73rd_Writers_Guild_of_America_Awards",
+   "revid": 1352803780,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/73rd_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/74th_British_Academy_Film_Awards",
+   "revid": 1386246909,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/74th_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/74th_Directors_Guild_of_America_Awards",
+   "revid": 1297407706,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/74th_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/74th_Golden_Globe_Awards",
+   "revid": 1391397458,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/74th_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/74th_Venice_International_Film_Festival",
+   "revid": 1390546294,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/74th_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/74th_Writers_Guild_of_America_Awards",
+   "revid": 1311650803,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/74th_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/75th_British_Academy_Film_Awards",
+   "revid": 1374596930,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/75th_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/75th_Directors_Guild_of_America_Awards",
+   "revid": 1353694346,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/75th_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/75th_Golden_Globe_Awards",
+   "revid": 1388329198,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/75th_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/75th_Venice_International_Film_Festival",
+   "revid": 1390546355,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/75th_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/75th_Writers_Guild_of_America_Awards",
+   "revid": 1339203288,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/75th_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/76th_British_Academy_Film_Awards",
+   "revid": 1387289998,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/76th_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/76th_Directors_Guild_of_America_Awards",
+   "revid": 1370563048,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/76th_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/76th_Golden_Globe_Awards",
+   "revid": 1380014688,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/76th_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/76th_Venice_International_Film_Festival",
+   "revid": 1390724065,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/76th_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/76th_Writers_Guild_of_America_Awards",
+   "revid": 1372453464,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/76th_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/77th_British_Academy_Film_Awards",
+   "revid": 1370563043,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/77th_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/77th_Directors_Guild_of_America_Awards",
+   "revid": 1360994710,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/77th_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/77th_Golden_Globe_Awards",
+   "revid": 1393571793,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/77th_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/77th_Venice_International_Film_Festival",
+   "revid": 1390580454,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/77th_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/77th_Writers_Guild_of_America_Awards",
+   "revid": 1383881345,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/77th_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/78th_British_Academy_Film_Awards",
+   "revid": 1382502115,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/78th_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/78th_Directors_Guild_of_America_Awards",
+   "revid": 1346061320,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/78th_Directors_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/78th_Golden_Globe_Awards",
+   "revid": 1386328059,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/78th_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/78th_Venice_International_Film_Festival",
+   "revid": 1391854686,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/78th_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/78th_Writers_Guild_of_America_Awards",
+   "revid": 1385974178,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/78th_Writers_Guild_of_America_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/79th_British_Academy_Film_Awards",
+   "revid": 1381296006,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/79th_British_Academy_Film_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/79th_Golden_Globe_Awards",
+   "revid": 1386568645,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/79th_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/79th_Venice_International_Film_Festival",
+   "revid": 1390580791,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/79th_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/80th_Golden_Globe_Awards",
+   "revid": 1388047792,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/80th_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/80th_Venice_International_Film_Festival",
+   "revid": 1374071924,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/80th_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/81st_Golden_Globe_Awards",
+   "revid": 1390177624,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/81st_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/81st_Venice_International_Film_Festival",
+   "revid": 1380460305,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/81st_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/82nd_Academy_Awards",
+   "revid": 1390275340,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/82nd_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/82nd_Golden_Globe_Awards",
+   "revid": 1391887845,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/82nd_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/82nd_Venice_International_Film_Festival",
+   "revid": 1391837941,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/82nd_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/83rd_Academy_Awards",
+   "revid": 1388417742,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/83rd_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/83rd_Golden_Globe_Awards",
+   "revid": 1392860511,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/83rd_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/83rd_Venice_International_Film_Festival",
+   "revid": 1392536599,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/83rd_Venice_International_Film_Festival.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/84th_Academy_Awards",
+   "revid": 1388460406,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/84th_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/84th_Golden_Globe_Awards",
+   "revid": 1393738358,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/84th_Golden_Globe_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/85th_Academy_Awards",
+   "revid": 1393571810,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/85th_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/86th_Academy_Awards",
+   "revid": 1385603862,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/86th_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/87th_Academy_Awards",
+   "revid": 1389173473,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/87th_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/88th_Academy_Awards",
+   "revid": 1388625435,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/88th_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/89th_Academy_Awards",
+   "revid": 1391756232,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/89th_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/90th_Academy_Awards",
+   "revid": 1391237277,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/90th_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/91st_Academy_Awards",
+   "revid": 1393571820,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/91st_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/92nd_Academy_Awards",
+   "revid": 1370031848,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/92nd_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/92nd_New_York_Film_Critics_Circle_Awards",
+   "revid": 1389982796,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/92nd_New_York_Film_Critics_Circle_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/93rd_Academy_Awards",
+   "revid": 1381690063,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/93rd_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/94th_Academy_Awards",
+   "revid": 1393734923,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/94th_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/95th_Academy_Awards",
+   "revid": 1388136783,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/95th_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/96th_Academy_Awards",
+   "revid": 1390345827,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/96th_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/97th_Academy_Awards",
+   "revid": 1387389093,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/97th_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/98th_Academy_Awards",
+   "revid": 1393571827,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/98th_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/99th_Academy_Awards",
+   "revid": 1392007279,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/99th_Academy_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture",
+   "revid": 1393491633,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Academy_Award_for_Best_Picture.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Actor_Award_for_Outstanding_Performance_by_a_Cast_in_a_Motion_Picture",
+   "revid": 1393730640,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Screen_Actors_Guild_Award_for_Outstanding_Performance_by_a_Cast_in_a_Motion_Picture.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/American_Film_Institute_Awards",
+   "revid": 1392860585,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/American_Film_Institute_Awards.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/BAFTA_Award_for_Best_Film",
+   "revid": 1385596199,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/BAFTA_Award_for_Best_Film.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Critics'_Choice_Movie_Award_for_Best_Picture",
+   "revid": 1389826997,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Critics_Choice_Movie_Award_for_Best_Picture.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Directors_Guild_of_America_Award_for_Outstanding_Directorial_Achievement_in_Theatrical_Feature_Film",
+   "revid": 1387218032,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Directors_Guild_of_America_Award_for_Outstanding_Directing_Feature_Film.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Motion_Picture_–_Drama",
+   "revid": 1390245810,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Golden_Globe_Award_for_Best_Motion_Picture_Drama.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Motion_Picture_–_Musical_or_Comedy",
+   "revid": 1390268190,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Golden_Globe_Award_for_Best_Motion_Picture_Musical_or_Comedy.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Golden_Lion",
+   "revid": 1392580465,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Golden_Lion.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Award_for_Best_Feature",
+   "revid": 1388975549,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Award_for_Best_Feature.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2009",
+   "revid": 1388424368,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2009.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2010",
+   "revid": 1318310964,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2010.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2011",
+   "revid": 1349855186,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2011.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2012",
+   "revid": 1388121916,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2012.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2013",
+   "revid": 1318311051,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2013.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2014",
+   "revid": 1225526111,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2014.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2015",
+   "revid": 1321436778,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2015.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2016",
+   "revid": 1383048838,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2016.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2017",
+   "revid": 1318311091,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2017.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2018",
+   "revid": 1332876491,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2018.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2019",
+   "revid": 1258432640,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2019.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2020",
+   "revid": 1289415318,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2020.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2021",
+   "revid": 1360505995,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2021.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2022",
+   "revid": 1318311139,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2022.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2023",
+   "revid": 1370562553,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2023.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2024",
+   "revid": 1356913591,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2024.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2025",
+   "revid": 1390905466,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2025.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2026",
+   "revid": 1390753871,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Gotham_Independent_Film_Awards_2026.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Grand_Prix_(Cannes_Film_Festival)",
+   "revid": 1393450452,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Grand_Prix_Cannes_Film_Festival.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Los_Angeles_Film_Critics_Association_Award_for_Best_Film",
+   "revid": 1390061771,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Los_Angeles_Film_Critics_Association_Award_for_Best_Film.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Award_for_Best_Film",
+   "revid": 1393554240,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Award_for_Best_Film.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2009",
+   "revid": 1381299925,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2009.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2010",
+   "revid": 1318414503,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2010.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2011",
+   "revid": 1288760446,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2011.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2012",
+   "revid": 1318414523,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2012.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2013",
+   "revid": 1318414534,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2013.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2014",
+   "revid": 1318414549,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2014.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2015",
+   "revid": 1354457763,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2015.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2016",
+   "revid": 1318414590,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2016.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2017",
+   "revid": 1318414602,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2017.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2018",
+   "revid": 1318414744,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2018.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2019",
+   "revid": 1269460316,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2019.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2020",
+   "revid": 1391478933,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2020.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2021",
+   "revid": 1360506026,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2021.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2022",
+   "revid": 1269459635,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2022.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2023",
+   "revid": 1370562803,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2023.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2024",
+   "revid": 1363089390,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2024.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2025",
+   "revid": 1381295812,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2025.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2026",
+   "revid": 1389982767,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/National_Board_of_Review_Awards_2026.wiki"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/New_York_Film_Critics_Circle_Award_for_Best_Film",
+   "revid": 1389136847,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/New_York_Film_Critics_Circle_Award_for_Best_Film.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Palme_d'Or",
+   "revid": 1391022867,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Palme_d_Or.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Producers_Guild_of_America_Award_for_Best_Theatrical_Motion_Picture",
+   "revid": 1386204369,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Producers_Guild_of_America_Award_for_Best_Theatrical_Motion_Picture.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Toronto_International_Film_Festival_People's_Choice_Award",
+   "revid": 1387184704,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Toronto_International_Film_Festival_People_s_Choice_Award.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Writers_Guild_of_America_Award_for_Best_Adapted_Screenplay",
+   "revid": 1392631142,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Writers_Guild_of_America_Award_for_Best_Adapted_Screenplay.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Writers_Guild_of_America_Award_for_Best_Original_Screenplay",
+   "revid": 1386196388,
+   "fetch_date": "2026-12-29",
+   "api": "https://en.wikipedia.org/w/api.php",
+   "cache_file": "data/raw/Writers_Guild_of_America_Award_for_Best_Original_Screenplay.html"
+  }
+ ],
+ "external_date_sources": [
+  {
+   "precursor": "afi_top10",
+   "film_year": 2009,
+   "announcement_date": "2009-12-13",
+   "url": "https://www.broadwayworld.com/bwwtv/article/GLEE-Amongst-AFI-Picks-for-Top-10-of-2009-20091213",
+   "retrieved": "2026-12-29",
+   "method": "web search; date from dated article/press release"
+  },
+  {
+   "precursor": "afi_top10",
+   "film_year": 2010,
+   "announcement_date": "2010-12-12",
+   "url": "https://m.washingtontimes.com/news/2010/dec/12/inception-social-network-among-afis-top-10/",
+   "retrieved": "2026-12-29",
+   "method": "web search; date from dated article/press release"
+  },
+  {
+   "precursor": "afi_top10",
+   "film_year": 2011,
+   "announcement_date": "2011-12-11",
+   "url": "https://prnewswire.com/news-releases/american-film-institute-announces-afi-awards-2011-official-selections-135410718.html",
+   "retrieved": "2026-12-29",
+   "method": "web search; date from dated article/press release"
+  },
+  {
+   "precursor": "afi_top10",
+   "film_year": 2012,
+   "announcement_date": "2012-12-10",
+   "url": "https://www.awardsdaily.com/2012/12/10/afi-lists-top-ten-films-of-2012",
+   "retrieved": "2026-12-29",
+   "method": "web search; date from dated article/press release"
+  },
+  {
+   "precursor": "afi_top10",
+   "film_year": 2013,
+   "announcement_date": "2013-12-09",
+   "url": "https://www.wtkr.com/2013/12/09/afi-names-10-best-movies-tv-shows-of-2013",
+   "retrieved": "2026-12-29",
+   "method": "web search; date from dated article/press release"
+  },
+  {
+   "precursor": "afi_top10",
+   "film_year": 2014,
+   "announcement_date": "2014-12-08",
+   "url": "https://prnewswire.com/news-releases/american-film-institute-announces-afi-awards-2014-official-selections-300006411.html",
+   "retrieved": "2026-12-29",
+   "method": "web search; date from dated article/press release"
+  },
+  {
+   "precursor": "nbr",
+   "film_year": 2009,
+   "announcement_date": "2009-12-03",
+   "url": "https://www.washingtontimes.com/news/2009/dec/3/review-board-names-air-years-best-film/",
+   "retrieved": "2026-12-29",
+   "method": "web search; date from dated article/press release"
+  },
+  {
+   "precursor": "nbr",
+   "film_year": 2010,
+   "announcement_date": "2010-12-02",
+   "url": "https://m.washingtontimes.com/news/2010/dec/2/national-board-of-review-lauds-social-network/",
+   "retrieved": "2026-12-29",
+   "method": "web search; date from dated article/press release"
+  },
+  {
+   "precursor": "nbr",
+   "film_year": 2011,
+   "announcement_date": "2011-12-01",
+   "url": "https://www.upi.com/Entertainment_News/Movies/2011/12/01/National-Board-of-Review-names-Hugo-Best-Film-of-2011/74771322773175/",
+   "retrieved": "2026-12-29",
+   "method": "web search; date from dated article/press release"
+  },
+  {
+   "precursor": "nbr",
+   "film_year": 2012,
+   "announcement_date": "2012-12-05",
+   "url": "https://www.salon.com/2012/12/05/national_board_of_review_names_zero_dark_thirty_best_film",
+   "retrieved": "2026-12-29",
+   "method": "web search; date from dated article/press release"
+  }
+ ]
+}

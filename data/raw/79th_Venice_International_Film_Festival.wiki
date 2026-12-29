@@ -1,0 +1,740 @@
+{{Short description|Italian film festival in 2022}}
+{{EngvarB|date=July 2022}}
+{{Use dmy dates|date=June 2022}}
+{{Infobox Film festival
+| name           = <small>79th Venice International Film Festival</small>
+| image          = 79th Venice Film Festival poster.jpg
+| caption        = Official festival poster by [[Lorenzo Mattotti]]
+| opening        = ''[[White Noise (2022 film)|White Noise]]''
+| closing        = ''[[The Hanging Sun]]''
+| location       = [[Venice]], [[Italy]]
+| founded        = 1932
+| awards         = [[Golden Lion]]:<br>''[[All the Beauty and the Bloodshed]]''
+| host           = [[Rocío Muñoz Morales]]
+| date           = 31 August – 10 September 2022
+| website        = {{URL|https://www.labiennale.org/en/cinema/2022}}
+| chronology     = Venice Film Festival
+| preceded_by    = [[78th Venice International Film Festival|78th]]
+| followed_by    =[[80th Venice International Film Festival|80th]] 
+|artistic_director=[[Alberto Barbera]]}}
+
+The '''79th annual [[Venice Film Festival|Venice International Film Festival]]''' was held from 31 August to 10 September 2022 at [[Venice Lido]] in Italy.<ref>{{cite web|url=https://www.labiennale.org/it/news/roc%C3%ADo-mu%C3%B1oz-morales-condurr%C3%A0-le-serate-di-apertura-e-chiusura-di-venezia-79|title=Rocío Munos Morales to host the opening and closing nights of Venezia 79|date=6 May 2022|access-date=28 June 2022|archive-date=11 May 2022|archive-url=https://web.archive.org/web/20220511202404/https://www.labiennale.org/it/news/roc%C3%ADo-mu%C3%B1oz-morales-condurr%C3%A0-le-serate-di-apertura-e-chiusura-di-venezia-79|url-status=live}}</ref><ref>{{cite web|url=https://www.screendaily.com/news/venice-film-festival-unveils-2022-line-up-follow-live/5172911.article|title=Venice film festival unveils 2022 line-up - follow live|publisher=ScreenDaily|access-date=26 July 2022|archive-date=26 July 2022|archive-url=https://web.archive.org/web/20220726090005/https://www.screendaily.com/news/venice-film-festival-unveils-2022-line-up-follow-live/5172911.article|url-status=live}}</ref><ref>{{cite web|url=https://www.hollywoodreporter.com/movies/movie-news/venice-2022-film-festival-lineup-1235185580/|title=Venice Film Festival Unveils Competition Lineup (Updating Live)|date=26 July 2022 |publisher=The Hollywood Reporter|access-date=26 July 2022|archive-date=26 July 2022|archive-url=https://web.archive.org/web/20220726095900/https://www.hollywoodreporter.com/movies/movie-news/venice-2022-film-festival-lineup-1235185580/?utm_source=twitter&utm_medium=social|url-status=live}}</ref> American actress [[Julianne Moore]] was the Jury President of the main competition. Spanish actress [[Rocío Muñoz Morales]] hosted the opening and closing nights of the festival. 
+
+The [[Golden Lion]] was awarded to ''[[All the Beauty and the Bloodshed]]'' by [[Laura Poitras]] making it the second documentary, following [[Gianfranco Rosi]]'s ''[[Sacro GRA]]'' in 2013, to win the festival's top prize.<ref name=":0">{{cite web |date=10 September 2022 |title=Venice Film Festival Winners: Cate Blanchett, Colin Farrell Take Top Acting Prizes – Updating Live |url=https://deadline.com/2022/09/venice-film-festival-2022-winners-golden-lion-full-list-1235113993/ |access-date=10 September 2022 |work=Deadline Hollywood |archive-date=11 September 2022 |archive-url=https://web.archive.org/web/20220911162344/https://deadline.com/2022/09/venice-film-festival-2022-winners-golden-lion-full-list-1235113993/ |url-status=live }}</ref> American filmmaker [[Paul Schrader]] and French actress [[Catherine Deneuve]] were awarded the [[Golden Lion for Lifetime Achievement]].<ref name=":1" /><ref name=":2" />
+
+The festival opened with ''[[White Noise (2022 film)|White Noise]]'' by [[Noah Baumbach]], and closed with ''[[The Hanging Sun]]'' by [[Francesco Carrozzini]].
+
+== Juries ==
+
+=== Main competition (''Venezia 79'') ===
+* [[Julianne Moore]], American actress and author - Jury President<ref name="vivarelli">{{Cite web|url=https://variety.com/2022/film/global/julianne-moore-venice-jury-audrey-diwan-1235317544/|website=[[Variety (magazine)|Variety]]|first=Nick|last=Vivarelli|date=15 July 2022|title=Julianne Moore to Head Venice Jury Also Comprising Audrey Diwan, Leila Hatami, Kazuo Ishiguro|access-date=15 July 2022|archive-date=15 July 2022|archive-url=https://web.archive.org/web/20220715141559/https://variety.com/2022/film/global/julianne-moore-venice-jury-audrey-diwan-1235317544/|url-status=live}}</ref>
+* [[Mariano Cohn]], Argentine director, screenwriter and producer
+* [[Leonardo Di Costanzo]], Italian director and screenwriter
+* [[Audrey Diwan]], French director and screenwriter
+* [[Leila Hatami]], Iranian actress
+* [[Kazuo Ishiguro]], British novelist and screenwriter
+* [[Rodrigo Sorogoyen]], Spanish director and screenwriter
+
+=== Horizons (''Orizzonti'') ===
+* [[Isabel Coixet]], Spanish filmmaker - Jury President<ref name="vivarelli2">{{Cite web |last=Vivarelli |first=Nick |date=20 July 2022 |title=Spanish Director Isabel Coixet to Head Venice Horizons Jury |url=https://variety.com/2022/film/global/isabel-coixet-venice-horizons-jury-1235320873/ |url-status=live |archive-url=https://web.archive.org/web/20220720154055/https://variety.com/2022/film/global/isabel-coixet-venice-horizons-jury-1235320873/ |archive-date=20 July 2022 |access-date=20 July 2022 |website=[[Variety (magazine)|Variety]]}}</ref>
+* [[Laura Bispuri]], Italian filmmaker
+* [[Antonio Campos (director)|Antonio Campos]], American filmmaker and producer
+* [[Sofia Djama]], Algerian filmmaker
+* {{ill|Édouard Waintrop|fr}}, French film critic
+
+=== Luigi de Laurentis Award ===
+* [[Michelangelo Frammartino]], Italian filmmaker - Jury President<ref name="vivarelli2" />
+* [[Jan P. Matuszyński]], Polish filmmaker
+* [[Ana Rocha de Sousa]], Portuguese filmmaker and actress
+* [[Tessa Thompson]], American actress
+* [[Rosalie Varda]], French costume designer, producer, writer and actress
+
+=== Venice Immersive ===
+* May Abdalla - Jury President<ref name="veniceimmersivejury">{{Cite web |title=Oficial line-up of Venice Immersive 2022 |url=https://www.labiennale.org/en/news/official-line-venice-immersive-2022 |date=2 September 2022 |website=La Biennale |access-date=4 September 2022 |archive-date=10 August 2022 |archive-url=https://web.archive.org/web/20220810161459/https://www.labiennale.org/en/news/official-line-venice-immersive-2022 |url-status=live }}</ref>
+* David Adler
+* [[Blanca Li]]
+
+==Official selection==
+
+===In competition===
+The following films were selected for the main competition:<ref name="variety">{{Cite web|url=https://variety.com/2022/film/news/venice-film-festival-2022-lineup-1235325341/|title=Venice Lines Up New Movies From Darren Aronofsky, Laura Poitras, Olivia Wilde, Alejandro G. Iñárritu, Florian Zeller – Full Lineup|first1=Nick|last1=Vivarelli|first2=Manori|last2=Ravindran|date=26 July 2022|access-date=26 July 2022|website=[[Variety (magazine)|Variety]]|archive-date=26 July 2022|archive-url=https://web.archive.org/web/20220726085030/https://variety.com/2022/film/news/venice-film-festival-2022-lineup-1235325341/|url-status=live}}</ref>
+
+{| class="wikitable" style="width:95%; margin-bottom:2px"
+|-
+! English title
+! Original title
+! Director(s)
+! Production country
+|-style="background:#E7CD00;"
+| colspan="2" | '''''[[All the Beauty and the Bloodshed]]''''' || '''[[Laura Poitras]]''' || '''United States'''
+|-
+| colspan="2" | ''[[Argentina, 1985]]'' || [[Santiago Mitre]] || Argentina, United States
+|-
+| colspan="2" | ''[[Athena (2022 film)|Athena]]'' || [[Romain Gavras]] || France
+|-
+| colspan="2" | ''[[The Banshees of Inisherin]]'' || [[Martin McDonagh]] || Ireland, United Kingdom, United States
+|-
+| ''[[Bardo, False Chronicle of a Handful of Truths]]''|| ''Bardo, falsa crónica de unas cuantas verdades'' || [[Alejandro G. Iñárritu]] || Mexico
+|-
+| ''[[Beyond the Wall (2022 film)|Beyond the Wall]]'' || شب، داخلی، دیوار|| [[Vahid Jalilvand]]|| Iran
+|-
+| colspan="2" | ''[[Blonde (2022 film)|Blonde]]'' || [[Andrew Dominik]] || United States
+|-
+| colspan="2" | ''[[Bones and All]]''|| [[Luca Guadagnino]] || Italy, United States
+|-
+| colspan="2" | ''[[Chiara (film)|Chiara]]'' || [[Susanna Nicchiarelli]] || Belgium, Italy
+|-
+| ''[[A Couple]]'' || ''Un Couple'' || [[Frederick Wiseman]] || France, United States
+|-
+| colspan="2" | ''[[The Eternal Daughter]]'' || [[Joanna Hogg]] || United Kingdom, United States
+|-
+| colspan="2" | ''[[L'immensità (film)|L'immensità]]'' || [[Emanuele Crialese]] || France, Italy
+|-
+| ''[[Lord of the Ants]]'' || ''Il signore delle formiche'' || [[Gianni Amelio]] || Italy
+|-
+| colspan="2" | ''[[Love Life (2022 film)|Love Life]]'' || [[Kōji Fukada]] || Japan, France 
+|-
+| colspan="2" | ''[[Monica (2022 film)|Monica]]'' || [[Andrea Pallaoro]] || Italy, United States
+|-
+| ''[[No Bears]]'' || خرس نیست || [[Jafar Panahi]] || Iran
+|-
+| ''[[Other People's Children (2022 film)|Other People's Children]]'' || ''Les Enfants des Autres'' || [[Rebecca Zlotowski]] || rowspan="3" | France
+|-
+| ''[[Our Ties]]'' || ''Les Miens'' || [[Roschdy Zem]] 
+|-
+| colspan="2" | ''[[Saint Omer (film)|Saint Omer]]'' || [[Alice Diop]] 
+|-
+| colspan="2" | ''[[The Son (2022 film)|The Son]]'' || [[Florian Zeller]] || United Kingdom, United States
+|-
+| colspan="2" | ''[[Tár]]'' || [[Todd Field]] || Germany, United States
+|-
+| colspan="2" | ''[[The Whale (2022 film)|The Whale]]'' ||[[Darren Aronofsky]] || United States
+|-
+| colspan="2"| ''[[White Noise (2022 film)|White Noise]]'' <small>(opening film)</small> || data-sort-value="Baumbach"| [[Noah Baumbach]] || United Kingdom, United States
+|}
+===Out of Competition===
+The following films were selected to be screened out of competition:<ref name="variety" />
+
+{| class="wikitable" style="width:95%; margin-bottom:2px"
+|-
+! English title
+! Original title
+! Director(s)
+! Production country
+|-
+! colspan=4| Fiction
+|-
+| ''[[Call of God]]''|| ''Kõne taevast'' || [[Kim Ki-duk]]||Estonia, Lithuania, Kyrgyzstan
+|-
+| colspan=2|''[[Dead for a Dollar]]'' ||[[Walter Hill]]||rowspan=3|United States
+|-
+| colspan=2|''[[Don't Worry Darling]]'' || [[Olivia Wilde]]
+|-
+| colspan=2|''[[Dreamin' Wild]]'' || [[Bill Pohlad]]
+|-
+| ''[[Dry (2022 film)|Dry]]'' || ''Siccità'' || [[Paolo Virzì]]||rowspan=2|Italy
+|-
+| colspan=2|''[[The Hanging Sun]]'' <small>(closing film)</small>|| [[Francesco Carrozzini]]
+|-
+| colspan=2|''[[Living (2022 film)|Living]]'' || [[Oliver Hermanus]]||United Kingdom
+|-
+| colspan=2|''[[Master Gardener (film)|Master Gardener]]'' || [[Paul Schrader]]||rowspan=2|United States
+|-
+| colspan=2|''[[Pearl (2022 film)|Pearl]]'' || [[Ti West]]
+|-
+| ''[[When the Waves Are Gone]]'' || ''Kapag Wala Na Ang Mga Alon'' || [[Lav Diaz]]||Philippines, France, Portugal, Denmark
+|-
+! colspan=4| Non Fiction
+|-
+| colspan=2|''[[Bobi Wine: Ghetto President]]'' || Christopher Sharp, Moses Bwayo||Uganda, United Kingdom, United States
+|-
+| colspan=2|''[[A Compassionate Spy]]'' || [[Steve James (film producer)|Steve James]]||United States
+|-
+| colspan=2|''[[Freedom on Fire: Ukraine's Fight for Freedom|Freedom on Fire: Ukraine’s Fight for Freedom]]'' || [[Evgeny Afineevsky]]||Ukraine, United Kingdom, United States
+|-
+| colspan=2|''Gli ultimi giorni dell'umanità'' || [[Enrico Ghezzi]], Alessandro Gagliardo||rowspan=2|Italy
+|-
+| colspan=2|''[[In Viaggio]]'' || [[Gianfranco Rosi]]
+|-
+| colspan=2|''[[The Kiev Trial]]'' || [[Sergei Loznitsa]]||Netherland, Ukraine
+|-
+| colspan=2|''The Matchmaker'' || Benedetta Argentieri||Italy
+|-
+| colspan=2|''Music for Black Pigeons'' || [[Jørgen Leth]], Andreas Koefoed||Denmark
+|-
+| colspan=2|''[[Nuclear (film)|Nuclear]]'' || [[Oliver Stone]]||United States
+|-
+! colspan=4| Series
+|-
+| colspan="2" |''[[Copenhagen Cowboy]]'' || [[Nicolas Winding Refn]]|| rowspan="2" |Denmark
+|-
+|''[[The Kingdom (miniseries)|The Kingdom Exodus]]''
+|''Riget Exodus''|| [[Lars von Trier]]
+|}
+
+=== ''[[Orizzonti]]'' ===
+The lineup of films selected for the Horizons section is as follows:<ref>{{Cite web|url=https://variety.com/2022/film/global/venice-film-festival-2022-lineup-1235325341/|first1=Nick|last1=Vivarelli|first2=Manori|last2=Ravindran|title=Venice Lines Up New Movies From Darren Aronofsky, Laura Poitras, Olivia Wilde, Alejandro G. Iñárritu, Florian Zeller – Full Lineup|date=26 July 2022|website=[[Variety (magazine)|Variety]]|access-date=26 July 2022|archive-date=26 July 2022|archive-url=https://web.archive.org/web/20220726134848/https://variety.com/2022/film/global/venice-film-festival-2022-lineup-1235325341/|url-status=live}}</ref>
+{| class="wikitable" style="width:95%; margin-bottom:2px"
+|-
+! English title
+! Original title
+! Director(s)
+! Production country
+|-
+| ''[[A Man (film)|A Man]]'' || ある男 || Kei Ishikawa || Japan
+|-
+| colspan="2" | ''[[Autobiography (film)|Autobiography]]'' || [[Makbul Mubarak]] || Indonesia, France, Singapore, The Philippines, Germany, Qatar
+|-
+| colspan="2" | ''[[Blanquita]]'' || {{ill|Fernando Guzzoni|es}}  || Chile, Mexico
+|-
+| ''[[Bread and Salt (film)|Bread and Salt]]'' || {{lang|pl|Chleb i sól}} || [[Damian Kocur]]  || Poland
+|-
+| colspan="2" | ''The Bride'' || Sergio Trefaut || Portugal
+|-
+| ''[[Burning Hearts]]'' || ''Ti mangio il cuore'' || {{ill|Pippo Mezzapesa|it}} || Italy
+|-
+| ''[[For My Country]]'' || {{lang|fr|Pour la France}} || {{ill|Rachid Hami|fr}}  || France, Taiwan
+|-
+| ''[[The Happiest Man in the World (2022 film)|The Happiest Man in the World]]''  
+|Најсреќниот човек на светот|| [[Teona Strugar Mitevska]] || North Macedonia, Denmark, Belgium, Bosnia and Herzegovina, Croatia,  Slovenia
+|-
+| colspan="2" | ''Innocence'' || Guy Davidi  || Denmark, Israel, Finland, Iceland
+|-
+| ''[[Luxembourg, Luxembourg (film)|Luxembourg, Luxembourg]]'' 
+|Люксембург, Люксембург|| [[Antonio Lukich]] || Ukraine
+|-
+| ''[[On the Fringe (film)|On the Fringe]]'' || {{lang|es|En los márgenes}} || [[Juan Diego Botto]] || Spain
+|-
+| colspan="2" | ''[[Princess (2022 film)|Princess]]'' {{Small|(opening film)}} || [[Roberto De Paolis]] || Italy
+|-
+| ''[[The Sitting Duck]]'' || ''La Syndicaliste'' || [[Jean-Paul Salomé]] || France
+|-
+| colspan="2" | ''To the North'' || Mihai Mincan || Romania, France, Greece, Bulgaria, Czech Republic
+|-
+| colspan="2" | ''[[Trenque Lauquen (film)|Trenque Lauquen]]'' || [[Laura Citarella]] || Argentina, Germany
+|-
+| colspan="2" | ''[[Vera (2022 film)|Vera]]''|| [[Tizza Covi]], [[Rainer Frimmel]] || Austria
+|-
+| colspan="2" | ''[[Victim (2022 film)|Victim]]'' || Michal Blasko || Slovakia, Czech Republic, Germany
+|- style="background:#E7CD00;"
+| ''[[World War III (2022 film)|'''World War III''']]''|| '''جنگ جهانی سوم'''|| '''[[Houman Seyyedi]]''' || '''Iran'''
+|}
+=== Horizons Extra ===
+{| class="wikitable" style="width:95%; margin-bottom:2px"
+|-
+! English title
+! Original title
+! Director(s)
+! Production country
+|-
+| colspan="2" | ''[[Amanda (2022 film)|Amanda]]'' || [[Carolina Cavalli]]||Italy
+|-
+| colspan="2" | ''Goliath'' || Adilkhan Yerzhanov ||
+|-
+| ''[[Hanging Gardens (2022 film)|Hanging Gardens]]'' || جنائن معلقة || Ahmed Yassin Al Daradji || Iraq, Palestine, Saudi Arabia, Egypt, United Kingdom
+|- style="background:#E7CD00;"
+| colspan="2" | '''''[[Nezouh]]''''' || '''Soudade Kaadan''' || '''United Kingdom, Syria, France'''
+|-
+| colspan="2" | ''Notte fantasma'' || Fulvio Risuleo || Italy
+|-
+| ''[[The Origin of Evil (film)|The Origin of Evil]]'' || ''L'Origine du mal'' || [[Sébastien Marnier]] || France, Canada
+|-
+| colspan="2" | ''[[Red Shoes (2022 film)|Red Shoes]]'' || Carlos Eichelmann Kaiser || Mexico, Italy
+|-
+| ''Valeria Is Getting Married'' || ''Valeria Mithatenet'' || [[Michal Vinik]] || Israel
+|-
+| ''[[Without Her (2022 film)|Without Her]]''|| بی رویا|| Arian Vazirdaftari || Iran
+|}
+=== Venice Immersive ===
+The lineup of films selected for the Venice Immersive section is as follows:<ref>{{Cite web |title=Biennale Cinema 2022 {{!}} Venice Immersive |url=https://www.labiennale.org/en/cinema/2022/venice-immersive |access-date=4 September 2022 |website=La Biennale |date=6 July 2022 |archive-date=2 September 2022 |archive-url=https://web.archive.org/web/20220902224545/https://www.labiennale.org/en/cinema/2022/venice-immersive |url-status=live }}</ref>
+
+==== In competition ====
+{| class="wikitable" style="width:95%; margin-bottom:2px"
+|-
+! English title
+! Original title
+! Director(s)
+! Production country
+|-
+| colspan="2" | ''Ascenders'' || Jonathan Astruc and Jonathana Tamene || France
+|-
+| ''Stay Alive My Son'' || ''Tu Vivras, Mon Fils'' || Voctira Bousis || Greece, United States
+|-
+| colspan="2" | ''Reimagined Volume 1: Nyssa'' || Julie Cavaliere || United States
+|-
+| colspan="2" | ''Rencontre(s)'' || Mathias Chelebourg || France
+|-
+| colspan="2" | ''The Man Who Couldn't Leave'' || Chen Singing || Taipei
+|-
+| colspan="2" | ''All Unsaved Progress Will Be Lost'' || Mélanie Courtinat || France
+|-
+| ''Eurydice, A Descent into Infinity'' || ''Eurydice, Een Afdaling in Oneindigheid'' || Celine Daemen || Netherlands
+|-
+| colspan="2" | ''Okawari'' || Landia Egal and Amaury Burthie || France, Canada
+|-
+| colspan="2" | ''Dazzle: A Re-Assembly of Bodies'' || Ruth Gibson, Bruno Martelli, Alexa Pollmann, and Bine Roth || rowspan="2" | United Kingdom
+|-
+| colspan="2" | ''Peaky Blinders: The King's Ransom'' || Russell Harding, Tim Jones, and Marcus Moresby 
+|-
+| colspan="2" | ''Treasure Heist'' || Luan Trinh || United States
+|-
+| colspan="2" | ''From the Main Square'' || Pedro Harres || Germany
+|-
+| colspan="2" | ''Sorella's Story'' || Peter Hegedus || Australia, Hungary, Sweden
+|-
+| colspan="2" | ''Eggscape'' || German Heller, Jorge Tereso, and Federico Heller || Argentina
+|-
+| colspan="2" | ''Typeman'' || Keisuke Itoh || Japan
+|-
+| colspan="2" | ''Kindred'' || Bambou Kenneth || United Kingdom
+|-
+| ''Poet's Room'' || ''Shineui Bang'' || Bomsok Ku || South Korea
+|-
+| colspan="2" | ''Gumball Dreams'' || Deirdre V. Lyons and Christopher Davis || rowspan="2" | United States
+|-
+| colspan="2" | ''Namuanki'' || Kevin Mack 
+|-
+| ''Darkening'' || ''Tmání'' || Ondrej Moravec || Czech Republic, Germany
+|-
+| colspan="2" | ''Eternelle, Notre Dame'' || Bruno Seillier || France
+|-
+| colspan="2" | ''All That Remains'' || Quintero Craig || Taipei
+|-
+| colspan="2" | ''Rock Paper Scissors'' || Alex Ruhl || United Kingdom 
+|-
+| colspan="2" | ''Thank You for Sharing Your World'' || Yu Sakudo and Toshiaki Hanzaki || Japan
+|-
+| colspan="2" | ''Framerate: Pulse of the Earth'' || Matthew Shaw and William Trossell || rowspan="2" | United Kingdom
+|-
+| colspan="2" | ''Mrs. Benz: Voyage of Discovery'' || Eloise Singer 
+|-
+| colspan="2" | ''Uncanny Alley'' || Rick Treweek || South Africa
+|-
+| colspan="2" | ''Fight Back'' || Celine Tricart || France, United States
+|-
+| colspan="2" | ''Mandala: A Brief Moment in Time'' || Thomse Villepoux || China, France
+|}
+
+==== Biennale College Cinema VR – Out of competition ====
+{| class="wikitable" style="width:95%; margin-bottom:2px"
+|-
+! Original Title
+! Director(s)
+! Production country
+|-
+| ''Elele'' || Sjoerd van Acker || Netherlands
+|-
+| ''Mono'' || Chiara Troisi || Italy
+|-
+| ''Chroma 11'' || Tsang Tsui-Shan || Hong Kong
+|}
+
+==== Best of Immersive – Out of competition ====
+{| class="sortable wikitable" style="width:95%; margin-bottom:2px"
+|-
+! Original title
+! Director(s)
+! Production country
+|-
+| ''On the Morning You Wake (to the End of the World)'' || Mike Brett, Steve Jamison, Pierre Zandrowicz, and Arnaud Colinart || France, United Kingdom, United States
+|-
+| ''(Hi)story of a Painting: The Light in the Shadow'' || Quentin Darras and Gaelle Mourre || United Kingdom
+|-
+| ''Area Man Lives'' || Amy Green and Ryan Green || United States
+|-
+| ''Lustration'' || Ryan Griffen || Australia, United States
+|-
+| ''Alex Honnold: The Soloist VR'' || Jonathan Griffith || France, United States
+|-
+| ''Space Explorers: The ISS Experience: Episode 3, Unite'' || [[Félix Lajeunesse]] and Paul Raphael || rowspan="2" | Canada
+|-
+| ''Space Explorers: The ISS Experience: Spacewalkers'' || Félix Lajeunesse and Paul Raphael 
+|-
+| ''Kingdom of Plants with David Attenborough'' || Iona McEwan || United Kingdom, United States
+|-
+| ''The Miracle Basket'' || Abner Preis || Netherlands
+|-
+| ''Shores of Loci'' || Ellen Utrecht, James Sundra, Dani Bittman, and Daisy Berns || United States
+|}
+
+==== Special Screening Event – Out of competition ====
+{| class="wikitable" style="width:95%; margin-bottom:2px"
+|-
+! Original Title
+! Director(s)
+! Production country
+|-
+| ''We Met in Virtual Reality'' || Joe Hunting || United Kingdom
+|}
+
+== Independent Sections ==
+
+===Venice International Critics' Week===
+The lineup of films selected for the 37th Venice International Critics' Week is as follows:<ref>{{Cite web|url=https://www.screendaily.com/news/venice-critics-week-to-open-with-drag-queen-drama-three-nights-a-week-unveils-full-selection/5172884.article|website=[[ScreenDaily]]|first=Ben|last=Dalton|date=25 July 2022|title=Venice Critics' Week to open with drag queen drama 'Three Nights A Week', unveils full selection|access-date=25 July 2022|archive-date=25 July 2022|archive-url=https://web.archive.org/web/20220725104321/https://www.screendaily.com/news/venice-critics-week-to-open-with-drag-queen-drama-three-nights-a-week-unveils-full-selection/5172884.article|url-status=live}}</ref>
+{| class="wikitable" style="width:95%; margin-bottom:2px"
+|-
+! English title
+! Original title
+! Director(s)
+! Production country
+|-
+! colspan="4" |In competition
+|- 
+| colspan="2" | ''Anhell69'' || data-sort-value="Montoya" | [[Theo Montoya]] || Colombia
+|-
+| ''[[Beating Sun]]'' || ''Tant que le soleil frappe'' || data-sort-value="Petit" | Philippe Petit || France
+|-
+| colspan="2" | ''[[Dogborn]]'' || data-sort-value="Carbonell" | Isabella Carbonell || Sweden
+|-
+| colspan="2" | ''[[Eismayer]]'' || data-sort-value="Wagner" | David Wagner || Austria
+|-
+| ''[[Have You Seen This Woman?]]'' || Да ли сте видели ову жену? || data-sort-value="Zoric" | Dušan Zorić, Matija Gluščević || Serbia, Croatia
+|-
+|  ''[[Margins (film)|Margins]]'' ||''Margini '' || data-sort-value="Falsetti" | [[Niccolò Falsetti]] || Italy
+|-
+| ''[[Skin Deep (2022 film)|Skin Deep]]'' || ''Aus meiner Haut'' || data-sort-value="Schaad" | Alex Schaad || Germany 
+|-
+! colspan="4" |Out of competition
+|-
+| colspan="2" |''[[Three Nights a Week]]'' <small>(opening film)</small>
+|Florent Gouelou
+|France
+|-
+| colspan="2" |''Blood''
+|Pedro Costa
+|Portugal
+|-
+| colspan="2" |''Queens'' <small>(closing film)</small>
+|Yasmine Benkiran
+|Morocco
+|-
+! colspan="4" |SIC@SIC Short Italian Cinema
+|-
+| colspan="2" |''Albertine Where Are You?''
+|Maria Guidone
+| rowspan="3" |Italy
+|-
+|''Like Snails''
+|''Come le lumache''
+|Margherita Panizon
+|-
+| colspan="2" |''Nostos''
+|Mauro Zingarelli
+|-
+|''Sapling''
+|''Puiet''
+|Lorenzo Fabbro, Bronte Stahl
+|Italy, United States, Romania
+|-
+| colspan="2" |''Reginetta''
+|Federico Russotto
+| rowspan="3" |Italy
+|-
+|''Remains''
+|''Resti''
+|Federico Fadiga
+|-
+|''Lucid Room''
+|''La stanza lucida''
+|Chiara Caterina
+|}
+
+=== ''[[Giornate degli Autori]]'' ===
+The following films were selected for the Giornate degli Autori section:<ref>{{Cite web |last=Vivarelli |first=Nick |date=2022-07-28 |title=Shia LaBeouf Resurfaces as a Saint in Abel Ferrara's 'Padre Pio,' Launching From Venice Days – Full Lineup |url=https://variety.com/2022/film/news/shia-labeouf-padre-pio-abel-ferrara-venice-1235327921/ |url-status=live |archive-url=https://web.archive.org/web/20220728121820/https://variety.com/2022/film/news/shia-labeouf-padre-pio-abel-ferrara-venice-1235327921/ |archive-date=28 July 2022 |access-date=2022-07-28 |website=Variety |language=en-US}}</ref>
+{| class="wikitable" style="width:95%; margin-top:2px; margin-bottom:0px"
+|-
+! English title
+! Original title
+! Director(s)
+! Production country
+|-
+! colspan="4" |In competition
+|-
+| colspan="2" |''Bentu'' 
+|[[Salvatore Mereu]]
+|Italy
+|-
+| colspan="2" |''[[Blue Jean (film)|Blue Jean]]''
+|[[Georgia Oakley]]
+|United Kingdom
+|-
+| colspan="2" |''[[The Damned Don't Cry (2022 film)|The Damned Don’t Cry]]''
+|[[Fyzal Boulifa]]
+|France, Belgium, Morocco
+|-
+| colspan="2" |''[[Dirty Difficult Dangerous|Dirty, Difficult, Dangerous]]'' <small>(opening film)</small>
+|Wissam Charaf
+|France, Italy, Lebanon
+|-
+| colspan="2" |''[[The Last Queen (film)|The Last Queen]]''
+|Adila Bendimerad and Damien Ounouri
+|Algeria, France, Saudi Arabia, Qatar, Taiwan
+|-
+| colspan="2" | ''[[The Maiden (film)|The Maiden]]''
+|[[Graham Foy]]
+|Canada, United States
+|-
+|''[[Ordinary Failures]]''
+|''Běžná selhání''
+|Cristina Groșan
+|Czech Republic, Hungary, Italy, Slovakia
+|- 
+| colspan="2" | ''[[Padre Pio (2022 film)|Padre Pio]]'' || data-sort-value="Montoya" | [[Abel Ferrara]] || Italy, Germany, United Kingdom
+|-
+| colspan="2" |''[[Stonewalling (film)|Stonewalling]]''
+|Huang Ji and Otsuka Ryuji
+|Japan
+|-
+|''[[Wolf and Dog]]''
+|''Lobo e Cão''
+|[[Cláudia Varejão]]
+|Portugal, France
+|-
+! colspan="4" |Out of competition
+|-
+| colspan="2" |''Olimpia’s Way''
+|Corrado Ceron
+|Italy
+|-
+|''Alone''
+|تنها
+|Jafar Najafi
+|Iran
+|-
+| colspan="2" |''We’re Here to Try''
+|Greta De Lazzaris, [[Jacopo Quadri]]
+| rowspan="4" |Italy
+|-
+| colspan="2" |''[[Casa Susanna (film)|Casa Susanna]]''
+|[[Sebastien Lifshitz]]
+|-
+| colspan="2" |''March on Rome''
+|[[Mark Cousins (filmmaker)|Mark Cousins]]
+|-
+| colspan="2" |''La fornace''
+|[[Daniele Ciprì]]
+|-
+| colspan="2" |''[[The Listener (film)|The Listener]]''  <small>(closing film)</small>
+|[[Steve Buscemi]]
+|United States
+|-
+! colspan="4" |Venice Nights
+|-
+| colspan="2" |''Land of Upright People''
+|Christian Carmosino Mereu
+| rowspan="9" |Italy
+|-
+| colspan="2" |''Kristos, the Last Child''
+|Giulia Amati
+|-
+| colspan="2" |''The Crown Shyness''
+|Valentina Bertani
+|-
+| colspan="2" |''Las leonas''
+|Isabel Achával, Chiara Biondi
+|-
+| colspan="2" |''Le favolose''
+|[[Roberta Torre]]
+|-
+| colspan="2" |''Pablo from Neanderthal''
+|Antonello Matarazzo
+|-
+| colspan="2" |''Se fate i bravi''
+|Stefano Collizzoli, [[Daniele Gaglianone]]
+|-
+| colspan="2" |''[[The Bone Breakers]]''
+|Vincenzo Pirrotta
+|-
+| colspan="2" |''An Invisible Enemy''
+|Riccardo Campagna, Federico Savonitto
+|-
+! colspan="4" |Women's Tales Project
+|-
+| colspan="2" |''Carta a mi madre para mi hijo''
+|[[Carla Simón]]
+| rowspan="2" |Italy
+|-
+| colspan="2" |''House Comes with a Bird''
+|[[Janicza Bravo]]
+|}
+
+==Official Awards==
+[[File:Laura Poitras at PopTech 2010 (cropped).jpg|thumb|294x294px|[[Laura Poitras]], Golden Lion winner]]
+
+=== In competition ===
+*[[Golden Lion]]: ''[[All the Beauty and the Bloodshed]]'' by [[Laura Poitras]]<ref name=":0" />
+*[[Grand Jury Prize (Venice Film Festival)|Grand Jury Prize]]: ''[[Saint Omer (film)|Saint Omer]]'' by [[Alice Diop]]
+*[[Silver Lion]]: ''[[Bones and All]]'' by [[Luca Guadagnino]]
+*[[Volpi Cup for Best Actress]]: [[Cate Blanchett]] for ''[[Tár]]''
+*[[Volpi Cup for Best Actor]]: [[Colin Farrell]] for ''[[The Banshees of Inisherin]]''
+*[[Venice Film Festival Award for Best Screenplay|Best Screenplay]]: ''[[The Banshees of Inisherin]]'' by [[Martin McDonagh]]
+*[[Special Jury Prize (Venice Film Festival)|Special Jury Prize]]: ''[[No Bears]]'' by [[Jafar Panahi]]
+*[[Marcello Mastroianni Award]]: [[Taylor Russell]] for ''[[Bones and All]]''
+
+=== [[Golden Lion for Lifetime Achievement]] ===
+
+* [[Paul Schrader]]<ref name=":1">{{cite web |date=4 May 2022 |title=Festival di Venezia: Leone d'oro alla carriera a Paul Schrader |url=https://www.rainews.it/articoli/2022/05/festival-di-venezia-leone-doro-alla-carriera-a-paul-schrader-13c57e83-3dd8-435e-9f7b-2dc01400fb1a.html |url-status=live |archive-url=https://web.archive.org/web/20220628122556/https://www.rainews.it/articoli/2022/05/festival-di-venezia-leone-doro-alla-carriera-a-paul-schrader-13c57e83-3dd8-435e-9f7b-2dc01400fb1a.html |archive-date=28 June 2022 |access-date=28 June 2022 |work=[[RaiNews24]] |language=it}}</ref>
+* [[Catherine Deneuve]]<ref name=":2">{{cite web |date=4 June 2022 |title=Venezia, Leone d'Oro alla carriera a Catherine Deneuve |url=https://www.ansa.it/sito/notizie/cultura/cinema/2022/06/01/venezia-leone-doro-alla-carriera-a-catherine-deneuve_ab8ba12f-3835-4ce7-9f8b-78d4d6fcb555.html |url-status=live |archive-url=https://web.archive.org/web/20220609081804/https://www.ansa.it/sito/notizie/cultura/cinema/2022/06/01/venezia-leone-doro-alla-carriera-a-catherine-deneuve_ab8ba12f-3835-4ce7-9f8b-78d4d6fcb555.html |archive-date=9 June 2022 |access-date=28 June 2022 |work=[[Agenzia Nazionale Stampa Associata|ANSA]] |language=it}}</ref>
+
+=== ''[[Orizzonti]]'' ===
+* '''Best Film''': ''[[World War III (2022 film)|World War III]]'' by [[Houman Seyyedi]]
+* '''Best Director''': [[Tizza Covi]] and [[Rainer Frimmel]] for ''[[Vera (2022 film)|Vera]]''
+* '''Special Jury Prize''': ''[[Bread and Salt (film)|Bread and Salt]]'' by [[Damian Kocur]]
+* '''Best Actress''': [[Vera Gemma]] for ''[[Vera (2022 film)|Vera]]''
+* '''Best Actor''': [[Mohsen Tanabandeh]] for ''[[World War III (2022 film)|World War III]]''
+* '''Best Screenplay''': ''[[Blanquita]]'' by Fernando Guzzoni
+* '''Best Short Film''': ''[[Snow in September]]'' by [[Lkhagvadulam Purev-Ochir]]
+
+=== Horizons Extra ===
+* '''Audience Award''': ''[[Nezouh]]'' by Soudade Kaadan
+
+=== Lion of the Future ===
+* '''Luigi De Laurentiis Award for a Debut Film''': ''[[Saint Omer (film)|Saint Omer]]'' by [[Alice Diop]]
+
+=== Venice Immersive ===
+* '''Best Experience''': ''The Man Who Couldn't Leave'' by Chen Singing
+* '''Grand Jury Prize''': ''From the Main Square'' by Pedro Harres
+* '''Special Jury Prize''': ''Eggscape'' by German Heller
+
+== Independent Sections Awards ==
+The following collateral awards were conferred to films of the autonomous sections:<ref name="collateral">{{cite web |date=September 10, 2022 |title=COLLATERAL AWARDS OF THE 79TH VENICE FILM FESTIVAL |url=https://www.labiennale.org/en/news/collateral-awards-79th-venice-film-festival |accessdate=September 10, 2022 |work=labiennale.org |archive-date=14 November 2022 |archive-url=https://web.archive.org/web/20221114233924/https://www.labiennale.org/en/news/collateral-awards-79th-venice-film-festival |url-status=live }}</ref>
+
+=== Venice International Critics' Week ===
+* '''Grand Prize''': ''[[Eismayer]]'' by David Wagner
+** '''Jury special mention''': ''Anhell69'' by [[Theo Montoya]]
+* '''The Film Club Audience award''': ''[[Margini]]'' by [[Niccolò Falsetti]]
+* '''Verona Film Club Award''': ''Anhell69'' by Theo Montoya
+* '''Mario Serandrei''': ''Anhell69'' by Theo Montoya
+* '''Best Short Film''': ''Sapling'' by Lorenzo Fabbro and Bronte Stahl
+* '''Best Director''': ''Albertine Where Are You?'' by Maria Guidone
+* '''Best Technical Contribution''': ''Reginetta'' by Federico Russotto
+
+=== ''[[Giornate degli Autori]]'' ===
+* '''GdA Director's Award''': ''[[Wolf and Dog]]'' by Cláudia Varejão
+* '''[[Europa Cinemas Label Award]]''': ''Dirty, Difficult, Dangerous'' by Wissam Charaf
+* '''People Choice's Award''': ''[[Blue Jean (film)|Blue Jean]]'' by [[Georgia Oakley]]
+* '''BNL Gruppo BNP Paribas People's Choice Award''': ''[[The Maiden (film)|The Maiden]]'' by [[Graham Foy]]
+
+== Independent Awards ==
+
+=== [[Queer Lion]] ===
+* ''Skin Deep'' by Alex Schaad
+
+=== ARCA CinemaGiovani Award ===
+* '''Best Film of Venezia 79:''' ''[[Athena (2022 film)|Athena]]'' by [[Romain Gavras]]
+* '''Best Italian Film in Venice''': ''[[Monica (2022 film)|Monica]]'' by [[Andrea Pallaoro]]
+
+=== Authors under 40 Award ===
+* '''Best Directing''': ''[[Dogborn]]'' by Isabella Carbonell
+* '''Best Directing''': ''[[Ordinary Failures]]'' by Cristina Grosan
+** '''Special Mention''': ''The Last Queen'' by Adila Bendimerad and Damien Ounouri
+** '''Special Mention''': ''Have You Seen This Woman?'' by Dušan Zorić and Matija Gluščević
+** '''Special Mention''': ''[[Blue Jean (film)|Blue Jean]]'' by [[Georgia Oakley]]
+
+=== Brain Award ===
+* ''[[Lord of the Ants]]'' by [[Gianni Amelio]]
+
+=== Casa Wabi – Mantarraya Award ===
+* ''[[Saint Omer (film)|Saint Omer]]'' by [[Alice Diop]]
+
+=== CICT - UNESCO "Enrico Fulchignoni" Award ===
+* ''Nuclear'' by [[Oliver Stone]]
+
+=== Cinema & Arts Award ===
+* '''Golden Musa''': ''Music for Black Pigeons'' by [[Jørgen Leth]] and Andreas Koefoed
+* '''Golden Musa''': ''[[Saint Omer (film)|Saint Omer]]'' by [[Alice Diop]]
+
+=== Premio CinemaSarà ===
+* ''[[The Whale (2022 film)|The Whale]]'' by [[Darren Aronofsky]]
+** '''Special Mention''': ''[[No Bears]]'' by [[Jafar Panahi]]
+
+=== Edipo Re Award ===
+* ''[[Saint Omer (film)|Saint Omer]]'' by [[Alice Diop]]
+
+=== Premio Fondazione Fai Persona Lavoro Ambiente ===
+* ''The Sitting Duck'' by [[Jean-Paul Salomé]]
+** '''Special Mention''': ''Princess'' by [[Roberto De Paolis]] (treatment of issues related to environment)
+** '''Special Mention''': ''Hanging Gardens'' by Ahmed Yassin Al Daradji (treatment of issues related to work)
+
+=== Fanheart3 Award ===
+* '''Graffetta d'Oro for Best Film''': ''[[Don't Worry Darling]]'' by [[Olivia Wilde]]
+* '''Nave d'Argento for Best OTP''': to the characters Charles Eismayer and Mario Falak in ''[[Eismayer]]'' by David Wagner
+* '''XR Fan Experience''': ''Lustration'' by Ryan Griffen
+* '''XR Special Mention''': ''Fight Back'' by Celine Tricart
+
+=== FEDIC Award ===
+* ''Gli ultimi giorni dell'umanità'' by Enrico Ghezzi and Alessandro Gagliardo
+** '''Special Mention for Best Film''': ''[[Burning Hearts]]'' by Pippo Mezzapesa
+** '''Special Mention for Best Short Film''': ''Albertine Where Are You?'' by Maria Guidone
+
+=== [[FIPRESCI|FIPRESCI Awards]] ===
+* '''Best Film (main competition)''': ''Argentina, 1985'' by [[Santiago Mitre]]
+* '''Best Film (other sections):''' ''Autobiography'' by Makbul Mubarak
+
+=== Francesco Pasinetti Award ===
+* ''[[Dry (2022 film)|Dry]]'' by [[Paolo Virzì]]
+
+=== Green Drop Award ===
+* ''[[White Noise (2022 film)|White Noise]]'' by [[Noah Baumbach]]
+** '''Special Mention''': ''[[Dry (2022 film)|Dry]]'' by [[Paolo Virzì]]
+
+=== 10th INTERFILM Award for Promoting Interreligious Dialogue ===
+* ''[[The Whale (2022 film)|The Whale]]'' by [[Darren Aronofsky]]
+
+=== Lanterna Magica Award ===
+* ''Nezouh'' by Soudade Kaadan
+
+=== Leoncino d'Oro Award ===
+* ''[[The Whale (2022 film)|The Whale]]'' by [[Darren Aronofsky]]
+** '''Cinema for UNICEF:''' ''[[Athena (2022 film)|Athena]]'' by [[Romain Gavras]]
+
+=== Lizzani Award ===
+* ''[[Chiara (film)|Chiara]]'' by [[Susanna Nicchiarelli]]
+** '''Special Mention''': ''A Guerra Finita'' by [[Simone Massi]]
+
+=== NUOVOIMAIE Talent Awards ===
+* '''Best New Young Actor''': Leonardo Maltese for ''[[Lord of the Ants]]''
+* '''Best New Young Actress''': [[Margherita Mazzucco]] for ''[[Chiara (film)|Chiara]]''
+
+=== La Pellicola d'Oro Award ===
+* '''Best Production Director''': Barbara Busso for ''[[Lord of the Ants]]''
+* '''Best Camera Operator''': Cesare Pascarella for ''[[Lord of the Ants]]''
+* '''Best Costume Tailoring''': Laura Montaldi for ''[[Chiara (film)|Chiara]]''
+
+=== RB Casting Award ===
+* [[Leonardo Maltese]] for ''[[Lord of the Ants]]''
+
+=== SIGNIS Award ===
+* ''[[Chiara (film)|Chiara]]'' by [[Susanna Nicchiarelli]]
+** '''Special Mention''': ''[[Argentina, 1985]]'' by [[Santiago Mitre]]
+
+=== Smithers Foundation Award "Ambassador of Hope" ===
+* ''[[All the Beauty and the Bloodshed]]'' by [[Laura Poitras]]
+
+=== “Sorriso Diverso Venezia Award” XI edition ===
+* '''Best Italian Film:''' ''[[Chiara (film)|Chiara]]'' by [[Susanna Nicchiarelli]]
+* '''Best Foreign Film''': ''[[The Whale (2022 film)|The Whale]]'' by [[Darren Aronofsky]]
+
+=== Premio Soundtrack Stars Award ===
+* '''Best Soundtrack''': ''[[Dry (2022 film)|Dry]]'', soundtrack by [[Franco Piersanti]]
+* '''Lifetime Achievement Award''': [[Stefano Bollani]]
+** '''Special Mention''': ''[[Sergio Leone: The Italian Who Invented America]]'', soundtrack by Rodrigo D'Erasmo
+
+=== Premio UNIMED ===
+* ''[[Bardo, False Chronicle of a Handful of Truths]]'' by [[Alejandro González Iñárritu]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{official website|https://www.labiennale.org/en/cinema/2022}}
+
+{{Venice Film Festival}}
+
+{{DEFAULTSORT:Venice Film Festival}}
+[[Category:2022 film festivals]]
+[[Category:2022 in Italian cinema]]
+[[Category:Venice Film Festival by year|79]]
+[[Category:2020s in Venice|Film]]
+[[Category:August 2022 in Italy]]
+[[Category:September 2022 in Italy]]

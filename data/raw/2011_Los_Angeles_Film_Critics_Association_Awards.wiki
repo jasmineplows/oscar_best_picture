@@ -1,0 +1,79 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox film award
+| name          = 37th LAFCA Awards
+| date          = December 11, 2011
+| award1_type   = Best Picture
+| award1_winner = ''[[The Descendants]]''
+| previous      = [[2010 Los Angeles Film Critics Association Awards|36th]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2012 Los Angeles Film Critics Association Awards|38th]]
+}}
+
+The '''37th Los Angeles Film Critics Association Awards''', given by the [[Los Angeles Film Critics Association]] (LAFCA), honored the best in film for [[2011 in film|2011]].<ref>{{cite web|last1=Knegt|first1=Peter|title=‘The Descendants’ Takes Top Prize at LA Critics Awards|url=https://www.indiewire.com/2011/12/the-descendants-takes-top-prize-at-la-critics-awards-50624/|website=IndieWire|accessdate=28 December 2017|date=11 December 2011}}</ref>
+
+==Winners==
+[[File:Terrence Malick.jpg|thumb|right|150px|[[Terrence Malick]], Best Director winner]]
+[[File:Michael Fassbender by Gage Skidmore 2.jpg|thumb|right|150px|[[Michael Fassbender]], Best Actor winner]]
+[[File:Christopher Plummer 2014.jpg|thumb|right|150px|[[Christopher Plummer]], Best Supporting Actor winner]]
+[[File:Jessica Chastain at 2015 Empire Awards.jpg|thumb|right|150px|[[Jessica Chastain]], Best Supporting Actress winner]]
+[[File:Asghar Farhadi Cannes 2013.jpg|thumb|right|150px|[[Asghar Farhadi]], Best Screenplay winner]]
+
+*'''Best Picture:'''
+**'''''[[The Descendants]]'''''
+**Runner-up: ''[[The Tree of Life (film)|The Tree of Life]]''
+*'''Best Director:'''
+**[[Terrence Malick]] – ''[[The Tree of Life (film)|The Tree of Life]]''
+**Runner-up: [[Martin Scorsese]] – ''[[Hugo (film)|Hugo]]''
+*'''Best Actor:'''
+**[[Michael Fassbender]] – ''[[A Dangerous Method]]'', ''[[Jane Eyre (2011 film)|Jane Eyre]]'', ''[[Shame (2011 film)|Shame]]'', and ''[[X-Men: First Class]]''
+**Runner-up: [[Michael Shannon]] – ''[[Take Shelter]]''
+*'''Best Actress:'''
+**[[Yoon Jeong-hee]] – ''[[Poetry (film)|Poetry]]'' (''Shi'')
+**Runner-up: [[Kirsten Dunst]] – ''[[Melancholia (2011 film)|Melancholia]]''
+*'''Best Supporting Actor:'''
+**[[Christopher Plummer]] – ''[[Beginners]]''
+**Runner-up: [[Patton Oswalt]] – ''[[Young Adult (film)|Young Adult]]''
+*'''Best Supporting Actress:'''
+**[[Jessica Chastain]] – ''[[Coriolanus (film)|Coriolanus]]'', ''[[The Debt (2010 film)|The Debt]]'', ''[[The Help (film)|The Help]]'', ''[[Take Shelter]]'', ''[[Texas Killing Fields (film)|Texas Killing Fields]]'', and ''[[The Tree of Life (film)|The Tree of Life]]''
+**Runner-up: [[Janet McTeer]] – ''[[Albert Nobbs]]''
+*'''Best Screenplay:'''
+**[[Asghar Farhadi]] – ''[[A Separation]]'' (''Jodaeiye Nader az Simin'')
+**Runner-up: [[Nat Faxon]], [[Jim Rash]], and [[Alexander Payne]] – ''[[The Descendants]]''
+*'''Best Cinematography:'''
+**[[Emmanuel Lubezki]]'' – [[The Tree of Life (film)|The Tree of Life]]''
+**Runner-up: [[Cao Yu (cinematographer)|Cao Yu]] – ''[[City of Life and Death]]'' (''Nanjing! Nanjing!'')
+*'''Best Production Design:'''
+**[[Dante Ferretti]] – ''[[Hugo (film)|Hugo]]''
+**Runner-up: Maria Djurkovic – ''[[Tinker Tailor Soldier Spy (film)|Tinker Tailor Soldier Spy]]''
+*'''Best Music Score:'''
+**[[The Chemical Brothers]] – ''[[Hanna (soundtrack)|Hanna]]''
+**Runner-up: [[Cliff Martinez]] – ''[[Drive (2011 film)#Music|Drive]]''
+*'''Best Foreign Language Film:'''
+**''[[City of Life and Death]]'' (''Nanjing! Nanjing!'') • [[China]]
+**Runner-up: ''[[A Separation]]'' (''Jodaeiye Nader az Simin'') • [[Iran]]
+*'''Best Documentary/Non-Fiction Film:'''
+**''[[Cave of Forgotten Dreams]]''
+**Runner-up: ''The Arbor''
+*'''Best Animation:'''
+**''[[Rango (2011 film)|Rango]]''
+**Runner-up: ''[[The Adventures of Tintin (film)|The Adventures of Tintin]]''
+*'''New Generation Award:'''
+**[[Antonio Campos (director)|Antonio Campos]], [[Sean Durkin]], [[Josh Mond]], and [[Elizabeth Olsen]] – ''[[Martha Marcy May Marlene]]''
+*'''Career Achievement Award:'''
+**[[Doris Day]]
+*'''The Douglas Edwards Experimental/Independent Film/Video Award:'''
+**[[Bill Morrison (director)|Bill Morrison]] – ''Spark of Being''
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://web.archive.org/web/20130617022821/http://www.lafca.net/years/2011.html 37th Annual Los Angeles Film Critics Association Awards]
+
+{{LAFCA Awards Chron}}
+
+[[Category:Los Angeles Film Critics Association Awards|2011]]
+[[Category:2011 film awards|Los Angeles Film Critics Association Awards]]
+[[Category:2011 in American cinema|Los Angeles Film Critics Association Awards]]
+[[Category:2011 in Los Angeles|Los Angeles Film Critics Association Awards]]
+[[Category:December 2011 in the United States|Los Angeles Film Critics Association Awards]]

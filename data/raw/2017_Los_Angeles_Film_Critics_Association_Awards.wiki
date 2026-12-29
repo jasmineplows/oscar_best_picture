@@ -1,0 +1,84 @@
+{{Short description|Annual US film awards ceremony}}
+{{Infobox film award
+| name          = 43rd LAFCA Awards
+| date          = December 3, 2017
+| award1_type   = Best Picture
+| award1_winner = ''[[Call Me by Your Name (film)|Call Me by Your Name]]''
+| previous      = [[2016 Los Angeles Film Critics Association Awards|42nd]]
+| main          = [[Los Angeles Film Critics Association|LAFCA]] Awards
+| next          = [[2018 Los Angeles Film Critics Association Awards|44th]]
+}}
+
+The '''43rd Los Angeles Film Critics Association Awards''', given by the [[Los Angeles Film Critics Association]] (LAFCA), honored the best in film for [[2017 in film|2017]].<ref>{{cite news|title='Call Me by Your Name' Selected as Best Picture by L.A. Film Critics Association|last=Nordyke|first=Kimberly|url=https://www.hollywoodreporter.com/news/la-film-critics-association-winners-2017-1063801|work=[[The Hollywood Reporter]]|accessdate=4 December 2017|date=3 December 2017}}</ref>
+
+==Winners==
+[[File:Guillermo del Toro by Gage Skidmore 2.jpg|thumb|right|150px|[[Guillermo del Toro]], Best Director co-winner]]
+[[File:Luca Guadagnino Call Me By Your Name Photo Call Berlinale 2017 03.jpg|thumb|right|150px|[[Luca Guadagnino]], Best Director co-winner]]
+[[File:Timothée Chalamet at Berlinale 2017 (cropped).jpg|thumb|right|150px|[[Timothée Chalamet]], Best Actor winner]]
+[[File:MJK35110 Sally Hawkins (Maudie, Berlinale 2017) (cropped).jpg|thumb|right|150px|[[Sally Hawkins]], Best Actress winner]]
+[[File:Willem Dafoe 2014 (cropped).jpg|thumb|right|150px|[[Willem Dafoe]], Best Supporting Actor winner]]
+[[File:LaurieMetcalfFeb08 cropped.jpg|thumb|right|150px|[[Laurie Metcalf]], Best Supporting Actress winner]]
+[[File:Jordan Peele Peabody 2014 (cropped).jpg|thumb|right|150px|[[Jordan Peele]], Best Screenplay winner]]
+
+*'''Best Picture:'''
+**'''''[[Call Me by Your Name (film)|Call Me by Your Name]]'''''
+***Runner-up: ''[[The Florida Project]]''
+*'''Best Director: (TIE)'''
+**'''[[Guillermo del Toro]]''' – '''''[[The Shape of Water]]'''''
+**'''[[Luca Guadagnino]]''' – '''''[[Call Me by Your Name (film)|Call Me by Your Name]]'''''
+*'''Best Actor:'''
+**'''[[Timothée Chalamet]]''' – '''''[[Call Me by Your Name (film)|Call Me by Your Name]]'''''
+***Runner-up: [[James Franco]] – ''[[The Disaster Artist (film)|The Disaster Artist]]''
+*'''Best Actress:'''
+**'''[[Sally Hawkins]]''' – '''''[[The Shape of Water]]'''''
+***Runner-up: [[Frances McDormand]] – ''[[Three Billboards Outside Ebbing, Missouri]]''
+*'''Best Supporting Actor:'''
+**'''[[Willem Dafoe]]''' – '''''[[The Florida Project]]'''''
+***Runner-up: [[Sam Rockwell]] – ''[[Three Billboards Outside Ebbing, Missouri]]''
+*'''Best Supporting Actress:'''
+**'''[[Laurie Metcalf]]''' – '''''[[Lady Bird (film)|Lady Bird]]'''''
+***Runner-up: [[Mary J. Blige]] – ''[[Mudbound (film)|Mudbound]]''
+*'''Best Screenplay:'''
+**'''[[Jordan Peele]]''' – '''''[[Get Out]]'''''
+***Runner-up: [[Martin McDonagh]] – ''[[Three Billboards Outside Ebbing, Missouri]]''
+*'''Best Cinematography:'''
+**'''[[Dan Laustsen]]''' – '''''[[The Shape of Water]]'''''
+***Runner-up: [[Roger Deakins]] – ''[[Blade Runner 2049]]''
+*'''Best Editing:'''
+**'''[[Lee Smith (film editor)|Lee Smith]]''' – '''''[[Dunkirk (2017 film)|Dunkirk]]'''''
+***Runner-up: [[Tatiana S. Riegel]] – ''[[I, Tonya]]''
+*'''Best Production Design:'''
+**'''[[Dennis Gassner]]''' – '''''[[Blade Runner 2049]]'''''
+***Runner-up: [[Paul Denham Austerberry]] – ''[[The Shape of Water]]''
+*'''Best Music Score:'''
+**'''[[Jonny Greenwood]]''' – '''''[[Phantom Thread]]'''''
+***Runner-up: [[Alexandre Desplat]] – ''[[The Shape of Water]]''
+*'''Best Foreign Language Film: (TIE)'''
+**'''''[[BPM (Beats per Minute)]]''''' • '''[[France]]'''
+**'''''[[Loveless (film)|Loveless]]''''' • '''[[Russia]]'''
+*'''Best Documentary/Non-Fiction Film:'''
+**'''''[[Faces Places (film)|Faces Places]]'''''
+***Runner-up: ''[[Jane (2017 film)|Jane]]''
+*'''Best Animation:'''
+**'''''[[The Breadwinner (2017 film)|The Breadwinner]]'''''
+***Runner-up: ''[[Coco (2017 film)|Coco]]''
+*'''New Generation Award:'''
+**[[Greta Gerwig]]
+*'''Career Achievement Award:'''
+**[[Max von Sydow]]
+*'''The Douglas Edwards Experimental/Independent Film/Video Award:'''
+** [[Lee Anne Schmitt]] – ''Purge This Land''
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://web.archive.org/web/20171221211941/http://www.lafca.net/years/2017.html 43rd Annual Los Angeles Film Critics Association Awards]
+
+{{LAFCA Awards Chron}}
+
+[[Category:Los Angeles Film Critics Association Awards|2017]]
+[[Category:2017 film awards|Los Angeles Film Critics Association Awards]]
+[[Category:2017 in American cinema|Los Angeles Film Critics Association Awards]]
+[[Category:2017 in Los Angeles|Los Angeles Film Critics Association Awards]]
+[[Category:December 2017 in the United States|Los Angeles Film Critics Association Awards]]

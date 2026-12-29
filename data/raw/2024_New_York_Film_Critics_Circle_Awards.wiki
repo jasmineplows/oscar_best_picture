@@ -1,0 +1,80 @@
+{{Short description|90th New York Film Critics Circle Awards}}
+{{Use mdy dates|date=December 2024}}
+{{pp-sock|small=yes}}
+{{Infobox award
+| name          = 90th NYFCC Awards
+| date          = December 3, 2024
+| award1_type   = Best Picture
+| award1_winner = ''[[The Brutalist]]''
+| previous      = [[2023 New York Film Critics Circle Awards|89th]]
+| main          = [[New York Film Critics Circle|NYFCC]] Awards
+| next          = [[2025 New York Film Critics Circle Awards|91st]]
+}}
+
+The '''90th New York Film Critics Circle Awards''', honoring the best in film for [[2024 in film|2024]], were announced on December 3, 2024.<ref>{{cite web |url=https://variety.com/2024/film/awards/new-york-film-critics-winners-list-2024-brutalist-1236225435/ |title=New York Film Critics Circle Winners: 'The Brutalist' Named Best Film, Adrien Brody and Marianne Jean-Baptiste Take Top Acting Awards |first=Clayton |last=Davis |work=[[Variety (magazine)|Variety]] |date=December 3, 2024 |access-date=December 3, 2024}}</ref><ref>{{cite web |url=https://www.hollywoodreporter.com/movies/movie-news/new-york-film-critics-circle-2024-winners-list-1236075512/ |title=New York Film Critics Circle Names 'The Brutalist' as Best Film of 2024 |first=Hilary |last=Lewis |work=[[The Hollywood Reporter]] |date=December 3, 2024 |access-date=December 3, 2024}}</ref><ref>{{cite web |url=https://deadline.com/2024/12/new-york-film-critics-circle-2024-winners-1236192467/ |title=New York Film Critics Circle Names 'The Brutalist' Best Film & Its Star Adrien Brody Best Actor: Winners List |first=Anthony |last=D'Alessandro |work=[[Deadline Hollywood]] |date=December 3, 2024 |access-date=December 3, 2024}}</ref>
+
+The annual gala awards dinner took place at [[Tao Asian Bistro|Tao Downtown]] in [[New York (state)|New York]] on January 8, 2025, where a special anniversary program occurred to celebrate the 90th anniversary of the NYFCC.<ref>{{cite web |url=https://www.indiewire.com/awards/industry/new-york-film-critics-circle-date-1234979258/ |title=New York Film Critics Circle to Celebrate 90th Anniversary at 2025 Ceremony |first=Samantha |last=Bergeson |work=[[IndieWire]] |date=April 30, 2024 |access-date=February 1, 2026}}</ref><ref>{{cite web |url=https://www.screendaily.com/news/new-york-film-critics-circle-sets-2024-awards-announcement-date/5197268.article |title=New York Film Critics Circle Sets 2024 Awards Announcement Date |first=Jeremy |last=Kay |work=[[Screen International#Screen Daily|Screen Daily]] |date=September 18, 2024 |access-date=February 1, 2026}}</ref><ref>{{cite web |url=https://deadline.com/2025/01/jim-jarmusch-adrien-brody-support-la-new-york-film-critics-awards-1236252115/ |title=Jim Jarmusch Lashes Out at Climate Deniers, Adrien Brody is Shaken, Sean Baker Sends LA 'Hearts and Prayers' from NY Film Critics Circle Awards |first=Jill |last=Goldsmith |work=[[Deadline Hollywood]] |date=January 8, 2025 |access-date=February 1, 2026}}</ref>
+
+==Winners==
+[[File:RaMell Ross 2018 (cropped).jpg|thumb|right|148px|[[RaMell Ross]], Best Director winner]]
+[[File:Adrien Brody-61584.jpg|thumb|right|148px|[[Adrien Brody]], Best Actor winner]]
+[[File:Marianne Jean-Baptiste and Mike Leigh at the 2024 Toronto International Film Festival (cropped).jpg|thumb|right|148px|[[Marianne Jean-Baptiste]], Best Actress winner]]
+[[File:Kieran Culkin at the 2024 New York Film Festival 2 (cropped II).jpg|thumb|right|148px|[[Kieran Culkin]], Best Supporting Actor winner]]
+
+* '''Best Film:'''
+** ''[[The Brutalist]]''
+
+* '''Best Director:'''
+** [[RaMell Ross]] – ''[[Nickel Boys]]''
+
+* '''Best Actor:'''
+** [[Adrien Brody]] – ''[[The Brutalist]]''
+
+* '''Best Actress:'''
+** [[Marianne Jean-Baptiste]] – ''[[Hard Truths]]''
+
+* '''Best Supporting Actor:'''
+** [[Kieran Culkin]] – ''[[A Real Pain]]''
+
+* '''Best Supporting Actress:'''
+** [[Carol Kane]] – ''[[Between the Temples]]''
+
+* '''Best Screenplay:'''
+** [[Sean Baker]] – ''[[Anora]]''
+
+* '''Best Animated Film:'''
+** ''[[Flow (2024 film)|Flow]]''
+
+* '''Best Cinematography:'''
+** [[Jomo Fray]] – ''[[Nickel Boys]]''
+
+* '''Best Non-Fiction Film:'''
+** ''[[No Other Land]]''
+
+* '''Best International Film:'''
+** ''[[All We Imagine as Light]]'' • [[India]]
+
+* '''Best First Film:'''
+** ''[[Janet Planet]]''
+
+* '''Special Award:'''
+** To Save and Project: The [[Museum of Modern Art|MoMA]] International Festival of Film Preservation
+
+* '''Special Mentions:'''
+** Cash prizes were awarded to two students focusing on [[film criticism]]/[[journalism]] attending college in the region:
+*** Undergraduate – Alexander Swift ([[Vassar College]])
+*** Graduate – Drew Smith ([[New York University]])
+
+==References==
+{{reflist|2}}
+
+==External links==
+* {{Official|https://www.nyfcc.com/awards/}}
+
+{{NYFCC Awards Chron}}
+
+[[Category:New York Film Critics Circle Awards]]
+[[Category:2024 film awards|New York]]
+[[Category:2024 in American cinema]]
+[[Category:2024 in New York City]]
+[[Category:2024 awards in the United States|New]]

@@ -1,0 +1,290 @@
+{{Short description|2011 US film awards}}
+{{Infobox film awards
+| number           = 16
+| award            = Critics' Choice Awards
+| date             = January 14, 2011
+| best_film        = '''''[[The Social Network]]'''''
+| most_wins        = ''[[Inception]]'' (6)
+| most_nominations = ''[[Black Swan (film)|Black Swan]]'' (12)
+| website          = {{url|http://www.criticschoice.com}}
+| network          = [[VH1]]
+| last             = 15th
+| next             = 17th
+}}
+
+The '''16th Critics' Choice Awards''' were presented on January 14, 2011 at the [[Hollywood Palladium]], honoring the finest achievements of [[2010 in film|2010 filmmaking]].<ref>{{cite web |url=https://www.hollywoodreporter.com/news/general-news/social-network-snags-picture-critics-72093/ |title='Social Network' Snags Best Picture at the Critics' Choice Awards |last=Alexander |first=Bryan |date=January 14, 2011 |work=[[The Hollywood Reporter]] |access-date=January 14, 2011}}</ref> The ceremony was broadcast on [[VH1]]. The nominees were announced on December 13, 2010.<ref>{{cite web |url=https://www.hollywoodreporter.com/movies/movie-news/black-swan-leads-critics-choice-59107/ |title='Black Swan' Leads Critics' Choice With Record 12 Nominations |last=Alexander |first=Bryan |date=December 13, 2010 |work=[[The Hollywood Reporter]] |access-date=December 13, 2010}}</ref>
+
+==Winners and nominees==
+[[File:David Fincher (2012) 3.jpg|thumb|right|150px|[[David Fincher]], Best Director winner]]
+[[File:Colin Firth by Gage Skidmore 2.jpg|thumb|right|150px|[[Colin Firth]], Best Actor winner]]
+[[File:Natalie Portman Cannes 2015 5 (cropped).jpg|thumb|right|150px|[[Natalie Portman]], Best Actress winner]]
+[[File:Christian Bale 2009.jpg|thumb|right|150px|[[Christian Bale]], Best Supporting Actor winner]]
+[[File:Melissa Leo at the 2009 Tribeca Film Festival.jpg|thumb|right|150px|[[Melissa Leo]], Best Supporting Actress winner]]
+[[File:Hailee Steinfeld (Berlin Film Festival 2011) (cropped).jpg|thumb|right|150px|[[Hailee Steinfeld]], Best Young Actor/Actress winner]]
+[[File:Aaron Sorkin at PaleyFest 2013.jpg|thumb|right|150px|[[Aaron Sorkin]], Best Adapted Screenplay winner]]
+[[File:Reznor Ross G5 setup cropped tight.jpg|thumb|right|150px|[[Trent Reznor]] (left) and [[Atticus Ross]] (right), Best Score co-winners]]
+
+{| class=wikitable
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Picture}}
+'''''[[The Social Network]]'''''
+* ''[[127 Hours]]''
+* ''[[Black Swan (film)|Black Swan]]''
+* ''[[The Fighter]]''
+* ''[[Inception]]''
+* ''[[The King's Speech]]''
+* ''[[The Town (2010 film)|The Town]]''
+* ''[[Toy Story 3]]''
+* ''[[True Grit (2010 film)|True Grit]]''
+* ''[[Winter's Bone]]''
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Director}}
+'''[[David Fincher]] – ''[[The Social Network]]'''''
+* [[Darren Aronofsky]] – ''[[Black Swan (film)|Black Swan]]''
+* [[Danny Boyle]] – ''[[127 Hours]]''
+* [[Coen brothers|Joel Coen and Ethan Coen]] – ''[[True Grit (2010 film)|True Grit]]''
+* [[Tom Hooper]] – ''[[The King's Speech]]''
+* [[Christopher Nolan]] – ''[[Inception]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Actor}}
+'''[[Colin Firth]] – ''[[The King's Speech]]'' as [[George VI|King George VI]]'''
+* [[Jeff Bridges]] – ''[[True Grit (2010 film)|True Grit]]'' as Deputy U.S. Marshal [[Rooster Cogburn (character)|Rooster Cogburn]]
+* [[Robert Duvall]] – ''[[Get Low (film)|Get Low]]'' as Felix Bush
+* [[Jesse Eisenberg]] – ''[[The Social Network]]'' as [[Mark Zuckerberg]]
+* [[James Franco]] – ''[[127 Hours]]'' as [[Aron Ralston]]
+* [[Ryan Gosling]] – ''[[Blue Valentine (film)|Blue Valentine]]'' as Dean Pereira
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Actress}}
+'''[[Natalie Portman]] – ''[[Black Swan (film)|Black Swan]]'' as Nina Sayers'''
+* [[Annette Bening]] – ''[[The Kids Are All Right (film)|The Kids Are All Right]]'' as Dr. Nicole "Nic" Allgood
+* [[Nicole Kidman]] – ''[[Rabbit Hole (2010 film)|Rabbit Hole]]'' as Becca Corbett
+* [[Jennifer Lawrence]] – ''[[Winter's Bone]]'' as Ree Dolly
+* [[Noomi Rapace]] – ''[[The Girl with the Dragon Tattoo (2009 film)|The Girl with the Dragon Tattoo]]'' as [[Lisbeth Salander]]
+* [[Michelle Williams (actress)|Michelle Williams]] – ''[[Blue Valentine (film)|Blue Valentine]]'' as Cindy Heller
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Supporting Actor}}
+'''[[Christian Bale]] – ''[[The Fighter]]'' as [[Dicky Eklund]]'''
+* [[Andrew Garfield]] – ''[[The Social Network]]'' as [[Eduardo Saverin]]
+* [[Jeremy Renner]] – ''[[The Town (2010 film)|The Town]]'' as James "Jem" Coughlin
+* [[Sam Rockwell]] – ''[[Conviction (2010 film)|Conviction]]'' as Kenny Waters
+* [[Mark Ruffalo]] – ''[[The Kids Are All Right (film)|The Kids Are All Right]]'' as Paul Hatfield
+* [[Geoffrey Rush]] – ''[[The King's Speech]]'' as [[Lionel Logue]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Supporting Actress}}
+'''[[Melissa Leo]] – ''[[The Fighter]]'' as Alice Eklund-Ward'''
+* [[Amy Adams]] – ''[[The Fighter]]'' as Charlene Fleming
+* [[Helena Bonham Carter]] – ''[[The King's Speech]]'' as [[Queen Elizabeth The Queen Mother|Queen Elizabeth]]
+* [[Mila Kunis]] – ''[[Black Swan (film)|Black Swan]]'' as Lily
+* [[Hailee Steinfeld]] – ''[[True Grit (2010 film)|True Grit]]'' as Mattie Ross
+* [[Jacki Weaver]] – ''[[Animal Kingdom (film)|Animal Kingdom]]'' as Janine "Smurf" Cody
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Young Actor/Actress}}
+'''[[Hailee Steinfeld]] – ''[[True Grit (2010 film)|True Grit]]'' as Mattie Ross'''
+* [[Elle Fanning]] – ''[[Somewhere (film)|Somewhere]]'' as Cleo
+* [[Jennifer Lawrence]] – ''[[Winter's Bone]]'' as Ree Dolly
+* [[Chloë Grace Moretz]] – ''[[Kick-Ass (film)|Kick-Ass]]'' as [[Hit-Girl|Mindy Macready / Hit-Girl]]
+* [[Chloë Grace Moretz]] – ''[[Let Me In (film)|Let Me In]]'' as Abby
+* [[Kodi Smit-McPhee]] – ''[[Let Me In (film)|Let Me In]]'' as Owen
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Acting Ensemble}}
+'''''[[The Fighter]]'''''
+* ''[[The Kids Are All Right (film)|The Kids Are All Right]]''
+* ''[[The King's Speech]]''
+* ''[[The Social Network]]''
+* ''[[The Town (2010 film)|The Town]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Original Screenplay}}
+'''''[[The King's Speech]]'' – [[David Seidler]]'''
+* ''[[Another Year (film)|Another Year]]'' – [[Mike Leigh]]
+* ''[[Black Swan (film)|Black Swan]]'' – [[Mark Heyman]], Andres Heinz, and John McLaughlin
+* ''[[The Fighter]]'' – [[Scott Silver]], Paul Tamasy, and Eric Johnson (story by Keith Dorrington, Paul Tamasy, and Eric Johnson)
+* ''[[Inception]]'' – [[Christopher Nolan]]
+* ''[[The Kids Are All Right (film)|The Kids Are All Right]]'' – [[Lisa Cholodenko]] and [[Stuart Blumberg]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Adapted Screenplay}}
+'''''[[The Social Network]]'' – [[Aaron Sorkin]]'''
+* ''[[127 Hours]]'' – [[Simon Beaufoy]] and [[Danny Boyle]]
+* ''[[The Town (2010 film)|The Town]]'' – [[Ben Affleck]], [[Peter Craig]], and Aaron Stockard
+* ''[[Toy Story 3]]'' – [[Michael Arndt]] (story by [[John Lasseter]], [[Andrew Stanton]], and [[Lee Unkrich]])
+* ''[[True Grit (2010 film)|True Grit]]'' – [[Coen brothers|Joel Coen and Ethan Coen]]
+* ''[[Winter's Bone]]'' – [[Debra Granik]] and [[Anne Rosellini]]
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Animated Feature}}
+'''''[[Toy Story 3]]'''''
+* ''[[Despicable Me (film)|Despicable Me]]''
+* ''[[How to Train Your Dragon (2010 film)|How to Train Your Dragon]]''
+* ''[[The Illusionist (2010 film)|The Illusionist]]''
+* ''[[Tangled]]''
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Documentary Feature}}
+'''''[[Waiting for "Superman"]]'''''
+* ''[[Exit Through the Gift Shop]]''
+* ''[[Inside Job (2010 film)|Inside Job]]''
+* ''[[Joan Rivers: A Piece of Work]]''
+* ''[[Restrepo (film)|Restrepo]]''
+* ''[[The Tillman Story]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Action Movie}}
+'''''[[Inception]]'''''
+* ''[[Kick-Ass (film)|Kick-Ass]]''
+* ''[[Red (2010 film)|Red]]''
+* ''[[The Town (2010 film)|The Town]]''
+* ''[[Unstoppable (2010 film)|Unstoppable]]''
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Comedy Movie}}
+'''''[[Easy A]]'''''
+* ''[[Cyrus (2010 film)|Cyrus]]''
+* ''[[Date Night]]''
+* ''[[Get Him to the Greek]]''
+* ''[[I Love You Phillip Morris]]''
+* ''[[The Other Guys]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Foreign Language Film}}
+'''''[[The Girl with the Dragon Tattoo (2009 film)|The Girl with the Dragon Tattoo]]'' • [[Denmark]] / [[Germany]] / [[Sweden]]'''
+* ''[[Biutiful]]'' • [[Mexico]] / [[Spain]]
+* ''[[I Am Love (film)|I Am Love]]'' • [[Italy]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Art Direction}}
+'''''[[Inception]]'' – [[Guy Hendrix Dyas]] (Production Design) / [[Larry Dias]] and [[Doug Mowat (set decorator)|Doug Mowat]] (Set Decoration)'''
+* ''[[Alice in Wonderland (2010 film)|Alice in Wonderland]]'' – [[Robert Stromberg]] (Production Design) / [[Karen O'Hara]] (Set Decoration)
+* ''[[Black Swan (film)|Black Swan]]'' – [[Thérèse DePrez]] (Production Design) / Tora Peterson (Set Decoration)
+* ''[[The King's Speech]]'' – [[Eve Stewart]] (Production Design) / [[Judy Farr (set decorator)|Judy Farr]] (Set Decoration)
+* ''[[True Grit (2010 film)|True Grit]]'' – [[Jess Gonchor]] (Production Design) / [[Nancy Haigh]] (Set Decoration)
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Cinematography}}
+'''''[[Inception]]'' – [[Wally Pfister]]'''
+* ''[[127 Hours]]'' – [[Anthony Dod Mantle]] and [[Enrique Chediak]]
+* ''[[Black Swan (film)|Black Swan]]'' – [[Matthew Libatique]]
+* ''[[The King's Speech]]'' – [[Danny Cohen (cinematographer)|Danny Cohen]]
+* ''[[True Grit (2010 film)|True Grit]]'' – [[Roger Deakins]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Costume Design}}
+'''''[[Alice in Wonderland (2010 film)|Alice in Wonderland]]'' – [[Colleen Atwood]]'''
+* ''[[Black Swan (film)|Black Swan]]'' – Amy Westcott
+* ''[[The King's Speech]]'' – [[Jenny Beavan]]
+* ''[[True Grit (2010 film)|True Grit]]'' – [[Mary Zophres]]
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Editing}}
+'''''[[Inception]]'' – [[Lee Smith (film editor)|Lee Smith]]'''
+* ''[[127 Hours]]'' – [[Jon Harris (film editor)|Jon Harris]]
+* ''[[Black Swan (film)|Black Swan]]'' – [[Andrew Weisblum]]
+* ''[[The Social Network]]'' – [[Kirk Baxter]] and [[Angus Wall]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Makeup}}
+'''''[[Alice in Wonderland (2010 film)|Alice in Wonderland]]'''''
+* ''[[Black Swan (film)|Black Swan]]''
+* ''[[Harry Potter and the Deathly Hallows – Part 1]]''
+* ''[[True Grit (2010 film)|True Grit]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Score}}
+'''''[[The Social Network]]'' – [[Trent Reznor]] and [[Atticus Ross]]'''
+* ''[[Black Swan (film)|Black Swan]]'' – [[Clint Mansell]]
+* ''[[Inception]]'' – [[Hans Zimmer]]
+* ''[[The King's Speech]]'' – [[Alexandre Desplat]]
+* ''[[True Grit (2010 film)|True Grit]]'' – [[Carter Burwell]]
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Song}}
+'''"[[If I Rise]]" – ''[[127 Hours]]'''''
+* "[[I See the Light]]" – ''[[Tangled]]''
+* "Shine" – ''[[Waiting for "Superman"]]''
+* "[[We Belong Together (Randy Newman song)|We Belong Together]]" – ''[[Toy Story 3]]''
+* "[[You Haven't Seen the Last of Me]]" – ''[[Burlesque (2010 American film)|Burlesque]]''
+|-
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Sound}}
+'''''[[Inception]]'''''
+* ''[[127 Hours]]''
+* ''[[Black Swan (film)|Black Swan]]''
+* ''[[The Social Network]]''
+* ''[[Toy Story 3]]''
+| valign="top" width="50%" | {{Award category|#A07EC9|Best Visual Effects}}
+'''''[[Inception]]'''''
+* ''[[Alice in Wonderland (2010 film)|Alice in Wonderland]]''
+* ''[[Harry Potter and the Deathly Hallows – Part 1]]''
+* ''[[Tron: Legacy]]''
+|}
+
+===Best Picture Made for Television===
+'''''[[The Pacific (miniseries)|The Pacific]]'''''<ref>{{cite web |url=https://tvtonight.com.au/2011/01/the-pacific-wins-at-critics-choice-awards.html |title=The Pacific wins at Critic's Choice Awards |last=Knox |first=David |date=January 16, 2011 |publisher=[[TV Tonight]] |access-date=January 16, 2011}}</ref>
+* ''[[Temple Grandin (film)|Temple Grandin]]''
+* ''[[You Don't Know Jack (film)|You Don't Know Jack]]''
+
+===Joel Siegel Award===
+'''[[Matt Damon]]'''<ref>{{cite web |url=https://www.prnewswire.com/news-releases/matt-damon-to-receive-joel-siegel-award-at-the-16th-annual-critics-choice-movie-awards-112931899.html |title=Matt Damon to Receive Joel Siegel Award at the 16th Annual Critics' Choice Movie Awards |date=January 5, 2011 |publisher=[[PR Newswire]] |access-date=January 5, 2011}}</ref>
+
+===Music+Film Award===
+'''[[Quentin Tarantino]]'''<ref>{{cite web |url=https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-receive-critics-choice-69883/ |title=Quentin Tarantino to Receive First-Ever Critics' Choice Music+Film Award |last1=Powers |first1=Lindsay |last2=Kilday |first2=Gregg |date=January 11, 2011 |work=[[The Hollywood Reporter]] |access-date=January 11, 2011}}</ref>
+
+==Statistics==
+{| class="wikitable" rowspan="2" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="width:55px;"| Nominations
+! scope="col" style="text-align:center;"| Film
+|-
+| 12
+| ''[[Black Swan (film)|Black Swan]]''
+|-
+| rowspan="2" | 11
+| ''[[The King's Speech]]''
+|-
+| ''[[True Grit (2010 film)|True Grit]]''
+|-
+| 10
+| ''[[Inception]]''
+|-
+| 9
+| ''[[The Social Network]]''
+|-
+| 8
+| ''[[127 Hours]]''
+|-
+| 6
+| ''[[The Fighter]]''
+|-
+| rowspan="2" | 5
+| ''[[The Town (2010 film)|The Town]]''
+|-
+| ''[[Toy Story 3]]''
+|-
+| rowspan="3" | 4
+| ''[[Alice in Wonderland (2010 film)|Alice in Wonderland]]''
+|-
+| ''[[The Kids Are All Right (film)|The Kids Are All Right]]''
+|-
+| ''[[Winter's Bone]]''
+|-
+| rowspan="7" | 2
+| ''[[Blue Valentine (film)|Blue Valentine]]''
+|-
+| ''[[The Girl with the Dragon Tattoo (2009 film)|The Girl with the Dragon Tattoo]]''
+|-
+| ''[[Harry Potter and the Deathly Hallows – Part 1]]''
+|-
+| ''[[Kick-Ass (film)|Kick-Ass]]''
+|-
+| ''[[Let Me In (film)|Let Me In]]''
+|-
+| ''[[Tangled]]''
+|-
+| ''[[Waiting for "Superman"]]''
+|}
+
+{| class="wikitable" rowspan="2" style="text-align:center;" background: #f6e39c;
+|-
+! scope="col" style="width:55px;"| Wins
+! scope="col" style="text-align:center;"| Film
+|-
+| 6
+| ''[[Inception]]''
+|-
+| 4
+| ''[[The Social Network]]''
+|-
+| 3
+| ''[[The Fighter]]''
+|-
+| rowspan="2" | 2
+| ''[[Alice in Wonderland (2010 film)|Alice in Wonderland]]''
+|-
+| ''[[The King's Speech]]''
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://www.criticschoice.com/movie-awards/2011-critics-choice-movie-awards/ 16th Annual Critics' Choice Movie Awards (2011) // Best Picture: The Social Network] {{web archive |url=https://web.archive.org/web/20210723021522/http://www.criticschoice.com/movie-awards/2011-critics-choice-movie-awards/ |date=2021-07-23}} at [[Critics Choice Association]]
+
+{{BFCA Awards Chron}}
+
+{{DEFAULTSORT:Critics' Choice Awards, 16}}
+[[Category:Broadcast Film Critics Association Awards]]
+[[Category:2010 film awards]]

@@ -1,0 +1,155 @@
+{{Use mdy dates|date=February 2025}}
+{{DGA awards short description|works-year=2012}}
+{{Infobox award
+| name          = 65th Directors Guild of America Awards
+| date          = {{start date|2013|02|02}}
+| location      = [[Hollywood and Highland Center]], [[Los Angeles, California]]
+| country       = United States
+| presenter     = [[Directors Guild of America]]
+| host          = [[Kelsey Grammer]]
+| award1_type   = Best Director Feature Film:
+| award1_winner = ''[[Argo (2012 film)|Argo]]'' – [[Ben Affleck]]
+| award2_type   = Best Director Documentary:
+| award2_winner = ''[[Searching for Sugar Man]]'' – [[Malik Bendjelloul]]
+| previous      = [[64th Directors Guild of America Awards|64th]]
+| main          = [[Directors Guild of America Awards|DGA Awards]]
+| next          = [[66th Directors Guild of America Awards|66th]]
+}}
+
+The '''65th Directors Guild of America Awards''', honoring the outstanding directorial achievements in [[film director|film]]s, [[documentary film|documentary]] and [[television director|television]] in 2012, were presented on February 2, 2013, at the [[Hollywood and Highland Center]].<ref>{{cite web |url=https://www.hollywoodreporter.com/news/dga-awards-ben-affleck-named-417646 |title=DGA Awards: Ben Affleck Named Best Director for 'Argo' |last1=Couch |first1=Aaron |last2=Kilday |first2=Gregg |date=February 2, 2013 |work=[[The Hollywood Reporter]] |access-date=February 7, 2013}}</ref><ref>{{cite web |url=http://www.dga.org/News/PressReleases/2013/000213-DGA-Awards-Winners.aspx|title=Ben Affleck Wins DGA Feature Film Award For 'Argo'|publisher=[[Directors Guild of America]]|date=February 2, 2013 |access-date=January 7, 2014}}</ref> The ceremony was hosted by [[Kelsey Grammer]] for the second time.<ref>{{cite web|title=Kelsey Grammer to Host 65th Annual DGA Awards|url=https://www.dga.org/News/PressReleases/2012/121218-Kelsey-Grammer-to-Host-65th-Annual-DGA-Awards.aspx|publisher=Directors Guild of America|access-date=January 20, 2018|date=December 18, 2012}}</ref> The nominees for the feature film category were announced on January 8, 2013,<ref>{{cite web|title=DGA Award Nominations Announced|url=https://deadline.com/2013/01/directors-guild-award-nominations-2013-announced-list-399025/|website=Deadline Hollywood|access-date=January 20, 2018|date=January 8, 2013}}</ref> the nominations for the television and commercial categories were announced on January 9, 2013,<ref>{{cite news|last1=Ford|first1=Rebecca|title=DGA Awards TV Nominations Announced|url=https://www.hollywoodreporter.com/news/dga-awards-tv-nominations-announced-410237|access-date=January 20, 2018|work=The Hollywood Reporter|date=January 9, 2013}}</ref> and the nominees for documentary directing were announced on January 14, 2013.<ref>{{cite web|title=DGA Awards Unveils Documentary Nominees|url=https://deadline.com/2013/01/dga-awards-2013-documentary-nominees-list-403979/|website=Deadline Hollywood|access-date=January 20, 2018|date=January 14, 2013}}</ref>
+
+==Winners and nominees==
+
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Feature Film|Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Ben Affleck]] – ''[[Argo (2012 film)|Argo]]'''''
+* [[Kathryn Bigelow]] – ''[[Zero Dark Thirty]]''
+* [[Tom Hooper]] – ''[[Les Misérables (2012 film)|Les Misérables]]''
+* [[Ang Lee]] – ''[[Life of Pi (film)|Life of Pi]]''
+* [[Steven Spielberg]] – ''[[Lincoln (film)|Lincoln]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Documentaries|Documentaries]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Malik Bendjelloul]] – ''[[Searching for Sugar Man]]'''''
+* [[Kirby Dick]] – ''[[The Invisible War]]''
+* [[David France (writer)|David France]] – ''[[How to Survive a Plague]]''
+* [[Lauren Greenfield]] – ''[[The Queen of Versailles]]''
+* Alison Klayman – ''[[Ai Weiwei: Never Sorry]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Drama Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Rian Johnson]] – ''[[Breaking Bad]]'' for "[[Fifty-One]]"'''
+* [[Michael Cuesta]] – ''[[Homeland (TV series)|Homeland]]'' for "[[The Choice (Homeland)|The Choice]]"
+* [[Jennifer Getzinger]] – ''[[Mad Men]]'' for "[[A Little Kiss]]"
+* [[Lesli Linka Glatter]] – ''Homeland'' for "[[Q&A (Homeland)|Q&A]]"
+* [[Greg Mottola]] – ''[[The Newsroom (American TV series)|The Newsroom]]'' for "[[We Just Decided To]]"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Lena Dunham]] – ''[[Girls (TV series)|Girls]]'' for "Pilot"'''
+* [[Louis C.K.]] – ''[[Louie (U.S. TV series)|Louie]]'' for "New Year's Eve"
+* [[Mark Cendrowski]] – ''[[The Big Bang Theory]]'' for "[[The Date Night Variable]]"
+* [[Bryan Cranston]] – ''[[Modern Family]]'' for "[[Election Day (Modern Family)|Election Day]]"
+* [[Beth McCarthy-Miller]] – ''[[30 Rock]]'' for "[[Live from Studio 6H]]"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Television Film|Miniseries or TV Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Jay Roach]] – ''[[Game Change (film)|Game Change]]'''''
+* [[Greg Berlanti]] – ''[[Political Animals (miniseries)|Political Animals]]'' for "Pilot"
+* [[Philip Kaufman]] – ''[[Hemingway & Gellhorn]]''
+* [[Kevin Reynolds (director)|Kevin Reynolds]] – ''[[Hatfields & McCoys (miniseries)|Hatfields & McCoys]]''
+* [[Michael Rymer]] – ''[[American Horror Story: Asylum]]'' for "[[Dark Cousin]]"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Musical Variety|Musical Variety]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Glenn Weiss]] – ''[[66th Tony Awards|The 66th Annual Tony Awards]]'''''
+* Michael Dempsey – ''[[12-12-12: The Concert for Sandy Relief]]''
+* [[Don Roy King]] – ''[[Saturday Night Live]]'' for "Host: Mick Jagger"
+* [[Don Mischer]] – ''[[84th Academy Awards|The 84th Annual Academy Awards]]''
+* Chuck O'Neil – ''[[The Daily Show|The Daily Show with John Stewart]]'' for "Episode #17153"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Daytime Serials|Daytime Serials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Jill Mitwell]] – ''[[One Life to Live]]'' for "Between Heaven and Hell"'''
+* [[Albert Alarr]] – ''[[Days of Our Lives]]'' for "Trapped"
+* [[Larry Carpenter]] – ''[[General Hospital]]'' for "Bad Water"
+* [[William Ludel]] – ''General Hospital'' for "Magic Milo"
+* [[Scott McKinsey]] – ''General Hospital'' for "Shot Through The Heart"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Reality Programs|Reality Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Brian Smith – ''[[MasterChef (U.S. TV series)|MasterChef]]'' for "Episode #305"'''
+* Tony Croll – ''[[America's Next Top Model]]'' for "The Girl Who Becomes ''America's Next Top Model''"
+* Peter Ney – ''[[Face Off (American TV series)|Face Off]]'' for "Scene of the Crime"
+* [[J. Rupert Thompson]] – ''[[Stars Earn Stripes]]'' for "Amphibious Assault"
+* Tim Warren – ''[[Ink Master]]'' for "Episode 103"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Children's Programs|Children's Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Paul Hoen]] – ''[[Let It Shine (film)|Let It Shine]]'''''
+* [[Stuart Gillard]] – ''[[Girl vs. Monster]]''
+* [[Savage Steve Holland]] – ''[[Big Time Movie]]''
+* [[Jonathan Judge]] – ''[[Fred 3: Camp Fred]]''
+* [[Amy Schatz]] – ''Don't Divorce Me! Kids' Rules for Parents on Divorce''
+|}
+
+===Commercials===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Commercials|Commercials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Alejandro González Iñárritu]] – [[Procter & Gamble]]'s "Best Job"'''
+* [[Lance Acord]] – [[Nike, Inc.|Nike]]'s "Jogger" and "Greatness", [[Volkswagen]]'s "The Dog Strikes Back", and [[Levi Strauss & Co.|Levi's]]' "Thread"
+* Steve Ayson – [[Carlton Draught]]'s "Beer Chase"
+* Fredrik Bond – [[Puma (brand)|Puma]]'s "Surfer" and [[Budweiser]]'s "Eternal Optimism"
+* [[Tom Kuntz]] – [[Old Spice]]'s "Terry Crews Muscle Music" and [[DirecTV]]'s "Stray Animals", "Roadside Ditch" and "Platoon"
+|}
+
+===[[Directors Guild of America Lifetime Achievement Award – Feature Film|Lifetime Achievement in Feature Film]]===
+* [[Miloš Forman]]
+
+===Lifetime Achievement in News Direction===
+* Eric Shapiro
+
+===[[Frank Capra Achievement Award]]===
+* Susan Zwerman
+
+===Robert B. Aldrich Service Award===
+* [[Michael Apted]]
+
+===Franklin J. Schaffner Achievement Award===
+* Dency Nelson
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://www.dga.org/Awards/History/2010s/2012.aspx?value=2012|name=65th Annual Directors Guild of America Awards}}
+
+{{DGA Awards Chron}}
+
+{{DEFAULTSORT:Directors Guild of America Awards, 65}}
+[[Category:Directors Guild of America Awards]]
+[[Category:2012 film awards]]
+[[Category:2012 television awards]]
+[[Category:2012 in American cinema|Direct]]
+[[Category:2012 in American television|Direct]]
+[[Category:2013 awards in the United States]]
+[[Category:2012 guild awards]]

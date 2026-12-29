@@ -1,0 +1,149 @@
+{{Use mdy dates|date=February 2025}}
+{{DGA awards short description|works-year=2014}}
+{{Infobox award
+| name          = 67th Directors Guild of America Awards
+| date          = {{start date|2015|02|07}}
+| location      = [[Hyatt Regency Century Plaza]], [[Los Angeles, California]]
+| country       = United States
+| presenter     = [[Directors Guild of America]]
+| host          = [[Jane Lynch]]
+| award1_type   = Best Director Feature Film:
+| award1_winner = ''[[Birdman (film)|Birdman or (The Unexpected Virtue of Ignorance)]]'' – [[Alejandro González Iñárritu|Alejandro G. Iñárritu]]
+| award2_type   = Best Director Documentary:
+| award2_winner = ''[[Citizenfour]]'' – [[Laura Poitras]]
+| previous      = [[66th Directors Guild of America Awards|66th]]
+| main          = [[Directors Guild of America Awards|DGA Awards]]
+| next          = [[68th Directors Guild of America Awards|68th]]
+}}
+
+The '''67th Directors Guild of America Awards''', honoring the outstanding directorial achievements in [[film director|film]]s, [[documentary film|documentary]] and [[television director|television]] in 2014, were presented on February 7, 2015, at the [[Hyatt Regency Century Plaza]].<ref>{{cite news|last1=McNary|first1=Dave|title=DGA Awards: 'Birdman' Wins Best Feature Film for Alejandro Gonzalez Inarritu|url=https://variety.com/2015/film/awards/dga-award-winners-2015-1201427576/|access-date=January 19, 2018|work=Variety|date=February 7, 2015}}</ref><ref>{{cite web|url=https://deadline.com/2015/02/directors-guild-award-winners-2015-dga-winner-list-dga-awards-1201368698/ |title=DGA Awards Winners 2015 — Complete List |website=[[Deadline Hollywood]] |date=February 7, 2015 |access-date=February 8, 2015}}</ref><ref>{{cite web |title=67th Annual DGA Awards Winners |url=https://www.dga.org/News/PressReleases/2015/150207-DGA-Awards-Winners.aspx |publisher=Directors Guild of America |access-date=August 9, 2018 |date=February 7, 2015}}</ref> The ceremony was hosted by [[Jane Lynch]] for the second time.<ref>{{cite web|title=Jane Lynch Returning to Host 67th Annual DGA Awards|url=https://www.dga.org/News/PressReleases/2014/141215-Jane-Lynch-Returning-to-Host-67th-Annual-DGA-Awards.aspx|publisher=Directors Guild of America|access-date=January 19, 2018|date=December 15, 2014}}</ref> The nominees for the feature film category were announced on January 13, 2015<ref>{{cite web|url=https://deadline.com/2015/01/dga-awards-film-nominations-2015-directors-movies-full-list-1201348569/ |title=DGA Awards Film Nominations: Anderson, Eastwood, Inarritu, Linklater, Tyldum |website=[[Deadline Hollywood]] |date=January 13, 2015 |access-date=January 13, 2015}}</ref><ref>{{cite news |last1=McNary |first1=Dave |title=Directors Guild Nominations Announced |url=https://variety.com/2015/film/news/directors-guild-nominates-american-sniper-birdman-boyhood-imitation-game-grand-budapest-hotel-1201403859/ |access-date=August 9, 2018 |work=Variety |date=January 13, 2015}}</ref> and the nominations for directing achievements in television, documentaries and commercials were announced on January 14, 2015.<ref>{{cite web|url=https://deadline.com/2015/01/dga-awards-tv-nominations-full-list-1201349859/ |title=DGA Awards TV & Documentary: Jodie Foster, Louis C.K., Laura Poitras Among Nominees |website=[[Deadline Hollywood]] |date=January 14, 2015 |access-date=January 14, 2015}}</ref>
+
+==Winners and nominees==
+
+===Film===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Feature Film|Feature Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Alejandro González Iñárritu|Alejandro G. Iñárritu]] – ''[[Birdman (film)|Birdman or (The Unexpected Virtue of Ignorance)]]'''''
+* [[Wes Anderson]] – ''[[The Grand Budapest Hotel]]''
+* [[Clint Eastwood]] – ''[[American Sniper]]''
+* [[Richard Linklater]] – ''[[Boyhood (2014 film)|Boyhood]]''
+* [[Morten Tyldum]] – ''[[The Imitation Game]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Documentaries|Documentaries]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Laura Poitras]] – ''[[Citizenfour]]'''''
+* [[Dan Krauss]] – ''[[The Kill Team (2013 film)|The Kill Team]]''
+* John Maloof and Charlie Siskel – ''[[Finding Vivian Maier]]''
+* [[Jesse Moss (filmmaker)|Jesse Moss]] – ''[[The Overnighters]]''
+* [[Orlando von Einsiedel]] – ''[[Virunga (film)|Virunga]]''
+|}
+
+===Television===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Drama Series|Drama Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Lesli Linka Glatter]] – ''[[Homeland (TV series)|Homeland]]'' for "[[From A to B and Back Again]]"'''
+* [[Dan Attias]] – ''Homeland'' for "[[13 Hours in Islamabad]]"
+* [[Jodie Foster]] – ''[[House of Cards (U.S. TV series)|House of Cards]]'' for "Chapter 22"
+* [[Cary Fukunaga|Cary Joji Fukunaga]] – ''[[True Detective]]'' for "Who Goes There"
+* [[Alex Graves]] – ''[[Game of Thrones]]'' for "[[The Children (Game of Thrones)|The Children]]"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Comedy Series|Comedy Series]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Joey Soloway]] – ''[[Transparent (TV series)|Transparent]]'' for "Best New Girl"'''
+* [[Louis C.K.]] – ''[[Louie (U.S. TV series)|Louie]]'' for "Elevator, Part 6"
+* [[Jodie Foster]] – ''[[Orange Is the New Black]]'' for "Thirsty Bird"
+* [[Mike Judge]] – ''[[Silicon Valley (TV series)|Silicon Valley]]'' for "[[Minimum Viable Product (Silicon Valley)|Minimum Viable Product]]"
+* [[Gail Mancuso]] – ''[[Modern Family]]'' for "[[Las Vegas (Modern Family)|Las Vegas]]"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Television Film|Miniseries or TV Film]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Lisa Cholodenko]] – ''[[Olive Kitteridge (miniseries)|Olive Kitteridge]]'''''
+* [[Rob Ashford]] and [[Glenn Weiss]] – ''[[Peter Pan Live!]]''
+* [[Uli Edel]] – ''[[Houdini (miniseries)|Houdini]]''
+* [[Ryan Murphy (writer)|Ryan Murphy]] – ''[[The Normal Heart (film)|The Normal Heart]]''
+* [[Michael Wilson (director)|Michael Wilson]] – ''[[The Trip to Bountiful]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Series|Variety/Talk/News/Sports – Regularly Scheduled Programming]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Dave Diomedi – ''[[The Tonight Show Starring Jimmy Fallon]]'' for "Episode #1"'''
+* Paul G. Casey – ''[[Real Time with Bill Maher]]'' for "#1226"
+* [[Jim Hoskinson]] – ''[[The Colbert Report]]'' for "#11040"
+* [[Don Roy King]] – ''[[Saturday Night Live]]'' for "Host Jim Carrey/Musical Guest Iggy Azalea"
+* Chuck O'Neil – ''[[The Daily Show|The Daily Show with John Stewart]]'' for "Open-Carrying to the Midterms"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Variety Specials|Variety/Talk/News/Sports – Specials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Glenn Weiss]] – ''[[68th Tony Awards|The 68th Annual Tony Awards]]'''''
+* [[Hamish Hamilton (director)|Hamish Hamilton]] – ''[[86th Academy Awards|The 86th Annual Academy Awards]]''
+* [[Louis J. Horvitz]] – ''[[Kennedy Center Honors|The 37th Annual Kennedy Center Honors]]''
+* [[Des McAnuff]] – ''[[700 Sundays|Billy Crystal: 700 Sundays]]''
+* Rich Russo – ''[[Super Bowl XLVIII]]''
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Reality Programs|Reality Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''Anthony B. Sacco – ''The Chair'' for "The Test"'''
+* [[Bertram van Munster]], Jack Cannon, and [[Elise Doganieri]] – ''[[The Quest (2014 TV series)|The Quest]]'' for "One True Hero"
+* Neil DeGroot – ''[[The Biggest Loser (U.S. TV series)|The Biggest Loser]]'' for "Episode 1613"
+* Steve Hryniewicz – ''[[Top Chef]]'' for "The First Thanksgiving"
+* Adam Vetri – ''[[Steve Austin's Broken Skull Challenge]]'' for "Welcome to the Gun Show"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Children's Programs|Children's Programs]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Jonathan Judge]] – ''[[100 Things to Do Before High School]]'' for "Pilot"'''
+* [[Paul Hoen]] – ''[[How to Build a Better Boy]]''
+* Vince Marcello – ''[[An American Girl: Isabelle Dances Into the Spotlight]]''
+* [[Joey Mazzarino]] – ''[[Sesame Street]]'' for "4504 Numericon"
+* [[Amy Schatz]] – ''[[Saving My Tomorrow]]'' for "Part 1" and "Part 2"
+|}
+
+===Commercials===
+{| class=wikitable style="width="100%"
+|-
+! colspan="2" style="background:#abcdef;"| [[Directors Guild of America Award for Outstanding Directing – Commercials|Commercials]]
+|-
+| colspan="2" style="vertical-align:top;"|
+'''[[Nicolai Fuglsig]] – [[Guinness]]' "Sapeurs" and [[FEMA]]'s "Waiting"'''
+* [[Lauren Greenfield]] – [[Always (brand)|Always]]' "Always #LikeAGirl"
+* [[The Malloys|Brendan Malloy and Emmett Malloy]] – [[Nike, Inc.|Nike]]'s "The Huddle"
+* Daniel Mercadante and Katina Hubbard – [[Dick's Sporting Goods]]' "Sports Matter" and [[Facebook]]'s "We Are Not Alone" and "Big Sister"
+* [[Noam Murro]] – [[Dodge]]'s "Ahead of Their Time" and Guinness' "Empty Chair"
+|}
+
+===Lifetime Achievement in Television===
+* [[James Burrows]]
+* [[Robert Butler (director)|Robert Butler]]
+
+===[[Frank Capra Achievement Award]]===
+* Phillip M. Goldfarb
+
+===Franklin J. Schaffner Achievement Award===
+* Julie E. Gelfand
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|url=https://www.dga.org/Awards/History/2010s/2014.aspx?value=2014|name=67th Annual Directors Guild of America Awards}}
+
+{{DGA Awards Chron}}
+
+{{DEFAULTSORT:Directors Guild Of America Awards, 67}}
+[[Category:Directors Guild of America Awards]]
+[[Category:2014 film awards]]
+[[Category:2014 television awards]]
+[[Category:2014 in American cinema]]
+[[Category:2014 in American television]]
+[[Category:2015 awards in the United States]]

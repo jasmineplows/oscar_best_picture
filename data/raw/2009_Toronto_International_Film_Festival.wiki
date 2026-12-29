@@ -1,0 +1,461 @@
+{{Short description|Annual Canadian film festival}}
+{{Infobox film festival
+| name           = 2009 Toronto International Film Festival
+| image          = 2009 Toronto International Film Festival poster.jpg
+| caption        = Festival poster
+| host           = Toronto International Film Festival Group
+| number         = 300&ndash;400
+| opening        = ''[[Creation (2009 film)|Creation]]''
+| closing        = ''[[The Young Victoria]]''
+| location       = [[Toronto]], Ontario, Canada
+| language       = International
+| date           = {{Start date|2009|09|10}}–{{End date|2009|09|19}}
+| website        = [http://tiff.net/ tiff.net] 
+| previous       = [[2008 Toronto International Film Festival|2008]]
+| next           = [[2010 Toronto International Film Festival|2010]]
+}}
+
+The 34th annual [[Toronto International Film Festival]] (TIFF) was held in [[Toronto]], [[Ontario]], Canada between September 10 and September 19, 2009. The opening night gala presented the [[Charles Darwin]] biography ''[[Creation (2009 film)|Creation]]''. ''[[The Young Victoria]]'', based on the early years of [[Queen Victoria]], closed the festival on September 19.<ref>{{cite web|url=http://www.thegate.ca/front-page/04984/creation-will-open-2009-tiff/ |title='Creation' will open 2009 TIFF |website=[[TheGATE.ca]] |access-date=July 18, 2009 |archive-url=https://web.archive.org/web/20090722035224/http://www.thegate.ca/front-page/04984/creation-will-open-2009-tiff/ |archive-date=July 22, 2009 |url-status=live |date=July 18, 2009 |author=W. Andrew Powell }}</ref><ref>{{cite web|url=http://tiff.net/pdfs/TIFF2009AnnualReport.pdf|title=2009 Toronto International Film Festival Annual report|access-date=October 11, 2013}}</ref>
+
+==About the 2009 Festival==
+TIFF is a non-profit organization whose goal is to change the way people look at the world through film.  The festival is Canada's largest film festival, receiving 4,209 submissions in 2008.  Of this total, 312 films were screened coming from 64 different countries.  TIFF creates an annual economic impact of $135 million CAD.  Aided by over 2,000 volunteers, 100 full-time staff members and 500 seasonal or part-time staff are responsible for organizing the festival.  Two screenings of each of the invited films are presented to the public and at least one screening is provided for press and industry.  The 2009 festival contained 19 different Programmes, or categories of films.  After the ten days of film, the Awards reception was held at Intercontinental Hotel on Front Street in Toronto.
+
+Perhaps the most prestigious of the awards was bestowed to [[Lee Daniels]]'s ''[[Precious (film)|Precious]]'': based on the novel ''Push'' by Sapphire.  This award was the 2009 Cadillac People's Choice Award and is based solely on votes by Festival audiences.  This award carries a $15,000 cash prize and also comes with a custom made award from [[Cadillac]].  It is widely considered to be the most prestigious because it has had the greatest impact on audiences and inspires film distributors to sign the winning film for larger international releases.  Last year's winner ''[[Slumdog Millionaire]]'' directed by [[Danny Boyle]], went on to reap huge international spotlight which culminated at the 2009 [[Academy Awards]] where it won [[Academy Award for Best Picture|Best Picture]]. Lee Daniel's ''Precious'' was also a big Oscar contender as it was nominated for Best Picture and Best Director, however it lost to ''[[The Hurt Locker]]'' and its helmer [[Kathryn Bigelow]].  The First runner-up was [[Bruce Beresford]]'s ''[[Mao's Last Dancer (film)|Mao's Last Dancer]]'' and the second runner-up was [[Jean-Pierre Jeunet]]'s ''[[Micmacs (film)|Micmacs]]''.
+
+The City of Toronto and Astral Media's The Movie Network Award for Best Canadian Feature Film went to ''[[Cairo Time]]'' directed by [[Ruba Nadda]].  Sponsored by Astral Media's the Movie Network and the City of Toronto, this award came with a cash prize of $30,000.
+
+Future endeavors by the TIFF will be aided by the ongoing construction of TIFF [[Bell Lightbox]], a {{convert|1750000|sqft|m2|adj=on}} facility with an estimated annual economic impact of over $200 million.  Complete with 5 cinemas, learning studios, galleries and a rooftop lounge, this will become the hub of TIFF in 2010 when construction is scheduled to be completed.
+
+===Controversy over Tel Aviv spotlight===
+More than 1,500 people, including prominent filmmakers, academics, and writers signed a letter of protest directed at the Toronto International Film Festival regarding its decision to spotlight [[Tel Aviv]] and the work of 10 Israeli filmmakers.<ref>{{cite web |url=http://www.democracynow.org/2009/9/14/no_celebration_of_occupation_1_500 |title=No Celebration of Occupation: 1,500 Artists and Writers Sign Letter Protesting Toronto Film Festival Decision to Spotlight Tel Aviv |work=[[Democracy Now!]] |date=September 14, 2009 |access-date=May 11, 2013}}</ref><ref name="GlobeAndMailSept82009">{{cite news |url=https://www.theglobeandmail.com/news/arts/tiff-2009/tiff-focus-on-tel-aviv-draws-protests/article1273755/ |title=TIFF focus on Tel Aviv draws protests |newspaper=[[The Globe and Mail]] |date=September 2, 2009 |first=Michael |last=Posner |access-date=May 11, 2013}}</ref>  The protest leaders emphasized that it is not a call for a boycott.<ref>{{cite news|url=https://www.theglobeandmail.com/news/opinions/we-dont-feel-like-celebrating-with-israel-this-year/article1278582/ |title=We don't feel like celebrating with Israel this year |newspaper=The Globe and Mail |date=September 7, 2009 |access-date=September 15, 2009 |archive-url=https://web.archive.org/web/20090911034210/http://www.theglobeandmail.com/news/opinions/we-dont-feel-like-celebrating-with-israel-this-year/article1278582/ |archive-date=September 11, 2009 |first=Naomi |last=Klein |url-status=live }}</ref><ref name="JVFP">{{cite web |url=http://www.jewishvoiceforpeace.org/publish/article_1212.shtml |title=Fighting the Lies- Toronto International Film Festival |work=[[Jewish Voice for Peace]] |access-date=September 15, 2009 |archive-url=https://web.archive.org/web/20090914043947/http://www.jewishvoiceforpeace.org/publish/article_1212.shtml |archive-date=September 14, 2009 |url-status=dead |df=mdy-all }}</ref>  The original protest letter in part reads:<blockquote>
+
+:"As members of the Canadian and international film, culture and media arts communities, we are deeply disturbed by [TIFF's] decision to host a celebratory spotlight on Tel Aviv.  We protest that TIFF, whether intentionally or not, has become complicit in the Israeli propaganda machine. We do not protest the individual Israeli filmmakers included in City to City, nor do we in any way suggest that Israeli films should be unwelcome at TIFF. However, especially in the wake of this year's brutal assault on Gaza, we object to the use of such an important international festival in staging a propaganda campaign on behalf of what South African Archbishop Desmond Tutu, former US President Jimmy Carter, and UN General Assembly President Miguel d'Escoto Brockmann have all characterized as an apartheid regime."<ref name="GlobeAndMailSept82009"/><ref>{{cite book|last=Lim|first=Audrea|publisher=Verso Books|title=The Case for Sanctions Against Israel|pages=72|author2=Joel Beinin|author2-link=Joel Beinin}}</ref><ref>{{cite web |url=https://torontodeclaration.blogspot.com/2009/09/toronto-declaration-no-celebration-of.html |title=The Toronto Declaration: No Celebration of Occupation |date=September 9, 2009 |access-date=May 11, 2013 |work=[[Blogger (service)|Blogger]]}}</ref><ref>{{cite web |url=http://www.alternet.org/story/143443/an_historical_shift%3A_american_jews_rethink_israel?paging=off |title=An Historical Shift: American Jews Rethink Israel |date=October 22, 2009 |work=[[AlterNet]] |first1=Philip |last1=Weiss |first2=Adam |last2=Horowitz |access-date=May 11, 2013}}</ref></blockquote>
+
+The signatories and supporters include [[Ken Loach]], [[David Byrne]], [[Naomi Klein]], [[Alice Walker]], [[Jane Fonda]], [[Wallace Shawn]], [[Danny Glover]],<ref name="GlobeAndMailSept82009"/> [[John Greyson]],<ref name="CBCNewsAug282009"/> [[Viggo Mortensen]] and the American Jewish group [[Jewish Voice for Peace]].<ref name="JVFP"/>
+
+[[John Greyson]]'s letter of protest highlighted an interview "Israeli Consul General Amir Gissin gave to ''[[Canadian Jewish News]]'' in which he described the TIFF spotlight as a culmination of his year-long [[Brand Israel]] campaign, which included ads on buses, radio and television."<ref name="CBCNewsAug282009">{{cite web |url=https://www.cbc.ca/news/entertainment/canadian-director-protests-tiff-tel-aviv-spotlight-1.789117 |title=Canadian director protests TIFF Tel Aviv spotlight |work=[[CBC News]] |date=August 29, 2009 |access-date=May 11, 2013}}</ref><ref>[http://www.cjnews.com/index2.php?option=com_content&task=view&id=15198&pop=1&page=0&Itemid=86 Brand Israel set to launch in GTA] {{webarchive|url=https://web.archive.org/web/20090912044103/http://www.cjnews.com/index2.php?option=com_content&task=view&id=15198&pop=1&page=0&Itemid=86 |date=2009-09-12 }}, ''[[Canadian Jewish News]]'', August 21, 2009.</ref> Greyson claims that "This isn't the right year to celebrate Brand Israel, or to demonstrate an ostrich-like indifference to the realities (cinematic and otherwise) of the region, or to pointedly ignore the international economic boycott campaign against Israel."<ref name="CBCNewsAug282009"/>
+
+The protest letter was met with condemnation by some, such as [[Simcha Jacobovici]], "a Toronto filmmaker who recently moved with his family to Israel, noted in a statement that the Palestinian government in Gaza had recently called a U.N. proposal to teach the Holocaust in Palestinian schools a war crime."  Jacobovici asked "Why does [protest supporter John Greyson] want to align himself with Holocaust deniers?"<ref name="GlobeAndMailSept82009"/>  Others accused those who signed the protest letter as engaging in a boycott of Israel films.<ref name="GlobeAndMailSept82009"/>
+
+Rabbi [[Marvin Hier]], the founder of the [[Simon Wiesenthal Center]], has stated that "it is clear that the script [the protesters] are reading from might as well have been written by [[Hamas]]."<ref>{{cite news|url=https://www.thestar.com/comment/article/693960 |title=To criticize Israel is a dangerous thing in today's Canada |newspaper=[[Toronto Star]] |date=September 11, 2009 |access-date=September 15, 2009 |archive-url=https://web.archive.org/web/20090918121232/http://thestar.com/comment/article/693960 |archive-date=September 18, 2009 |url-status=dead |first=Kathy |last=Wazana }}</ref>
+
+Patrick Goldstein, writing in the ''[[Los Angeles Times]]'', wrote against the protest and made an analogy to actions by musician [[Paul Simon]]:
+:"At the height of apartheid in South Africa, Paul Simon made "Graceland", an album of glorious music with South African musicians. He was criticized at the time for breaking a worldwide cultural boycott, but Simon believed that exposing the musicians' gifts to the world far outweighed any tacit endorsement his use of South African musicians would have provided for the country's repressive regime.  History long ago proved him right. The same openness should apply to a film festival."<ref>{{cite news |url=http://www.latimes.com/entertainment/news/la-et-bigpicture12-2009sep12,0,6666441.story |title=Protest over Israel roils Toronto Film Festival |newspaper=[[Los Angeles Times]] |date=September 12, 2009 |first=Patrick |last=Goldstein |access-date=May 11, 2013}}</ref>
+
+In response to the protest, a number of Hollywood stars circulated a counter-protest letter on September 15, 2009.  This letter,  which appeared simultaneously in the ''[[Los Angeles Times]]'' and the ''[[Toronto Star]]'', included signatories [[Jerry Seinfeld]], [[Sacha Baron Cohen]], [[Natalie Portman]], [[Jason Alexander]], [[Lisa Kudrow]], [[Lenny Kravitz]], [[Patricia Heaton]], [[Jacob Richler]], [[Noah Richler]], [[George F. Walker]] and [[Moses Znaimer]]. The letter said:<blockquote>Anyone who has actually seen recent Israeli cinema, movies that are political and personal, comic and tragic, often critical, knows they are in no way a propaganda arm for any government policy. Blacklisting them only stifles the exchange of cultural knowledge that artists should be the first to defend and protect.<ref name=haaretz>{{cite news|url=https://www.haaretz.com/hasen/spages/1114902.html |title=Hollywood Jews hit back at protest of Toronto Film Fest |first1=Natasha |last1=Mozgovaya |first2=Itamar |last2=Zohar |work=[[Haaretz]] |date=16 September 2009 |access-date=28 November 2009 <!--DASHBot--> |archive-url=https://web.archive.org/web/20091203072254/http://www.haaretz.com/hasen/spages/1114902.html |archive-date=3 December 2009 |url-status=dead }}</ref></blockquote>
+
+Jane Fonda, in a posting on ''Huffington Post'', says that she now regrets some of the language used in the original protest letter and how it "was perhaps too easily misunderstood. It certainly has been wildly distorted. Contrary to the lies that have been circulated, the protest letter was not demonizing Israeli films and filmmakers."  She continued writing "the greatest 're-branding' of Israel would be to celebrate that country's long standing, courageous and robust peace movement by helping to end the blockade of Gaza through negotiations with all parties to the conflict, and by stopping the expansion of West Bank settlements. That's the way to show Israel's commitment to peace, not a PR campaign. There will be no two-state solution unless this happens."<ref>{{cite web |url=https://www.huffpost.com/entry/expanding-the-narrative_b_286406 |title=Expanding the Narrative |first=Jane |last=Fonda |author-link=Jane Fonda |work=[[The Huffington Post]] |date=September 14, 2009 |archive-date=September 16, 2009 |archive-url=https://web.archive.org/web/20090916182223/http://www.huffingtonpost.com/jane-fonda/expanding-the-narrative_b_286406.html |url-status=live |access-date=May 11, 2013}}</ref>
+
+==Awards==
+{| class="wikitable"
+|-
+! Award<ref>{{cite web |url=http://tiff.net/thefestival/about/awards/awards2009 |title=2009 Toronto International Film Festival Winners |archive-url=https://web.archive.org/web/20131112210849/http://tiff.net/thefestival/about/awards/awards2009 |website=tiff.net |archive-date=November 12, 2013}}</ref><ref>{{cite web |url=http://tiff.net/press/pressreleases/2009/festival-closes-2009-edition-with-awards-announcement |title=Festival Closes 2009 Edition With Awards Announcement |archive-url=https://web.archive.org/web/20131112205938/http://tiff.net/press/pressreleases/2009/festival-closes-2009-edition-with-awards-announcement |archive-date=November 12, 2013 |website=tiff.net |date=October 10, 2013}}</ref>
+! Film
+! Director
+|-
+| People's Choice Award
+| ''[[Precious (film)|Precious]]''
+| [[Lee Daniels]]
+|-
+| People's Choice Award First Runner Up
+| ''[[Mao's Last Dancer (film)|Mao's Last Dancer]]''
+| [[Bruce Beresford]]
+|-
+| People's Choice Award Second Runner Up
+| ''[[Micmacs (film)|Micmacs]]''
+| [[Jean-Pierre Jeunet]]
+|-
+| People's Choice Award, Documentary Winner
+| ''[[The Topp Twins: Untouchable Girls]]''
+| [[Leanne Pooley]]
+|-
+| People's Choice Award, Documentary Runner Up
+| ''[[Capitalism: A Love Story]]''
+| [[Michael Moore]]
+|-
+| People's Choice Award, Midnight Madness Winner
+| ''[[The Loved Ones (film)|The Loved Ones]]'' 
+| Sean Byrne
+|-
+| People's Choice Award, Midnight Madness Runner Up
+| ''[[Daybreakers]]'' 
+| [[Michael Spierig]] and [[Peter Spierig]]
+|-
+| Best Canadian Feature Film
+| ''[[Cairo Time]]''
+| [[Ruba Nadda]]
+|-
+| Best Canadian Feature Film - Special Jury Citation
+| ''[[The Legacy (2009 film)|The Legacy]] (La Donation)''
+| [[Bernard Émond]]
+|-
+| Best Canadian Short Film
+| ''[[Danse Macabre (2009 film)|Danse Macabre]]''
+| [[Pedro Pires (director)|Pedro Pires]]
+|-
+| Best Canadian Short Film - Special Mention
+| ''[[The Armoire]]''
+| [[Jamie Travis]]
+|-
+| Best Canadian First Feature Film
+| ''[[The Wild Hunt (film)|The Wild Hunt]]''
+| [[Alexandre Franchi]]
+|-
+| [[FIPRESCI]] Discovery
+| ''[[The Man Beyond the Bridge]]''
+|[[Laxmikant Shetgaonkar]]
+|-
+| FIPRESCI Special Presentations
+| ''[[Hadewijch (film)|Hadewijch]]''
+| [[Bruno Dumont]]
+|}
+
+==Programme==
+
+===Galas===
+* ''[[Agora (film)|Agora]]'' by [[Alejandro Amenabar]]
+* ''[[Chloe (2009 film)|Chloe]]'' by [[Atom Egoyan]]
+* ''[[Coco Chanel and Igor Stravinsky]]'' by [[Jan Kounen]]
+* ''[[Cooking with Stella]]'' by [[Dilip Mehta]]
+* ''[[Creation (2009 film)|Creation]]'' by [[Jon Amiel]]
+* ''[[The Damned United]]'' by [[Tom Hooper (director)|Tom Hooper]]
+* ''[[Dil Bole Hadippa]]'' by [[Anurag Singh (director)|Anurag Singh]]
+* ''[[Dorian Gray (2009 film)|Dorian Gray]]'' by [[Oliver Parker]]
+* ''[[Get Low (film)|Get Low]]'' by [[Aaron Schneider]]
+* ''[[I, Don Giovanni]]'' by [[Carlos Saura]]
+* ''[[The Imaginarium of Doctor Parnassus]]'' by [[Terry Gilliam]]
+* ''[[Max Manus (film)|Max Manus]]'' by [[Espen Sandberg]] and [[Joachim Roenning]]
+* ''[[The Men Who Stare at Goats (film)|The Men Who Stare at Goats]]'' by [[Grant Heslov]]
+* ''[[Micmacs (film)|Micmacs]]'' by [[Jean-Pierre Jeunet]]
+* ''[[Mother and Child (2009 film)|Mother and Child]]'' by [[Rodrigo García (director)|Rodrigo García]]
+* ''[[The Other Woman (2009 film)|The Other Woman]]'' by [[Don Roos]]
+* ''[[Phantom Pain (film)|Phantom Pain]]'' by {{ill|Matthias Emcke|de}}
+* ''[[Precious (film)|Precious]]'' by [[Lee Daniels]]
+* ''[[The Private Lives of Pippa Lee]]'' by [[Rebecca Miller]]
+* ''[[What's Your Raashee?]]'' by [[Ashutosh Gowariker]]
+* ''[[The Young Victoria]]'' by [[Jean-Marc Vallée]]
+
+===Special presentations===
+* ''[[Baarìa - La porta del vento|Baaria]]'' by [[Giuseppe Tornatore]]
+* ''[[Bad Lieutenant: Port of Call New Orleans]]'' by [[Werner Herzog]]
+* ''[[The Boys Are Back (film)|The Boys are Back]]'' by [[Scott Hicks (director)|Scott Hicks]]
+* ''[[Bright Star (film)|Bright Star]]'' by [[Jane Campion]]
+* ''[[Broken Embraces]]'' by [[Pedro Almodóvar]]
+* ''[[Cairo Time]]'' by [[Ruba Nadda]]
+* ''[[Capitalism: A Love Story]]'' by [[Michael Moore]]
+* ''[[City of Life and Death]]'' by [[Lu Chuan]]
+* ''[[Cracks (2009 film)|Cracks]]'' by [[Jordan Scott (filmmaker)|Jordan Scott]]
+* ''[[Defendor]]'' by [[Peter Stebbings]]
+* ''[[An Education]]'' by [[Lone Scherfig]]
+* ''[[The Front Line (2009 film)|The Front Line]]'' by [[Renato De Maria]]
+* ''[[Glorious 39]]'' by [[Stephen Poliakoff]]
+* ''[[Good Hair (film)|Good Hair]]'' by [[Jeff Stilson]]
+* ''[[The Good Heart]]'' by [[Dagur Kari]]
+* ''[[Hadewijch]]'' by [[Bruno Dumont]]
+* ''[[Harry Brown (film)|Harry Brown]]'' by [[Daniel Barber (director)|Daniel Barber]]
+* ''[[The Hole (2009 film)|The Hole]]'' by [[Joe Dante]]
+* ''[[Hugh Hefner: Playboy, Activist and Rebel]]'' by [[Brigitte Berman]]
+* ''[[I Killed My Mother]]'' by [[Xavier Dolan]]
+* ''[[The Informant!]]'' by [[Steven Soderbergh]]
+* ''[[The Invention of Lying]]'' by [[Ricky Gervais]] and [[Matthew Robinson (director)|Matthew Robinson]]
+* ''[[The Joneses]]'' by [[Derrick Borte]]
+* ''[[Kamui]]'' by [[Yoichi Sai]]
+* ''[[L'affaire Farewell]]'' by [[Christian Carion]]
+* ''[[Leaves of Grass (film)|Leaves of Grass]]'' by [[Tim Blake Nelson]]
+* ''[[Les derniers jours du monde]]'' by [[Arnaud Larrieu]] and [[Jean-Marie Larrieu]]
+* ''[[Life During Wartime (film)|Life During Wartime]]'' by [[Todd Solondz]]
+* ''[[London River]]'' by [[Rachid Bouchareb]]
+* ''[[Mao's Last Dancer (film)|Mao's Last Dancer]]'' by [[Bruce Beresford]]
+* ''[[Moloch Tropical]]'' by [[Raoul Peck]]
+* ''[[Mother (2009 film)|Mother]]'' by [[Bong Joon-ho]]
+* ''[[My Son, My Son, What Have Ye Done]]'' by [[Werner Herzog]]
+* ''[[Mr. Nobody (film)|Mr. Nobody]]'' by [[Jaco Van Dormael]]
+* ''[[Ondine (film)|Ondine]]'' by [[Neil Jordan]]
+* ''[[Partir]]'' by [[Catherine Corsini]]
+* ''[[Perrier's Bounty]]'' by [[Ian Fitzgibbon]]
+* ''[[A Prophet]]'' by [[Jacques Audiard]]
+* ''[[The Road (2009 film)|The Road]]'' by [[John Hillcoat]]
+* ''[[Road, Movie]]'' by [[Dev Benegal]]
+* ''[[Scheherazade Tell Me a Story]]'' by [[Yousry Nasrallah]]
+* ''[[The Secret in Their Eyes]]'' by [[Juan José Campanella]]
+* ''[[A Serious Man]]'' by [[Joel Coen]] and [[Ethan Coen]]
+* ''[[A Single Man]]'' by [[Tom Ford]]
+* ''[[Solitary Man (film)|Solitary Man]]'' by [[Brian Koppelman]] and [[David Levien]]
+* ''[[Soul Kitchen (film)|Soul Kitchen]]'' by [[Fatih Akın]]
+* ''[[The Traveller (2009 film)|The Traveller]]'' by [[Ahmad Maher (director)|Ahmed Maher]]
+* ''[[Triage (film)|Triage]]'' by [[Danis Tanovic]]
+* ''[[The Trotsky]]'' by [[Jacob Tierney]]
+* ''[[Up in the Air (2009 film)|Up in the Air]]'' by [[Jason Reitman]]
+* ''[[Valhalla Rising (film)|Valhalla Rising]]'' by [[Nicolas Winding Refn]]
+* ''[[Vengeance (2009 film)|Vengeance]]'' by [[Johnnie To]]
+* ''[[The Vintner's Luck (film)|The Vintner's Luck]]'' by [[Niki Caro]]
+* ''[[The Waiting City]]'' by [[Claire McCarthy]]
+* ''[[Wheat (film)|Wheat]]'' by [[He Ping (director)|He Ping]]
+* ''[[Whip It!]]'' by [[Drew Barrymore]]
+* ''[[Women Without Men (2009 film)|Women Without Men]]'' by [[Shirin Neshat]]
+* ''[[Youth in Revolt (film)|Youth in Revolt]]'' by [[Miguel Arteta]]
+
+===City to City===
+* ''[[Bena (film)|Bena]]'' by [[Niv Klainer]]
+* ''[[Blaumilch Canal|Big Dig]]'' by [[Ephraim Kishon|Efraim Kishon]]
+* ''[[Big Eyes (1974 film)|Big Eyes]]'' by [[Uri Zohar]]
+* ''[[The Bubble (2006 film)|The Bubble]]'' by [[Eytan Fox]]
+* ''[[A History of Israeli Cinema - Part 1]]'' by [[Raphael Nadjari]]		
+* ''[[A History of Israeli Cinema - Part 2]]'' by [[Raphael Nadjari]]
+* ''[[Jaffa (2009 film)|Jaffa]]'' by [[Keren Yedaya]]
+* ''[[Kirot]]'' by [[Danny Lerner]]
+* ''[[Life According to Agfa]]'' by [[Assi Dayan]]
+* ''[[Phobidilia]]'' by [[Yoav Paz]] and [[Doron Paz]]
+
+===Contemporary World Cinema===
+* ''[[25 Carat]]'' by Patxi Amezcua
+* ''[[Adrift (2009 Vietnamese film)|Adrift]]'' by [[:vi:Bùi Thạc Chuyên|Bùi Thạc Chuyên]]
+* ''[[Ajami (film)|Ajami]]'' by [[Scandar Copti]] and Yaron Shani
+* ''[[At the End of Daybreak]]'' by Ho Yuhang
+* ''[[Backyard (film)|Backyard]]'' by [[Carlos Carrera]]
+* ''[[Balibo (film)|Balibo]]'' by [[Robert Connolly]]
+* ''Beyond the Circle'' by Golam Rabbany
+* ''[[Blessed (2009 film)|Blessed]]'' by [[Ana Kokkinos]]
+* ''[[Bran Nue Dae (film)|Bran Nue Dae]]'' by [[Rachel Perkins]]
+* ''[[Castaway on the Moon]]'' by [[Lee Hae-jun]]
+* ''[[Cell 211]]'' by [[Daniel Monzón]]
+* ''[[Cole (film)|Cole]]'' by [[Carl Bessai]]
+* ''[[Deliver Us from Evil (2009 film)|Deliver Us from Evil]]'' by [[Ole Bornedal]]
+* ''[[Dogtooth (film)|Dogtooth]]'' by [[Yorgos Lanthimos]]
+* ''[[Down for Life (film)|Down for Life]]'' by [[Alan Jacobs (filmmaker)|Alan Jacobs]]
+* ''[[The Double Hour]]'' by [[Giuseppe Capotondi]]
+* ''[[Excited (film)|Excited]]'' by [[Bruce Sweeney]]
+* ''[[Eyes Wide Open (2009 film)|Eyes Wide Open]]'' by [[Haim Tabakman]]
+* ''[[Giulia Doesn't Date at Night]]'' by [[Giuseppe Piccioni]]
+* ''[[A Gun to the Head]]'' by [[Blaine Thurier]]
+* ''[[Heiran]]'' by [[Shalizeh Arefpour]]
+* ''[[Help Gone Mad]]'' by [[Boris Khlebnikov]]
+* ''[[High Life (2009 film)|High Life]]'' by [[Gary Yates (director)|Gary Yates]]
+* ''[[The House of Branching Love]]'' by [[Mika Kaurismäki]]
+* ''[[Huacho]]'' by [[Alejandro Fernández Alemendras]]
+* ''I Am Not Your Friend'' by [[György Pálfi]]
+* ''[[If I Knew What You Said]]'' by Mike Sandejas
+* ''[[Jean Charles (film)|Jean Charles]]'' by [[Henrique Goldman]]
+* ''[[The Last Days of Emma Blank]]'' by [[Alex van Warmerdam]]
+* ''[[Like You Know It All]]'' by [[Hong Sang-soo|Hong Sangsoo]]
+* ''[[Lourdes (2009 film)|Lourdes]]'' by [[Jessica Hausner]]
+* ''[[Men on the Bridge]]'' by [[Asli Özge]]
+* ''[[My Year Without Sex]]'' by [[Sarah Watt]]
+* ''[[Passenger Side]]'' by [[Matt Bissonnette (director)|Matt Bissonnette]]
+* ''[[Father of My Children|Le Père de mes enfants]]'' by [[Mia Hansen-Løve]]
+* ''[[Police, Adjective]]'' by [[Corneliu Porumboiu]]
+* ''[[Prince of Tears (film)|Prince of Tears]]'' by [[Yonfan]]
+* ''[[Rabia (film)|Rabia]]'' by [[Sebastián Cordero]]
+* ''[[Same Same but Different]]'' by [[Detlev Buck]]
+* ''[[Sawasdee Bangkok]]'' by [[Wisit Sasanatieng]]
+* ''The Search'' by Wan Ma Cai Dan
+* ''[[Shameless (2008 film)|Shameless]]'' by [[Jan Hřebejk]]
+* ''[[Slovenian Girl]]'' by [[Damjan Kozole]]
+* ''[[Suck (film)|Suck]]'' by [[Robert Stefaniuk]]
+* ''[[Tales from the Golden Age]]'' by [[Hanno Höfer]], [[Cristian Mungiu]], [[Constantin Popescu (director)|Constantin Popescu]], Ioana Uricaru, Răzvan Mărculescu
+* ''[[Tanner Hall (film)|Tanner Hall]]'' by [[Francesca Gregorini]] and [[Tatiana von Fürstenberg]]
+* ''[[The Time That Remains]]'' by [[Elia Suleiman]]
+* ''[[V.O.S (film)|V.O.S]]'' by [[Cesc Gay]]
+* ''[[The Wind Journeys]]'' by [[Ciro Guerra]]
+<ref>{{cite web|url=https://www.indiewire.com/news/general-news/tiff-list-torontos-complete-2009-lineup-69979/|title=TIFF List: Toronto’s Complete 2009 Lineup|date=August 27, 2009|access-date=December 13, 2024|author=Peter Knegt|website=[[IndieWire]]|archive-url=https://web.archive.org/web/20230520193340/https://www.indiewire.com/news/general-news/tiff-list-torontos-complete-2009-lineup-69979/|archive-date=20 May 2023|url-status=live}}</ref>
+
+===Discovery===
+* ''[[Angel (2009 film)|Angel]]'' by [[Margreth Olin]]
+* ''[[Applause (2009 film)|Applause]]'' by [[Martin Zandvliet]]
+* ''[[Bare Essence of Life]]'' by [[Satoko Yokohama]]
+* ''[[Beautiful Kate]]'' by [[Rachel Ward]]
+* ''[[A Brand New Life (2009 film)|A Brand New Life]]'' by [[Ounie Lecomte]]
+* ''{{Ill|The Day Will Come (2009 film)|de|3=Es kommt der Tag|lt=The Day Will Come}}'' by [[Susanne Schneider (director)|Susanne Schneider]]
+* ''[[The Disappearance of Alice Creed]]'' by [[J Blakeson]]
+* ''[[Eamon (film)|Eamon]]'' by [[Margaret Corkery]]
+* ''[[Everyday is a Holiday]]'' by [[Dima El-Horr]]
+* ''[[Five Hours from Paris]]'' by [[Leon Pruddovsky]]
+* ''[[Gigante (film)|Gigante]]'' by [[Adrián Biniez]]
+* ''[[The Happiest Girl in the World]]'' by [[Radu Jude]]
+* ''[[Heliopolis (2009 film)|Heliopolis]]'' by [[Ahmad Abdalla]]
+* ''[[Le Jour Ou Dieu Est Parti en Voyage]]'' by [[Philippe van Leeuw]]
+* ''[[Kelin]]'' by [[Ermek Tursunov]]
+* ''[[Last Ride (2009 film)|Last Ride]]'' by [[Glendyn Ivin]]
+* ''[[The Man Beyond the Bridge]]'' by [[Laxmikant Shetgaonkar]]
+* ''[[My Dog Tulip]]'' by [[Paul Fierlinger]] and [[Sandra Fierlinger]]
+* ''[[My Tehran for Sale]]'' by [[Granaz Moussavi]]
+* ''[[Northless]]'' by [[Rigoberto Perezcano]]
+* ''[[La Pivellina]]'' by [[Tizza Covi]] and [[Rainer Frimmel]]
+* ''[[Samson and Delilah (2009 film)|Samson and Delilah]]'' by [[Warwick Thornton]]
+* ''[[Shirley Adams]]'' by [[Oliver Hermanus]]
+* ''[[Should I Really Do It?]]'' by [[Ismail Necmi]]
+* ''[[La Soga]]'' by [[Josh Crook]]
+* ''[[Toad's Oil]]'' by [[Kōji Yakusho]]
+* ''[[Together (2009 film)|Together]]'' by [[Matias Armand Jordal]]
+* ''[[The Unloved]]'' by [[Samantha Morton]]
+
+===Future Projections===
+* ''[[The Butcher's Shop]]'' by [[Philip Haas]]
+* ''[[Cathedral]]'' by [[Marco Brambilla]]
+* ''[[The Death of Tom]]'' by [[Glenn Ligon]]
+* ''[[I'm Feeling Lucky]]'' by [[Samuel Chow]]
+* ''[[Teenager Hamlet 2006]]'' by [[Margaux Williamson]]
+* ''[[Utopia Suite]]'' by [[Clive Holden]]
+* ''[[When the Gods Came Down to Earth]]'' by [[Srinivas Krishna]]
+
+===Masters===
+* ''[[Air Doll]]'' by [[Hirokazu Kore-eda]]
+* ''[[Antichrist (film)|Antichrist]]'' by [[Lars von Trier]]
+* ''[[Eccentricities of a Blonde-haired Girl]]'' by [[Manoel de Oliveira]]
+* ''[[Hotel Atlantico]]'' by [[Suzana Amaral]]
+* ''[[Janala]]'' by [[Buddhadeb Dasgupta]]
+* ''[[The Legacy (2009 film)|The Legacy]]'' by [[Bernard Émond]]
+* ''[[Wild Grass]]'' by [[Alain Resnais]]
+
+===Midnight Madness===
+* ''[[Bitch Slap]]'' by [[Rick Jacobson]]
+* ''[[Daybreakers]]'' by [[Michael Spierig]] and [[Peter Spierig]]
+* ''[[Survival of the Dead]]'' by [[George A. Romero]]
+* ''[[Jennifer's Body]]'' by [[Karyn Kusama]]
+* ''[[The Loved Ones (film)|The Loved Ones]]'' by [[Sean Byrne (director)|Sean Byrne]]
+* ''[[Ong Bak 2]]'' by [[Tony Jaa]] and [[Panna Rittikrai]]
+* ''[[REC 2|[REC 2]]]'' by [[Jaume Balagueró]] and [[Paco Plaza]]
+* ''[[Solomon Kane (film)|Solomon Kane]]'' by [[Michael J. Bassett]]
+* ''[[Symbol (film)|Symbol]]'' by [[Hitoshi Matsumoto]]
+* ''[[A Town Called Panic]]'' by [[Stéphane Aubier]] and [[Vincent Patar]]
+<ref>{{cite web|url=http://www.ultra8.ca/content2/mmhistory.html|title=History of the Toronto International Film Festival's MIDNIGHT MADNESS Programme|access-date=October 19, 2013|archive-url=https://web.archive.org/web/20131019173241/http://www.ultra8.ca/content2/mmhistory.html|archive-date=2013-10-19|url-status=dead}}</ref>
+
+===Reel to Reel===
+* ''[[The Art of the Steal (2009 film)|The Art of the Steal]]'' by [[Don Argott]]
+* ''[[Bassidji]]'' by [[Mehran Tamadon]]
+* ''[[Cleanflix]]'' by [[Andrew James (filmmaker)|Andrew James]] and [[Joshua Ligairi]]
+* ''[[Collapse (film)|Collapse]]'' by [[Chris Smith (filmmaker)|Chris Smith]]
+* ''[[Colony (2010 film)|Colony]]'' by [[Carter Gunn]] and [[Ross McDonnell]]
+* ''[[Genius Within: The Inner Life of Glenn Gould]]'' by [[Peter Raymont]] and [[Michèle Hozer]]
+* ''[[Google Baby]]'' by [[Zippi Brand Frank]]
+* ''[[How to Fold a Flag]]'' by [[Michael Tucker (director)|Michael Tucker]] and [[Petra Epperlein]]
+* ''[[L' Enfer de Henri-Georges Clouzot]]'' by [[Serge Bromberg]] and [[Ruxandra Medrea]]
+* ''[[The Most Dangerous Man in America: Daniel Ellsberg and the Pentagon Papers]]'' by [[Judith Ehrlich]] and [[Rick Goldsmith]]
+* ''[[Petropolis: Aerial Perspectives on the Alberta Tar Sands]]'' by [[Peter Mettler]]
+* ''[[Presumed Guilty (film)|Presumed Guilty]]'' by [[Roberto Hernández (filmmaker)|Roberto Hernández]] and [[Geoffrey Smith (filmmaker)|Geoffrey Smith]]
+* ''[[Reel Injun]]'' by [[Neil Diamond (filmmaker)|Neil Diamond]]
+* ''[[Schmatta: Rags to Riches to Rags]]'' by [[Marc Levin]]
+* ''[[Snowblind (film)|Snowblind]]'' by [[Vikram Jayanti]]
+* ''[[Stolen (2009 Australian film)|Stolen]]'' by [[Violeta Ayala]] and [[Dan Fallshaw]]
+* ''[[The Topp Twins: Untouchable Girls|The Topp Twins]]'' by [[Leanne Pooley]]
+* ''[[Videocracy (film)|Videocracy]]'' by [[Erik Gandini]]
+
+===Vanguard===
+* ''[[Accident (2009 film)|Accident]]'' by [[Soi Cheang]]
+* ''[[The Ape (2009 film)|The Ape]]'' by [[Jesper Ganslandt]]
+* ''[[Bunny and the Bull]]'' by [[Paul King (director)|Paul King]]
+* ''[[Carcasses (film)|Carcasses]]'' by [[Denis Côté]]
+* ''[[The Dirty Saints]]'' by [[Luis Ortega (film director)|Luis Ortega]]
+* ''[[Enter the Void]]'' by [[Gaspar Noé]]
+* ''[[Fish Tank (film)|Fish Tank]]'' by [[Andrea Arnold]]
+* ''[[Hipsters (film)|Hipsters]]'' by [[Valery Todorovsky]]
+* ''[[The Misfortunates]]'' by [[Felix Van Groeningen]]
+* ''[[Leslie, My Name Is Evil]]'' by [[Reginald Harkema]]
+* ''[[My Queen Karo]]'' by [[Dorothée van den Berghe]]
+* ''[[Spring Fever (2009 film)|Spring Fever]]'' by [[Lou Ye]]
+* ''[[The White Stripes Under Great White Northern Lights]]'' by [[Emmett Malloy]]
+
+===Visions===
+* ''[[Between Two Worlds (2009 film)|Between Two Worlds]]'' by [[Vimukthi Jayasundara]]
+* ''[[Face (2009 film)|Face]]'' by [[Tsai Ming-liang]]
+* ''Gaia'' by [[Jason Lehel]]
+* ''Hiroshima'' by [[Pablo Stoll]]
+* ''[[Independencia (film)|Independencia]]'' by [[Raya Martin]]
+* ''[[I Am Love (film)|I Am Love]]'' by [[Luca Guadagnino]]
+* ''[[Irene (2009 film)|Irene]]'' by [[Alain Cavalier]]
+* ''[[Karaoke (2009 film)|Karaoke]]'' by [[Chris Chong Chan Fui]]
+* ''[[Lebanon (film)|Lebanon]]'' by [[Samuel Maoz]]
+* ''[[Nymph (2009 film)|Nymph]]'' by [[Pen-Ek Ratanaruang]]
+* ''[[To Die Like a Man]]'' by [[João Pedro Rodrigues]]
+* ''To the Sea'' by [[Pedro González-Rubio]]
+* ''[[Trash Humpers]]'' by [[Harmony Korine]]
+
+===Short Cuts===
+* ''5 Dysfunctional People in a Car'', [[Pat Mills (director)|Pat Mills]]
+* ''75 El Camino'', [[Sami Khan (filmmaker)|Sami Khan]]
+* ''[[The Armoire]]'', [[Jamie Travis]]
+* ''Big Head'', [[Dylan Akio Smith]]
+* ''La Chute'', [[Ivan Grbovic]]
+* ''Covered'', [[John Greyson]]
+* ''[[Danse Macabre (2009 film)|Danse Macabre]]'', [[Pedro Pires (director)|Pedro Pires]]
+* ''De Mouvement'', Richard Kerr
+* ''Deadman'', [[Chelsea McMullan]]
+* ''Edge of the Desert'', Lea Nakonechny
+* ''Fish in Barrel'', [[Randall Okita]]
+* ''Found'', Paramita Nath
+* ''A Hindu's Indictment of Heaven'', Dev Khanna
+* ''Homeland Security'', Isaac Cravit
+* ''IKW'', [[Caroline Monnet]]
+* ''Interview with the Earth'', [[Nicolás Pereda]]
+* ''The Island'', [[Trevor Anderson (filmmaker)|Trevor Anderson]]
+* ''Léger problème'', [[Hélène Florent]]
+* ''[[Life Begins (2009 film)|Life Begins]] (La vie commence)'', [[Émile Proulx-Cloutier]]
+* ''M'', [[Félix Dufour-Laperrière]]
+* ''Man v. Minivan'', Spencer Maybee
+* ''My Toxic Baby'', [[Min Sook Lee]]
+* ''Naissances'', [[Anne Émond]]
+* ''[[Night Mayor]]'', [[Guy Maddin]]
+* ''On a Lonely Drive'', [[Igor Drljaca]]
+* ''[[Out in That Deep Blue Sea]]'', [[Kazik Radwanski]]
+* ''Pointless Film'', [[Peter Wellington (director)|Peter Wellington]]
+* ''Record'', Dylan Reibling
+* ''[[Runaway (2009 film)|Runaway]]'', [[Cordell Barker]]
+* ''Sixty Seconds of Regret'', [[Ed Gass-Donnelly]]
+* ''Smoke'', Nikos Theodosakis and Linda Theodosakis
+* ''[[Snow Hides the Shade of Fig Trees]]'', [[Samer Najari]]
+* ''Soap'', [[Dusty Mancinelli]]
+* ''The Spine'', [[Chris Landreth]]
+* ''Swimming Lesson'', Caitriona Cantillon
+* ''The Translator'', [[Sonya Di Rienzo]]
+* ''Tungijuq'', [[Félix Lajeunesse]] and [[Paul Raphaël]]
+* ''Unlocked'', [[Mio Adilman]]
+* ''[[Vive la rose]]'', [[Bruce Alcock]]
+* ''Volta'', Ryan Mullins
+* ''Vs.'', Ben Bruhmuller
+
+==Canada's Top Ten==
+TIFF's annual [[Canada's Top Ten]] list, its national critics and festival programmers poll of the ten best feature and short films of the year, was released in December 2009.<ref>"Dolan, Nadda films among Canada's best of the year". ''[[Waterloo Region Record]]'', December 26, 2009.</ref>
+
+===Feature films===
+*''[[Cairo Time]]'' — [[Ruba Nadda]]
+*''[[Carcasses (film)|Carcasses]]'' — [[Denis Côté]]
+*''[[Crackie]]'' — [[Sherry White]]
+*''[[Defendor]]'' — [[Peter Stebbings]]
+*''[[I Killed My Mother]] (J'ai tué ma mère)'' — [[Xavier Dolan]]
+*''[[The Legacy (2009 film)|The Legacy]] (La Donation)'' — [[Bernard Émond]]
+*''[[Passenger Side]]'' — [[Matt Bissonnette (director)|Matt Bissonnette]]
+*''[[Polytechnique (film)|Polytechnique]]'' — [[Denis Villeneuve]]
+*''[[The Trotsky]]'' — [[Jacob Tierney]]
+*''[[The Wild Hunt (film)|The Wild Hunt]]'' — [[Alexandre Franchi]]
+
+===Short films===
+*''[[The Armoire]]'' — [[Jamie Travis]]
+*''[[The Cave (2009 film)|The Cave]]'' — [[Helen Haig-Brown]]
+*''[[Danse Macabre (2009 film)|Danse Macabre]]'' — [[Pedro Pires (director)|Pedro Pires]]
+*''[[Five Hole: Tales of Hockey Erotica]]'' — [[Cam Christiansen]]
+*''[[Life Begins (2009 film)|Life Begins]] (La Vie commence)'' — [[Émile Proulx-Cloutier]]
+*''[[Naissances]]'' — [[Anne Émond]]
+*''[[Out in That Deep Blue Sea]]'' — [[Kazik Radwanski]]
+*''[[Runaway (2009 film)|Runaway]]'' — [[Cordell Barker]]
+*''[[The Spine (film)|The Spine]]'' — [[Chris Landreth]]
+*''[[Vive la rose (film)|Vive la rose]]'' — [[Bruce Alcock]]
+
+==References==
+{{Reflist|2}}
+
+==External links==
+* [http://tiff.net/ Official site]
+* [http://www.democracynow.org/2009/9/14/no_celebration_of_occupation_1_500 1,500 Artists and Writers Sign Letter Protesting Toronto Film Festival Decision to Spotlight Tel Aviv] - video report by ''[[Democracy Now!]]''
+* [https://us.imdb.com/Sections/Awards/Toronto_International_Film_Festival/2009 IMDB page, showing award-winners.]{{Dead link|date=August 2026 |bot=InternetArchiveBot }}
+* [https://www.imdb.com/event/ev0000659/2009 2009 Toronto International Film Festival] at [[IMDb]]
+
+{{Commons category|2009 Toronto International Film Festival}}
+{{TIFF}}
+
+{{DEFAULTSORT:Toronto International Film Festival 2009}}
+[[Category:2009 in Canadian cinema]]
+[[Category:Toronto International Film Festival by year|2009]]
+[[Category:2009 film festivals]]
+[[Category:2009 in Toronto]]
+[[Category:2009 festivals in North America]]
+[[Category:September 2009 in Canada]]
